@@ -24,6 +24,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 三上,三上,,full_name,shingi-gan_128235,shingi-gan_128235,,ヨ ウ コ 東京女子医科大学病院脳神経外科家族の会「にじいろ電車」代表,0,,
 三上裕司,三上裕司,,full_name,shingi-chuo_128164 shingi-chuo_128165,shingi-chuo_128164 shingi-chuo_128165,,特定医療法人三上会 総合病院東香里病院理事長 | 日本医師会常任理事・特定医療法人三上会　総合病院東香里,0,,
 三井博晶,三井博晶,,full_name,shingi-chuo_128169,shingi-chuo_128169,,日本歯科医師会常務理事,0,,
+三井康寿,三井康壽,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （財）建設経済研究所理事長,0,,
 三好敏昭,三好敏昭,,full_name,shingi-dokuritu_126769,shingi-dokuritu_126769,,| 日本製薬工業協会常務理事,0,,
 三崎貴子,三﨑貴子,,full_name,shingi-kousei_401608,shingi-kousei_401608,,川崎市健康安全研究所企画調整担当部長,0,,
 三木知博,三木知博,,full_name,shingi-idou_127805,shingi-idou_127805,,武庫川女子大学薬学部教授,0,,
@@ -41,10 +42,11 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 上原由紀,上原由紀,,full_name,shingi-kousei_429941_00001,shingi-kousei_429941_00001,,藤田医科大学  医学部  感染症科  臨床教授,0,,
 上本伸二,上本伸二,,full_name,shingi-kousei_127745,shingi-kousei_127745,,京都大学大学院医学研究科　肝胆膵・移植外科　教授,0,,
 上村誠,上村誠,,full_name,shingi-kousei_127751,shingi-kousei_127751,,(高知県安芸郡北川村長)全国町村会 副会長,0,,
-上泉和子,上泉和子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,青森県立保健大学学長,1,2010-03-15,2010-03-15
+上泉和子,上泉和子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,青森県立保健大学学長,6,2007-04-25,2010-03-15
 上田志朗,上田志朗,,full_name,shingi-idou_127805,shingi-idou_127805,,千葉大学大学院薬学研究院教授,0,,
 上野さやか,上野さやか,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,TMI総合法律事務所 弁護士,0,,
 上野武治,上野武治,,full_name,shingi-idou_127801,,委員,,1,2010-03-18,2010-03-18
+上野谷加代子,上野谷加代子,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 同志社大学社会学部社会福祉学科教授,0,,
 上野雅晴,上野雅晴,,full_name,shingi-idou_127805,shingi-idou_127805,,富山大学薬学部教授,0,,
 下川周子,下川周子,,full_name,shingi-kousei_429941_00002,shingi-kousei_429941_00002,,国立健康危機管理研究機構  寄生動物部  第二室  室長,0,,
 下浦佳之,下浦佳之,,full_name,shingi-kousei_311909,shingi-kousei_311909,,公益社団法人日本栄養士会常務理事,0,,
@@ -61,7 +63,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 中山佳子,中山佳子,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,なかやま　よしこ 信州大学医学部保健学科教授,0,,
 中山健夫,中山健夫,,full_name,shingi-kousei_127752_00008,shingi-kousei_127752_00008,,京都大学大学院医学研究科社会健康医学系専攻,0,,
 中山哲夫,中山哲夫,,full_name,shingi-kousei_545793,shingi-kousei_545793,,北里生命科学研究所ウイルス感染制御学Ⅱ特任教授,0,,
-中山洋子,中山洋子,,full_name,shingi-idou_127797,shingi-idou_127797,座長 / 委員,高知県立大学大学院看護学研究科教授,1,2010-03-15,2010-03-15
+中山洋子,中山洋子,,full_name,shingi-idou_127797,shingi-idou_127797,座長 / 委員,高知県立大学大学院看護学研究科教授,9,2005-06-07,2010-03-15
 中山讓治,中山讓治,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,日本製薬工業協会 会長,0,,
 中島栄,中島栄,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,全国町村会行政委員・茨城県美浦村長,0,,
 中島誠,中島誠,,full_name,index_13914,index_13914,,全国健康保険協会　理事,0,,
@@ -69,13 +71,15 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 中川幸毅,中川幸毅,,full_name,shingi-kousei_545793,shingi-kousei_545793,,日本ワクチン産業協会 インフルエンザ専門委員,0,,
 中村和彦,中村和彦,,full_name,shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126700 shingi-hosho_224742,,一般社団法人日本ソーシャルワーク教育学校連盟会長,0,,
 中村幸代,中村幸代,,full_name,shingi-idou_359142,shingi-idou_359142,,山梨大学大学院総合研究部,0,,
-中村恵子,中村惠子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,札幌市立大学副学長,1,2010-03-15,2010-03-15
+中村恵子,中村惠子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,札幌市立大学副学長,3,2009-03-13,2010-03-15
 中村春基,中村春基,,full_name,shingi-idou_127801,,委員,,1,2010-03-18,2010-03-18
 中村時広,中村時広,,full_name,shingi-hosho_126730,shingi-hosho_126730,,全国知事会（愛媛県知事）,0,,
 中村正和,中村正和,,full_name,shingi-kousei_208248,shingi-kousei_208248,,公益社団法人地域医療振興協会,0,,
 中村洋,中村洋,,full_name,shingi-idou_127805 shingi-chuo_128153,shingi-idou_127805 shingi-chuo_128153,,慶應義塾大学大学院経営管理研究科教授 | 東京理科大学薬学部教授,0,,
 中村由紀子,中村由紀子,,full_name,shingi-kousei_127752_00008,shingi-kousei_127752_00008,,大津市保健所 所長（全国保健所会）,0,,
 中村祐輔,中村祐輔,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,公益財団法人がん研究会 がんプレシジョン医療研究センター 所長,0,,
+中村紀子,中村紀子,,full_name,shingi-dokuritu_126771,shingi-dokuritu_126771,,| 株式会社ポピンズコーポレーション代表取締役,0,,
+中村英夫,中村英夫,,full_name,shingi-dokuritu_126768,shingi-dokuritu_126768,,| 日本大学理工学部電子情報工学科教授,0,,
 中村誠司,中村誠司,,full_name,shingi-idou_341268,shingi-idou_341268,,九州大学大学院歯学研究院教授,0,,
 中板育美,中板育美,,full_name,shingi-kousei_533473,shingi-kousei_533473,,公益社団法人日本看護学会常任理事,0,,
 中沢よう子,中澤よう子,,full_name,shingi-kousei_127755 other-kodomo_145015_00006,shingi-kousei_127755 other-kodomo_145015_00006,,神奈川県健康医療局医務監 | 神奈川県健康医療局 医務監,0,,
@@ -106,7 +110,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 亀井美和子,亀井美和子,,full_name,shingi-idou_127804 shingi-idou_127805,shingi-idou_127804 shingi-idou_127805,,帝京平成大学薬学部 学部長・教授 | 昭和大学薬学部教授,0,,
 亀井美登里,亀井美登里,,full_name,shingi-kousei_403928,shingi-kousei_403928,,埼玉医科大学医学部社会医学客員教授,0,,
 五十嵐禎人,五十嵐禎人,,full_name,shingi-hosho_126733,shingi-hosho_126733,,千葉大学社会精神保健教育研究センター教授,0,,
-五十嵐邦彦,五十嵐邦彦,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,いがらし　くにひこ 留任,0,,
+五十嵐邦彦,五十嵐邦彦,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126772,shingi-dokuritu_126767 shingi-dokuritu_126772,,| 公認会計士,0,,
 五十嵐隆,五十嵐隆,,full_name,shingi-hosho_126712 shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127746 other-kodomo_145015_00006,shingi-hosho_126712 shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127746 other-kodomo_145015_00006,座長 / 委員,国立成育医療研究センター 理事長 | 国立研究開発法人国立成育医療研究センター理事長 | 国立研究開発法人国立成育医療研究センター　理事長 | 国立成育医療研究センター　理事長 | 国立研究開発法人国立成育医療研究センター  理事長 | （独）国立成育医療研究センター総長,6,2018-08-30,2019-12-24
 五嶋希東京ガ,五嶋希東京ガ,,full_name,shingi-rousei_126982,shingi-rousei_126982,,ス (株 )人 事 部 長,0,,
 五嶋淳夫,五嶋淳夫,,full_name,shingi-chuo_128169,shingi-chuo_128169,,株式会社やよい代表取締役社長,0,,
@@ -134,7 +138,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 今井耕輔,今井耕輔,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,いまい　こうすけ 防衛医科大学校小児科学講座教授,0,,
 今村孝子,今村孝子,,full_name,shingi-kousei_127719,shingi-kousei_127719,,山口県健康福祉部長,0,,
 今村聡,今村聡,,full_name,shingi-kousei_311909 shingi-chuo_128153,shingi-kousei_311909 shingi-chuo_128153,,公益社団法人日本医師会副会長 | 日本医師会副会長,0,,
-今村肇,今村肇,,full_name,shingi-rousei_126974,shingi-rousei_126974,,（東洋大学経済学部総合政策学科教授）,0,,
+今村肇,今村肇,,full_name,shingi-rousei_126974 shingi-dokuritu_126767 shingi-dokuritu_126771,shingi-rousei_126974 shingi-dokuritu_126767 shingi-dokuritu_126771,,| 東洋大学経済学部総合政策学科教授 | （東洋大学経済学部総合政策学科教授）,0,,
 今村英仁,今村英仁,,full_name,shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,,日本医師会常任理事,0,,
 今村顕史,今村顕史,,full_name,shingi-kousei_403928,shingi-kousei_403928,,がん・感染症センター都立駒込病院感染症科部長,0,,
 今田幸子,今田幸子,,full_name,shingi-rousei_127002,shingi-rousei_127002,,| （独）労働政策研究・研修機構特任研究員,0,,
@@ -153,21 +157,24 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 伊藤智夫,伊藤智夫,,full_name,shingi-idou_127804,shingi-idou_127804,,北里大学 名誉教授,0,,
 伊藤清美,伊藤清美,,full_name,shingi-kousei_284075 0000167071_450973_00001,shingi-kousei_284075 0000167071_450973_00001,,武蔵野大学薬学部薬物動態学研究室 教授,0,,
 伊藤澄信,伊藤澄信,,full_name,shingi-kousei_127714 shingi-kousei_284075 shingi-kousei_127716 0000167071_450973_00001,shingi-kousei_127714 shingi-kousei_284075 shingi-kousei_127716 0000167071_450973_00001,座長,独立行政法人国立病院機構本部総合研究センター長 | 順天堂大学医学部附属順天堂医院臨床研究・治験センター長 | 順天堂大学医学部附属順天堂医院臨床研究・治験センター  センター長  特任教授,0,,
+伊藤理恵,伊藤理恵,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| ソニー（株）人事センター人事部マーケティング人事グループ統括課長,0,,
 伊藤秀一,伊藤秀一,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,いとう　しゅういち 横浜市立大学大学院医学研究科発生成育小児医療学主任教授,0,,
 伊藤陽一,伊藤陽一,,full_name,shingi-kousei_247499,shingi-kousei_247499,,大学共同利用機関法人 情報・システム研究機構  統計数理研究所  医療健康データ科,0,,
 伊豫雅臣,伊豫雅臣,,full_name,shingi-hosho_126692 shingi-hosho_126730 shingi-hosho_126733,shingi-hosho_126692 shingi-hosho_126730 shingi-hosho_126733,,| 千葉大学大学院医学研究院教授 | 国際医療福祉大学精神医療統括教授 | （部会長）,0,,
 伏見清秀,伏見清秀,,full_name,shingi-chuo_128164,shingi-chuo_128164,,東京医科歯科大学大学院医歯学総合研究科 環境社会医歯学講座 医療政策,0,,
 伴信太郎,伴信太郎,,full_name,shingi-idou_127792 shingi-idou_364600,shingi-idou_127792 shingi-idou_364600,,愛知医科大学医学教育センター長 | 名古屋大学,0,,
 佐々木幾美,佐々木幾美,,full_name,shingi-idou_359142,shingi-idou_359142,,つくば国際大学医療保健学部看護学科,0,,
-佐々木政治,佐々木政治,,full_name,shingi-hosho_126720,shingi-hosho_126720,,公益社団法人 日本年金数理人会名誉会員,0,,
 佐々木桃子,佐々木桃子,,full_name,shingi-hosho_126730,shingi-hosho_126730,,一般社団法人全国手をつなぐ育成会連合会代表理事,0,,
+佐々木英夫,佐々木英夫,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 財団法人 広島原爆障害対策協議会健康管理・増進センター所長,0,,
 佐久間一浩,佐久間一浩,,full_name,shingi-tingin_127940,shingi-tingin_127940,,全国中小企業団体中央会事務局次長,0,,
-佐伯和子,佐伯和子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,北海道大学医学部保健学科教授,1,2010-03-15,2010-03-15
+佐伯和子,佐伯和子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,北海道大学医学部保健学科教授,3,2009-03-13,2010-03-15
 佐伯由香,佐伯由香,,full_name,shingi-idou_359142,shingi-idou_359142,,愛媛大学大学院医学系研究科看護学専攻,0,,
 佐伯覚,佐伯覚,,full_name,shingi-idou_127800_00002,shingi-idou_127800_00002,,産業医科大学リハビリテーション医学講座 教授,0,,
 佐保昌一,佐保昌一,,full_name,shingi-hosho_126700 shingi-hosho_224742 shingi-hosho_443308 shingi-hosho_126719,shingi-hosho_126700 shingi-hosho_224742 shingi-hosho_443308 shingi-hosho_126719,,日本労働組合総連合会 総合政策推進局長 | 日本労働組合総連合会総合政策推進局長,0,,
 佐原博之,佐原博之,,full_name,shingi-kousei_127751,shingi-kousei_127751,,公益社団法人 日本医師会 常任理事,0,,
+佐多徹太郎,佐多徹太郎,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 国立感染症研究所感染病理部長,0,,
 佐栁進,佐栁進,,full_name,shingi-chuo_128165 shingi-chuo_128166,shingi-chuo_128165 shingi-chuo_128166,,独立行政法人国立病院機構 関門医療センター病院長 | 独立行政法人国立病院機構関門医療センター病院長,0,,
+佐藤,佐藤,,full_name,shingi-rousei_126989,,委員,孝 | 博 委員 労働者代表 岡本委員,3,2001-12-20,2002-03-19
 佐藤主光,佐藤主光,,full_name,shingi-hosho_126734,shingi-hosho_126734,,一橋大学国際・公共政策大学院、大学院経済学研究科教授,0,,
 佐藤博樹,佐藤博樹,,full_name,shingi-hosho_126721,shingi-hosho_126721,,東京大学大学院情報学環教授,0,,
 佐藤園美,佐藤園美,,full_name,shingi-hosho_126733,shingi-hosho_126733,,佐久大学人間福祉学部准教授,0,,
@@ -187,18 +194,22 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 俣野哲朗,俣野哲朗,,full_name,shingi-kousei_403928,shingi-kousei_403928,,国立健康危機管理研究機構国立感染症研究所所長,0,,
 修一,修一,,full_name,shingi-chuo_128166-2,shingi-chuo_128166-2,,全日本病院協会 常任理事,0,,
 俵幸嗣,俵幸嗣,,full_name,shingi-idou_127794,shingi-idou_127794,,文部科学省高等教育局医学教育課長,0,,
+倉島光一,倉島光一,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 福島県中小企業団体中央会会長,0,,
 倉根一郎,倉根一郎,,full_name,shingi-kousei_127714 shingi-kousei_284965 shingi-kousei_127717 shingi-kousei_127720,shingi-kousei_127714 shingi-kousei_284965 shingi-kousei_127717 shingi-kousei_127720,座長,前国立感染症研究所　所長 | 前国立感染症研究所長 | 国立感染症研究所副所長 | 国立感染症研究所所長,0,,
 倉沢郁文,倉澤郁文,,full_name,shingi-idou_341268,shingi-idou_341268,,松本歯科大学教授,0,,
 倉田毅,倉田毅,,full_name,shingi-kousei_127719,shingi-kousei_127719,,富山県衛生研究所長,0,,
 倉知延章,倉知延章,,full_name,shingi-hosho_126716_00005,shingi-hosho_126716_00005,,九州産業大学 人間科学部臨床心理学科　教授,0,,
 倉石哲也,倉石哲也,,full_name,shingi-hosho_126709 shingi-hosho_126712,shingi-hosho_126709 shingi-hosho_126712,,武庫川女子大学教授 | 武庫川女子大学文学部教授,0,,
+光多長温,光多長温,,full_name,shingi-dokuritu_126775,shingi-dokuritu_126775,,| 鳥取大学地域学部特任教授,0,,
 児童相談所,児童相談所,,full_name,shingi-hosho_211737_00001,shingi-hosho_211737_00001,,【既に発生している子ども虐待の発見、介入による迅速な子どもの安全確,0,,
 八木哲也,八木哲也,,full_name,shingi-kousei_401608,shingi-kousei_401608,,名古屋大学大学院医学系研究科臨床感染統御学分野 教授,0,,
+公益代表渥美,公益代表 渥美,公益代表,full_name,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+公益委員渥美,公益委員 渥美,公益委員,full_name,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
 公立学校共済,公立学校共済,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,中国中央病院 院長,0,,
 典子,典子,,full_name,shingi-kousei_127753,shingi-kousei_127753,,公益社団法人日本歯科衛生士会会長,0,,
 兼子久,兼子久,,full_name,shingi-hosho_126734,shingi-hosho_126734,,公益社団法人全国老人クラブ連合会理事,0,,
 内山徹,内山徹,,full_name,shingi-kousei_429941_00002,shingi-kousei_429941_00002,,国立成育医療研究センター研究所  成育遺伝研究部  疾患遺伝子構造研究室  室長,0,,
-内山聖,内山聖,,full_name,shingi-dokuritu_126769,shingi-dokuritu_126769,,| 新潟大学医学部小児科教授,0,,
+内山聖,内山聖,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126769,shingi-dokuritu_126767 shingi-dokuritu_126769,,| 新潟大学医学部長 | | 新潟大学医学部小児科教授,0,,
 内山靖,内山靖,,full_name,shingi-idou_127800_00002,shingi-idou_127800_00002,,名古屋大学大学院医学系研究科,0,,
 内田まやこ,内田まやこ,,full_name,shingi-idou_127804,shingi-idou_127804,,九州大学病院 教授・薬剤部長,0,,
 内田恵理子,内田恵理子,,full_name,shingi-kousei_429941_00001 shingi-kousei_429941_00002,shingi-kousei_429941_00001 shingi-kousei_429941_00002,,国立医薬品食品衛生研究所遺伝子医薬部  主任研究官 | 国立医薬品食品衛生研究所  遺伝子医薬部  主任研究官,0,,
@@ -220,6 +231,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 前田健康,前田健康,,full_name,shingi-idou_341268,shingi-idou_341268,,新潟大学大学院医歯学総合研究科教授,0,,
 前田正子,前田正子,,full_name,shingi-hosho_126709,shingi-hosho_126709,,甲南大学マネジメント創造学部教授,0,,
 前田秀雄,前田秀雄,,full_name,shingi-kousei_236759,shingi-kousei_236759,,東京都福祉保健局技監,0,,
+前田薫,前田薫,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （株）キャリアデザイン代表取締役社長,0,,
 前田頼伸,前田頼伸,,full_name,shingi-kousei_401608,shingi-kousei_401608,,（一社）日本病院薬剤師会 理事,0,,
 前田香,前田香,,full_name,shingi-kousei_127751,shingi-kousei_127751,,福島県保健福祉部健康づくり推進課主幹 兼 全国保健師長会 会長,0,,
 前野哲博,前野哲博,,full_name,shingi-idou_127792,shingi-idou_127792,,筑波大学医学医療系教授,0,,
@@ -230,7 +242,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 加藤光広,加藤光広,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,かとう　みつひろ 昭和大学医学部小児科学講座／昭和大学病院てんかん診療センター教授,0,,
 加藤和人,加藤和人,,full_name,shingi-kousei_467561_00003,shingi-kousei_467561_00003,,大阪大学大学院医学系研究科 教授,0,,
 加藤庸子,加藤庸子,,full_name,shingi-kousei_127745,shingi-kousei_127745,,藤田医科大学ばんたね病院　脳神経外科　教授,0,,
-加藤達夫,加藤達夫,,full_name,shingi-hosho_126692 shingi-kousei_127719 shingi-kousei_127720,shingi-hosho_126692 shingi-kousei_127719 shingi-kousei_127720,座長,| 国立成育医療研究センター名誉総長 | 独立行政法人国立成育医療研究センター総長 | 独立行政法人国立成育医療研究センター名誉総長,0,,
+加藤達夫,加藤達夫,,full_name,shingi-hosho_126692 shingi-kousei_127719 shingi-kousei_127720 shingi-shippei_127695,shingi-hosho_126692 shingi-kousei_127719 shingi-kousei_127720 shingi-shippei_127695,座長,| 国立成育医療研究センター名誉総長 | | 国立成育医療センター総長 | 独立行政法人国立成育医療研究センター総長 | 独立行政法人国立成育医療研究センター名誉総長,0,,
 加藤静子,加藤静子,,full_name,shingi-hosho_126692,shingi-hosho_126692,,| 埼玉県保健医療部保健医療政策課副課長,0,,
 加賀谷豊,加賀谷豊,,full_name,shingi-idou_364600,shingi-idou_364600,,東北大学,0,,
 励ごとうれい,励ごとうれい,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,慶應義塾大学　大学院経営管理研究科准教授,0,,
@@ -238,6 +250,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 勝原裕美子,勝原裕美子,,full_name,shingi-chuo_128168,shingi-chuo_128168,,聖隷浜松病院副院長兼総看護部長,0,,
 勝又明敏,勝又明敏,,full_name,shingi-idou_341268,shingi-idou_341268,,朝日大学歯学部教授,0,,
 勝又浜子,勝又浜子,,full_name,shingi-kousei_127703 shingi-kousei_127751,shingi-kousei_127703 shingi-kousei_127751,,かわかみ　じゅんいち 公益社団法人日本薬剤師会　副会長 | 公益社団法人日本看護協会 副会長,0,,
+勝悦子,勝悦子,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 明治大学政治経済教授,0,,
 北原佳代,北原佳代,,full_name,shingi-kousei_208248 shingi-kousei_127752_00001,shingi-kousei_208248 shingi-kousei_127752_00001,,三菱日立パワーシステムズ(株) 安全環境管理総括部健康管理室 | 三菱重工業（株）HR 戦略部健康管理センター 統括産業医,0,,
 北山真次,北山真次,,full_name,shingi-hosho_126716_00005,shingi-hosho_126716_00005,,一般社団法人全国児童発達支援協議会 理事,0,,
 北川博康,北川博康,,full_name,other-hoken_474087_00004,other-hoken_474087_00004,,全国健康保険協会理事長,0,,
@@ -250,6 +263,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 千葉勉,千葉勉,,full_name,shingi-hosho_126716 shingi-kousei_127744 shingi-kousei_206844,shingi-hosho_126716 shingi-kousei_127744 shingi-kousei_206844,座長,関西電力病院　院長 | 京都大学　名誉教授,0,,
 半田一登,半田一登,,full_name,shingi-idou_127801,,委員,,1,2010-03-18,2010-03-18
 南砂,南砂,,full_name,shingi-kousei_127717 shingi-kousei_247499,shingi-kousei_127717 shingi-kousei_247499,,読売新聞東京本社常務取締役調査研究本部長,0,,
+南雲三雄,南雲三雄,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 日本ゴム産業労働組合連合委員長,0,,
 原めぐみ,原めぐみ,,full_name,shingi-kousei_284965,shingi-kousei_284965,,佐賀大学医学部社会医学講座講師,0,,
 原佳奈子,原佳奈子,,full_name,shingi-hosho_126721 shingi-hosho_439756,shingi-hosho_126721 shingi-hosho_439756,委員,株式会社ＴＩＭコンサルティング取締役,1,2017-08-01,2017-08-01
 原勝則,原勝則,,full_name,other-hoken_474087_00004,other-hoken_474087_00004,,国民健康保険中央会理事長,0,,
@@ -258,15 +272,16 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 原沢栄志,原澤栄志,,full_name,shingi-kousei_127718,shingi-kousei_127718,,日本光電工業株式会社取締役専務執行役員,0,,
 原田一郎,原田一郎,,full_name,shingi-kousei_127723,shingi-kousei_127723,,東海大学教養学部教授,0,,
 原田俊丈,原田俊丈,,full_name,shingi-hosho_198345,shingi-hosho_198345,,ワタナベ  キヌコ,0,,
+原茂子,原茂子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 前 虎の門病院健康管理センター部長,0,,
 参考資,参考資,,full_name,shingi-rousei_126982,shingi-rousei_126982,,料１,0,,
 参考資料,参考資料,,full_name,shingi-tingin_127940,shingi-tingin_127940,,No.2,0,,
 及川ゆりこ,及川ゆりこ,,full_name,shingi-hosho_126698_00022 shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126698_00022 shingi-hosho_126700 shingi-hosho_224742,,公益社団法人日本介護福祉士会会長,0,,
 及川郁子,及川郁子,,full_name,shingi-hosho_126716,shingi-hosho_126716,,東京家政大学家政学部 教授,0,,
 古井祐司,古井祐司,,full_name,shingi-kousei_127752_00001 shingi-kousei_127752_00007,shingi-kousei_127752_00001 shingi-kousei_127752_00007,,東京大学未来ビジョン研究センターデータヘルス研究ユニット | 東京大学未来ビジョン研究センター,0,,
 古川泰司,古川泰司,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,帝京大学医学部附属病院 中央検査部・部長,0,,
-古川裕子,古川裕子,,full_name,shingi-rousei_127002,shingi-rousei_127002,,| JAM政策・政治グループ部長,0,,
+古川裕子,古川裕子,,full_name,shingi-rousei_127002,shingi-rousei_127002,委員,| JAM政策・政治グループ部長,1,2002-03-22,2002-03-22
 古木哲夫,古木哲夫,,full_name,shingi-kousei_127719,shingi-kousei_127719,,全国町村会副会長・山口県和木町長,0,,
-古米弘明,古米弘明,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,ふるまい　ひろあき 新任,0,,
+古賀伸子,古賀伸子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 横浜市西区福祉保健センター長,0,,
 古賀友晴,古賀友晴,,full_name,shingi-tingin_127940,shingi-tingin_127940,,日本労働組合総連合会総合政策推進局労働条件局部長,0,,
 叶義文,叶義文,,full_name,shingi-hosho_126730,shingi-hosho_126730,,社会福祉法人全国社会福祉協議会全国社会就労センター協議会会長,0,,
 吉岡鞠子,吉岡鞠子,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| 株式会社筑波山江戸屋代表取締役,0,,
@@ -278,11 +293,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 吉村典子,吉村典子,,full_name,shingi-kousei_208248 shingi-kousei_127752_00001,shingi-kousei_208248 shingi-kousei_127752_00001,,東京大学医学部附属病院 22 世紀医療研究センター,0,,
 吉村政穂,吉村政穂,,full_name,shingi-chuo_128169,shingi-chuo_128169,,一橋大学大学院法学研究科教授,0,,
 吉村洋文,吉村洋文,,full_name,shingi-hosho_443308,shingi-hosho_443308,,大阪府知事,0,,
+吉村陽子,吉村陽子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 藤田保健衛生大学形成外科学教授,0,,
 吉森俊和,吉森俊和,,full_name,shingi-chuo_128153 shingi-chuo_128169,shingi-chuo_128153 shingi-chuo_128169,,全国健康保険協会理事,0,,
 吉森弘子,吉森弘子,,full_name,shingi-kousei_127723,shingi-kousei_127723,,全国料理業生活衛生同業組合連合会会長,0,,
 吉泉豊晴,吉泉豊晴,,full_name,shingi-hosho_126730,shingi-hosho_126730,,社会福祉法人日本視覚障害者団体連合情報部長・総合相談室長,0,,
 吉田俊之,吉田俊之,,full_name,shingi-hosho_126700,shingi-hosho_126700,,埼玉県立大学地域連携センター教授,0,,
 吉田和市,吉田和市,,full_name,shingi-idou_341268,shingi-idou_341268,,神奈川歯科大学教授,0,,
+吉田和弘,吉田和弘,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 岐阜大学大学院腫瘍外科学教授,0,,
 吉田和恵,吉田和恵,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,よしだ　かずえ 国立成育医療研究センター皮膚科診療部長,0,,
 吉田穂波,吉田穂波,,full_name,shingi-idou_127792,shingi-idou_127792,,神奈川県立保健福祉大学ヘルスイノベーション研究科 教授,0,,
 吉田素文,吉田素文,,full_name,shingi-idou_364600,shingi-idou_364600,,九州大学,0,,
@@ -295,7 +312,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 和彦,和彦,,full_name,shingi-kanen_128247,shingi-kanen_128247,,東京大学大学院医学系研究科消化器内科学教授,0,,
 和田,和田,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,(cid:8686)志 金沢大学学長,0,,
 和田昭仁,和田昭仁,,full_name,shingi-kousei_127721,shingi-kousei_127721,,国立感染症研究所細菌第一部室長,0,,
-和田義博,和田義博,,full_name,shingi-rousei_126974 shingi-dokuritu_126769,shingi-rousei_126974 shingi-dokuritu_126769,,| 公認会計士 | （公認会計士・税理士）,0,,
+和田義博,和田義博,,full_name,shingi-rousei_126974 shingi-dokuritu_126767 shingi-dokuritu_126769 shingi-dokuritu_126770,shingi-rousei_126974 shingi-dokuritu_126767 shingi-dokuritu_126769 shingi-dokuritu_126770,,| 公認会計士 | （公認会計士・税理士）,0,,
 和田隆志,和田隆志,,full_name,shingi-hosho_126716_00005 shingi-kousei_127703 shingi-kousei_127744 shingi-kousei_206844,shingi-hosho_126716_00005 shingi-kousei_127703 shingi-kousei_127744 shingi-kousei_206844,,金沢大学　理事・副学長 | 慶應義塾大学商学部　教授 | 国立大学法人金沢大学長,0,,
 啓之,啓之,,full_name,shingi-gan_128235,shingi-gan_128235,,一般社団法人日本希少がん患者会ネットワーク副理事長,0,,
 四塚利樹,四塚利樹,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,早稲田大学大学院経営管理研究科教授,4,2019-11-11,2020-08-05
@@ -313,9 +330,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 坂井建雄,坂井建雄,,full_name,shingi-idou_364600,shingi-idou_364600,,順天堂大学,0,,
 坂元昇,坂元昇,,full_name,shingi-kousei_127713 shingi-kousei_127714 shingi-kousei_127716 shingi-kousei_545793 shingi-kousei_263447,shingi-kousei_127713 shingi-kousei_127714 shingi-kousei_127716 shingi-kousei_545793 shingi-kousei_263447,,川崎市健康福祉局医務監 | 全国衛生部長会副会長（川崎市健康福祉局医務監）,0,,
 坂巻寿,坂巻壽,,full_name,shingi-kousei_127747,shingi-kousei_127747,,都立駒込病院名誉院長,0,,
-坂本すが,坂本すが,,full_name,shingi-idou_127797,shingi-idou_127797,委員,公益社団法人日本看護協会会長,1,2010-03-15,2010-03-15
+坂本すが,坂本すが,,full_name,shingi-idou_127797,shingi-idou_127797,委員,公益社団法人日本看護協会会長,9,2005-06-07,2010-03-15
 坂田和江,坂田和江,,full_name,shingi-kousei_127718,shingi-kousei_127718,,薬害肝炎全国原告団,0,,
-坂谷光則,坂谷光則,,full_name,shingi-kousei_127719 shingi-shippei_127701,shingi-kousei_127719 shingi-shippei_127701,,独立行政法人国立病院機構近畿中央胸部疾患センター名誉院長 | 呼吸器内科  国立病院機構近畿中央胸部疾患センター名誉院長,0,,
+坂谷光則,坂谷光則,,full_name,shingi-kousei_127719 shingi-shippei_127695 shingi-shippei_127701,shingi-kousei_127719 shingi-shippei_127695 shingi-shippei_127701,,| 独立行政法人 国立病院機構 近畿中央胸部疾患センター院長 | 独立行政法人国立病院機構近畿中央胸部疾患センター名誉院長 | 呼吸器内科  国立病院機構近畿中央胸部疾患センター名誉院長,0,,
 坂貴之,坂貴之,,full_name,shingi-rousei_126987,shingi-rousei_126987,,日本労働組合総連合会総合組織局連帯活動局長,0,,
 坪井ひとし,坪井ひとし,,full_name,shingi-hosho_126712,shingi-hosho_126712,,公益財団法人全国里親会常務理事,0,,
 城守国斗,城守国斗,,full_name,other-hoken_474087_00004 shingi-hosho_126719 shingi-chuo_128153,other-hoken_474087_00004 shingi-hosho_126719 shingi-chuo_128153,,日本医師会常任理事,0,,
@@ -327,11 +344,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 堀田聰子,堀田聰子,,full_name,shingi-hosho_126698_00022 shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126698_00022 shingi-hosho_126700 shingi-hosho_224742,,慶應義塾大学大学院健康マネジメント研究科教授 | 慶応義塾大学大学院健康マネジメント研究科教授,0,,
 堀真奈美,堀真奈美,,full_name,index_13914,index_13914,,東海大学健康学部長　兼　健康マネジメント学科　教授,0,,
 堅田利明,堅田利明,,full_name,shingi-idou_127805,shingi-idou_127805,,東京大学大学院薬学系研究科教授,0,,
+堺秀人,堺秀人,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126771,shingi-dokuritu_126767 shingi-dokuritu_126771,,| 神奈川県病院事業管理者／病院事業庁長,0,,
 塚原康夫,塚原康夫,,full_name,shingi-hosho_126707,shingi-hosho_126707,,日本個人契約柔整師連盟常任理事,0,,
 塚田敬義,塚田敬義,,full_name,shingi-kousei_429941_00001,shingi-kousei_429941_00001,,岐阜大学医学系研究科  医学系倫理・社会医学分野  教授,0,,
 塩生朋子,塩生朋子,,full_name,shingi-hosho_198345,shingi-hosho_198345,委員,タカハシ  サトシ,9,2016-10-26,2018-03-26
 増田悦子,増田悦子,,full_name,shingi-kousei_127723_00001,shingi-kousei_127723_00001,,公益社団法人全国消費生活相談員協会理事長,0,,
-夏目誠,夏目誠,,full_name,shingi-dokuritu_126769,shingi-dokuritu_126769,,| 株式会社JR東日本リテールネット代表取締役社長,0,,
+夏目誠,夏目誠,,full_name,shingi-dokuritu_126769 shingi-dokuritu_126770,shingi-dokuritu_126769 shingi-dokuritu_126770,,| 株式会社JR東日本リテールネット代表取締役社長,0,,
 夏苅英昭,夏苅英昭,,full_name,shingi-idou_127805,shingi-idou_127805,,帝京大学薬学部教授,0,,
 多屋馨子,多屋馨子,,full_name,shingi-kousei_127714 shingi-kousei_284965 shingi-kousei_486923 shingi-kousei_127720,shingi-kousei_127714 shingi-kousei_284965 shingi-kousei_486923 shingi-kousei_127720,,国立感染症研究所感染症疫学センター第三室長 | 国立感染症研究所感染症情報センター第三室長,0,,
 多田有希,多田有希,,full_name,shingi-kousei_127721,shingi-kousei_127721,,国立感染症研究所 感染症情報センター室長,0,,
@@ -343,6 +361,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大塚義紀,大塚義紀,,full_name,shingi-rousei_126975,shingi-rousei_126975,,東北労災病院  呼吸器内科,0,,
 大屋敷一馬,大屋敷一馬,,full_name,shingi-chuo_128167,shingi-chuo_128167,,東京医科大学 名誉教授,0,,
 大山永昭,大山永昭,,full_name,shingi-hosho_126728,shingi-hosho_126728,,東京大学大学院法学政治学研究科教授,0,,
+大島道子,大島道子,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 静岡英和学院大学人間社会学部地域福祉学科教授,0,,
 大川周治,大川周治,,full_name,shingi-chuo_128167,shingi-chuo_128167,,明海大学歯学部機能保存回復学講座有床義歯補綴学分野 前教授,0,,
 大平真太郎,大平眞太郎,,full_name,shingi-hosho_126730,shingi-hosho_126730,,特定非営利活動法人日本相談支援専門員協会代表理事,0,,
 大庭潤平,大庭潤平,,full_name,shingi-idou_127800_00002,shingi-idou_127800_00002,,神⼾学院大学総合リハビリテーション学部作業療法学科 教授,0,,
@@ -375,7 +394,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大西秀人,大西秀人,,full_name,shingi-hosho_126734,shingi-hosho_126734,,全国市長会介護保険対策特別委員会委員長（香川県高松市長）,0,,
 大西豊美,大西豊美,,full_name,shingi-hosho_443308,shingi-hosho_443308,,社会福祉法人みなと寮 理事長,0,,
 大谷勝己,大谷勝己,,full_name,shingi-rousei_126972,shingi-rousei_126972,,独立行政法人　 労働者健康安全機構　労働安全衛生総合研究所　産業疫学,0,,
-大野早苗,大野早苗,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,武蔵大学経済学部教授,5,2019-11-11,2020-08-05
+大賀康幸,大賀康幸,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 日本サービス・流通労働組合連合中央執行委員,0,,
+大野早苗,大野早苗,,full_name,shingi-hosho_439756 shingi-dokuritu_126775,shingi-hosho_439756 shingi-dokuritu_126775,委員,| 武蔵大学経済学部准教授 | 武蔵大学経済学部教授,5,2019-11-11,2020-08-05
 大須賀穣,大須賀穣,,full_name,other-kodomo_145015_00003,other-kodomo_145015_00003,委員,東京大学大学院医学系研究科教授,1,2019-09-18,2019-09-18
 大黒宏司,大黒宏司,,full_name,other-hoken_474087_00004,other-hoken_474087_00004,,日本難病・疾病団体協議会代表理事,0,,
 天野慎介,天野慎介,,full_name,other-hoken_474087_00004 shingi-kousei_127724 shingi-kousei_467561_00004,other-hoken_474087_00004 shingi-kousei_127724 shingi-kousei_467561_00004,,一般社団法人グループ・ネクサス・ジャパン理事長 | 全国がん患者団体連合会理事長,0,,
@@ -386,6 +406,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 奥山千鶴子,奥山千鶴子,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,NPO法人子育てひろば全国連絡協議会 理事長,0,,
 奥山宏臣,奥山宏臣,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,おくやま　ひろおみ 大阪大学大学院医学系研究科外科学講座小児成育外科教授,0,,
 奥山真紀子,奥山眞紀子,,full_name,shingi-hosho_126712,shingi-hosho_126712,,日本子ども虐待防止学会理事長,0,,
+奥村直嗣,奥村直嗣,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （株）三菱電機ビジネスシステム常務取締役経営企画室長,0,,
 奥田好秀,奥田好秀,,full_name,shingi-chuo_128157,shingi-chuo_128157,,全国健康保険協会理事,0,,
 奥田晴宏,奥田晴宏,,full_name,shingi-kousei_127716 shingi-kousei_127765,shingi-kousei_127716 shingi-kousei_127765,,国立医薬品食品衛生研究所所長,0,,
 奥田真弘,奥田真弘,,full_name,shingi-idou_127805,shingi-idou_127805,,三重大学医学部附属病院教授・薬剤部長,0,,
@@ -407,6 +428,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 安藤信哉,安藤信哉,,full_name,shingi-hosho_126730,shingi-hosho_126730,,公益社団法人全国脊髄損傷者連合会事務局長,0,,
 安藤文英,安藤文英,,full_name,shingi-chuo_128166,shingi-chuo_128166,,日本病院会  常任理事,0,,
 安達真一,安達眞一,,full_name,shingi-hosho_126716,shingi-hosho_126716,,明星大学教育学部　客員教授,0,,
+安達茂夫,安達茂夫,,full_name,shingi-dokuritu_126775,shingi-dokuritu_126775,,| 日本ブランド農業事業協同組合理事,0,,
+宗林さおり,宗林さおり,,full_name,shingi-dokuritu_126772,shingi-dokuritu_126772,,| 独立行政法人国民生活センター商品テスト部調査役,0,,
 定本朋子,定本朋子,,full_name,0000090645_286044,0000090645_286044,委員,日本女子体育大学教授,1,2017-08-02,2017-08-02
 宮入烈,宮入烈,,full_name,shingi-kousei_284075 shingi-kousei_401608 0000167071_450973_00001,shingi-kousei_284075 shingi-kousei_401608 0000167071_450973_00001,,国立研究開発法人国立生育医療研究センター 生体防御系内科部 感染症科 感染防御対策室 | 浜松医科大学医学部医学科小児科学講座  教授,0,,
 宮前多佳子,宮前多佳子,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,みやまえ　たかこ 東京女子医科大学膠原病リウマチ内科学講座准教授,0,,
@@ -419,18 +442,21 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 宮崎孝治,宮崎孝治,,full_name,shingi-kousei_127723_00001,shingi-kousei_127723_00001,,江戸川大学学長,0,,
 宮崎長一郎,宮﨑長一郎,,full_name,shingi-kousei_401608,shingi-kousei_401608,,（公社）日本薬剤師会 常務理事,0,,
 宮川政昭,宮川政昭,,full_name,shingi-kousei_284075 0000167071_450973_00001,shingi-kousei_284075 0000167071_450973_00001,,公益社団法人日本医師会  常任理事,0,,
+宮本みち子,宮本みち子,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126771,shingi-dokuritu_126767 shingi-dokuritu_126771,,| 放送大学教養学部教授,0,,
 宮本千津子,宮本千津子,,full_name,shingi-idou_127797 shingi-idou_359142,shingi-idou_127797 shingi-idou_359142,,東京医療保健大学医療保健学部看護学科教授 | 東京医療保健大学医療保健学部看護学科,0,,
 宮本太郎,宮本太郎,,full_name,shingi-hosho_126692 shingi-hosho_126700 shingi-hosho_443308,shingi-hosho_126692 shingi-hosho_126700 shingi-hosho_443308,,| 北海道大学大学院法学研究科教授 | 中央大学法学部 教授 | 中央大学法学部教授,0,,
 宮本悦子,宮本悦子,,full_name,shingi-idou_127805,shingi-idou_127805,,北陸大学薬学部教授,0,,
 宮本法子,宮本法子,,full_name,shingi-idou_127805,shingi-idou_127805,,東京薬科大学薬学部准教授,0,,
 宮本洋二,宮本洋二,,full_name,shingi-idou_341268,shingi-idou_341268,,徳島大学大学院医歯薬学研究部教授,0,,
 宮本礼一,宮本礼一,,full_name,shingi-hosho_126721,shingi-hosho_126721,,ＪＡＭ書記長,0,,
-宮武剛,宮武剛,,full_name,shingi-hosho_126720,shingi-hosho_126720,,目白大学生涯福祉研究科客員教授,0,,
+宮武剛,宮武剛,,full_name,shingi-hosho_126720,shingi-hosho_126720,,目白大学教授,0,,
 宮田興子,宮田興子,,full_name,shingi-idou_127805,shingi-idou_127805,,神戸薬科大学薬学部教授,0,,
 宮脇正一,宮脇正一,,full_name,shingi-idou_341268,shingi-idou_341268,,鹿児島大学大学院医歯学総合研究科教授,0,,
 宮近清文,宮近清文,,full_name,shingi-chuo_128153,shingi-chuo_128153,,日本経済団体連合会社会保障委員会医療・介護改革部会部会長代理,0,,
+宮野弘毅,宮野弘毅,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 全国生命保険労働組合連合会中央書記長,0,,
 宮野悟,宮野悟,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,東京医科歯科大学　特任教授・М＆Ⅾデータ科学センター　センター長,0,,
 家保,家保,,full_name,shingi-idou_206419,shingi-idou_206419,,英隆＊,0,,
+寺山久美子,寺山久美子,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126771,shingi-dokuritu_126767 shingi-dokuritu_126771,,| 大阪河﨑リハビリテーション大学副学長,0,,
 寺崎哲也,寺崎哲也,,full_name,shingi-idou_127805,shingi-idou_127805,,東北大学薬学部教授,0,,
 寺田勝英,寺田勝英,,full_name,shingi-idou_127805,shingi-idou_127805,,東邦大学薬学部教授,0,,
 寺野彰,寺野彰,,full_name,shingi-kousei_127718,shingi-kousei_127718,,獨協学園理事長・獨協医科大学学長,0,,
@@ -481,6 +507,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 小熊豊,小熊豊,,full_name,shingi-hosho_126719,shingi-hosho_126719,,全国自治体病院協議会会長,0,,
 小玉弘之,小玉弘之,,full_name,shingi-idou_127788,shingi-idou_127788,,公益社団法人日本医師会 常任理事,0,,
 小田切孝人,小田切孝人,,full_name,shingi-kousei_545793,shingi-kousei_545793,,国立感染症研究所インフルエンザウイルス研究センター長,0,,
+小畑史子,小畑史子,,full_name,shingi-dokuritu_126771,shingi-dokuritu_126771,,| 京都大学大学院地球環境学堂准教授,0,,
 小畑明,小畑明,,full_name,shingi-rousei_126974,shingi-rousei_126974,,（全日本運輸産業労働組合連合会中央書記長）,0,,
 小笠原邦昭,小笠原邦昭,,full_name,shingi-kousei_127745,shingi-kousei_127745,,岩手医科大学附属病院 脳神経外科 教授,0,,
 小笠原靖治,小笠原靖治,,full_name,shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126700 shingi-hosho_224742,,公益社団法人日本介護福祉士養成施設協会理事 | 公益社団法人日本介護福祉士養成施設協会副会長,0,,
@@ -507,15 +534,16 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山内清行,山内清行,,full_name,other-hoken_474087_00004,other-hoken_474087_00004,,日本商工会議所企画調査部長,0,,
 山勢博彰,山勢博彰,,full_name,shingi-idou_359142,shingi-idou_359142,,大阪大学大学院医学系研究科,0,,
 山口,山口,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,成 康 まの　なりやす,0,,
-山口修,山口修,,full_name,shingi-hosho_126721,shingi-hosho_126721,,横浜国立大学大学院国際社会科学研究院教授,0,,
+山口修,山口修,,full_name,shingi-hosho_126721 shingi-dokuritu_126767,shingi-hosho_126721 shingi-dokuritu_126767,,| 横浜国立大学経営学部教授 | 横浜国立大学大学院国際社会科学研究院教授,0,,
 山口千絵子,山口千絵子,,full_name,shingi-rousei_127002,shingi-rousei_127002,,| 山口木材工芸（株）代表取締役社長,0,,
 山口照英,山口照英,,full_name,shingi-kousei_127716 shingi-kousei_545793 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127747 shingi-kousei_247499,shingi-kousei_127716 shingi-kousei_545793 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127747 shingi-kousei_247499,委員,金沢工業大学教授／日本薬科大学客員教授 | 金沢工業大学加齢医工学先端技術研究所所長 | 日本薬科大学  客員教授 | 金沢工業大学・加齢医工学先端技術研究所所長・特任教授／日本薬科大学客 | 日本薬科大学客員教授,7,2018-08-30,2019-12-24
+山口登守,山口登守,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 日本労働組合総連合会総合労働局労働条件局長,0,,
 山口育子,山口育子,,full_name,shingi-hosho_126719 shingi-kousei_467561_00003 shingi-idou_127792 shingi-idou_127794 other-isei_338805_00003,shingi-hosho_126719 shingi-kousei_467561_00003 shingi-idou_127792 shingi-idou_127794 other-isei_338805_00003,,認定 NPO 法人 ささえあい医療人権センター COML 理事長 | 認定ＮＰＯ法人ささえあい医療人権センターＣＯＭＬ理事長 | ささえあい医療人権センターCOML 理事長 | ささえあい医療人権センターＣＯＭＬ理事長 | NPO 法人ささえあい医療人権センターCOML  理事長,0,,
 山崎,山﨑,,full_name,shingi-idou_127800_00002,shingi-idou_127800_00002,,せつ⼦ 兵庫医療大学 名誉教授,0,,
 山崎圭子,山﨑圭子,,full_name,shingi-idou_359142,shingi-idou_359142,,埼玉医科大学産婦人科,0,,
 山崎學,山崎學,,full_name,shingi-hosho_126719,shingi-hosho_126719,,日本精神科病院協会会長,0,,
 山崎正利,山﨑正利,,full_name,shingi-idou_127805,shingi-idou_127805,,帝京大学薬学部名誉教授,0,,
-山崎泰彦,山崎泰彦,,full_name,shingi-hosho_126692 shingi-hosho_126720 shingi-hosho_126728,shingi-hosho_126692 shingi-hosho_126720 shingi-hosho_126728,,| 神奈川県立保健福祉大学名誉教授 | 神奈川県立保健福祉大学名誉教授 | 日本たばこ産業(株)相談役,0,,
+山崎泰彦,山崎泰彦,,full_name,shingi-hosho_126692 shingi-hosho_126720 shingi-hosho_126728,shingi-hosho_126692 shingi-hosho_126720 shingi-hosho_126728,,| 神奈川県立保健福祉大学名誉教授 | 神奈川県立保健福祉大学保健福祉学部教授 | 日本たばこ産業(株)相談役,0,,
 山崎親男,山崎親男,,full_name,shingi-hosho_126719,shingi-hosho_126719,,全国町村会（岡山県鏡野町長）,0,,
 山川亜紀子,山川亜紀子,,full_name,shingi-rousei_471121,shingi-rousei_471121,,弁護士( Vanguard Tokyo 法律事務所),0,,
 山川洋一郎,山川洋一郎,,full_name,shingi-kousei_127719,shingi-kousei_127719,,古賀総合法律事務所弁護士,0,,
@@ -532,6 +560,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山本龍生,山本龍生,,full_name,shingi-idou_127794,shingi-idou_127794,,神奈川歯科大学  副学長,0,,
 山田,山田,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,清 文 やまだ　きよふみ,0,,
 山田久,山田久,,full_name,shingi-rousei_471121,shingi-rousei_471121,,法政大学経営大学院イノベーション・マネジメント研究科教授(兼)(株)日本総合研究所客員研究員,0,,
+山田史,山田史,,full_name,shingi-dokuritu_126770,shingi-dokuritu_126770,,| 日本赤十字社事業局長,0,,
 山田和子,山田和子,,full_name,shingi-hosho_126713,shingi-hosho_126713,,四天王寺大学看護学部教授 ＊令和２年８月 19 日まで在任,0,,
 山田洋,山田洋,,full_name,shingi-idou_127805,shingi-idou_127805,,一橋大学法学研究科教授,0,,
 山田直子,山田直子,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,埼玉県立常盤高等学校 校長,0,,
@@ -539,6 +568,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山田篤裕,山田篤裕,,full_name,shingi-hosho_126702 shingi-hosho_126704,shingi-hosho_126702 shingi-hosho_126704,,慶應義塾大学経済学部教授,0,,
 山田雅人,山田雅人,,full_name,shingi-hosho_224742,shingi-hosho_224742,,社会福祉法人全国社会福祉協議会全国社会福祉法人経営者協議会副会長,0,,
 山科,山科,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,章 やましな　あきら,0,,
+山科章,山科章,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 東京医科大学病院副院長,0,,
 山縣文治,山縣文治,,full_name,shingi-hosho_126713,shingi-hosho_126713,座長,関西大学人間健康学部教授,0,,
 山縣然太朗,山縣然太朗,,full_name,shingi-kousei_284075 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007 other-kodomo_145015_00006 0000167071_450973_00001,shingi-kousei_284075 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007 other-kodomo_145015_00006 0000167071_450973_00001,,山梨大学大学院総合研究部医学域社会医学講座教授 | 山梨大学大学院総合研究部医学域社会医学講座 教授 | 国立成育医療研究センター成育こどもシンクタンク  副所長,0,,
 山野井尚美,山野井尚美,,full_name,shingi-kousei_311909 shingi-idou_359142,shingi-kousei_311909 shingi-idou_359142,,全国保健師長会会長 | 千葉科学大学看護学部,0,,
@@ -559,21 +589,23 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 岩月進,岩月進,,full_name,shingi-idou_127804,shingi-idou_127804,,公益社団法人日本薬剤師会　会長,0,,
 岩本喜久生,岩本喜久生,,full_name,shingi-idou_127805,shingi-idou_127805,,愛知学院大学薬学部教授,0,,
 岩本愛吉,岩本愛吉,,full_name,shingi-kousei_127717 shingi-kousei_127719 shingi-kousei_127720,shingi-kousei_127717 shingi-kousei_127719 shingi-kousei_127720,,国立研究開発法人　日本医療研究開発機構　戦略推進部長 | 東京大学医科学研究所 感染症分野教授 | 東京大学医科学研究所感染症分野教授,0,,
+岩渕勝好,岩渕勝好,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126768,shingi-dokuritu_126767 shingi-dokuritu_126768,,| 東北福祉大学教授,0,,
 岩瀬義昭,岩瀬義昭,,full_name,shingi-idou_127801,,委員,,1,2010-03-18,2010-03-18
 岩田利雄,岩田利雄,,full_name,shingi-chuo_128153,shingi-chuo_128153,,千葉県東庄町長,0,,
 岩田敏,岩田敏,,full_name,shingi-kousei_127721,shingi-kousei_127721,,慶応義塾大学医学部感染制御センター長,0,,
+岩谷力,岩谷力,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 国立障害者リハビリテーションセンター総長,0,,
 岩間亨,岩間亨,,full_name,shingi-idou_127792,shingi-idou_127792,,岐阜大学大学院医学系研究科長・医学部長,0,,
 峰ひろみ,峰ひろみ,,full_name,shingi-idou_127800_00002,shingi-idou_127800_00002,,東京都⽴大学法科大学院 教授,0,,
 島崎謙治,島崎謙治,,full_name,shingi-hosho_126719,shingi-hosho_126719,,国際医療福祉大学大学院教授,0,,
 島弘志,島弘志,,full_name,other-hoken_474087_00004 shingi-chuo_128153,other-hoken_474087_00004 shingi-chuo_128153,,日本病院会副会長,0,,
-島田啓子,島田啓子,,full_name,shingi-idou_127797,shingi-idou_127797,,金沢大学医薬保健研究域保健学系教授,0,,
+島田啓子,島田啓子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,金沢大学医薬保健研究域保健学系教授,1,2009-03-13,2009-03-13
 嵩さやか,嵩さやか,,full_name,index_13914 shingi-hosho_126716,index_13914 shingi-hosho_126716,,東北大学大学院法学研究科　教授,0,,
 嶋森好子,嶋森好子,,full_name,shingi-hosho_353786 shingi-chuo_128164 shingi-chuo_128166,shingi-hosho_353786 shingi-chuo_128164 shingi-chuo_128166,,社団法人東京都看護協会会長 | 社団法人東京都看護協会 会長 | 慶応義塾大学元教授,0,,
 嶋田昌彦,嶋田昌彦,,full_name,shingi-idou_341268,shingi-idou_341268,,東京医科歯科大学大学院医歯学総合研究科教授,0,,
 川上純一,川上純一,,full_name,shingi-kousei_127703 shingi-kousei_247499 shingi-chuo_128164 shingi-chuo_128168,shingi-kousei_127703 shingi-kousei_247499 shingi-chuo_128164 shingi-chuo_128168,,（公社）日本薬剤師会  副会長 | 公益社団法人日本看護協会　副会長 | 浜松医科大学医学部附属病院教授・薬剤部長 | 浜松医科大学医学部附属病院 教授・薬剤部長,0,,
 川井太加子,川井太加子,,full_name,shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126700 shingi-hosho_224742,,桃山学院大学社会学部教授,0,,
 川俣純子,川俣純子,,full_name,shingi-kousei_127751,shingi-kousei_127751,,那須烏山市長（全国市長会）,0,,
-川北英隆,川北英隆,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126775,shingi-dokuritu_126767 shingi-dokuritu_126775,,かわきた　ひでたか 留任 京都大学大学院経営管理研究部教授 | かわきた　ひでたか 留任,0,,
+川北英隆,川北英隆,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 京都大学大学院経営管理研究部教授,0,,
 川原丈貴,川原丈貴,,full_name,shingi-chuo_128169,shingi-chuo_128169,,川原経営総合センター代表取締役社長,0,,
 川名敬,川名敬,,full_name,shingi-kousei_403928,shingi-kousei_403928,,日本大学医学部産婦人科学系産婦人科学分野主任教授,0,,
 川崎博子,川﨑博子,,full_name,shingi-rousei_471121,shingi-rousei_471121,,佐々木 かをり (株)イー・ウーマン代表取締役社長,0,,
@@ -582,15 +614,18 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 川村雅文,川村雅文,,full_name,shingi-chuo_128167,shingi-chuo_128167,,帝京大学医学部長 外科学講座教授,0,,
 川浪雅光,川浪雅光,,full_name,shingi-idou_341268,shingi-idou_341268,,北海道大学名誉教授,0,,
 川畑仁人,川畑仁人,,full_name,shingi-chuo_128167,shingi-chuo_128167,,聖マリアンナ医科大学リウマチ・膠原病・アレルギー内科 主任教授,0,,
+川端大二,川端大二,,full_name,shingi-dokuritu_126771,shingi-dokuritu_126771,,| 川端人材開発研究所所長,0,,
 川西徹,川西徹,,full_name,shingi-kousei_545793,shingi-kousei_545793,座長,元国立医薬品食品衛生研究所所長,0,,
 工藤翔二,工藤翔二,,full_name,shingi-chuo_128164,shingi-chuo_128164,,公益財団法人結核予防会 複十字病院長,0,,
 市原和夫,市原和夫,,full_name,shingi-idou_127805,shingi-idou_127805,,北海道薬科大学薬学部教授・薬学部長,0,,
 市川佳子,市川佳子,,full_name,shingi-rousei_126974 shingi-rousei_126987,shingi-rousei_126974 shingi-rousei_126987,,日本労働組合総連合会総合労働局雇用法制対策局長 | （日本労働組合総連合会総合労働局雇用法制対策局長）,0,,
+市川厚,市川厚,,full_name,shingi-dokuritu_126768,shingi-dokuritu_126768,,| 武庫川女子大学薬学部長／教授,0,,
 市川哲雄,市川哲雄,,full_name,shingi-idou_341268,shingi-idou_341268,,徳島大学大学院医歯薬学研究部教授,0,,
 市川幾恵,市川幾恵,,full_name,shingi-idou_127797,shingi-idou_127797,,昭和大学統括看護部長,0,,
 市川智彦,市川智彦,,full_name,shingi-kousei_472658_00001 other-kodomo_145015_00003,shingi-kousei_472658_00001 other-kodomo_145015_00003,委員,千葉大学大学院医学研究院教授,2,2019-09-18,2019-09-25
 市川朝洋,市川朝洋,,full_name,shingi-kousei_533473,shingi-kousei_533473,,公益社団法人日本医師会常任理事,0,,
 市川陽子,市川陽子,,full_name,shingi-kousei_127751,shingi-kousei_127751,,静岡県立大学食品栄養科学部 教授,0,,
+平井みどり,平井みどり,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126772,shingi-dokuritu_126767 shingi-dokuritu_126772,,| 神戸大学医学部付属病院薬剤部長・教授 | | 神戸大学医学部附属病院薬剤部長・教授,0,,
 平井正利,平井正利,,full_name,shingi-hosho_336720,shingi-hosho_336720,,日本義肢協会常務理事,0,,
 平原史樹,平原史樹,,full_name,shingi-kousei_486923 other-kodomo_145015_00006,shingi-kousei_486923 other-kodomo_145015_00006,,公益社団法人日本産婦人科医会　副会長 | 国立病院機構横浜医療センター病院長,0,,
 平塚明,平塚明,,full_name,shingi-idou_127805,shingi-idou_127805,,前　徳島文理大学香川薬学部教授,0,,
@@ -598,6 +633,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 平山篤志,平山篤志,,full_name,shingi-kousei_127744 shingi-kousei_206844,shingi-kousei_127744 shingi-kousei_206844,,大阪警察病院　特別顧問,0,,
 平川俊夫,平川俊夫,,full_name,shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127745 shingi-kousei_127747 shingi-kousei_247499 shingi-idou_127792 other-kodomo_145015_00006,shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_127745 shingi-kousei_127747 shingi-kousei_247499 shingi-idou_127792 other-kodomo_145015_00006,委員,公益社団法人 日本医師会 常任理事 | 日本医師会常任理事 | 公益社団法人日本医師会  常任理事 | (公社)日本医師会　常任理事 | 公益社団法人日本医師会常任理事 | （公社）日本医師会常任理事 | 公益社団法人日本医師会　常任理事,3,2018-08-30,2019-10-21
 平川則男,平川則男,,full_name,shingi-hosho_439756 shingi-chuo_128153 shingi-chuo_128169,shingi-hosho_439756 shingi-chuo_128153 shingi-chuo_128169,委員,日本労働組合総連合会総合政策局長,7,2017-08-01,2020-03-30
+平松恵一,平松恵一,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 社団法人 広島市医師会長,0,,
 平沢ゆみ子,平澤ゆみ子,,full_name,shingi-kousei_127745,shingi-kousei_127745,,福井県済生会病院移植コーディネーター,0,,
 平田雅人,平田雅人,,full_name,shingi-idou_341268,shingi-idou_341268,,九州大学大学院歯学研究院教授,0,,
 平野和行,平野和行,,full_name,shingi-idou_127805,shingi-idou_127805,,岐阜薬科大学教授,0,,
@@ -622,6 +658,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 後藤温,後藤温,,full_name,shingi-kousei_127752_00008,shingi-kousei_127752_00008,,横浜市立大学  医学部医学科・大学院医学研究科,0,,
 後藤純雄,後藤純雄,,full_name,shingi-rousei_126972,shingi-rousei_126972,,麻布大学獣医学部共同研究員,0,,
 御代田太一,御代田太一,,full_name,shingi-hosho_126730,shingi-hosho_126730,,特定非営利活動法人全国地域生活支援ネットワーク副理事長,0,,
+御園良彦,御園良彦,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 社団法人日本水道協会専務理事,0,,
 徳島勝幸,徳島勝幸,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,株式会社ニッセイ基礎研究所年金研究部長,3,2017-08-01,2020-03-30
 徳永委員藤原,徳永委員藤原,,full_name,shingi-kousei_347890,,委員,靜,5,2016-04-08,2016-12-07
 志田信也,志田信也,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,公益社団法人認知症の人と家族の会副代表理事,0,,
@@ -646,6 +683,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 持田智,持田智,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,埼玉医科大学医学部消化器内科・肝臓内科教授,0,,
 掛江直子,掛江直子,,full_name,shingi-kousei_467561_00003 shingi-kousei_247499,shingi-kousei_467561_00003 shingi-kousei_247499,,スーパーバイザー | 国立研究開発法人国立成育医療研究センター生命倫理研究室  室長,0,,
 提出意見,提出意見,,full_name,shingi-hosho_211737_00001,shingi-hosho_211737_00001,,大阪府中央子ども家庭センター,0,,
+政安静子,政安静子,,full_name,shingi-dokuritu_126768,shingi-dokuritu_126768,,| 社会福祉法人新世会特別養護老人ホームいくり苑那珂 副施設長,0,,
 斉藤参考人,斉藤参考人,,full_name,other-kodomo_145015_00003,,,一般社団法人日本難病・疾病団体協議会副代表理事,1,2019-09-18,2019-09-18
 斉藤英和,齊藤英和,,full_name,shingi-kousei_472658_00001 other-kodomo_145015_00003,shingi-kousei_472658_00001 other-kodomo_145015_00003,,医療法人社団栄賢会梅ヶ丘産婦人科 ART センターセンタ | 医療法人社団栄賢会梅ヶ丘産婦人科 ART セン,0,,
 斎木桂子,齋木桂子,,full_name,shingi-kousei_127747,shingi-kousei_127747,,特定非営利活動法人骨髄バンクサポート新潟理事長,0,,
@@ -654,21 +692,23 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 斎藤勝利,斎藤勝利,,full_name,shingi-hosho_126692,shingi-hosho_126692,,| 日本経済団体連合会副会長・社会保障委員長,0,,
 斎藤玲子,齋藤玲子,,full_name,shingi-kousei_284075 0000167071_450973_00001,shingi-kousei_284075 0000167071_450973_00001,,新潟大学大学院医歯学総合研究科国際保健学分野  教授,0,,
 斎藤訓子,齋藤訓子,,full_name,shingi-hosho_126734,shingi-hosho_126734,,公益社団法人日本看護協会副会長,0,,
+斎藤邦彦,齋藤邦彦,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 日本労働研究機構理事長,0,,
 斎藤隆史,斎藤隆史,,full_name,shingi-idou_127794 shingi-idou_341268,shingi-idou_127794 shingi-idou_341268,,北海道医療大学  教授 | 北海道医療大学歯学部教授,0,,
-新任,新任,,full_name,shingi-dokuritu_126768 shingi-dokuritu_126770 shingi-dokuritu_126771 shingi-dokuritu_126775,shingi-dokuritu_126768 shingi-dokuritu_126770 shingi-dokuritu_126771 shingi-dokuritu_126775,,公認会計士 | ジェイ・ボンド東短証券株式会社代表取締役社長 | ＮＰＯ法人ささえあい医療人権センターＣＯＭＬ理事長 | 栃木市農業委員会委員 | 日本女子大学家政学部食物学科教授 | 日本女子体育大学教授 | 三菱ＵＦＪリサーチ＆コンサルティング㈱革新創造センター部長 | 明治大学法学部教授 | 国際長寿センター事務局長 | 東京経済大学経営学部教授 | 株式会社ニッセイ基礎研究所生活研究部門主任研究員,0,,
 新保美香,新保美香,,full_name,shingi-hosho_126700 shingi-hosho_126702 shingi-hosho_443308 shingi-hosho_126730,shingi-hosho_126700 shingi-hosho_126702 shingi-hosho_443308 shingi-hosho_126730,,明治学院大学教授 | 明治学院大学社会学部 教授 | 明治学院大学社会学部教授,0,,
+新村保子,新村保子,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （株）住友生命総合研究所常務取締役主席研究員,0,,
 新沼かつら,新沼かつら,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| 日本労働組合総連合会労働条件・中小労働対策局,0,,
 新田秀司,新田秀司,,full_name,shingi-tingin_127940,shingi-tingin_127940,,一般社団法人日本経済団体連合会労働政策本部長,0,,
 新田秀樹,新田秀樹,,full_name,shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,,中央大学法学部教授,0,,
 日下奈緒美,日下奈緒美,,full_name,shingi-hosho_126716_00005,shingi-hosho_126716_00005,,千葉県立仁戸名特別支援学校　校長,0,,
 日山恵美,日山恵美,,full_name,other-kodomo_145015_00003,other-kodomo_145015_00003,委員,広島大学学術院教授,2,2019-09-18,2019-10-21
 日本医師会,日本医師会,,full_name,shingi-chuo_128166-2,shingi-chuo_128166-2,,副会長,0,,
+日高壮平,日高壮平,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （財）金融情報システムセンター理事長,0,,
 早川佳代子,早川佳代子,,full_name,shingi-kousei_403928,shingi-kousei_403928,,国立健康危機管理研究機構国立国際医療センター総合感,0,,
 早川和一,早川和一,,full_name,shingi-idou_127805,shingi-idou_127805,,金沢大学医薬保健研究域薬学系教授,0,,
 旭満里子,旭満里子,,full_name,shingi-idou_127805,shingi-idou_127805,,国際医療福祉大学薬学部教授・薬剤部長,0,,
 明石定子,明石定子,,full_name,shingi-hosho_126694,shingi-hosho_126694,,昭和大学医学部乳腺外科教授,0,,
 春名由一郎,春名由一郎,,full_name,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_127746,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_127746,,独立行政法人高齢・障害・求職者雇用支援機構 | 京都大学大学院医学研究科消化器内科学講座教授,0,,
-春山早苗,春山早苗,,full_name,shingi-kousei_127751 shingi-idou_127797,shingi-kousei_127751 shingi-idou_127797,,自治医科大学看護学部 教授 | 自治医科大学看護学部学部長,0,,
+春山早苗,春山早苗,,full_name,shingi-kousei_127751 shingi-idou_127797,shingi-kousei_127751 shingi-idou_127797,委員,自治医科大学看護学部 教授 | 自治医科大学看護学部学部長,1,2009-03-13,2009-03-13
 時吉重雄,時吉重雄,,full_name,shingi-hosho_336720,shingi-hosho_336720,,日本義肢協会理事長,0,,
 晶子,晶子,,full_name,shingi-rousei_126981,shingi-rousei_126981,,独立行政法人労働政策研究・研修機構副統括研究員,0,,
 曽根智史,曽根智史,,full_name,shingi-kousei_208248,shingi-kousei_208248,,国立保健医療科学院次長,0,,
@@ -694,6 +734,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 木間昭子,木間昭子,,full_name,shingi-hosho_126692,shingi-hosho_126692,,| ＮＰＯ法人高齢社会をよくする女性の会理事,0,,
 末松則子,末松則子,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,三重県鈴鹿市長,0,,
 本多真,本多真,,full_name,shingi-hosho_126694,shingi-hosho_126694,,東京都医学総合研究所・精神行動医学研究分野・睡眠障害プロジェ,0,,
+本寺大志,本寺大志,,full_name,shingi-dokuritu_126771,shingi-dokuritu_126771,,| 株式会社ヘイコンサルティンググループプリンシパル,0,,
 本橋豊,本橋豊,,full_name,shingi-idou_364600,shingi-idou_364600,,京都府立医科大学・京都府健康福祉部,0,,
 本田勝彦,本田勝彦,,full_name,shingi-hosho_126692,shingi-hosho_126692,,| 日本たばこ産業(株)相談役,0,,
 本田彰子,本田彰子,,full_name,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_127746,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-kousei_127746,,聖隷クリストファー大学看護学部　教授 | 東京医科大学医学部看護学科 在宅看護学　教授 | 東京医科歯科大学大学院保健衛生学研究科教授,0,,
@@ -718,12 +759,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 東秀樹,東秀樹,,full_name,shingi-hosho_353786,shingi-hosho_353786,,医療法人静光園理事長・白川病院院長,0,,
 松下幸生,松下幸生,,full_name,shingi-kousei_127751 shingi-kousei_208248,shingi-kousei_127751 shingi-kousei_208248,,独立行政法人国立病院機構久里浜医療センター副院長 | 独立行政法人国立病院機構 久里浜医療センター 院長,0,,
 松井健,松井健,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| ＵＡゼンセン常任中央執行委員,0,,
+松井博志,松井博志,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| (社）日本経済団体連合会国民生活本部副本部長,0,,
 松井珠乃,松井珠乃,,full_name,shingi-kousei_236759 shingi-kousei_401608,shingi-kousei_236759 shingi-kousei_401608,,国立感染症研究所感染症疫学センター 第一室長 | 国立感染症研究所感染症疫学センター第一室長,0,,
 松原参考人,松原参考人,,full_name,other-kodomo_145015_00003,,,国立成育医療研究センター理事,1,2019-09-18,2019-09-18
 松原洋一,松原洋一,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,国立成育医療研究センター 理事,0,,
-松原由美,松原由美,,full_name,shingi-hosho_126700 shingi-hosho_224742 shingi-chuo_128153,shingi-hosho_126700 shingi-hosho_224742 shingi-chuo_128153,,早稲田大学人間科学学術院准教授 | 早稲田大学人間科学学術院教授,0,,
+松原由美,松原由美,,full_name,shingi-hosho_126700 shingi-hosho_224742 shingi-chuo_128153 shingi-dokuritu_126772,shingi-hosho_126700 shingi-hosho_224742 shingi-chuo_128153 shingi-dokuritu_126772,,早稲田大学人間科学学術院准教授 | | 株式会社明治安田生活福祉研究所主任研究員 | 早稲田大学人間科学学術院教授,0,,
 松山晃文,松山晃文,,full_name,shingi-kousei_247499 shingi-kousei_429941,shingi-kousei_247499 shingi-kousei_429941,,学校法人藤田医科大学  医学部再生医療学講座  教授 | 次世代創薬創生センター長,0,,
 松岡正樹,松岡正樹,,full_name,shingi-kousei_311909,shingi-kousei_311909,,公益社団法人国民健康保険中央会審議役,0,,
+松島正浩,松島正浩,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 東邦大学名誉教授,0,,
 松島潔,松島潔,,full_name,shingi-idou_341268,shingi-idou_341268,,日本大学松戸歯学部教授,0,,
 松島紀由,松島紀由,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,公益財団法人全国老人クラブ連合会常務理事,0,,
 松本亜樹子,松本亜樹子,,full_name,shingi-kousei_556789 other-kodomo_145015_00003,shingi-kousei_556789 other-kodomo_145015_00003,委員,特定非営利活動法人 Fine 理事長,4,2018-09-28,2019-12-24
@@ -739,13 +782,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 松浦満晴,松浦満晴,,full_name,shingi-chuo_128153,shingi-chuo_128153,,全日本海員組合組合長代行,0,,
 松田,松田,,full_name,shingi-gan_128235,shingi-gan_128235,,カ ズ オ 公益財団法人福井県健康管理協会副理事長,0,,
 松田妙子,松田妙子,,full_name,shingi-hosho_126709,shingi-hosho_126709,,NPO法人子育てひろば全国連絡協議会理事,0,,
+松田憲二,松田憲二,,full_name,shingi-dokuritu_126771,shingi-dokuritu_126771,,| 有限会社マツダ・ビジネス・コンサルティーション 代表取締役,0,,
 松田晋哉,松田晋哉,,full_name,index_13914 shingi-hosho_353786 shingi-chuo_128168,index_13914 shingi-hosho_353786 shingi-chuo_128168,,産業医科大学医学部公衆衛生学　教授 | 産業医科大学医学部公衆衛生学教授 | 産業医科大学医学部教授,0,,
 松野玲子,松野玲子,,full_name,shingi-kousei_127723_00001,shingi-kousei_127723_00001,,生活協同組合パルシステム東京理事長,0,,
 板倉敦夫,板倉敦夫,,full_name,shingi-idou_364600,shingi-idou_364600,,順天堂大学,0,,
 林利史,林利史,,full_name,shingi-chuo_128153,shingi-chuo_128153,,エドワーズライフサイエンス株式会社ガバメントアフェアーズ部長,0,,
-林勲,林勲,,full_name,shingi-hosho_126720,shingi-hosho_126720,,公益社団法人 日本アクチュアリー会顧問,0,,
+林勲,林勲,,full_name,shingi-hosho_126720,shingi-hosho_126720,,(社)日本アクチュアリー会顧問,0,,
 林孝文,林孝文,,full_name,shingi-idou_127794,shingi-idou_127794,,新潟大学  教授,0,,
-林正健二,林正健二,,full_name,shingi-idou_127797,shingi-idou_127797,委員,京都橘大学健康科学部理学療法学科教授,1,2010-03-15,2010-03-15
+林正健二,林正健二,,full_name,shingi-idou_127797,shingi-idou_127797,委員,京都橘大学健康科学部理学療法学科教授,3,2009-03-13,2010-03-15
 枚方市保健所,枚方市保健所,,full_name,shingi-kousei_127703,shingi-kousei_127703,,所長,0,,
 柊元巌,柊元巌,,full_name,shingi-kousei_127721,shingi-kousei_127721,,国立感染症研究所  病原体ゲノム解析研究センター室長,0,,
 柏木宏子,柏木宏子,,full_name,shingi-hosho_126733,shingi-hosho_126733,,国立研究開発法人国立精神・神経医療研究センター病院　司法精神診療部,0,,
@@ -761,8 +805,10 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 栃本一三郎,栃本一三郎,,full_name,shingi-hosho_126702,shingi-hosho_126702,,上智大学総合人間科学部教授,0,,
 栗原美津枝,栗原美津枝,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,価値総合研究所　取締役会長,0,,
 栗山健一,栗山健一,,full_name,shingi-kousei_127751,shingi-kousei_127751,,国立精神・神経医療研究センター精神保健研究所 睡眠・覚醒障害研究部 部長,0,,
+栗林世,栗林世,,full_name,shingi-hosho_126720,shingi-hosho_126720,,元中央大学経済学部教授,0,,
 栗田浩,栗田浩,,full_name,shingi-idou_127794,shingi-idou_127794,,信州大学  教授,0,,
 桃井真理子,桃井眞理子,,full_name,shingi-kousei_127713,shingi-kousei_127713,,国際医療福祉大学副学長,0,,
+桃井真里子,桃井眞里子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 自治医科大学小児科学主任教授,0,,
 桐野高明,桐野髙明,,full_name,shingi-idou_127788,shingi-idou_127788,,佐賀県医療センター好生館 理事長,0,,
 桑原聡,桑原聡,,full_name,shingi-hosho_126694,shingi-hosho_126694,,千葉大学大学院医学研究院脳神経内科学教授,0,,
 桑名正隆,桑名正隆,,full_name,shingi-hosho_126716_00008 shingi-kousei_127744 shingi-kousei_206844,shingi-hosho_126716_00008 shingi-kousei_127744 shingi-kousei_206844,,日本医科大学大学院医学研究科　アレルギー膠原病内科学分野　教授 | 日本医科大学大学院医学研究科 アレルギー膠原病内科学分野 | 日本医科大学大学院医学研究科 アレルギー膠原病内科学分野 教授,0,,
@@ -799,6 +845,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 榎本光宏,榎本光宏,,full_name,shingi-hosho_126712,shingi-hosho_126712,,医療法人井上小児科医院  理事長,0,,
 樋口幸子,樋口幸子,,full_name,shingi-idou_206419,shingi-idou_206419,,社会福祉法人恩賜財団済生会看護室室長,0,,
 樋口幸雄,樋口幸雄,,full_name,shingi-hosho_126700,shingi-hosho_126700,,公益財団法人日本知的障害者福祉協会会長,0,,
+樋口恵子,樋口惠子,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126775,shingi-dokuritu_126767 shingi-dokuritu_126775,,| 公認会計士,0,,
 樋田勉,樋田勉,,full_name,shingi-hosho_126693,shingi-hosho_126693,,獨協大学経済学部国際環境経済学科教授,0,,
 権丈英子,権丈英子,,full_name,shingi-tingin_127940,shingi-tingin_127940,,亜細亜大学経済学部長・教授,0,,
 横地常広,横地常広,,full_name,shingi-chuo_128153,shingi-chuo_128153,,日本臨床衛生検査技師会代表理事副会長,0,,
@@ -828,13 +875,15 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 武石恵美子,武石恵美子,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| 法政大学キャリアデザイン学部教授,0,,
 武藤正樹,武藤正樹,,full_name,shingi-hosho_353786 shingi-chuo_128166,shingi-hosho_353786 shingi-chuo_128166,,国際医療福祉総合研究所 所長 | 国際医療福祉大学大学院教授,0,,
 武藤香織,武藤香織,,full_name,shingi-kousei_472658_00001 other-kodomo_145015_00003,shingi-kousei_472658_00001 other-kodomo_145015_00003,委員,東京大学医科学研究所教授,3,2019-08-28,2019-12-24
+武見ゆかり,武見ゆかり,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126768,shingi-dokuritu_126767 shingi-dokuritu_126768,,| 女子栄養大学栄養学部教授,0,,
 水上拓郎,水上拓郎,,full_name,shingi-kousei_429941_00001,shingi-kousei_429941_00001,,国立感染症研究所次世代生物学製剤研究センター長,0,,
 水島郁子,水島郁子,,full_name,shingi-rousei_126969_00004,shingi-rousei_126969_00004,,大阪大学大学院高等司法研究科教授,0,,
 水沢英洋,水澤英洋,,full_name,shingi-hosho_126716_00008 shingi-kousei_127724 shingi-kousei_467561_00004 shingi-kousei_127744 shingi-kousei_206844,shingi-hosho_126716_00008 shingi-kousei_127724 shingi-kousei_467561_00004 shingi-kousei_127744 shingi-kousei_206844,座長,国立研究開発法人国立精神・神経医療研究センター　理事長 | 国立精神・神経医療研究センター 理事長特任補佐・名誉理事長 | 国立研究開発法人　国立精神・神経医療研究センター | 国立研究開発法人国立精神・神経医療研究センター 理事長特任補佐・名誉理事長,0,,
 水野紀子,水野紀子,,full_name,shingi-kousei_127745,shingi-kousei_127745,,東北大学大学院法学研究科　教授,0,,
+永井利三郎,永井利三郎,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 大阪大学大学院医学系研究科保健学専攻教授,0,,
 永井幸子,永井幸子,,full_name,shingi-tingin_127940,shingi-tingin_127940,,ＵＡゼンセン常任中央執行委員(短時間組合員局長・政策サポートセンター長兼務),0,,
 永井恵,永井惠,,full_name,shingi-kousei_127720,shingi-kousei_127720,,大田区保健所長,0,,
-永井良三,永井良三,,full_name,shingi-hosho_126692 shingi-hosho_126693 shingi-kousei_127718 shingi-idou_206419 shingi-dokuritu_126767,shingi-hosho_126692 shingi-hosho_126693 shingi-kousei_127718 shingi-idou_206419 shingi-dokuritu_126767,,| 自治医科大学学長 | 自治医科大学学長 | ながい　りょうぞう 留任 | 東京大学大学院医学系研究科教授,0,,
+永井良三,永井良三,,full_name,shingi-hosho_126692 shingi-hosho_126693 shingi-kousei_127718 shingi-idou_206419 shingi-dokuritu_126767,shingi-hosho_126692 shingi-hosho_126693 shingi-kousei_127718 shingi-idou_206419 shingi-dokuritu_126767,,| 自治医科大学学長 | | 東京大学大学院医学系研究科教授 | 自治医科大学学長 | 東京大学大学院医学系研究科教授,0,,
 永松悟,永松悟,,full_name,shingi-hosho_126730,shingi-hosho_126730,,全国市長会（杵築市長）,0,,
 永瀬伸子,永瀬伸子,,full_name,shingi-chuo_128160,shingi-chuo_128160,,お茶の水女子大学基幹研究院人間科学系教授,0,,
 永田学,永田学,,full_name,shingi-rousei_126987,shingi-rousei_126987,,全国ガス労働組合連合会書記長,0,,
@@ -870,10 +919,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 沼崎,沼崎,,full_name,shingi-idou_206419,shingi-idou_206419,,美津子＊,0,,
 沼崎美津子,沼崎美津子,,full_name,other-isei_338805_00003,other-isei_338805_00003,,南東北福島訪問看護ステーション結統括所長,0,,
 泉並木,泉並木,,full_name,shingi-hosho_126719,shingi-hosho_126719,,日本病院会副会長,0,,
+泉二登志子,泉二登志子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 東京女子医科大学血液内科教授,0,,
 洋子,洋子,,full_name,shingi-rousei_126985,shingi-rousei_126985,,特定非営利活動法人全国精神保健福祉会連合会理事長,0,,
 津下一代,津下一代,,full_name,shingi-hosho_126734 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,shingi-hosho_126734 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,,あいち健康の森健康科学総合センター長 | あいち健康の森健康科学総合センターセンター長 | 女子栄養大学 特任教授 | 女子栄養大学特任教授,0,,
 津田洋幸,津田洋幸,,full_name,shingi-rousei_126972,shingi-rousei_126972,,公立大学法人名古屋市立大学特任教授,0,,
 津谷典子,津谷典子,,full_name,shingi-hosho_126692 shingi-hosho_126693 shingi-hosho_126704,shingi-hosho_126692 shingi-hosho_126693 shingi-hosho_126704,,| 慶應義塾大学経済学部教授 | 慶應義塾大学経済学部教授 | 慶應義塾大学教授,0,,
+浅野信久,浅野信久,,full_name,shingi-dokuritu_126772,shingi-dokuritu_126772,,| 株式会社大和総研新規産業調査部長,0,,
 浜崎洋子,濱崎洋子,,full_name,shingi-kousei_429941,shingi-kousei_429941,,京都大学 iPS 細胞研究所  未来生命科学開拓部門  教授,0,,
 浜田和則,濵田和則,,full_name,shingi-hosho_126698_00022 shingi-hosho_126734,shingi-hosho_126698_00022 shingi-hosho_126734,,一般社団法人日本介護支援専門員協会副会長,0,,
 浦野正男,浦野正男,,full_name,shingi-hosho_443308,shingi-hosho_443308,,全国社会福祉法人経営者協議会  地域共生社会推進委員会委員,0,,
@@ -886,12 +937,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 清家篤,清家篤,,full_name,shingi-rousei_126987,shingi-rousei_126987,,（部会長） | 慶應義塾長,0,,
 清水信行,清水信行,,full_name,shingi-kousei_127717,shingi-kousei_127717,,奥多摩町福祉保健課長,0,,
 清水朋美,清水朋美,,full_name,shingi-hosho_126730,shingi-hosho_126730,,国立障害者リハビリテーションセンター病院部長,0,,
+清水涼子,清水涼子,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126768,shingi-dokuritu_126767 shingi-dokuritu_126768,,| 関西大学大学院会計研究科教授（公認会計士）,0,,
 清水至,清水至,,full_name,0000090645_286044,0000090645_286044,委員,公認会計士,1,2018-07-10,2018-07-10
 清水英佑,清水英佑,,full_name,shingi-rousei_126972,shingi-rousei_126972,,東京慈恵会医科大学 名誉教授,0,,
 清水貴子,清水貴子,,full_name,shingi-idou_127788 shingi-idou_127792 shingi-idou_364600,shingi-idou_127788 shingi-idou_127792 shingi-idou_364600,,聖隷福祉事業団 顧問 | 聖隷福祉事業団顧問 | 社会福祉法人聖隷福祉事業団総合病院聖隷浜松病院,0,,
 渡會睦子,渡會睦子,,full_name,shingi-kousei_403928,shingi-kousei_403928,,東京医療保健大学医療保健学部教授,0,,
 渡瀬博俊,渡瀬博俊,,full_name,shingi-kousei_403928,shingi-kousei_403928,,墨田区保健所長,0,,
 渡辺久里子,渡辺久里子,,full_name,shingi-hosho_126702,shingi-hosho_126702,,国立社会保障・人口問題研究所 室長,0,,
+渡辺俊介,渡辺俊介,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 東京女子医科大学医学部客員教授,0,,
 渡辺元,渡辺元,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| 渡辺パイプ株式会社代表取締役社長,0,,
 渡辺善則,渡邉善則,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,東邦大学理事,0,,
 渡辺善照,渡邊善照,,full_name,shingi-idou_127805,shingi-idou_127805,,昭和薬科大学教授,0,,
@@ -906,6 +959,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 渡辺美保子,渡辺美保子,,full_name,shingi-idou_359142,shingi-idou_359142,,東京医療保健大学医療保健学部看護学科 | 横浜市立大学医学部看護学科,0,,
 渡辺郁哉,渡邊郁哉,,full_name,shingi-idou_341268,shingi-idou_341268,,長崎大学大学院医歯薬学総合研究科教授,0,,
 渡辺隆雄,渡辺隆雄,,full_name,shingi-kousei_545793,shingi-kousei_545793,,日本ワクチン産業協会 インフルエンザ専門委員,0,,
+湯沢美都子,湯澤美都子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 日本大学医学部視覚科学系眼科学教授,0,,
 湯沢賢治,湯沢賢治,,full_name,shingi-kousei_127745,shingi-kousei_127745,,独立行政法人国立病院機構水戸医療センター　臨床研究部長,0,,
 溝口到,溝口到,,full_name,shingi-idou_341268,shingi-idou_341268,,北海道医療大学歯学部教授,0,,
 滝本秀美,瀧本秀美,,full_name,shingi-kousei_127751 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,shingi-kousei_127751 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,,国立研究開発法人医薬基盤・健康・栄養研究所 栄養疫学研究部長 | 国立研究開発法人医薬基盤・健康・栄養研究所 | 国立研究開発法人医薬基盤・健康・栄養研究所理事 | 国立研究開発法人 医薬基盤・健康・栄養研究所 理事兼国立健康・栄養研究所,0,,
@@ -918,6 +972,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 瀬戸雅嗣,瀬戸雅嗣,,full_name,shingi-hosho_353786,shingi-hosho_353786,,社会福祉法人栄和会理事・総合施設長,0,,
 熊地美枝,熊地美枝,,full_name,shingi-hosho_126733,shingi-hosho_126733,,岩手医科大学看護学部准教授,0,,
 熊川裕之,熊川裕之,,full_name,shingi-hosho_126712,shingi-hosho_126712,,国立武蔵野学院長,0,,
+熊沢昭佳,熊沢昭佳,,full_name,shingi-hosho_126720,shingi-hosho_126720,,企業年金連合会理事,0,,
 熊谷雅美,熊谷雅美,,full_name,shingi-idou_127797,shingi-idou_127797,,恩賜財団済生会横浜市東部病院副院長,0,,
 熊野明子,熊野明子,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,全日本自動車産業労働組合総連合会中央執行委員,7,2019-10-03,2020-08-05
 片岡弥恵子,片岡弥恵子,,full_name,shingi-idou_359142,shingi-idou_359142,,聖路加国際大学大学院看護学研究科,0,,
@@ -941,7 +996,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 田中,田中,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,篤 たなか　あつし,0,,
 田中久美子,田中久美子,,full_name,shingi-kousei_127751,shingi-kousei_127751,,一般財団法人日本食生活協会 理事,0,,
 田中伸一,田中伸一,,full_name,shingi-chuo_128169,shingi-chuo_128169,,全日本海員組合組合長代行,0,,
-田中周二,田中周二,,full_name,shingi-hosho_126720,shingi-hosho_126720,,日本大学文理学部教授,0,,
 田中哲,田中哲,,full_name,shingi-hosho_126713,shingi-hosho_126713,,子どもと家族のメンタルクリニックやまねこ院長,0,,
 田中志子,田中志子,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,一般社団法人日本慢性期医療協会常任理事,0,,
 田中栄,田中栄,,full_name,shingi-kousei_533473,shingi-kousei_533473,,東京大学大学院医学系研究科外科学専攻感覚・運動機能医学講,0,,
@@ -950,19 +1004,22 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 田井鉄男,田井鉄男,,full_name,shingi-rousei_126972,shingi-rousei_126972,,独立行政法人 労働者健康安全機構　研究試験企画調整部　研究試験支援普,0,,
 田付茉莉子,田付茉莉子,,full_name,shingi-rousei_126983,shingi-rousei_126983,,| 青山学院大学経済学部教授,0,,
 田口則宏,田口則宏,,full_name,shingi-idou_127794,shingi-idou_127794,,鹿児島大学  教授,0,,
+田宮菜奈子,田宮菜奈子,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126768,shingi-dokuritu_126767 shingi-dokuritu_126768,,| 筑波大学大学院人間総合科学研究科教授,0,,
 田尻泰典,田尻泰典,,full_name,index_13914,index_13914,,日本薬剤師会　副会長,0,,
 田島優子,田島優子,,full_name,shingi-kousei_247499,shingi-kousei_247499,,さわやか法律事務所  弁護士,0,,
 田崎,田﨑,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,繁 樹 こばやし　しげき,0,,
 田村和男,田村和男,,full_name,shingi-rousei_126983,shingi-rousei_126983,,| 三井倉庫株式会社代表取締役社長,0,,
 田村文誉,田村文誉,,full_name,shingi-chuo_128153,shingi-chuo_128153,,日本歯科大学口腔リハビリテーション多摩クリニック口腔リハビリテーション科教授,0,,
+田村昌三,田村昌三,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 横浜国立大学客員教授／東京大学名誉教授,0,,
 田村豊,田村豊,,full_name,shingi-kousei_401608,shingi-kousei_401608,,酪農学園大学動物薬教育研究センター 教授,0,,
+田極春美,田極春美,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126770,shingi-dokuritu_126767 shingi-dokuritu_126770,,| 三菱UFJリサーチ＆コンサルティング株式会社主任研究員,0,,
 田母神裕美,田母神裕美,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,公益社団法人日本看護協会常任理事,0,,
+田沼千秋,田沼千秋,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| （株）グリーンハウス代表取締役社長,0,,
 田沼順子,田沼順子,,full_name,shingi-kousei_403928,shingi-kousei_403928,,国際医療福祉大学医学部感染症学／国際医療福祉大学大,0,,
 田畑興介,田畑興介,,full_name,shingi-hosho_126707,shingi-hosho_126707,,全国柔道整復師連合会理事・保険部長,0,,
 田辺国昭,田辺国昭,,full_name,other-hoken_474087_00004 shingi-chuo_128153,other-hoken_474087_00004 shingi-chuo_128153,座長,東京大学大学院法学政治学研究科教授,0,,
 甲斐克則,甲斐克則,,full_name,shingi-kousei_467561_00003,shingi-kousei_467561_00003,,早稲田大学理事・早稲田大学大学院法務研究科 教授,0,,
 甲賀かをり,甲賀かをり,,full_name,shingi-kousei_127752_00001,shingi-kousei_127752_00001,,東京大学大学院医学系研究科産婦人科学講座 准教授,0,,
-留任,留任,,full_name,shingi-dokuritu_126768 shingi-dokuritu_126770 shingi-dokuritu_126771 shingi-dokuritu_126775,shingi-dokuritu_126768 shingi-dokuritu_126770 shingi-dokuritu_126771 shingi-dokuritu_126775,,共同通信編集委員 | 三菱UFJリサーチ&コンサルティング株式会社主任研究員 | 名古屋大学副総長 | 日本赤十字社事業局長 | 早稲田大学大学院ファイナンス研究科教授 | 公認会計士 | 横浜国立大学大学院国際社会科学研究院教授 | 武蔵大学経済学部教授 | 鳥取大学地域学部特任教授 | 大阪大学大学院教授 | 財団法人労働科学研究所常務理事・所長 | 筑波大学大学院教授 | 日本大学教授 | 兵庫医療大学教授 | 東洋大学経済学部総合政策学科教授 | 一橋大学大学院社会学研究科特任・名誉教授,0,,
 登美,登美,,full_name,shingi-gan_128235,shingi-gan_128235,,藤沢タクシー株式会社代表取締役,0,,
 白江浩,白江浩,,full_name,shingi-hosho_126730,shingi-hosho_126730,,社会福祉法人全国社会福祉協議会全国身体障害者施設協議会会長,0,,
 白波瀬佐和子,白波瀬佐和子,,full_name,shingi-hosho_126692 shingi-hosho_163664_00006,shingi-hosho_126692 shingi-hosho_163664_00006,委員,| 東京大学大学院人文社会系研究科教授 | 東京大学大学院人文社会系研究科教授,1,2019-02-01,2019-02-01
@@ -972,10 +1029,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 直之,直之,,full_name,shingi-gan_128235,shingi-gan_128235,,公益社団法人日本放射線腫瘍学会理事長,0,,
 直江知樹,直江知樹,,full_name,shingi-kousei_127744 shingi-kousei_206844,shingi-kousei_127744 shingi-kousei_206844,,国立病院機構名古屋医療センター　名誉院長,0,,
 相川直樹,相川直樹,,full_name,shingi-chuo_128164,shingi-chuo_128164,,慶應義塾大学名誉教授,0,,
+相楽裕子,相楽裕子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 横浜市立市民病院感染症内科医師,0,,
 相沢仁,相澤仁,,full_name,shingi-hosho_126709 shingi-hosho_126712 shingi-hosho_126713,shingi-hosho_126709 shingi-hosho_126712 shingi-hosho_126713,,大分大学福祉健康科学部 教授 | 大分大学福祉健康科学部教授,0,,
 相沢好治,相澤好治,,full_name,shingi-rousei_127002,shingi-rousei_127002,,| 北里大学医学部長,0,,
 相賀裕美子,相賀裕美子,,full_name,other-kodomo_145015_00003,other-kodomo_145015_00003,委員,情報・システム研究機構国立遺伝学研究所教授,3,2019-08-28,2019-09-25
 真下知士,真下知士,,full_name,shingi-kousei_429941_00001,shingi-kousei_429941_00001,,国立大学法人東京大学医科学研究所  教授,0,,
+真野俊樹,真野俊樹,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126772,shingi-dokuritu_126767 shingi-dokuritu_126772,,| 多摩大学医療リスクマネジメント研究所教授,0,,
 真野成康,眞野成康,,full_name,shingi-chuo_128167,shingi-chuo_128167,,東北大学病院 薬剤部 教授,0,,
 真鍋馨,眞鍋馨,,full_name,shingi-kousei_127746,shingi-kousei_127746,,長野県健康福祉部長,0,,
 矢内真理子,矢内真理子,,full_name,shingi-hosho_126716 shingi-kousei_127717 shingi-kousei_533473,shingi-hosho_126716 shingi-kousei_127717 shingi-kousei_533473,,東京都福祉保健局技監 | 東京都福祉保健局 技監,0,,
@@ -1011,7 +1070,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 磯谷文明,磯谷文明,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,くれたけ法律事務所　弁護士,0,,
 社会疫学分野,社会疫学分野,,full_name,shingi-kousei_127752_00001,shingi-kousei_127752_00001,,教授,0,,
 祐一郎,祐一郎,,full_name,shingi-gan_128235,shingi-gan_128235,,日本癌治療学会理事長,0,,
-祖父江元,祖父江元,,full_name,shingi-dokuritu_126769,shingi-dokuritu_126769,,| 名古屋大学大学院医学系研究科教授,0,,
+祖父江元,祖父江元,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126769,shingi-dokuritu_126767 shingi-dokuritu_126769,,| 名古屋大学大学院医学系研究科教授,0,,
 祖父江友孝,祖父江友孝,,full_name,shingi-kousei_127755,shingi-kousei_127755,,大阪大学大学院医学系研究科教授,0,,
 神作裕之,神作裕之,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,東京大学大学院法学政治学研究科教授,5,2017-08-01,2020-08-05
 神川晃,神川晃,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,公益社団法人日本小児科医会　会長,0,,
@@ -1040,17 +1099,21 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 稗田雅洋,稗田雅洋,,full_name,shingi-hosho_126733,shingi-hosho_126733,,早稲田大学法学学術院教授,0,,
 稲井芳枝,稲井芳枝,,full_name,other-isei_338805_00003,other-isei_338805_00003,,徳島県看護協会会長（徳島県ナースセンター）,0,,
 稲垣武,稲垣武,,full_name,shingi-hosho_126700,shingi-hosho_126700,,全国市長会（刈谷市長）,0,,
+稲松孝思,稲松孝思,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 東京都老人医療センター感染症科部長,0,,
 稲葉吉隆,稲葉吉隆,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,愛知県がんセンター放射線診断部・IVR部部長,0,,
 稲葉寿,稲葉寿,,full_name,shingi-hosho_126704,shingi-hosho_126704,,東京大学大学院数理科学研究科教授,0,,
 窪田満,窪田満,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,くぼた　みつる 国立研究開発法人国立成育医療研究センター総合診療部統括部長,0,,
 竹井和浩,竹井和浩,,full_name,shingi-chuo_128164,shingi-chuo_128164,,保健医療福祉情報システム工業会 医事コンピュータ部会ＤＰＣ委員長,0,,
 竹内勤,竹内勤,,full_name,shingi-hosho_126716 shingi-hosho_126716_00005,shingi-hosho_126716 shingi-hosho_126716_00005,,慶應義塾大学医学部リウマチ・膠原病内科　教授 | 埼玉医科大学　副学長,0,,
+竹原均,竹原均,,full_name,shingi-dokuritu_126767 shingi-dokuritu_126775,shingi-dokuritu_126767 shingi-dokuritu_126775,,| 早稲田大学大学院ファイナンス研究科教授,0,,
 竹田匡,竹田匡,,full_name,shingi-hosho_443308,shingi-hosho_443308,,釧路町企画財政部まちづくり推進課特命事業担当係長,0,,
 竹田誠,竹田誠,,full_name,shingi-kousei_486923,shingi-kousei_486923,,国立感染症研究所ウイルス第三部長,0,,
 筑波隆幸,筑波隆幸,,full_name,shingi-idou_341268,shingi-idou_341268,,長崎大学大学院医歯薬学総合研究科教授,0,,
 筒井伸,筒井伸,,full_name,shingi-rousei_126975,shingi-rousei_126975,,名誉院長,0,,
 筒井孝子,筒井孝子,,full_name,shingi-chuo_128166,shingi-chuo_128166,,国立保健医療科学院 統括研究官,0,,
 筒井裕之,筒井裕之,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,九州大学大学院医学研究院循環器内科学教授,0,,
+篠原栄一,篠原榮一,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 公認会計士,0,,
+米倉義晴,米倉義晴,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 独立行政法人 放射線医学総合研究所理事長,0,,
 米山万里枝,米山万里枝,,full_name,shingi-idou_359142,shingi-idou_359142,,東京医療保健大学大学院医療保健学研究科,0,,
 米山隆之,米山隆之,,full_name,shingi-idou_341268,shingi-idou_341268,,日本大学歯学部教授,0,,
 米沢康博,米澤康博,,full_name,shingi-hosho_126721,shingi-hosho_126721,,早稲田大学大学院ファイナンス研究科教授,0,,
@@ -1070,7 +1133,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 義之,義之,,full_name,shingi-gan_128235,shingi-gan_128235,,特定非営利活動法人日本緩和医療学会理事長,0,,
 羽生田俊,羽生田俊,,full_name,shingi-kousei_127718,shingi-kousei_127718,,日本医師会副会長,0,,
 羽鳥裕,羽鳥裕,,full_name,shingi-hosho_126716 shingi-kousei_208248 shingi-idou_127788,shingi-hosho_126716 shingi-kousei_208248 shingi-idou_127788,,公益社団法人日本医師会常任理事 | 公益社団法人日本医師会 常任理事,0,,
-翁百合,翁百合,,full_name,shingi-hosho_126720,shingi-hosho_126720,,（株）日本総合研究所理事,0,,
 肥沼悟郎,肥沼悟郎,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,こいぬま　ごろう 国立成育医療研究センター小児内科系専門診療部呼吸器科診療部長,0,,
 脇田隆字,脇田隆字,,full_name,shingi-kousei_127714 shingi-kousei_545793 shingi-kousei_127717 shingi-kousei_127765,shingi-kousei_127714 shingi-kousei_545793 shingi-kousei_127717 shingi-kousei_127765,座長,国立感染症研究所　所長 | 国立感染症研究所長 | ◎ 部会長 | 国立感染症研究所所長,0,,
 臼杵政治,臼杵政治,,full_name,shingi-hosho_163664_00006 shingi-hosho_413946 shingi-hosho_439756,shingi-hosho_163664_00006 shingi-hosho_413946 shingi-hosho_439756,委員,名古屋市立大学大学院経済学研究科教授,5,2019-10-03,2020-08-05
@@ -1089,6 +1151,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 若尾文彦,若尾文彦,,full_name,shingi-kousei_208248 shingi-kousei_127752_00001,shingi-kousei_208248 shingi-kousei_127752_00001,,国立研究開発法人国立がん研究センター,0,,
 若林則幸,若林則幸,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,東京科学大学 理事・副学長,0,,
 若森実,若森実,,full_name,shingi-idou_341268,shingi-idou_341268,,東北大学大学院歯学研究科教授,0,,
+茂庭竹生,茂庭竹生,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 東海大学名誉教授,0,,
 茂松,茂松,,full_name,shingi-gan_128235,shingi-gan_128235,,ヨ シ ユ キ 神戸大学医学部附属病院特命教授,0,,
 草間吉夫,草間吉夫,,full_name,shingi-hosho_126709,shingi-hosho_126709,,宮城誠真短期大学特任教授,0,,
 荒井恒一,荒井恒一,,full_name,shingi-hosho_439756,shingi-hosho_439756,委員,日本商工会議所理事,4,2019-11-11,2020-08-05
@@ -1101,6 +1164,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 荒木明宏,荒木明宏,,full_name,shingi-rousei_126972,shingi-rousei_126972,,中央労働災害防止協会 労働衛生調査分析センター 上席専門役,0,,
 荒木田美香子,荒木田美香子,,full_name,shingi-idou_359142,shingi-idou_359142,,国際医療福祉大学小田原保健医療学部,0,,
 荒籾忠志,荒籾忠志,,full_name,shingi-kousei_127751,shingi-kousei_127751,,健康日本 21 推進全国連絡協議会 幹事,0,,
+荻原保夫,荻原保夫,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 労働金庫連合会常務理事,0,,
 荻田喜代一,荻田喜代一,,full_name,shingi-idou_127805,shingi-idou_127805,,摂南大学薬学部教授,0,,
 荻野均,荻野均,,full_name,shingi-chuo_128167,shingi-chuo_128167,,医学研究所北野病院心臓血管外科特任部長,0,,
 荻野構一,荻野構一,,full_name,shingi-hosho_126698_00022 shingi-hosho_126719,shingi-hosho_126698_00022 shingi-hosho_126719,,日本薬剤師会常務理事 | 公益社団法人日本薬剤師会副会長,0,,
@@ -1115,12 +1179,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 萩原克郎,萩原克郎,,full_name,shingi-kousei_429941_00001,shingi-kousei_429941_00001,,酪農学園大学  獣医学類  教授,0,,
 萩原文隆,萩原文隆,,full_name,shingi-tingin_127939,shingi-tingin_127939,,| 全日本電機・電子・情報関連産業労働組合連合会中央執行委員,0,,
 萱間真美,萱間真美,,full_name,shingi-idou_359142,shingi-idou_359142,,聖路加国際大学大学院看護学研究科,0,,
-葛原茂樹,葛原茂樹,,full_name,shingi-kousei_127746,shingi-kousei_127746,,鈴鹿医療科学大学教授,0,,
+葛原茂樹,葛原茂樹,,full_name,shingi-kousei_127746 shingi-shippei_127695,shingi-kousei_127746 shingi-shippei_127695,,| 国立精神・神経センター病院長 | 鈴鹿医療科学大学教授,0,,
 葛西重雄,葛西重雄,,full_name,shingi-kousei_127724 shingi-kousei_467561_00004,shingi-kousei_127724 shingi-kousei_467561_00004,,厚生労働省データヘルス改革推進本部プロジェクトチーム　技術参与,0,,
 蒲生昌志,蒲生昌志,,full_name,shingi-kousei_127755,shingi-kousei_127755,,国立研究開発法人産業技術総合研究所 安全科学研究部門,0,,
 蒲生真実,蒲生真実,,full_name,shingi-kousei_127713,shingi-kousei_127713,,元ひよこクラブ編集長（現株式会社えびす堂代表）,0,,
 藤井千代,藤井千代,,full_name,shingi-hosho_126730,shingi-hosho_126730,,国立精神・神経医療研究センター精神保健研究所部長,0,,
 藤原,藤原,,full_name,shingi-kousei_347890,,委員,靜 | 康,4,2016-07-04,2016-12-07
+藤原佐枝子,藤原佐枝子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 財団法人 放射線影響研究所臨床研究部長,0,,
 藤原忠彦,藤原忠彦,,full_name,shingi-hosho_126692 shingi-hosho_126734,shingi-hosho_126692 shingi-hosho_126734,,| 全国町村会長（長野県川上村長） | 全国町村会顧問（長野県川上村長）,0,,
 藤原昭雄,藤原昭雄,,full_name,shingi-kousei_127718,shingi-kousei_127718,,中外製薬株式会社医薬安全性本部ファーマコビジ,0,,
 藤原英俊,藤原英俊,,full_name,shingi-idou_127805,shingi-idou_127805,,新潟薬科大学薬学部教授,0,,
@@ -1131,6 +1196,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 藤沢久美,藤沢久美,,full_name,shingi-hosho_126721,shingi-hosho_126721,,シンクタンク・ソフィアバンク代表,0,,
 藤沢陽介,藤澤陽介,,full_name,shingi-hosho_163664_00006,shingi-hosho_163664_00006,,早稲田大学大学院会計研究科講師,0,,
 藤田一雄,藤田一雄,,full_name,shingi-hosho_126719,shingi-hosho_126719,,日本歯科医師会副会長,0,,
+藤田伍一,藤田伍一,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 一橋大学大学院社会学研究科教授,0,,
 藤田光徳,藤田光徳,,full_name,shingi-kousei_127751,shingi-kousei_127751,,健康保険組合連合会 常務理事,0,,
 藤田利枝,藤田利枝,,full_name,shingi-kousei_127751,shingi-kousei_127751,,久留米市保健所 所長,0,,
 藤田卓也,藤田卓也,,full_name,shingi-idou_127805,shingi-idou_127805,,立命館大学薬学部薬学科教授,0,,
@@ -1138,11 +1204,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 蜷川聖明,蜷川聖明,,full_name,shingi-rousei_214638,shingi-rousei_214638,,全 国 電 力 関 連 産 業 労 働 組 合 総 連 合 会 長 代 理,0,,
 袖井孝子,袖井孝子,,full_name,other-hoken_474087_00004,other-hoken_474087_00004,,ＮＰＯ法人高齢社会をよくする女性の会理事,0,,
 西井,西井,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,修 にしい　おさむ,0,,
+西埜章,西埜章,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 明治大学法科大学院教授,0,,
 西大輔,西大輔,,full_name,shingi-kousei_127752_00001,shingi-kousei_127752_00001,,東京大学医学系研究科公共健康医学専攻,0,,
 西島善久,西島善久,,full_name,shingi-hosho_126700,shingi-hosho_126700,,公益社団法人日本社会福祉士会会長,0,,
 西川秋佳,西川秋佳,,full_name,shingi-rousei_126972,shingi-rousei_126972,,済生会宇都宮病院主任診療科長,0,,
 西本優子,西本優子,,full_name,shingi-rousei_126975,shingi-rousei_126975,,研究協力者,0,,
-西村万里子,西村万里子,,full_name,shingi-hosho_126716 shingi-hosho_126716_00005,shingi-hosho_126716 shingi-hosho_126716_00005,,明治学院大学法学部政治学科 教授 | 明治学院大学法学部政治学科　教授,0,,
+西村万里子,西村万里子,,full_name,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-rousei_126976,shingi-hosho_126716 shingi-hosho_126716_00005 shingi-rousei_126976,,| 明治学院大学法学部助教授 | 明治学院大学法学部政治学科 教授 | 明治学院大学法学部政治学科　教授,0,,
 西村周三,西村周三,,full_name,shingi-hosho_126692,shingi-hosho_126692,,| 国立社会保障・人口問題研究所長,0,,
 西村正治,西村正治,,full_name,shingi-kousei_208248,shingi-kousei_208248,,北海道大学名誉教授,0,,
 西村真実子,西村真実子,,full_name,shingi-idou_359142,shingi-idou_359142,,石川県立看護大学,0,,
@@ -1162,6 +1229,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 諸岡歩,諸岡歩,,full_name,shingi-kousei_127751 shingi-kousei_127752_00007,shingi-kousei_127751 shingi-kousei_127752_00007,,公益社団法人日本栄養士会理事 | 公益社団法人 日本栄養士会 理事,0,,
 諸星裕美,諸星裕美,,full_name,shingi-hosho_126721,shingi-hosho_126721,,オフィスモロホシ 社会保険労務士,0,,
 谷口清州,谷口清州,,full_name,shingi-kousei_127721,shingi-kousei_127721,,国立感染症研究所感染症情報センター室長,0,,
+谷口英樹,谷口英樹,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 日本赤十字社長崎原爆病院第１外科部長,0,,
 谷川武,谷川武,,full_name,shingi-kousei_208248,shingi-kousei_208248,,順天堂大学大学院医学研究科教授,0,,
 谷本穎昭,谷本穎昭,,full_name,shingi-kousei_127723_00001,shingi-kousei_127723_00001,,公益社団法人日本理容美容教育センター理事長,0,,
 谷村誠,谷村誠,,full_name,shingi-hosho_126700,shingi-hosho_126700,,社会福祉法人全国社会福祉協議会全国社会福祉法人経営者協議会副会長,0,,
@@ -1169,17 +1237,19 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 貴子,貴子,,full_name,shingi-idou_127790,shingi-idou_127790,,社会福祉法人聖隷福祉事業団顧問,0,,
 賀来満夫,賀来満夫,,full_name,shingi-kousei_127717 shingi-kousei_401608,shingi-kousei_127717 shingi-kousei_401608,,東北大学大学院医学系研究科　教授 | 東北大学大学院医学系研究科 教授,0,,
 賀藤均,賀藤均,,full_name,shingi-hosho_126716 shingi-kousei_127720 shingi-kousei_127745,shingi-hosho_126716 shingi-kousei_127720 shingi-kousei_127745,,国立研究開発法人国立成育医療研究センター　病院長 | 国立成育医療研究センター　病院長 | 独立行政法人国立成育医療研究センター器官病態系内科医長,0,,
-資料,資料,,full_name,shingi-hosho_126720 shingi-rousei_214638,shingi-hosho_126720 shingi-rousei_214638,,1-1 | １ － ２,0,,
+資料,資料,,full_name,shingi-rousei_214638,shingi-rousei_214638,,１ － ２,0,,
 赤川安正,赤川安正,,full_name,shingi-shippei_127701,shingi-shippei_127701,,歯科口腔外科  奥羽大学学長,0,,
 赤池,赤池,,full_name,shingi-kousei_430263,shingi-kousei_430263,,昭紀（副部会長）,0,,
 赤沢学,赤沢学,,full_name,shingi-kousei_284965,shingi-kousei_284965,,明治薬科大学公衆衛生・疫学教授,0,,
 越田理恵,越田理恵,,full_name,shingi-kousei_127717,shingi-kousei_127717,,金沢市保健局　担当局長,0,,
 辻一郎,辻一郎,,full_name,shingi-kousei_311909 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,shingi-kousei_311909 shingi-kousei_208248 shingi-kousei_127752_00001 shingi-kousei_127752_00007,座長,東北大学大学院医学系研究科教授 | 東北大学大学院医学系研究科公衆衛生学分野  教授 | 東北大学大学院医学系研究科公衆衛生学分野客員教授,0,,
+辻本好子,辻本好子,,full_name,shingi-dokuritu_126770,shingi-dokuritu_126770,,| 特定非営利活動法人ささえあい医療人権センターCOML 理事長,0,,
 辻本豪三,辻本豪三,,full_name,shingi-idou_127805,shingi-idou_127805,,京都大学薬学部教授,0,,
 迅人,迅人,,full_name,shingi-rousei_126981,shingi-rousei_126981,,ＪＡＭ政治センター長,0,,
 近藤俊之,近藤俊之,,full_name,shingi-chuo_128168,shingi-chuo_128168,,社団法人全国社会保険協会連合会顧問,0,,
 近藤克則,近藤克則,,full_name,shingi-kousei_208248 shingi-kousei_127752_00001,shingi-kousei_208248 shingi-kousei_127752_00001,,千葉大学予防医学センター教授 兼 | 千葉大学予防医学センター 教授,0,,
 近藤尚己,近藤尚己,,full_name,shingi-kousei_127752_00001,shingi-kousei_127752_00001,,京都大学大学院医学研究科社会健康医学系専攻,0,,
+近藤師昭,近藤師昭,,full_name,shingi-hosho_126720,shingi-hosho_126720,,(社)日本年金数理人会相談役,0,,
 近藤正英,近藤正英,,full_name,shingi-kousei_284965 shingi-chuo_128167,shingi-kousei_284965 shingi-chuo_128167,,筑波大学医学医療系 保健医療政策学・医療経済学分野 教授 | 筑波大学医学医療系准教授,0,,
 迫和子,迫和子,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,公益社団法人日本栄養士会　専務理事,0,,
 逢坂忠,逢坂忠,,full_name,shingi-hosho_126708,shingi-hosho_126708,,日本視覚障害者団体連合事業部長,0,,
@@ -1194,12 +1264,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 遠藤弘良,遠藤弘良,,full_name,shingi-kousei_127723_00001,shingi-kousei_127723_00001,,公益財団法人理容師美容師試験研修センター理事長,0,,
 遠藤秀樹,遠藤秀樹,,full_name,shingi-chuo_128153,shingi-chuo_128153,,日本歯科医師会常務理事,0,,
 那須正夫,那須正夫,,full_name,shingi-idou_127805,shingi-idou_127805,,大阪大学薬学部教授,0,,
+都村敦子,都村敦子,,full_name,shingi-hosho_126720,shingi-hosho_126720,,日本放送協会学園非常勤講師,0,,
 都竹淳也,都竹淳也,,full_name,shingi-hosho_126719,shingi-hosho_126719,,全国市長会（岐阜県飛騨市長）,0,,
+酒井一博,酒井一博,,full_name,shingi-dokuritu_126768,shingi-dokuritu_126768,,| 財団法人労働科学研究所常務理事・所長,0,,
 酒井大介,酒井大介,,full_name,shingi-hosho_126730,shingi-hosho_126730,,ＮＰＯ法人全国就労移行支援事業所連絡協議会会長,0,,
 酒井郁子,酒井郁子,,full_name,shingi-idou_206419 shingi-chuo_128165,shingi-idou_206419 shingi-chuo_128165,,国立大学法人  千葉大学教授 | 千葉大学大学院看護学研究科看護システム管理学専攻,0,,
 重富健太郎,重富健太郎,,full_name,shingi-hosho_413946,shingi-hosho_413946,,日本労働組合総連合会総合政策局生活福祉局部長,0,,
 野上康子,野上康子,,full_name,shingi-idou_127792 shingi-idou_127794,shingi-idou_127792 shingi-idou_127794,,公益社団法人医療系大学間共用試験実施評価機構研究部専門員 | 教育測定研究所研究開発本部教育測定評価室  副室長,0,,
-野上憲一,野上憲一,,full_name,shingi-hosho_126720,shingi-hosho_126720,,ハノーバー・ライフ・リー日本代表,0,,
 野口まゆみ,野口まゆみ,,full_name,shingi-hosho_126713,shingi-hosho_126713,,医療法人西口クリニック婦人科院長,0,,
 野口晴子,野口晴子,,full_name,shingi-hosho_126693 shingi-hosho_126704 shingi-hosho_126734 shingi-kousei_127716 shingi-chuo_128153 shingi-chuo_128169,shingi-hosho_126693 shingi-hosho_126704 shingi-hosho_126734 shingi-kousei_127716 shingi-chuo_128153 shingi-chuo_128169,,早稲田大学政治経済学術院教授,0,,
 野口暉夫,野口暉夫,,full_name,shingi-chuo_128167 shingi-chuo_128167_00018,shingi-chuo_128167 shingi-chuo_128167_00018,,国立研究開発法人国立循環器病研究センター | 国立循環器病研究センター 副院長／心臓血管内科 部長,0,,
@@ -1209,6 +1280,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 野村圭介,野村圭介,,full_name,shingi-hosho_126698_00022,shingi-hosho_126698_00022,,公益社団法人日本歯科医師会常務理事,0,,
 野村由美子,野村由美子,,full_name,shingi-kousei_127747,shingi-kousei_127747,,中日新聞電子メディア局中日プラス運営部長,0,,
 野沢和弘,野澤和弘,,full_name,shingi-hosho_126730,shingi-hosho_126730,,植草学園大学副学長（教授）／一般社団法人スローコミュニケーション代表,0,,
+野沢雄三,野澤雄三,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 労働者福祉中央協議会事務局長,0,,
 野津有司,野津有司,,full_name,shingi-kousei_403928,shingi-kousei_403928,,国立大学法人筑波大学名誉教授,0,,
 野間口千香穂,野間口千香穂,,full_name,shingi-hosho_126716_00005,shingi-hosho_126716_00005,,宮崎大学医学部看護学科 子育て世代・子ども健康看護科学講座,0,,
 金丸吉昌,金丸吉昌,,full_name,shingi-idou_127788,shingi-idou_127788,,美郷町地域包括医療局 総院長,0,,
@@ -1228,6 +1300,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 鈴木俊文,鈴木俊文,,full_name,shingi-hosho_126700 shingi-hosho_224742,shingi-hosho_126700 shingi-hosho_224742,,静岡県立大学短期大学部社会福祉学科教授,0,,
 鈴木勇司,鈴木勇司,,full_name,shingi-rousei_126972,shingi-rousei_126972,,帝京短期大学 ライフケア学科 教授,0,,
 鈴木匡,鈴木匡,,full_name,shingi-idou_127804,shingi-idou_127804,,名古屋市立大学 特任教授,0,,
+鈴木友和,鈴木友和,,full_name,shingi-dokuritu_126767,shingi-dokuritu_126767,,| 公立学校共済組合近畿中央病院名誉院長,0,,
 鈴木孝,鈴木孝,,full_name,shingi-idou_127805,shingi-idou_127805,,社団法人日本薬剤師会会長,0,,
 鈴木忠樹,鈴木忠樹,,full_name,shingi-kousei_284075 0000167071_450973_00001,shingi-kousei_284075 0000167071_450973_00001,,国立健康危機管理研究機構  国立感染症研究所 感染病理部  部長 | 国立健康危機管理研究機構  国立感染症研究所  感染病理部  部長,0,,
 鈴木裕子,鈴木裕子,,full_name,0000090645_284064_00003,0000090645_284064_00003,,国立研究開発法人理化学研究所監事／公認会計士,0,,
@@ -1257,8 +1330,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 関博之,関博之,,full_name,shingi-idou_127797,shingi-idou_127797,,埼玉医科大学総合医療センター総合周産期母子医,0,,
 関谷辰朗,関谷辰朗,,full_name,shingi-kousei_401608,shingi-kousei_401608,,農林水産省動物医薬品検査所検査第二部長,0,,
 関順一郎,関順一郎,,full_name,shingi-kousei_127745,shingi-kousei_127745,,公益社団法人日本臓器移植ネットワーク　専務理事,0,,
+關宏之,關宏之,,full_name,shingi-dokuritu_126772,shingi-dokuritu_126772,,| 広島国際大学医療福祉学部教授,0,,
 阿久津英憲,阿久津英憲,,full_name,shingi-kousei_556789 other-kodomo_145015_00003,shingi-kousei_556789 other-kodomo_145015_00003,委員,国立研究開発法人国立成育医療研究センター研究所 | 国立研究開発法人国立成育医療研究センター研究所生殖,7,2018-08-30,2019-12-24
-阿曽洋子,阿曽洋子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,武庫川女子大学看護学部教授,1,2010-03-15,2010-03-15
+阿曽洋子,阿曽洋子,,full_name,shingi-idou_127797,shingi-idou_127797,委員,武庫川女子大学看護学部教授,6,2007-04-25,2010-03-15
 阿真京子,阿真京子,,full_name,shingi-kousei_127713,shingi-kousei_127713,,（社）知ろう小児医療 守ろう子ども達の会,0,,
 隆一,隆一,,full_name,shingi-rousei_126981,shingi-rousei_126981,,東京大学大学院法学政治学研究科教授,0,,
 隈元雄介,隈元雄介,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,北里大学医学部 一般・小児・肝胆膵外科主任教授 消化器外科,0,,
@@ -1275,6 +1349,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 飛松好子,飛松好子,,full_name,shingi-kousei_247499,shingi-kousei_247499,,国立障害者リハビリテーションセンター 総長,0,,
 飯沼雅朗,飯沼雅朗,,full_name,shingi-kousei_127719,shingi-kousei_127719,,医療法人雅修会 蒲郡深志病院理事長,0,,
 飯野,飯野,,full_name,shingi-gan_128235,shingi-gan_128235,,ナ ツ コ NHK専門解説委員,0,,
+飯野ゆき子,飯野ゆき子,,full_name,shingi-shippei_127695,shingi-shippei_127695,,| 自治医科大学附属さいたま医療センター耳鼻咽喉科教授,0,,
 飯野正光,飯野正光,,full_name,shingi-kousei_467561_00003,shingi-kousei_467561_00003,,一般社団法人 日本医学会連合 副会長／日本大学医学部 特任教授,0,,
 館林牧子,館林牧子,,full_name,shingi-hosho_126709_00002 shingi-hosho_126716_00005 shingi-kousei_486923,shingi-hosho_126709_00002 shingi-hosho_126716_00005 shingi-kousei_486923,,江戸川大学マス・コミュニケーション学科教授 | 読売新聞医療部編集委員,0,,
 香坂俊,香坂俊,,full_name,shingi-chuo_128167_00018,shingi-chuo_128167_00018,,慶應義塾大学医学部循環器内科准教授,0,,
@@ -1283,7 +1358,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 香月進福岡県,香月進福岡県,,full_name,shingi-chuo_128166,shingi-chuo_128166,,保健医療介護部 医監,0,,
 香西豊子,香西豊子,,full_name,shingi-kousei_127747,shingi-kousei_127747,,佛教大学社会学部准教授,0,,
 馬場一美,馬場一美,,full_name,shingi-idou_341268,shingi-idou_341268,,昭和大学歯学部教授,0,,
-駒村康平,駒村康平,,full_name,shingi-hosho_126692 shingi-hosho_443308 shingi-hosho_126704 shingi-hosho_126716 shingi-hosho_126720 shingi-hosho_126721 shingi-hosho_126730 shingi-kousei_127746,shingi-hosho_126692 shingi-hosho_443308 shingi-hosho_126704 shingi-hosho_126716 shingi-hosho_126720 shingi-hosho_126721 shingi-hosho_126730 shingi-kousei_127746,座長 / 委員,| 慶應義塾大学経済学部教授 | 慶應義塾大学経済学部教授 | 慶応義塾大学経済学部　教授 | 慶應義塾大学経済学部 教授,1,2019-02-01,2019-02-01
+駒村康平,駒村康平,,full_name,shingi-hosho_126692 shingi-hosho_443308 shingi-hosho_126704 shingi-hosho_126716 shingi-hosho_126721 shingi-hosho_126730 shingi-kousei_127746,shingi-hosho_126692 shingi-hosho_443308 shingi-hosho_126704 shingi-hosho_126716 shingi-hosho_126721 shingi-hosho_126730 shingi-kousei_127746,座長 / 委員,| 慶應義塾大学経済学部教授 | 慶應義塾大学経済学部教授 | 慶応義塾大学経済学部　教授 | 慶應義塾大学経済学部 教授,1,2019-02-01,2019-02-01
 高原博,高原博,,full_name,shingi-tingin_127940,shingi-tingin_127940,,日本通運株式会社取締役執行役員,0,,
 高山佳奈子,髙山佳奈子,,full_name,shingi-kousei_556789 other-kodomo_145015_00003,shingi-kousei_556789 other-kodomo_145015_00003,委員,京都大学大学院法学研究科教授,3,2018-08-30,2019-10-21
 高崎智彦,髙崎智彦,,full_name,shingi-kousei_236759,shingi-kousei_236759,,国立感染症研究所ウイルス第一部第二室長,0,,
@@ -1314,6 +1389,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 鬼頭浩史,鬼頭浩史,,full_name,shingi-hosho_126716_00008,shingi-hosho_126716_00008,,きとう　ひろし あいち小児保健医療総合センター副センター長,0,,
 鳥潟美夏子,鳥潟美夏子,,full_name,shingi-hosho_126698_00022 shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,shingi-hosho_126698_00022 shingi-hosho_126707 shingi-hosho_126708 shingi-hosho_336720,,全国健康保険協会理事,0,,
 鳥田浩平,鳥田浩平,,full_name,shingi-hosho_126700,shingi-hosho_126700,,社会福祉法人東京都社会福祉協議会副会長・常務理事,0,,
+鵜飼克,鵜飼克,,full_name,shingi-rousei_126976,shingi-rousei_126976,,| 全国銀行協会副会長・専務理事,0,,
 鶴岡,鶴岡,,full_name,shingi-gan_128235,shingi-gan_128235,,ユ ウ コ つるかめ診療所所長,0,,
 鶴田憲一,鶴田憲一,,full_name,shingi-hosho_126716,shingi-hosho_126716,,静岡県　理事,0,,
 鶴若麻理,鶴若麻理,,full_name,shingi-kousei_247499 shingi-kousei_429941,shingi-kousei_247499 shingi-kousei_429941,,聖路加国際大学生命倫理分野  准教授 | 聖路加国際大学  生命倫理学・看護倫理学分野  教授,0,,
@@ -1390,17 +1466,34 @@ shingi-idou_127793:石橋,石橋,石橋,surname_only,shingi-idou_127793,,委員,
 shingi-idou_127793:福田,福田,福田,surname_only,shingi-idou_127793,,委員,,2,2010-03-12,2010-04-21
 shingi-idou_127793:須田,須田,須田,surname_only,shingi-idou_127793,,委員,,2,2010-03-12,2010-04-21
 shingi-idou_127793:高田,高田,高田,surname_only,shingi-idou_127793,,委員,,2,2010-03-12,2010-04-21
-shingi-idou_127797:久常,久常,久常,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:井部,井部,井部,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:北川,北川,北川,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:嶋森,嶋森,嶋森,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:永山,永山,永山,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:沢,澤,澤,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:津村,津村,津村,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:浦田,浦田,浦田,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:福井,福井,福井,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:羽生田,羽生田,羽生田,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
-shingi-idou_127797:高橋,高橋,高橋,surname_only,shingi-idou_127797,,委員,,1,2010-03-15,2010-03-15
+shingi-idou_127797:|,|,|,surname_only,shingi-idou_127797,,委員,,3,2005-06-07,2007-03-14
+shingi-idou_127797:久常,久常,久常,surname_only,shingi-idou_127797,,委員,,8,2005-06-07,2010-03-15
+shingi-idou_127797:久常委員欠席者,久常委員欠席者,久常委員欠席者,surname_only,shingi-idou_127797,,委員,,1,2008-04-25,2008-04-25
+shingi-idou_127797:井廻,井廻,井廻,surname_only,shingi-idou_127797,,委員,,4,2007-03-14,2008-04-25
+shingi-idou_127797:井部,井部,井部,surname_only,shingi-idou_127797,,委員,,8,2006-03-14,2010-03-15
+shingi-idou_127797:加藤,加藤,加藤,surname_only,shingi-idou_127797,,委員,,2,2005-06-07,2006-03-14
+shingi-idou_127797:北川,北川,北川,surname_only,shingi-idou_127797,,委員,,9,2005-06-07,2010-03-15
+shingi-idou_127797:宮武,宮武,宮武,surname_only,shingi-idou_127797,,委員,,2,2005-06-07,2006-03-14
+shingi-idou_127797:小松,小松,小松,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:嶋森,嶋森,嶋森,surname_only,shingi-idou_127797,,委員,,3,2009-03-13,2010-03-15
+shingi-idou_127797:川村,川村,川村,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:栄木,榮木,榮木,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:永井,永井,永井,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:永山,永山,永山,surname_only,shingi-idou_127797,,委員,,7,2007-03-14,2010-03-15
+shingi-idou_127797:沢,澤,澤,surname_only,shingi-idou_127797,,委員,,3,2009-03-13,2010-03-15
+shingi-idou_127797:津村,津村,津村,surname_only,shingi-idou_127797,,委員,,7,2007-03-14,2010-03-15
+shingi-idou_127797:浜田,濱田,濱田,surname_only,shingi-idou_127797,,委員,,5,2005-06-07,2008-04-25
+shingi-idou_127797:浦田,浦田,浦田,surname_only,shingi-idou_127797,,委員,,2,2009-03-13,2010-03-15
+shingi-idou_127797:牛島,牛島,牛島,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:真嶋,眞嶋,眞嶋,surname_only,shingi-idou_127797,,委員,,1,2009-03-13,2009-03-13
+shingi-idou_127797:福井,福井,福井,surname_only,shingi-idou_127797,,委員,,2,2009-04-23,2010-03-15
+shingi-idou_127797:竹尾,竹尾,竹尾,surname_only,shingi-idou_127797,,委員,,2,2005-06-07,2006-03-14
+shingi-idou_127797:羽生田,羽生田,羽生田,surname_only,shingi-idou_127797,,委員,,6,2007-03-14,2010-03-15
+shingi-idou_127797:草間,草間,草間,surname_only,shingi-idou_127797,,委員,,6,2005-06-07,2008-04-25
+shingi-idou_127797:萱間,萱間,萱間,surname_only,shingi-idou_127797,,委員,,1,2009-03-13,2009-03-13
+shingi-idou_127797:野口,野口,野口,surname_only,shingi-idou_127797,,委員,,2,2005-06-07,2006-03-14
+shingi-idou_127797:金川,金川,金川,surname_only,shingi-idou_127797,,委員,,2,2005-06-07,2006-03-14
+shingi-idou_127797:高橋,高橋,高橋,surname_only,shingi-idou_127797,,委員,,3,2009-03-13,2010-03-15
 shingi-idou_127800:三上,三上,三上,surname_only,shingi-idou_127800,,委員,,1,2010-03-18,2010-03-18
 shingi-idou_127800:上野,上野,上野,surname_only,shingi-idou_127800,,委員,,1,2010-03-18,2010-03-18
 shingi-idou_127800:伊藤,伊藤,伊藤,surname_only,shingi-idou_127800,,委員,,1,2010-03-18,2010-03-18
@@ -1608,9 +1701,17 @@ shingi-rousei_126983:鶴岡,鶴岡,鶴岡,surname_only,shingi-rousei_126983,,委
 shingi-rousei_126989:中沢,中澤,中澤,surname_only,shingi-rousei_126989,,委員,,13,2018-09-25,2021-08-30
 shingi-rousei_126989:中窪委員労働者代表委員井上,中窪委員労働者代表委員井上,中窪委員労働者代表委員井上,surname_only,shingi-rousei_126989,,委員,,16,2018-09-25,2021-03-04
 shingi-rousei_126989:中西,中西,中西,surname_only,shingi-rousei_126989,,委員,,2,2018-10-17,2019-02-14
+shingi-rousei_126989:今田,今田,今田,surname_only,shingi-rousei_126989,,委員,,3,2001-12-20,2002-03-19
 shingi-rousei_126989:使用者代表委員布山,使用者代表委員布山,使用者代表委員布山,surname_only,shingi-rousei_126989,,委員,,1,2018-11-19,2018-11-19
 shingi-rousei_126989:公益代表委員奥宮,公益代表委員奥宮,公益代表委員奥宮,surname_only,shingi-rousei_126989,,委員,,32,2018-09-25,2022-01-07
+shingi-rousei_126989:公益委員|若菜,公益委員|若菜,公益委員|若菜,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
+shingi-rousei_126989:前田,前田,前田,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
+shingi-rousei_126989:吉宮委員使用者代表|志村,吉宮委員使用者代表|志村,吉宮委員使用者代表|志村,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
+shingi-rousei_126989:吉宮委員使用者代表大塚,吉宮委員使用者代表大塚,吉宮委員使用者代表大塚,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
+shingi-rousei_126989:吉川,吉川,吉川,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
 shingi-rousei_126989:塩島,塩島,塩島,surname_only,shingi-rousei_126989,,委員,,1,2019-03-26,2019-03-26
+shingi-rousei_126989:奥山委員労働者代表|秋元,奥山委員労働者代表|秋元,奥山委員労働者代表|秋元,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
+shingi-rousei_126989:奥山委員労働者代表岡本,奥山委員労働者代表岡本,奥山委員労働者代表岡本,surname_only,shingi-rousei_126989,,委員,,1,2001-12-20,2001-12-20
 shingi-rousei_126989:小原,小原,小原,surname_only,shingi-rousei_126989,,委員,,3,2021-07-15,2021-10-26
 shingi-rousei_126989:小畑,小畑,小畑,surname_only,shingi-rousei_126989,,委員,,22,2018-09-25,2022-01-07
 shingi-rousei_126989:尾下,尾下,尾下,surname_only,shingi-rousei_126989,,委員,,8,2019-09-04,2019-12-23
@@ -1619,16 +1720,19 @@ shingi-rousei_126989:山中委員使用者代表委員川岸,山中委員使用�
 shingi-rousei_126989:山中委員使用者代表委員布山,山中委員使用者代表委員布山,山中委員使用者代表委員布山,surname_only,shingi-rousei_126989,,委員,,9,2018-09-25,2019-03-26
 shingi-rousei_126989:山中委員使用者代表委員杉崎,山中委員使用者代表委員杉崎,山中委員使用者代表委員杉崎,surname_only,shingi-rousei_126989,,委員,,2,2020-10-19,2020-10-27
 shingi-rousei_126989:山中委員使用者代表委員輪島,山中委員使用者代表委員輪島,山中委員使用者代表委員輪島,surname_only,shingi-rousei_126989,,委員,,8,2019-08-27,2019-12-23
-shingi-rousei_126989:山崎,山﨑,山﨑,surname_only,shingi-rousei_126989,,委員,,25,2018-09-25,2021-10-26
+shingi-rousei_126989:山崎,山崎,山崎,surname_only,shingi-rousei_126989,,委員,,28,2001-12-20,2021-10-26
 shingi-rousei_126989:山崎委員使用者代表委員尾下,山﨑委員使用者代表委員尾下,山﨑委員使用者代表委員尾下,surname_only,shingi-rousei_126989,,委員,,1,2022-01-07,2022-01-07
 shingi-rousei_126989:山崎委員使用者代表委員輪島,山﨑委員使用者代表委員輪島,山﨑委員使用者代表委員輪島,surname_only,shingi-rousei_126989,,委員,,1,2019-09-18,2019-09-18
+shingi-rousei_126989:岡本,岡本,岡本,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
 shingi-rousei_126989:川岸,川岸,川岸,surname_only,shingi-rousei_126989,,委員,,10,2019-09-04,2021-10-26
 shingi-rousei_126989:川田,川田,川田,surname_only,shingi-rousei_126989,,委員,,29,2018-09-25,2022-01-07
 shingi-rousei_126989:川田委員労働者代表委員井上,川田委員労働者代表委員井上,川田委員労働者代表委員井上,surname_only,shingi-rousei_126989,,委員,,2,2018-10-17,2020-09-29
 shingi-rousei_126989:布山,布山,布山,surname_only,shingi-rousei_126989,,委員,,3,2021-07-15,2022-01-07
+shingi-rousei_126989:志村,志村,志村,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
 shingi-rousei_126989:斉藤,齊藤,齊藤,surname_only,shingi-rousei_126989,,委員,,3,2018-09-25,2018-11-19
 shingi-rousei_126989:斎藤,齋藤,齋藤,surname_only,shingi-rousei_126989,,委員,,23,2018-10-12,2021-03-04
 shingi-rousei_126989:杉崎,杉崎,杉崎,surname_only,shingi-rousei_126989,,委員,,20,2019-08-27,2022-01-07
+shingi-rousei_126989:松井,松井,松井,surname_only,shingi-rousei_126989,,委員,,1,2002-03-19,2002-03-19
 shingi-rousei_126989:森田,森田,森田,surname_only,shingi-rousei_126989,,委員,,1,2019-08-27,2019-08-27
 shingi-rousei_126989:榎原,榎原,榎原,surname_only,shingi-rousei_126989,,委員,,27,2018-09-25,2021-07-15
 shingi-rousei_126989:権丈,権丈,権丈,surname_only,shingi-rousei_126989,,委員,,16,2018-10-12,2021-03-04
@@ -1636,7 +1740,20 @@ shingi-rousei_126989:権丈委員労働者代表委員井上,権丈委員労働�
 shingi-rousei_126989:武石,武石,武石,surname_only,shingi-rousei_126989,,委員,,16,2018-09-25,2022-01-07
 shingi-rousei_126989:武石委員労働者代表委員井上,武石委員労働者代表委員井上,武石委員労働者代表委員井上,surname_only,shingi-rousei_126989,,委員,,7,2018-10-12,2021-10-26
 shingi-rousei_126989:浦,浦,浦,surname_only,shingi-rousei_126989,,委員,,3,2021-07-15,2022-01-07
+shingi-rousei_126989:片岡,片岡,片岡,surname_only,shingi-rousei_126989,,委員,,3,2001-12-20,2002-03-19
 shingi-rousei_126989:皆川,皆川,皆川,surname_only,shingi-rousei_126989,,委員,,2,2021-10-26,2022-01-07
+shingi-rousei_126989:秋元,秋元,秋元,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
+shingi-rousei_126989:若菜,若菜,若菜,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
 shingi-rousei_126989:藤村委員労働者代表委員井上,藤村委員労働者代表委員井上,藤村委員労働者代表委員井上,surname_only,shingi-rousei_126989,,委員,,3,2021-07-15,2022-01-07
 shingi-rousei_126989:鈴木,鈴木,鈴木,surname_only,shingi-rousei_126989,,委員,,9,2020-09-29,2021-03-04
+shingi-rousei_126989:須永,須永,須永,surname_only,shingi-rousei_126989,,委員,,2,2001-12-20,2002-01-18
 shingi-rousei_126989:飯島,飯島,飯島,surname_only,shingi-rousei_126989,,委員,,9,2018-10-12,2019-03-26
+shingi-rousei_127002:原,原,原,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:大沢,大沢,大沢,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:奥山,奥山,奥山,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:志村,志村,志村,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:橋本,橋本,橋本,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:水野委員家内労働者代表,水野委員家内労働者代表,水野委員家内労働者代表,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:清水,清水,清水,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:渡辺,渡辺,渡辺,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
+shingi-rousei_127002:豊田委員委託者代表,豊田委員委託者代表,豊田委員委託者代表,surname_only,shingi-rousei_127002,,委員,,1,2002-03-22,2002-03-22
