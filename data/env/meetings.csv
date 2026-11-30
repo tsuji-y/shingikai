@@ -9,14 +9,14 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 01chuo/yoshi01#9,01chuo/yoshi01,,9,,2007-01-15,平成19年1月15日,,,,,,3,link,/council/01chuo/yoshi01.html
 01chuo/yoshi01#12,01chuo/yoshi01,,12,,2009-01-15,平成21年1月15日,,,,,,3,link,/council/01chuo/yoshi01.html
 01chuo/yoshi01#13,01chuo/yoshi01,,13,,2009-11-05,平成21年11月5日,,,,,,3,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#14,01chuo/yoshi01,,14,,2010-04-07,平成22年4月7日,,,,,,3,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#15,01chuo/yoshi01,,15,,2011-01-14,平成23年1月14日,,,,,,3,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#16,01chuo/yoshi01,,16,,2011-04-20,平成23年4月20日,,,,,,3,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#17,01chuo/yoshi01,,17,,2012-04-25,平成24年4月25日,,,,,,2,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#18,01chuo/yoshi01,,18,,2012-11-19,平成24年11月19日,,,,,,2,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#19,01chuo/yoshi01,,19,,2013-02-14,平成25年2月14日,,,,,,2,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#20,01chuo/yoshi01,,20,,2014-04-17,平成26年4月17日,,,,,,2,link,/council/01chuo/yoshi01.html
-01chuo/yoshi01#21,01chuo/yoshi01,,21,,2014-06-17,平成26年6月17日,,,,,,2,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#14,01chuo/yoshi01,,14,,2010-04-07,平成22年4月7日,13:00-14:45,,,,,20,link+pdf,/council/01chuo/yoshi01.html
+01chuo/yoshi01#15,01chuo/yoshi01,,15,,2011-01-14,平成23年1月14日,10:00-12:00,,,,,14,link+pdf,/council/01chuo/yoshi01.html
+01chuo/yoshi01#16,01chuo/yoshi01,,16,,2011-04-20,平成23年4月20日,,,,,,7,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#17,01chuo/yoshi01,,17,,2012-04-25,平成24年4月25日,,,,,,12,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#18,01chuo/yoshi01,,18,,2012-11-19,平成24年11月19日,,,,,,9,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#19,01chuo/yoshi01,,19,,2013-02-14,平成25年2月14日,,,,,,10,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#20,01chuo/yoshi01,,20,,2014-04-17,平成26年4月17日,,,,,,17,link,/council/01chuo/yoshi01.html
+01chuo/yoshi01#21,01chuo/yoshi01,,21,,2014-06-17,平成26年6月17日,,,,,,8,link,/council/01chuo/yoshi01.html
 01chuo/yoshi01#22,01chuo/yoshi01,,22,,2015-02-13,平成27年2月13日,,,,,,12,link,/council/01chuo/yoshi01.html
 01chuo/yoshi01#23,01chuo/yoshi01,,23,,2016-04-20,平成28年4月20日,,,,,,10,link,/council/01chuo/yoshi01.html
 01chuo/yoshi01#24,01chuo/yoshi01,,24,,2017-02-08,平成29年2月8日,,,,,,10,link,/council/01chuo/yoshi01.html
@@ -85,32 +85,32 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 02policy/yoshi02#50,02policy/yoshi02,,50,,2009-07-30,平成21年7月30日,,,,,,2,link,/council/02policy/yoshi02.html
 02policy/yoshi02#51,02policy/yoshi02,,51,,2009-09-25,平成21年9月25日,,,,,,2,link,/council/02policy/yoshi02.html
 02policy/yoshi02#52,02policy/yoshi02,,52,,2009-11-27,平成21年11月27日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#53,02policy/yoshi02,,53,,2010-02-22,平成22年2月22日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#54,02policy/yoshi02,,54,,2010-06-16,平成22年6月16日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#55,02policy/yoshi02,,55,,2010-08-04,平成22年8月4日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#56,02policy/yoshi02,,56,,2010-09-24,平成22年9月24日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#57,02policy/yoshi02,,57,,2011-03-07,平成23年3月7日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#58,02policy/yoshi02,,58,,2011-04-20,平成23年4月20日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#59,02policy/yoshi02,,59,,2011-05-11,平成23年5月11日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#60,02policy/yoshi02,,60,,2011-06-15,平成23年6月15日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#61,02policy/yoshi02,,61,,2011-07-12,平成23年7月12日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#62,02policy/yoshi02,,62,,2011-07-28,平成23年7月28日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#63,02policy/yoshi02,,63,,2011-12-07,平成23年12月7日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#64,02policy/yoshi02,,64,,2011-12-14,平成23年12月14日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#65,02policy/yoshi02,,65,,2011-12-21,平成23年12月21日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#66,02policy/yoshi02,,66,,2012-01-25,平成24年1月25日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#67,02policy/yoshi02,,67,,2012-02-21,平成24年2月21日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#68,02policy/yoshi02,,68,,2012-04-18,平成24年4月18日,,,,,,3,link,/council/02policy/yoshi02.html
-02policy/yoshi02#69,02policy/yoshi02,,69,,2013-04-10,平成25年4月10日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#70,02policy/yoshi02,,70,,2013-07-11,平成25年7月11日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#71,02policy/yoshi02,,71,,2013-07-29,平成25年7月29日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#72,02policy/yoshi02,,72,,2013-10-03,平成25年10月3日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#73,02policy/yoshi02,,73,,2013-12-05,平成25年12月5日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#74,02policy/yoshi02,,74,,2014-06-18,平成26年6月18日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#75,02policy/yoshi02,,75,,2014-07-28,平成26年7月28日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#76,02policy/yoshi02,,76,,2014-09-19,平成26年9月19日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#77,02policy/yoshi02,,77,,2014-10-10,平成26年10月10日,,,,,,2,link,/council/02policy/yoshi02.html
-02policy/yoshi02#78,02policy/yoshi02,,78,,2014-11-26,平成26年11月26日,,,,,,2,link,/council/02policy/yoshi02.html
+02policy/yoshi02#53,02policy/yoshi02,,53,,2010-02-22,平成22年2月22日,09:33-11:58,,,,,10,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#54,02policy/yoshi02,,54,,2010-06-16,平成22年6月16日,14:00-17:39,,,,,14,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#55,02policy/yoshi02,,55,,2010-08-04,平成22年8月4日,14:00-15:51,,,,,15,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#56,02policy/yoshi02,,56,,2010-09-24,平成22年9月24日,10:00-11:36,,,,,17,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#57,02policy/yoshi02,,57,,2011-03-07,平成23年3月7日,10:00-12:04,,,,,16,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#58,02policy/yoshi02,,58,,2011-04-20,平成23年4月20日,13:30-16:00,,,,,13,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#59,02policy/yoshi02,,59,,2011-05-11,平成23年5月11日,14:00-17:00,,,,,13,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#60,02policy/yoshi02,,60,,2011-06-15,平成23年6月15日,14:00-17:00,,,,,13,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#61,02policy/yoshi02,,61,,2011-07-12,平成23年7月12日,14:00-17:00,,,,,12,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#62,02policy/yoshi02,,62,,2011-07-28,平成23年7月28日,14:00-16:00,,,,,6,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#63,02policy/yoshi02,,63,,2011-12-07,平成23年12月7日,14:00-17:00,,,,,14,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#64,02policy/yoshi02,,64,,2011-12-14,平成23年12月14日,14:00-17:00,,,,,11,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#65,02policy/yoshi02,,65,,2011-12-21,平成23年12月21日,10:00-12:00,,,,,9,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#66,02policy/yoshi02,,66,,2012-01-25,平成24年1月25日,14:00-17:00,,,,,8,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#67,02policy/yoshi02,,67,,2012-02-21,平成24年2月21日,14:00-17:00,,,,,5,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#68,02policy/yoshi02,,68,,2012-04-18,平成24年4月18日,10:00-11:09,,,,,11,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#69,02policy/yoshi02,,69,,2013-04-10,平成25年4月10日,15:00-16:41,,,,,11,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#70,02policy/yoshi02,,70,,2013-07-11,平成25年7月11日,15:00-17:14,,,,,9,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#71,02policy/yoshi02,,71,,2013-07-29,平成25年7月29日,16:32-18:58,,,,,9,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#72,02policy/yoshi02,,72,,2013-10-03,平成25年10月3日,15:00-17:22,,,,,8,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#73,02policy/yoshi02,,73,,2013-12-05,平成25年12月5日,15:00-16:29,,,,,10,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#74,02policy/yoshi02,,74,,2014-06-18,平成26年6月18日,10:00-12:29,,,,,15,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#75,02policy/yoshi02,,75,,2014-07-28,平成26年7月28日,14:00-16:49,,,,,14,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#76,02policy/yoshi02,,76,,2014-09-19,平成26年9月19日,14:00-16:00,,,,,18,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#77,02policy/yoshi02,,77,,2014-10-10,平成26年10月10日,10:02-11:38,,,,,9,link+pdf,/council/02policy/yoshi02.html
+02policy/yoshi02#78,02policy/yoshi02,,78,,2014-11-26,平成26年11月26日,15:00-17:00,,,,,20,link+pdf,/council/02policy/yoshi02.html
 02policy/yoshi02#79,02policy/yoshi02,,79,,2015-06-26,平成27年6月26日,13:30-16:12,,,,,16,link+pdf,/council/02policy/yoshi02.html
 02policy/yoshi02#80,02policy/yoshi02,,80,,2015-07-24,平成27年7月24日,09:30-11:59,,,,,16,link+pdf,/council/02policy/yoshi02.html
 02policy/yoshi02#81,02policy/yoshi02,,81,,2015-09-25,平成27年9月25日,13:30-16:17,,,,,12,link+pdf,/council/02policy/yoshi02.html
@@ -157,13 +157,13 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 02policy/yoshi02#122,02policy/yoshi02,,122,,2026-07-31,令和8年7月31日,10:02-12:17,,,,,11,link+pdf,/council/02policy/yoshi02.html
 02policy/yoshi02#123,02policy/yoshi02,,123,,2026-11-02,令和8年11月2日,,,,,,9,link,/council/02policy/yoshi02.html
 02policy/yoshi02@2002-08-19,02policy/yoshi02,,,,2002-08-19,平成14年8月19日,,,,,,2,link,/council/02policy/yoshi02.html
-03recycle/yoshi03#1,03recycle/yoshi03,,1,,2013-03-29,平成25年3月29日,,,,,,2,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#2,03recycle/yoshi03,,2,,2014-03-31,平成26年3月31日,,,,,,2,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#3,03recycle/yoshi03,,3,,2014-06-13,平成26年6月13日,,,,,,2,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#4,03recycle/yoshi03,,4,,2014-07-08,平成26年7月8日,,,,,,2,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#5,03recycle/yoshi03,,5,,2014-10-03,平成26年10月3日,,,,,,2,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#6,03recycle/yoshi03,,6,,2014-11-14,平成26年11月14日,,,,,,3,link,/council/03recycle/yoshi03.html
-03recycle/yoshi03#7,03recycle/yoshi03,,7,,2014-12-25,平成26年12月25日,,,,,,2,link,/council/03recycle/yoshi03.html
+03recycle/yoshi03#1,03recycle/yoshi03,,1,,2013-03-29,平成25年3月29日,14:00-16:01,,,,,13,link+pdf,/council/03recycle/yoshi03.html
+03recycle/yoshi03#2,03recycle/yoshi03,,2,,2014-03-31,平成26年3月31日,,,,,,12,link,/council/03recycle/yoshi03.html
+03recycle/yoshi03#3,03recycle/yoshi03,,3,,2014-06-13,平成26年6月13日,,,,,,18,link,/council/03recycle/yoshi03.html
+03recycle/yoshi03#4,03recycle/yoshi03,,4,,2014-07-08,平成26年7月8日,,,,,,9,link,/council/03recycle/yoshi03.html
+03recycle/yoshi03#5,03recycle/yoshi03,,5,,2014-10-03,平成26年10月3日,,,,,,22,link,/council/03recycle/yoshi03.html
+03recycle/yoshi03#6,03recycle/yoshi03,,6,,2014-11-14,平成26年11月14日,,(1)第三次循環型社会形成推進基本計画の進捗状況について / ○国の取組について / ・環境省 / ・経済産業省 / ・農林水産省 / ・国土交通省 / (2)水俣条約を踏まえた今後の水銀廃棄物対策について(案),,,,19,link+pdf,/council/03recycle/yoshi03.html
+03recycle/yoshi03#7,03recycle/yoshi03,,7,,2014-12-25,平成26年12月25日,,,,,,12,link,/council/03recycle/yoshi03.html
 03recycle/yoshi03#8,03recycle/yoshi03,,8,,2015-02-06,平成27年2月6日,,,,,,20,link,/council/03recycle/yoshi03.html
 03recycle/yoshi03#9,03recycle/yoshi03,,9,,2015-04-02,平成27年4月2日,,,,,,14,link,/council/03recycle/yoshi03.html
 03recycle/yoshi03#10,03recycle/yoshi03,,10,,2015-10-01,平成27年10月1日,,(1)自動車リサイクル制度の施行状況の評価・検討について(意見具申)(案) / (2)「廃棄物の減量その他その適正な処理に関する施策の総合的かつ計画的な推進を図るための基本的な方針」の変更の方向性について / (3)循環基本計画フォローアップの中間報告について / (4)各種リサイクル法の権限に係る国と地方の在り方について,,,,21,link+pdf,/council/03recycle/yoshi03.html
@@ -250,11 +250,11 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 06earth/yoshi06#153,06earth/yoshi06,,153,,2025-03-26,令和7年3月26日,14:00-15:58,,,,,6,link+pdf,/council/06earth/yoshi06.html
 06earth/yoshi06#154,06earth/yoshi06,,154,,2025-12-15,令和7年12月15日,10:00-12:28,,,,,11,link+pdf,/council/06earth/yoshi06.html
 06earth/yoshi06#155,06earth/yoshi06,,155,,2026-06-29,令和8年6月29日,10:00-12:44,,,,,11,link+pdf,/council/06earth/yoshi06.html
-07air-noise/yoshi07#1,07air-noise/yoshi07,,1,,2013-07-12,平成25年7月12日,,,,,,2,link,/council/07air-noise/yoshi07.html
-07air-noise/yoshi07#2,07air-noise/yoshi07,,2,,2013-09-09,平成25年9月9日,,,,,,2,link,/council/07air-noise/yoshi07.html
-07air-noise/yoshi07#3,07air-noise/yoshi07,,3,,2013-09-30,平成25年9月30日,,,,,,2,link,/council/07air-noise/yoshi07.html
-07air-noise/yoshi07#4,07air-noise/yoshi07,,4,,2013-12-27,平成25年12月27日,,,,,,2,link,/council/07air-noise/yoshi07.html
-07air-noise/yoshi07#5,07air-noise/yoshi07,,5,,2014-04-18,平成26年4月18日,,,,,,2,link,/council/07air-noise/yoshi07.html
+07air-noise/yoshi07#1,07air-noise/yoshi07,,1,,2013-07-12,平成25年7月12日,17:03-18:30,,,,,19,link+pdf,/council/07air-noise/yoshi07.html
+07air-noise/yoshi07#2,07air-noise/yoshi07,,2,,2013-09-09,平成25年9月9日,17:30-19:19,,,,,7,link+pdf,/council/07air-noise/yoshi07.html
+07air-noise/yoshi07#3,07air-noise/yoshi07,,3,,2013-09-30,平成25年9月30日,13:00-14:02,,,,,5,link+pdf,/council/07air-noise/yoshi07.html
+07air-noise/yoshi07#4,07air-noise/yoshi07,,4,,2013-12-27,平成25年12月27日,10:01-11:25,,,,,10,link+pdf,/council/07air-noise/yoshi07.html
+07air-noise/yoshi07#5,07air-noise/yoshi07,,5,,2014-04-18,平成26年4月18日,13:00-14:37,,,,,17,link+pdf,/council/07air-noise/yoshi07.html
 07air-noise/yoshi07#6,07air-noise/yoshi07,,6,,2015-02-04,平成27年2月4日,13:03-14:19,,,,,11,link+pdf,/council/07air-noise/yoshi07.html
 07air-noise/yoshi07#7,07air-noise/yoshi07,,7,,2015-06-09,平成27年6月9日,16:00-17:49,,,,,17,link+pdf,/council/07air-noise/yoshi07.html
 07air-noise/yoshi07#8,07air-noise/yoshi07,,8,,2015-07-29,平成27年7月29日,14:00-16:14,,,,,15,link+pdf,/council/07air-noise/yoshi07.html
@@ -311,19 +311,19 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 12nature/yoshi12#10,12nature/yoshi12,,10,,2007-07-25,平成19年7月25日,,,,,,3,link,/council/12nature/yoshi12.html
 12nature/yoshi12#11,12nature/yoshi12,,11,,2008-10-21,平成20年10月21日,,,,,,2,link,/council/12nature/yoshi12.html
 12nature/yoshi12#12,12nature/yoshi12,,12,,2009-07-09,平成21年7月9日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#13,12nature/yoshi12,,13,,2011-07-11,平成23年7月11日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#14,12nature/yoshi12,,14,,2011-10-26,平成23年10月26日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#15,12nature/yoshi12,,15,,2011-12-22,平成23年12月22日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#16,12nature/yoshi12,,16,,2012-03-01,平成24年3月1日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#17,12nature/yoshi12,,17,,2012-09-13,平成24年9月13日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#18,12nature/yoshi12,,18,,2013-03-26,平成25年3月26日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#19,12nature/yoshi12,,19,,2013-08-29,平成25年8月29日,,,,,,2,link,/council/12nature/yoshi12.html
-12nature/yoshi12#20,12nature/yoshi12,,20,,2013-12-24,平成25年12月24日,,,,,,3,link,/council/12nature/yoshi12.html
-12nature/yoshi12#21,12nature/yoshi12,,21,,2014-01-27,平成26年1月27日,,,,,,2,link,/council/12nature/yoshi12.html
-12nature/yoshi12#22,12nature/yoshi12,,22,,2014-04-02,平成26年4月2日,,,,,,2,link,/council/12nature/yoshi12.html
-12nature/yoshi12#23,12nature/yoshi12,,23,,2014-06-25,平成26年6月25日,,,,,,2,link,/council/12nature/yoshi12.html
-12nature/yoshi12#24,12nature/yoshi12,,24,,2014-07-30,平成26年7月30日,,,,,,2,link,/council/12nature/yoshi12.html
-12nature/yoshi12#25,12nature/yoshi12,,25,,2014-10-27,平成26年10月27日,,,,,,2,link,/council/12nature/yoshi12.html
+12nature/yoshi12#13,12nature/yoshi12,,13,,2011-07-11,平成23年7月11日,14:00-16:00,,,,,24,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#14,12nature/yoshi12,,14,,2011-10-26,平成23年10月26日,13:30-16:30,,経済産業省別館 825 号会議室,,,16,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#15,12nature/yoshi12,,15,,2011-12-22,平成23年12月22日,13:30-18:00,,,,,46,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#16,12nature/yoshi12,,16,,2012-03-01,平成24年3月1日,13:30-16:30,,,,,32,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#17,12nature/yoshi12,,17,,2012-09-13,平成24年9月13日,15:30-16:30,,,,,11,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#18,12nature/yoshi12,,18,,2013-03-26,平成25年3月26日,15:30-17:10,,,,,48,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#19,12nature/yoshi12,,19,,2013-08-29,平成25年8月29日,10:01-12:01,,,,,25,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#20,12nature/yoshi12,,20,,2013-12-24,平成25年12月24日,14:00-17:00,,,,,23,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#21,12nature/yoshi12,,21,,2014-01-27,平成26年1月27日,10:00-12:02,,,,,17,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#22,12nature/yoshi12,,22,,2014-04-02,平成26年4月2日,10:00-12:02,,,,,29,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#23,12nature/yoshi12,,23,,2014-06-25,平成26年6月25日,14:01-16:12,委員名簿### 議題(1)関係資料1-1: 重点検討項目資料1-2-1: 「生物多様性の保全及び持続可能な利用に関する取組」重点検討項目1に係る報告(構成イメージ)資料1-2-2:「生物多様性の保全及び持続可能な利用に関する取組」重点検討項目1に係る関係府省の自主的点検結果(調査票)資料1-3-1: 「生物多様性の保全及び持続可能な利用に関する取組」重点検討項目2に係る報告(構成イメージ)資料1-3-2:「生物多様性の保全及び持続可能な利用に関する取組」重点検討項目2に係る関係府省の自主的点検結果(調査票)資料1-4: 環境基本計画等において定められた指標の動向資料1-5: 第四次環境基本計画の点検(生物多様性の保全及び持続可能な利用に関する取組)に係る今後のスケジュール(予定)参考資料1: 第四次環境基本計画の点検の進め方について参考資料2: 第四次環境基本計画(一部抜粋)### 議題(2)関係資料2-1: 鳥獣の保護及び管理を図るための事業を実施するための基本的な指針について(諮問)資料2-2: 鳥獣の保護及び管理のあり方検討小委員会の設置について(改正案)資料2-3: 鳥獣の保護及び狩猟の適正化に関する法律(鳥獣保護法)の一部を改正する法律について資料2-4: 改正法施行までのスケジュール### その他 関係資料3-1: 国立公園の英語名称について国立公園の英語表記について資料3-2: 地域自然資産区域における自然環境の保全及び持続可能な利用の推進に関する法律【概要】,,,,18,link+pdf,/council/12nature/yoshi12.html
+12nature/yoshi12#24,12nature/yoshi12,,24,,2014-07-30,平成26年7月30日,,,,,,10,link,/council/12nature/yoshi12.html
+12nature/yoshi12#25,12nature/yoshi12,,25,,2014-10-27,平成26年10月27日,10:15-11:32,,,,,14,link+pdf,/council/12nature/yoshi12.html
 12nature/yoshi12#26,12nature/yoshi12,,26,,2015-01-20,平成27年1月20日,09:30-12:00,,,,,19,link+pdf,/council/12nature/yoshi12.html
 12nature/yoshi12#27,12nature/yoshi12,,27,,2015-08-24,平成27年8月24日,13:00-15:00,,,,,15,link+pdf,/council/12nature/yoshi12.html
 12nature/yoshi12#28,12nature/yoshi12,,28,,2015-11-11,平成27年11月11日,10:00-12:00,,,,,12,link+pdf,/council/12nature/yoshi12.html
@@ -350,7 +350,7 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 12nature/yoshi12#49,12nature/yoshi12,,49,,2024-05-22,令和6年5月22日,15:00-17:30,,,,,30,link+pdf,/council/12nature/yoshi12.html
 12nature/yoshi12#50,12nature/yoshi12,,50,,2026-02-20,令和8年2月20日,10:00-12:00,,,,,24,link+pdf,/council/12nature/yoshi12.html
 12nature/yoshi12#51,12nature/yoshi12,,51,,2026-08-25,令和8年8月25日,13:30-15:30,,,,,16,link+pdf,/council/12nature/yoshi12.html
-12nature/yoshi12@2011-09-05,12nature/yoshi12,,,,2011-09-05,平成23年9月5日,,,,,,3,link,/council/12nature/yoshi12.html
+12nature/yoshi12@2011-09-05,12nature/yoshi12,,,,2011-09-05,平成23年9月5日,10:00-12:00,,経済産業省別館 1028 会議室,,,24,link+pdf,/council/12nature/yoshi12.html
 14animal/yoshi14#1,14animal/yoshi14,,1,,2001-03-19,平成13年3月19日,,,,,,2,link,/council/14animal/yoshi14.html
 14animal/yoshi14#2,14animal/yoshi14,,2,,2001-12-04,平成13年12月4日,,,,,,2,link,/council/14animal/yoshi14.html
 14animal/yoshi14#3,14animal/yoshi14,,3,,2002-02-12,平成14年2月12日,,,,,,2,link,/council/14animal/yoshi14.html
@@ -375,23 +375,23 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 14animal/yoshi14#22,14animal/yoshi14,,22,,2008-02-20,平成20年2月20日,,,,,,2,link,/council/14animal/yoshi14.html
 14animal/yoshi14#23,14animal/yoshi14,,23,,2008-07-08,平成20年7月8日,,,,,,2,link,/council/14animal/yoshi14.html
 14animal/yoshi14#24,14animal/yoshi14,,24,,2009-06-15,平成21年6月15日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#25,14animal/yoshi14,,25,,2010-06-16,平成22年6月16日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#26,14animal/yoshi14,,26,,2010-07-15,平成22年7月15日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#27,14animal/yoshi14,,27,,2011-07-29,平成23年7月29日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#28,14animal/yoshi14,,28,,2011-12-21,平成23年12月21日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#29,14animal/yoshi14,,29,,2012-04-16,平成24年4月16日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#30,14animal/yoshi14,,30,,2012-08-10,平成24年8月10日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#31,14animal/yoshi14,,31,,2012-09-06,平成24年9月6日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#32,14animal/yoshi14,,32,,2012-10-03,平成24年10月3日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#33,14animal/yoshi14,,33,,2012-10-23,平成24年10月23日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#34,14animal/yoshi14,,34,,2012-11-06,平成24年11月6日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#35,14animal/yoshi14,,35,,2012-12-21,平成24年12月21日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#36,14animal/yoshi14,,36,,2013-03-22,平成25年3月22日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#37,14animal/yoshi14,,37,,2013-03-28,平成25年3月28日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#38,14animal/yoshi14,,38,,2013-04-17,平成25年4月17日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#39,14animal/yoshi14,,39,,2013-05-17,平成25年5月17日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#40,14animal/yoshi14,,40,,2013-08-02,平成25年8月2日,,,,,,2,link,/council/14animal/yoshi14.html
-14animal/yoshi14#41,14animal/yoshi14,,41,,2014-03-17,平成26年3月17日,,,,,,2,link,/council/14animal/yoshi14.html
+14animal/yoshi14#25,14animal/yoshi14,,25,,2010-06-16,平成22年6月16日,15:00-17:00,,,,,13,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#26,14animal/yoshi14,,26,,2010-07-15,平成22年7月15日,10:00-12:00,,,,,10,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#27,14animal/yoshi14,,27,,2011-07-29,平成23年7月29日,13:00-15:00,,,,,12,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#28,14animal/yoshi14,,28,,2011-12-21,平成23年12月21日,18:30-19:30,,,,,8,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#29,14animal/yoshi14,,29,,2012-04-16,平成24年4月16日,13:00-15:00,,,,,14,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#30,14animal/yoshi14,,30,,2012-08-10,平成24年8月10日,10:00-12:00,,,,,10,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#31,14animal/yoshi14,,31,,2012-09-06,平成24年9月6日,10:00-12:00,,,,,9,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#32,14animal/yoshi14,,32,,2012-10-03,平成24年10月3日,15:00-17:00,,,,,6,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#33,14animal/yoshi14,,33,,2012-10-23,平成24年10月23日,09:00-11:45,,,,,8,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#34,14animal/yoshi14,,34,,2012-11-06,平成24年11月6日,15:00-17:20,,,,,9,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#35,14animal/yoshi14,,35,,2012-12-21,平成24年12月21日,15:00-17:00,,,,,10,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#36,14animal/yoshi14,,36,,2013-03-22,平成25年3月22日,14:00-16:30,,,,,12,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#37,14animal/yoshi14,,37,,2013-03-28,平成25年3月28日,14:00-16:30,,,,,13,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#38,14animal/yoshi14,,38,,2013-04-17,平成25年4月17日,13:00-14:45,,,,,8,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#39,14animal/yoshi14,,39,,2013-05-17,平成25年5月17日,14:30-17:00,,,,,10,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#40,14animal/yoshi14,,40,,2013-08-02,平成25年8月2日,14:00-16:30,,,,,12,link+pdf,/council/14animal/yoshi14.html
+14animal/yoshi14#41,14animal/yoshi14,,41,,2014-03-17,平成26年3月17日,14:00-16:00,,,,,11,link+pdf,/council/14animal/yoshi14.html
 14animal/yoshi14#42,14animal/yoshi14,,42,,2016-03-01,平成28年3月1日,13:00-15:00,,,,,9,link+pdf,/council/14animal/yoshi14.html
 14animal/yoshi14#43,14animal/yoshi14,,43,,2016-04-27,平成28年4月27日,10:00-12:00,,,,,9,link+pdf,/council/14animal/yoshi14.html
 14animal/yoshi14#44,14animal/yoshi14,,44,,2017-03-17,平成29年3月17日,14:00-16:00,,,,,11,link+pdf,/council/14animal/yoshi14.html
@@ -456,9 +456,9 @@ former2013/03haiki/yoshi03#43,former2013/03haiki/yoshi03,,43,,2007-02-02,H19.02.
 former2013/03haiki/yoshi03#44,former2013/03haiki/yoshi03,,44,,2007-07-27,H19.07.27,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03#45,former2013/03haiki/yoshi03,,45,,2008-03-03,H20.03.03,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03#46,former2013/03haiki/yoshi03,,46,,2009-01-30,H21.01.30,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
-former2013/03haiki/yoshi03#47,former2013/03haiki/yoshi03,,47,,2010-01-25,H22.01.25,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
-former2013/03haiki/yoshi03#48,former2013/03haiki/yoshi03,,48,,2011-02-09,H23.02.09,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
-former2013/03haiki/yoshi03#49,former2013/03haiki/yoshi03,,49,,2011-10-24,H23.10.24,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
+former2013/03haiki/yoshi03#47,former2013/03haiki/yoshi03,,47,,2010-01-25,H22.01.25,,,,,,21,link,/council/former2013/03haiki/yoshi03.html
+former2013/03haiki/yoshi03#48,former2013/03haiki/yoshi03,,48,,2011-02-09,H23.02.09,,(1)小型電気電子機器リサイクル制度及び使用済製品中の有用金属の再生利用に関する小委員会の設置について,,,,20,link+pdf,/council/former2013/03haiki/yoshi03.html
+former2013/03haiki/yoshi03#49,former2013/03haiki/yoshi03,,49,,2011-10-24,H23.10.24,,,,,,27,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03@2003-12-10,former2013/03haiki/yoshi03,,,,2003-12-10,H15.12.10,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03@2004-05-18,former2013/03haiki/yoshi03,,,,2004-05-18,H16.05.18,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03@2004-05-28,former2013/03haiki/yoshi03,,,,2004-05-28,H16.05.28,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
@@ -474,8 +474,8 @@ former2013/03haiki/yoshi03@2005-11-18,former2013/03haiki/yoshi03,,,,2005-11-18,H
 former2013/03haiki/yoshi03@2006-06-05,former2013/03haiki/yoshi03,,,,2006-06-05,H18.06.05,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03@2007-11-01,former2013/03haiki/yoshi03,,,,2007-11-01,H19.11.01,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
 former2013/03haiki/yoshi03@2008-06-05,former2013/03haiki/yoshi03,,,,2008-06-05,H20.06.05,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
-former2013/03haiki/yoshi03@2012-03-19,former2013/03haiki/yoshi03,,,,2012-03-19,H24.03.19,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
-former2013/03haiki/yoshi03@2012-12-10,former2013/03haiki/yoshi03,,,,2012-12-10,H24.12.10,,,,,,2,link,/council/former2013/03haiki/yoshi03.html
+former2013/03haiki/yoshi03@2012-03-19,former2013/03haiki/yoshi03,,,,2012-03-19,H24.03.19,13:00-15:00,(1)東日本大震災により生じた災害廃棄物等の処理について / (2)今通常国会への提出法案について / (3)第二次循環型社会形成推進基本計画の進捗状況の第4回点検結果について / (4)PCB廃棄物の適正処理の推進に向けた検討状況について / (5)食品廃棄物等の発生抑制の目標値について / (6)使用済家電製品の廃棄物該当性の判断について / (7)その他午後1時02分開会 / ○企画課長 少し遅れている先生もいらっしゃいますけれども、定刻になりましたので、ただいまから中央環境審議会廃棄物・リサイクル部会を開催いたします。委員の皆様におかれましては、ご多忙のところご出席いただきまして、大変ありがとうございます。なお、本日の委員の先生方のご出席の状況でございますが、現時点でご出席とのご連絡をいただいている委員の数は11名となっておりまして、過半数が12名ですので、残念ながら1名足りないということもありまして、本日は懇談会という形で開催させていただきたいと思います。よろしくお願いいたします。それでは、まずお手元の配付資料を確認させていただきます。議事次第の1枚紙の下のほうに「資料一覧」と書かれている部分がありまして、資料の1から資料の8までと、それから参考資料として予算の概要、これらの資料をきょうは用意しております。もし不足がありましたらお申しつけいただきたいと思います。,,,,14,link+pdf,/council/former2013/03haiki/yoshi03.html
+former2013/03haiki/yoshi03@2012-12-10,former2013/03haiki/yoshi03,,,,2012-12-10,H24.12.10,,(1)廃棄物・リサイクル部会の小委員会及び専門委員会の廃止について / (2)廃棄物最終処分場に係る排水基準等の見直しについて / (3)東日本大震災により生じた災害廃棄物等の処理について / (4)PCB廃棄物の適正処理の推進について / (5)平成24年通常国会で成立した法律の施行について / (6)その他午後1時04分開会 / ○企画課長 それでは、定刻になりましたので、ただいまから中央環境審議会廃棄物・リサイクル部会を開催いたします。委員の皆様におかれましては、ご多忙のところをご出席いただきまして、大変ありがとうございます。なお、委員の出席の状況でございますが、現在10名の委員にご出席いただいております。過半数は12名ということでございまして、あとお二人ご出席の予定でございますので、あとお二人の委員がそろえば、部会として成立ということになりますが、現時点ではまだ成立しておらず、このままですと懇談会ということになります。ちょっと微妙なところでございます。それでは、お手元の配付資料を確認していただきたいと思います。議事次第のところに「資料一覧」と書かれておりまして、資料1から9まで、それから参考資料1から3までがあります。さらにこれに加えまして、委員の席上のみの参考配付ということでございますが、「今後のPCB廃棄物の適正処理推進について」という報告書の冊子を置かせていただいております。資料の不足がございましたら、事務局までお申しつけくださいますようにお願いいたします。本日の資料につきましては、原則すべて公開とさせていただきます。また、本部会終了後に発言者名を示した議事録を作成いたしまして、委員の皆様方にご確認・ご了解をいただいた上で公開させていただきたいと考えております。それでは、以降の進行につきましては、田中部会長にお願いいたします。よろしくお願いします。 / ○田中部会長 年末のお忙しいところをお集まりいただきまして、ありがとうございます。あと二人来ていただくことを期待しております。,,,,14,link+pdf,/council/former2013/03haiki/yoshi03.html
 former2013/04recycle/yoshi04#1,former2013/04recycle/yoshi04,,1,,2001-04-27,H13.04.27,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04#2,former2013/04recycle/yoshi04,,2,,2001-05-31,H13.05.31,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04#3,former2013/04recycle/yoshi04,,3,,2001-06-29,H13.06.29,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
@@ -530,29 +530,29 @@ former2013/04recycle/yoshi04#51,former2013/04recycle/yoshi04,,51,,2009-09-16,H21
 former2013/04recycle/yoshi04#52,former2013/04recycle/yoshi04,,52,,2009-09-30,H21.09.30,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04#53,former2013/04recycle/yoshi04,,53,,2009-12-04,H21.12.04,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04#54,former2013/04recycle/yoshi04,,54,,2009-12-18,H21.12.18,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#55,former2013/04recycle/yoshi04,,55,,2010-02-22,H22.02.22,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#56,former2013/04recycle/yoshi04,,56,,2010-06-09,H22.06.09,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#57,former2013/04recycle/yoshi04,,57,,2010-09-13,H22.09.13,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#58,former2013/04recycle/yoshi04,,58,,2010-10-22,H22.10.22,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#59,former2013/04recycle/yoshi04,,59,,2010-12-09,H22.12.09,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#60,former2013/04recycle/yoshi04,,60,,2010-12-27,H22.12.27,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#61,former2013/04recycle/yoshi04,,61,,2011-03-09,H23.03.09,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#62,former2013/04recycle/yoshi04,,62,,2011-08-05,H23.08.05,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#63,former2013/04recycle/yoshi04,,63,,2011-09-21,H23.09.21,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#64,former2013/04recycle/yoshi04,,64,,2011-10-21,H23.10.21,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#65,former2013/04recycle/yoshi04,,65,,2011-10-28,H23.10.28,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#66,former2013/04recycle/yoshi04,,66,,2011-11-11,H23.11.11,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#67,former2013/04recycle/yoshi04,,67,,2011-11-25,H23.11.25,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#68,former2013/04recycle/yoshi04,,68,,2011-12-12,H23.12.12,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#69,former2013/04recycle/yoshi04,,69,,2012-03-05,H24.03.05,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#70,former2013/04recycle/yoshi04,,70,,2012-05-25,H24.05.25,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#71,former2013/04recycle/yoshi04,,71,,2012-06-28,H24.06.28,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#72,former2013/04recycle/yoshi04,,72,,2012-08-09,H24.08.09,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#73,former2013/04recycle/yoshi04,,73,,2012-09-07,H24.09.07,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#74,former2013/04recycle/yoshi04,,74,,2012-09-19,H24.09.19,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#75,former2013/04recycle/yoshi04,,75,,2012-10-11,H24.10.11,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#76,former2013/04recycle/yoshi04,,76,,2012-11-07,H24.11.07,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04#77,former2013/04recycle/yoshi04,,77,,2012-12-21,H24.12.21,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#55,former2013/04recycle/yoshi04,,55,,2010-02-22,H22.02.22,15:00-16:57,,,,,20,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#56,former2013/04recycle/yoshi04,,56,,2010-06-09,H22.06.09,12:59-15:03,,,,,7,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#57,former2013/04recycle/yoshi04,,57,,2010-09-13,H22.09.13,,,,,,9,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#58,former2013/04recycle/yoshi04,,58,,2010-10-22,H22.10.22,,,,,,11,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#59,former2013/04recycle/yoshi04,,59,,2010-12-09,H22.12.09,,,,,,9,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#60,former2013/04recycle/yoshi04,,60,,2010-12-27,H22.12.27,,,,,,8,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#61,former2013/04recycle/yoshi04,,61,,2011-03-09,H23.03.09,,,,,,15,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#62,former2013/04recycle/yoshi04,,62,,2011-08-05,H23.08.05,,,,,,15,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#63,former2013/04recycle/yoshi04,,63,,2011-09-21,H23.09.21,,,,,,12,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#64,former2013/04recycle/yoshi04,,64,,2011-10-21,H23.10.21,,,,,,22,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#65,former2013/04recycle/yoshi04,,65,,2011-10-28,H23.10.28,,,,,,10,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#66,former2013/04recycle/yoshi04,,66,,2011-11-11,H23.11.11,15:00-16:52,1外務省ヒアリング2環境基本計画の循環型社会部分の検討(配布資料)資料1 | 循環型社会形成に向けた取組資料2 | 環境基本計画における循環型社会部分(素案)資料3 | 循環型社会の構築に向けた検討課題に関する各委員からの御意見(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文参考資料3 | 中央環境審議会総合政策部会委員名簿参考資料4 | 東京電力福島第一原子力発電所事故に伴う放射性物質による環境汚染の対処において必要な中間貯蔵施設等の基本的考え方について参考資料5 | 平成二十三年三月十一日に発生した東北地方太平洋沖地震に伴う原子力発電所の事故により放出された放射性物質による環境の汚染への対処に関する特別措置法 基本方針※以下の参考資料は委員のみ配布、○がついているものは会議終了後回収参考資料6 | 第64回循環型社会計画部会(平成23年10月21日)議事録参考資料7 | 第65回循環型社会計画部会における地域ブロックヒアリング(京都市)(平成23年10月28日)議事録参考資料8 | 第三次環境基本計画(重点分野「物質循環の確保と循環型社会の構築のための取組」部分抜粋) ○参考資料9 | 第2次循環型社会形成推進基本計画 ○参考資料10 | 第2次循環型社会形成推進基本計画の進捗状況の第3回点検結果について ○,,,,12,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#67,former2013/04recycle/yoshi04,,67,,2011-11-25,H23.11.25,15:01-16:24,1環境基本計画の循環型社会部分の検討2第二次循環型社会形成推進基本計画の進捗状況の点検(配布資料)資料1 | 循環基本計画における循環型社会部分資料2 | 循環型社会形成のための数値目標に関する進捗状況(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文参考資料3 | 中央環境審議会総合政策部会委員名簿※以下の参考資料は委員のみ配布、○がついているものは会議終了後回収参考資料4 | 第66回循環型社会計画部会(平成23年11月11日)議事録参考資料5 | 第三次環境基本計画(重点分野「物質循環の確保と循環型社会の構築のための取組」部分抜粋) ○参考資料6 | 第2次循環型社会形成推進基本計画 ○参考資料7 | 第2次循環型社会形成推進基本計画の進捗状況の第3回点検結果について ○参考資料8 | 平成23年版「環境白書」 ○午後3時01分 開会 / ○循環型社会推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会循環型社会計画部会を開催いたします。 本日は、大変お忙しい中お集まりいただきまして、どうもありがとうございます。まず、委員の出席の状況をご報告させていただきます。本日は、現在16名の委員の方にご出席いただいております。定足数の12名に達していますことを、あらかじめご報告させていただきます。,,,,7,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#68,former2013/04recycle/yoshi04,,68,,2011-12-12,H23.12.12,15:01-16:06,1第二次循環型社会形成推進基本計画の進捗状況の第4回点検報告書(パブリックコメント案)について(配布資料) ※の資料は委員のみ配布資料1 | 第二次循環型社会形成推進基本計画の進捗状況の第4回点検結果について(案)資料2-1 | 国の取組に係る進捗状況 ※資料2-2 | 個別法・個別施策の進捗状況 ※資料2-3 | 指標例に係る取組の進捗状況 ※資料3 | 循環型社会に関する意識・行動調査結果(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文※以下の参考資料は委員のみ配布、○がついているものは会議終了後回収参考資料3 | 第67回循環型社会計画部会(平成23年11月25日)議事録参考資料4 | 第三次環境基本計画(重点分野「物質循環の確保と循環型社会の構築のための取組」部分抜粋) ○参考資料5 | 第2次循環型社会形成推進基本計画 ○参考資料6 | 第2次循環型社会形成推進基本計画の進捗状況の第3回点検結果について ○参考資料7 | 平成23年版「環境白書」 ○午後3時01分 開会 / ○循環型社会推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会循環型社会計画部会を開催いたします。本日は、大変お忙しい中、お集まりいただきまして、どうもありがとうございます。,,,,6,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#69,former2013/04recycle/yoshi04,,69,,2012-03-05,H24.03.05,15:00-16:53,1第二次循環型社会形成推進基本計画の進捗状況の第4回点検報告書(案)について2循環型社会形成推進基本法の改正(案)について3次期循環型社会形成推進基本計画の策定スケジュール(案)について4「地域循環圏」形成推進に向けた取組について(配布資料)資料1 | 第二次循環型社会形成推進基本計画の進捗状況の第4回点検報告書(案)について資料1-2 | パブリック・コメントの結果について資料2 | 原子力の安全の確保に関する組織及び制度を改革するための環境省設置法等の一部を改正する法律案新旧対照文(抄)資料3 | 平成24年度 循環型社会計画部会スケジュール(案)資料4 | 地域循環圏形成推進調査について ~「地域循環圏」形成推進に向けた取組みについて(報告)~(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文※以下の参考資料は委員のみ配布、○がついているものは会議終了後回収参考資料3 | 第68回循環型社会計画部会(平成23年12月12日)議事録参考資料4 | 第四次環境基本計画(案),,,,12,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#70,former2013/04recycle/yoshi04,,70,,2012-05-25,H24.05.25,10:00-12:00,1本年度の循環型社会計画部会の進め方について2新たな循環型社会形成推進基本計画の策定のための具体的な指針(案)について3循環型社会形成をめぐる情勢について4フリーディスカッション(配布資料)資料1 | 平成24年度環境部会スケジュール(案)資料2 | 新たな循環型社会形成推進基本計画の策定のための具体的な指針について(案)資料3 | 循環型社会の形成をめぐる情勢(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文※以下の参考資料は委員のみ配付、○がついているものは会議終了後回収参考資料3 | 第69回循環型社会計画部会(平成24年3月5日)議事録参考資料4 | 第四次環境基本計画 ○参考資料5 | 第2次循環型社会形成推進基本計画 ○参考資料6 | 第2次循環型社会形成推進基本計画の進捗状況の第4回点検結果について ○,,,,8,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#71,former2013/04recycle/yoshi04,,71,,2012-06-28,H24.06.28,15:00-17:00,1循環型社会形成に向けた取組に関するヒアリング / (1)富山県 / (2)神奈川県横浜市 / (3)愛知県豊田市 / (4)福岡県三潴郡大木町(配布資料)資料1 | ヒアリング出席者リスト資料2 | 富山県「富山県の特性を活かした循環型社会づくりについて」資料3 | 神奈川県横浜市「『G30』から『ヨコハマ3R夢』へ」資料4 | 愛知県豊田市「豊田市における3Rの取組について」資料5 | 福岡県三潴郡大木町「持続可能な循環社会を目指して」(参考資料)参考資料1 | 新たな循環型社会形成推進基本計画の策定のための具体的な指針について (意見具申)参考資料2 | 中央環境審議会循環型社会計画部会関係条文参考資料3 | 中央環境審議会循環型社会計画部会委員名簿,,,,14,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#72,former2013/04recycle/yoshi04,,72,,2012-08-09,H24.08.09,15:00-16:59,1循環型社会形成に向けた取組に関するヒアリング / (1)日本リユース業協会 / (2)JFEエンジニアリング株式会社 / (3)日本磁力選鉱株式会社 / (4)特定非営利法人ごみじゃぱん(配付資料)資料1 | ヒアリング出席者リスト資料2 | 日本リユース業協会「リユース業の現状と課題」資料3 | JFEエンジニアリング株式会社「JFEエンジニアリングの環境事業」資料4 | 日本磁力選鉱株式会社「地球環境保護・資源循環型社会をクリエイトするリサイクルの総合企業を目指す」資料5 | 特定非営利法人ごみじゃぱん 「神戸発 無理せずごみを減らす社会的な仕組み作り :減装(へらそう)ショッピングの提案」(参考資料)参考資料1 | 中央環境審議会循環型社会計画部会委員名簿参考資料2 | 中央環境審議会循環型社会計画部会関係条文参考資料3 | 「環境問題に関する世論調査」の概要,,,,12,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#73,former2013/04recycle/yoshi04,,73,,2012-09-07,H24.09.07,15:00-17:32,1循環型社会形成に向けた取組に関するヒアリング / (1)環境省 / (2)外務省 / (3)文部科学省 / (4)農林水産省 / (5)経済産業省 / (6)国土交通省(配付資料)資料1 | ヒアリング出席者リスト資料2 | 環境省「循環型社会の形成をめぐる情勢」資料3 | 外務省「循環型社会形成に向けた取組 外務省」資料4 | 文部科学省「一人一人のライフスタイルの変革につながる環境教育・学習等の推進」資料5 | 農林水産省「農林水産省における主な取組について」,,,,12,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#74,former2013/04recycle/yoshi04,,74,,2012-09-19,H24.09.19,15:00-16:57,開会,,,,7,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#75,former2013/04recycle/yoshi04,,75,,2012-10-11,H24.10.11,13:00-15:02,開会,,,,6,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#76,former2013/04recycle/yoshi04,,76,,2012-11-07,H24.11.07,13:00-14:57,開会,,,,11,link+pdf,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04#77,former2013/04recycle/yoshi04,,77,,2012-12-21,H24.12.21,15:00-16:46,開会,,,,7,link+pdf,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04@2001-07-31,former2013/04recycle/yoshi04,,,,2001-07-31,H13.07.31,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04@2001-08-03,former2013/04recycle/yoshi04,,,,2001-08-03,H13.08.03,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04@2001-08-09,former2013/04recycle/yoshi04,,,,2001-08-09,H13.08.09,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
@@ -576,12 +576,12 @@ former2013/04recycle/yoshi04@2008-10-23,former2013/04recycle/yoshi04,,,,2008-10-
 former2013/04recycle/yoshi04@2008-11-28,former2013/04recycle/yoshi04,,,,2008-11-28,H20.11.28,,,,,,2,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04@2009-10-16,former2013/04recycle/yoshi04,,,,2009-10-16,H21.10.16,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
 former2013/04recycle/yoshi04@2009-11-20,former2013/04recycle/yoshi04,,,,2009-11-20,H21.11.20,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04@2010-08-27,former2013/04recycle/yoshi04,,,,2010-08-27,H22.08.27,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
-former2013/04recycle/yoshi04@2010-11-03,former2013/04recycle/yoshi04,,,,2010-11-03,H22.11.03,,,,,,1,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04@2010-08-27,former2013/04recycle/yoshi04,,,,2010-08-27,H22.08.27,,,,,,18,link,/council/former2013/04recycle/yoshi04.html
+former2013/04recycle/yoshi04@2010-11-03,former2013/04recycle/yoshi04,,,,2010-11-03,H22.11.03,,,,,,10,link,/council/former2013/04recycle/yoshi04.html
 former2013/29asbestos/yoshi29#1,former2013/29asbestos/yoshi29,,1,,2006-04-11,H18.04.11,,,,,,1,link,/council/former2013/29asbestos/yoshi29.html
 former2013/29asbestos/yoshi29#2,former2013/29asbestos/yoshi29,,2,,2008-06-17,H20.06.17,,,,,,1,link,/council/former2013/29asbestos/yoshi29.html
-former2013/29asbestos/yoshi29#3,former2013/29asbestos/yoshi29,,3,,2010-03-17,H22.03.17,,,,,,1,link,/council/former2013/29asbestos/yoshi29.html
-former2013/29asbestos/yoshi29#4,former2013/29asbestos/yoshi29,,4,,2011-11-16,H23.11.16,,,,,,1,link,/council/former2013/29asbestos/yoshi29.html
+former2013/29asbestos/yoshi29#3,former2013/29asbestos/yoshi29,,3,,2010-03-17,H22.03.17,,,,,,11,link,/council/former2013/29asbestos/yoshi29.html
+former2013/29asbestos/yoshi29#4,former2013/29asbestos/yoshi29,,4,,2011-11-16,H23.11.16,,,,,,10,link,/council/former2013/29asbestos/yoshi29.html
 former2013/07air/yoshi07#1,former2013/07air/yoshi07,,1,,2001-03-19,H13.03.19,,,,,,1,link,/council/former2013/07air/yoshi07.html
 former2013/07air/yoshi07#2,former2013/07air/yoshi07,,2,,2001-09-17,H13.09.17,,,,,,1,link,/council/former2013/07air/yoshi07.html
 former2013/07air/yoshi07#3,former2013/07air/yoshi07,,3,,2002-03-06,H14.03.06,,,,,,1,link,/council/former2013/07air/yoshi07.html
@@ -610,14 +610,14 @@ former2013/07air/yoshi07#25,former2013/07air/yoshi07,,25,,2008-12-19,H20.12.19,,
 former2013/07air/yoshi07#26,former2013/07air/yoshi07,,26,,2009-05-15,H21.05.15,,,,,,2,link,/council/former2013/07air/yoshi07.html
 former2013/07air/yoshi07#27,former2013/07air/yoshi07,,27,,2009-07-02,H21.07.02,,,,,,2,link,/council/former2013/07air/yoshi07.html
 former2013/07air/yoshi07#28,former2013/07air/yoshi07,,28,,2009-09-03,H21.09.03,,,,,,2,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#29,former2013/07air/yoshi07,,29,,2010-03-23,H22.03.23,,,,,,2,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#30,former2013/07air/yoshi07,,30,,2010-07-28,H22.07.28,,,,,,3,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#31,former2013/07air/yoshi07,,31,,2010-08-19,H22.08.19,,,,,,2,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#32,former2013/07air/yoshi07,,32,,2010-10-15,H22.10.15,,,,,,1,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#33,former2013/07air/yoshi07,,33,,2012-05-18,H24.05.18,,,,,,1,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#34,former2013/07air/yoshi07,,34,,2012-08-10,H24.08.10,,,,,,1,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#35,former2013/07air/yoshi07,,35,,2012-09-19,H24.09.19,,,,,,2,link,/council/former2013/07air/yoshi07.html
-former2013/07air/yoshi07#36,former2013/07air/yoshi07,,36,,2012-12-26,H24.12.26,,,,,,2,link,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#29,former2013/07air/yoshi07,,29,,2010-03-23,H22.03.23,10:02-12:00,,,(部会長) | 坂本 和彦 / (委員) | 浅野 直人 | 加藤 順子 / 佐藤 洋 / (臨時委員) | 石川 義紀 | 岩崎 好陽 / 月岡 良三 | 浦野 紘平 / 圓藤 陽子 | 太田 勝敏 / 北野 大 | 河野 通方 / 小澤 紀美子 | 小林 悦夫 / 小柳 正治 | 佐藤 信彦 / 進藤 孝生 | 大聖 泰弘 / 中杉 修身 | 中野 璋代 / 萩原 清子 | 樋口 忠夫 / 若松 伸司 / (環境省) | 鷺坂水・大気環境局長 | 木村総務課長 / 山本大気環境課長 | 内藤自動車環境対策課長 / 近藤ダイオキシン対策室長 | 西村課長補,,27,link+pdf,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#30,former2013/07air/yoshi07,,30,,2010-07-28,H22.07.28,15:30-18:00,,,(部会長) | 坂本 和彦 / (委員) | 浅野 直人 | 加藤 順子 / 佐和 隆光 | 松尾 友矩 / (臨時委員) | 石川 義紀 | 稲垣 隆司 / 岩崎 好陽 | 内山 巖雄 / 圓藤 陽子 | 太田 勝敏 / 大前 和幸 | 草間 朋子 / 河野 通方 | 小澤 紀美子 / 小林 悦夫 | 小柳 正治 / 佐藤 信彦 | 塩路 昌宏 / 大聖 泰弘 | 月岡 良三 / 中杉 修身 | 樋口 忠夫 / 若松 伸司 / (環境省) | 鷺坂水・大気環境局長 | 木村総務課長 / 岩田環境管理技術室長 | 高井環境管理技術室長補佐 / 山本自動車環境対策課長 | 出口自動車環境対策課長補佐 / 立川地球温暖化対策課調整官,,16,link+pdf,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#31,former2013/07air/yoshi07,,31,,2010-08-19,H22.08.19,10:00-11:30,,,(部会長) | 坂本 和彦 / (委員) | 磯野 弥生 | 松尾 友矩 / (臨時委員) | 石川 義紀 | 稲垣 隆司 / 岩崎 好陽 | 浦野 紘平 / 圓藤 陽子 | 大前 和幸 / 後藤 卓雄 | 小林 悦夫 / 小柳 正治 | 佐藤 信彦 / 塩路 昌宏 | 進藤 孝生 / 棚橋 信之 | 中杉 修身 / 永田 勝也 | 中館 俊夫 / 中野 璋代 | 樋口 忠夫 / 宮池 克人 | 若松 伸司 / (環境省) | 鷺坂水・大気環境局長 | 石飛総務課長 / 山本大気環境課長 | 上田総務課長補佐 / 苔口大気課長補佐 | 山本大気環境課未規制物質係長,,21,link+pdf,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#32,former2013/07air/yoshi07,,32,,2010-10-15,H22.10.15,,,,,,15,link,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#33,former2013/07air/yoshi07,,33,,2012-05-18,H24.05.18,15:00-17:30,,,,,29,link+pdf,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#34,former2013/07air/yoshi07,,34,,2012-08-10,H24.08.10,,,,,,8,link,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#35,former2013/07air/yoshi07,,35,,2012-09-19,H24.09.19,10:00-12:08,,,(部会長) | 坂本 和彦 / (委 員) | 相澤 好治 | 浅野 直人 / 大塚 直 | 加藤 順子 / 小澤 紀美子 | 佐和 隆光 / 中杉 修身 / (臨時委員) | 石川 義紀 | 稲垣 隆司 / 岩崎 好陽 | 内山 巌雄 / 浦野 紘平 | 圓藤 陽子 / 太田 勝敏 | 岡田 智典 / 梶原 泰裕 | 北野 大 / 草間 朋子 | 河野 通方 / 小林 悦夫 | 佐藤 信彦 / 塩路 昌宏 | 武林 亨 / 永井 克昌 | 永田 勝也 / 中館 俊夫 | 中山 寛治 / 西崎 宏 | 新田 裕史 / 萩原 清子 | 平松 サナエ / 山﨑 広美 | 若松 伸司 / (環境省) | 小林水・大気環境局長 | 加藤総務課長 / 大森大気環境課長 | 西本環境管理技術室長 / 倉谷大気環境課補佐 | 栗林大気環境課長補佐 / 後藤大気環境課長補佐,,12,link+pdf,/council/former2013/07air/yoshi07.html
+former2013/07air/yoshi07#36,former2013/07air/yoshi07,,36,,2012-12-26,H24.12.26,,,,,,18,link,/council/former2013/07air/yoshi07.html
 former2013/08noise/yoshi08#1,former2013/08noise/yoshi08,,1,,2001-03-29,H13.03.29,,,,,,1,link,/council/former2013/08noise/yoshi08.html
 former2013/08noise/yoshi08#2,former2013/08noise/yoshi08,,2,,2005-03-22,H17.03.22,,,,,,1,link,/council/former2013/08noise/yoshi08.html
 former2013/08noise/yoshi08#3,former2013/08noise/yoshi08,,3,,2005-06-29,H17.06.29,,,,,,1,link,/council/former2013/08noise/yoshi08.html
@@ -625,18 +625,18 @@ former2013/08noise/yoshi08#4,former2013/08noise/yoshi08,,4,,2007-03-01,H19.03.01
 former2013/08noise/yoshi08#5,former2013/08noise/yoshi08,,5,,2007-06-27,H19.06.27,,,,,,1,link,/council/former2013/08noise/yoshi08.html
 former2013/08noise/yoshi08#6,former2013/08noise/yoshi08,,6,,2008-12-18,H20.12.18,,,,,,1,link,/council/former2013/08noise/yoshi08.html
 former2013/08noise/yoshi08#7,former2013/08noise/yoshi08,,7,,2009-06-18,H21.06.18,,,,,,1,link,/council/former2013/08noise/yoshi08.html
-former2013/08noise/yoshi08#8,former2013/08noise/yoshi08,,8,,2012-04-19,H24.04.19,,,,,,1,link,/council/former2013/08noise/yoshi08.html
+former2013/08noise/yoshi08#8,former2013/08noise/yoshi08,,8,,2012-04-19,H24.04.19,,,,,,8,link,/council/former2013/08noise/yoshi08.html
 former2013/11seto/yoshi11#2,former2013/11seto/yoshi11,,2,,2003-12-01,H15.12.01,,,,,,1,link,/council/former2013/11seto/yoshi11.html
 former2013/11seto/yoshi11#3,former2013/11seto/yoshi11,,3,,2005-04-15,H17.04.15,,,,,,1,link,/council/former2013/11seto/yoshi11.html
 former2013/11seto/yoshi11#4,former2013/11seto/yoshi11,,4,,2006-03-29,H18.03.29,,,,,,1,link,/council/former2013/11seto/yoshi11.html
 former2013/11seto/yoshi11#5,former2013/11seto/yoshi11,,5,,2006-12-05,H18.12.05,,,,,,1,link,/council/former2013/11seto/yoshi11.html
 former2013/11seto/yoshi11#6,former2013/11seto/yoshi11,,6,,2007-09-04,H19.09.04,,,,,,1,link,/council/former2013/11seto/yoshi11.html
 former2013/11seto/yoshi11#7,former2013/11seto/yoshi11,,7,,2008-04-25,H20.04.25,,,,,,1,link,/council/former2013/11seto/yoshi11.html
-former2013/11seto/yoshi11#8,former2013/11seto/yoshi11,,8,,2010-03-11,H22.03.11,,,,,,1,link,/council/former2013/11seto/yoshi11.html
-former2013/11seto/yoshi11#9,former2013/11seto/yoshi11,,9,,2011-03-28,H23.03.28,,,,,,1,link,/council/former2013/11seto/yoshi11.html
-former2013/11seto/yoshi11#10,former2013/11seto/yoshi11,,10,,2011-07-22,H23.07.22,,,,,,1,link,/council/former2013/11seto/yoshi11.html
-former2013/11seto/yoshi11#11,former2013/11seto/yoshi11,,11,,2012-08-13,H24.08.13,,,,,,1,link,/council/former2013/11seto/yoshi11.html
-former2013/11seto/yoshi11#12,former2013/11seto/yoshi11,,12,,2012-10-30,H24.10.30,,,,,,1,link,/council/former2013/11seto/yoshi11.html
+former2013/11seto/yoshi11#8,former2013/11seto/yoshi11,,8,,2010-03-11,H22.03.11,,,,,,21,link,/council/former2013/11seto/yoshi11.html
+former2013/11seto/yoshi11#9,former2013/11seto/yoshi11,,9,,2011-03-28,H23.03.28,,,,,,8,link,/council/former2013/11seto/yoshi11.html
+former2013/11seto/yoshi11#10,former2013/11seto/yoshi11,,10,,2011-07-22,H23.07.22,,,,,,18,link,/council/former2013/11seto/yoshi11.html
+former2013/11seto/yoshi11#11,former2013/11seto/yoshi11,,11,,2012-08-13,H24.08.13,,,,,,10,link,/council/former2013/11seto/yoshi11.html
+former2013/11seto/yoshi11#12,former2013/11seto/yoshi11,,12,,2012-10-30,H24.10.30,,,,,,10,link,/council/former2013/11seto/yoshi11.html
 former2013/13wild/yoshi13#1,former2013/13wild/yoshi13,,1,,2001-03-23,H13.03.23,,,,,,1,link,/council/former2013/13wild/yoshi13.html
 former2013/13wild/yoshi13@2004-06-08,former2013/13wild/yoshi13,,,,2004-06-08,H16.06.08,,,,,,1,link,/council/former2013/13wild/yoshi13.html
 former2013/13wild/yoshi13@2004-09-14,former2013/13wild/yoshi13,,,,2004-09-14,H16.09.14,,,,,,1,link,/council/former2013/13wild/yoshi13.html
@@ -647,25 +647,25 @@ former2013/13wild/yoshi13@2006-10-16,former2013/13wild/yoshi13,,,,2006-10-16,H18
 former2013/13wild/yoshi13@2006-12-06,former2013/13wild/yoshi13,,,,2006-12-06,H18.12.06,,,,,,1,link,/council/former2013/13wild/yoshi13.html
 former2013/13wild/yoshi13@2007-05-25,former2013/13wild/yoshi13,,,,2007-05-25,H19.05.25,,,,,,2,link,/council/former2013/13wild/yoshi13.html
 former2013/13wild/yoshi13@2009-10-06,former2013/13wild/yoshi13,,,,2009-10-06,H21.10.06,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2010-05-26,former2013/13wild/yoshi13,,,,2010-05-26,H22.05.26,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2010-10-04,former2013/13wild/yoshi13,,,,2010-10-04,H22.10.04,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2011-02-15,former2013/13wild/yoshi13,,,,2011-02-15,H23.02.15,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2011-07-13,former2013/13wild/yoshi13,,,,2011-07-13,H23.07.13,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2011-09-08,former2013/13wild/yoshi13,,,,2011-09-08,H23.09.08,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2012-03-29,former2013/13wild/yoshi13,,,,2012-03-29,H24.03.29,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2012-05-10,former2013/13wild/yoshi13,,,,2012-05-10,H24.05.10,,,,,,1,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2012-09-18,former2013/13wild/yoshi13,,,,2012-09-18,H24.09.18,,,,,,2,link,/council/former2013/13wild/yoshi13.html
-former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24.12.13,,,,,,2,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2010-05-26,former2013/13wild/yoshi13,,,,2010-05-26,H22.05.26,,,,,,14,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2010-10-04,former2013/13wild/yoshi13,,,,2010-10-04,H22.10.04,,,,,,19,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2011-02-15,former2013/13wild/yoshi13,,,,2011-02-15,H23.02.15,,,,,,8,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2011-07-13,former2013/13wild/yoshi13,,,,2011-07-13,H23.07.13,,,,,,14,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2011-09-08,former2013/13wild/yoshi13,,,,2011-09-08,H23.09.08,,,,,,17,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2012-03-29,former2013/13wild/yoshi13,,,,2012-03-29,H24.03.29,,,,,,15,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2012-05-10,former2013/13wild/yoshi13,,,,2012-05-10,H24.05.10,,,,,,16,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2012-09-18,former2013/13wild/yoshi13,,,,2012-09-18,H24.09.18,,,,,,17,link,/council/former2013/13wild/yoshi13.html
+former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24.12.13,,,,,,18,link,/council/former2013/13wild/yoshi13.html
 17nat-wil/yoshi17#1,17nat-wil/yoshi17,,1,平成15年度（「新・生物多様性国家戦略」第１回目の点検）,2001-03-19,H13.03.19,,,,,,3,heading+link,/council/17nat-wil/yoshi17.html
 17nat-wil/yoshi17#2,17nat-wil/yoshi17,,2,平成16年度（「新・生物多様性国家戦略」第２回目の点検）,2002-03-18,H14.03.18,,,,,,5,heading+link,/council/17nat-wil/yoshi17.html
 17nat-wil/yoshi17#3,17nat-wil/yoshi17,,3,平成17年度（「新・生物多様性国家戦略」第３回目の点検）,2002-03-25,H14.03.25,,,,,,5,heading+link,/council/17nat-wil/yoshi17.html
 17nat-wil/yoshi17#4,17nat-wil/yoshi17,,4,平成19年度（「新・生物多様性国家戦略」第４回目の点検および「新・生物多様性国家戦略」の見直し）,,,,,,,,11,heading,/council/17nat-wil/yoshi17.html
 17nat-wil/yoshi17@2009-07-09,17nat-wil/yoshi17,,,,2009-07-09,H21.07.09,,,,,,3,link,/council/17nat-wil/yoshi17.html
-17nat-wil/yoshi17@2010-02-04,17nat-wil/yoshi17,,,,2010-02-04,H22.02.04,,,,,,3,link,/council/17nat-wil/yoshi17.html
-17nat-wil/yoshi17@2010-03-01,17nat-wil/yoshi17,,,,2010-03-01,H22.03.01,,,,,,3,link,/council/17nat-wil/yoshi17.html
-17nat-wil/yoshi17@2012-02-09,17nat-wil/yoshi17,,,,2012-02-09,H24.02.09,,,,,,3,link,/council/17nat-wil/yoshi17.html
-17nat-wil/yoshi17@2012-08-29,17nat-wil/yoshi17,,,,2012-08-29,H24.08.29,,,,,,3,link,/council/17nat-wil/yoshi17.html
-17nat-wil/yoshi17@2012-09-13,17nat-wil/yoshi17,,,,2012-09-13,H24.09.13,,,,,,3,link,/council/17nat-wil/yoshi17.html
+17nat-wil/yoshi17@2010-02-04,17nat-wil/yoshi17,,,,2010-02-04,H22.02.04,09:30-12:00,,,,,3,link+pdf,/council/17nat-wil/yoshi17.html
+17nat-wil/yoshi17@2010-03-01,17nat-wil/yoshi17,,,,2010-03-01,H22.03.01,13:30-15:00,,,,,3,link+pdf,/council/17nat-wil/yoshi17.html
+17nat-wil/yoshi17@2012-02-09,17nat-wil/yoshi17,,,,2012-02-09,H24.02.09,10:00-12:30,,,,,3,link+pdf,/council/17nat-wil/yoshi17.html
+17nat-wil/yoshi17@2012-08-29,17nat-wil/yoshi17,,,,2012-08-29,H24.08.29,13:30-16:30,,,,,3,link+pdf,/council/17nat-wil/yoshi17.html
+17nat-wil/yoshi17@2012-09-13,17nat-wil/yoshi17,,,,2012-09-13,H24.09.13,13:30-15:10,,,,,3,link+pdf,/council/17nat-wil/yoshi17.html
 32tokubetsu21c/yoshi32#1,32tokubetsu21c/yoshi32,,1,,2007-02-26,H19.02.26,,,,,,1,link,/council/32tokubetsu21c/yoshi32.html
 32tokubetsu21c/yoshi32#2,32tokubetsu21c/yoshi32,,2,,2007-03-08,H19.03.08,,,,,,2,link,/council/32tokubetsu21c/yoshi32.html
 32tokubetsu21c/yoshi32#3,32tokubetsu21c/yoshi32,,3,,2007-03-19,H19.03.19,,,,,,2,link,/council/32tokubetsu21c/yoshi32.html
@@ -687,9 +687,9 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 02policy/yoshi02-06#6,02policy/yoshi02-06,,6,,2008-07-31,平成20年7月31日,,,,,,2,link,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#7,02policy/yoshi02-06,,7,,2009-07-31,平成21年7月31日,,,,,,2,link,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#8,02policy/yoshi02-06,,8,,2009-12-25,平成21年12月25日,,,,,,2,link,/council/02policy/yoshi02-06.html
-02policy/yoshi02-06#9,02policy/yoshi02-06,,9,,2010-02-02,平成22年2月2日,,,,,,2,link,/council/02policy/yoshi02-06.html
-02policy/yoshi02-06#10,02policy/yoshi02-06,,10,,2010-04-08,平成22年4月8日,,,,,,2,link,/council/02policy/yoshi02-06.html
-02policy/yoshi02-06#11,02policy/yoshi02-06,,11,,2010-04-28,平成22年4月28日,,,,,,2,link,/council/02policy/yoshi02-06.html
+02policy/yoshi02-06#9,02policy/yoshi02-06,,9,,2010-02-02,平成22年2月2日,17:00-18:58,,,,,4,link+pdf,/council/02policy/yoshi02-06.html
+02policy/yoshi02-06#10,02policy/yoshi02-06,,10,,2010-04-08,平成22年4月8日,15:00-17:06,,,,,8,link+pdf,/council/02policy/yoshi02-06.html
+02policy/yoshi02-06#11,02policy/yoshi02-06,,11,,2010-04-28,平成22年4月28日,13:00-14:23,,,,,6,link+pdf,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#12,02policy/yoshi02-06,,12,,2015-02-20,平成27年2月20日,17:00-19:00,,,,,13,link+pdf,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#13,02policy/yoshi02-06,,13,,2015-03-24,平成27年3月24日,17:01-19:02,,,,,11,link+pdf,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#14,02policy/yoshi02-06,,14,,2015-04-20,平成27年4月20日,17:01-19:04,,,,,8,link+pdf,/council/02policy/yoshi02-06.html
@@ -704,7 +704,7 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 02policy/yoshi02-06#23,02policy/yoshi02-06,,23,,2024-07-19,令和6年7月19日,16:09-17:53,,,,,11,link+pdf,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#24,02policy/yoshi02-06,,24,,2025-08-18,令和7年8月18日,,,,,,5,link,/council/02policy/yoshi02-06.html
 02policy/yoshi02-06#25,02policy/yoshi02-06,,25,,2026-07-29,令和8年7月29日,,,,,,5,link,/council/02policy/yoshi02-06.html
-02policy/yoshi02-12#1,02policy/yoshi02-12,,1,,2013-10-16,平成25年10月16日,,,,,,2,link,/council/02policy/yoshi02-12.html
+02policy/yoshi02-12#1,02policy/yoshi02-12,,1,,2013-10-16,平成25年10月16日,10:00-12:00,,,,,12,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12#2,02policy/yoshi02-12,,2,,2015-05-19,平成27年5月19日,,,ヴィラフォンテーヌ東京汐留会議場,,,19,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12#3,02policy/yoshi02-12,,3,,2016-03-29,平成28年3月29日,15:00-17:00,,愛知県名古屋市 キャッスルプラザ,,,17,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12#4,02policy/yoshi02-12,,4,,2017-04-06,平成29年4月6日,15:00-17:02,,,,,16,link+pdf,/council/02policy/yoshi02-12.html
@@ -716,7 +716,7 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 02policy/yoshi02-12#10,02policy/yoshi02-12,,10,,2024-11-21,令和6年11月21日,13:00-16:00,,,,,8,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12#11,02policy/yoshi02-12,,11,,2024-12-12,令和6年12月12日,15:00-18:00,,,,,8,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12#12,02policy/yoshi02-12,,12,,2025-02-03,令和7年2月3日,15:00-18:00,,,,,11,link+pdf,/council/02policy/yoshi02-12.html
-02policy/yoshi02-12@2014-12-12,02policy/yoshi02-12,,,,2014-12-12,平成26年12月12日,,,,,,2,link,/council/02policy/yoshi02-12.html
+02policy/yoshi02-12@2014-12-12,02policy/yoshi02-12,,,,2014-12-12,平成26年12月12日,10:00-12:00,,,,,11,link+pdf,/council/02policy/yoshi02-12.html
 02policy/yoshi02-12_00001#1,02policy/yoshi02-12_00001,,1,,2023-11-06,令和5年11月6日,15:00-17:00,,,,,15,link+pdf,/council/02policy/yoshi02-12_00001.html
 02policy/yoshi02-12_00001#2,02policy/yoshi02-12_00001,,2,,2024-01-16,令和6年1月16日,14:00-16:00,,,,,9,link+pdf,/council/02policy/yoshi02-12_00001.html
 02policy/yoshi02-12_00001#3,02policy/yoshi02-12_00001,,3,,2024-02-13,令和6年2月13日,15:00-17:00,,,,,8,link+pdf,/council/02policy/yoshi02-12_00001.html
@@ -771,17 +771,17 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 03recycle/yoshi03-14#10,03recycle/yoshi03-14,,10,,2021-08-23,令和3年8月23日,08:30-11:00,,,,,5,link+pdf,/council/03recycle/yoshi03-14.html
 03recycle/yoshi03-14#11,03recycle/yoshi03-14,,11,,2021-11-22,令和3年11月22日,10:00-12:00,,,,,15,link+pdf,/council/03recycle/yoshi03-14.html
 03recycle/yoshi03-14#12,03recycle/yoshi03-14,,12,,2026-08-21,令和8年8月21日,,,,,,6,link,/council/03recycle/yoshi03-14.html
-03recycle/yoshi03-01#1,03recycle/yoshi03-01,,1,,2013-03-28,平成25年3月28日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#2,03recycle/yoshi03-01,,2,,2013-04-26,平成25年4月26日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#3,03recycle/yoshi03-01,,3,,2013-05-10,平成25年5月10日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#4,03recycle/yoshi03-01,,4,,2013-05-17,平成25年5月17日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#5,03recycle/yoshi03-01,,5,,2013-05-27,平成25年5月27日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#6,03recycle/yoshi03-01,,6,,2013-06-14,平成25年6月14日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#7,03recycle/yoshi03-01,,7,,2013-07-31,平成25年7月31日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#8,03recycle/yoshi03-01,,8,,2014-02-13,平成26年2月13日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#9,03recycle/yoshi03-01,,9,,2014-03-31,平成26年3月31日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#12,03recycle/yoshi03-01,,12,,2014-06-11,平成26年6月11日,,,,,,2,link,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-01#13,03recycle/yoshi03-01,,13,,2014-06-30,平成26年6月30日,,,,,,2,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#1,03recycle/yoshi03-01,,1,,2013-03-28,平成25年3月28日,,,,,,9,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#2,03recycle/yoshi03-01,,2,,2013-04-26,平成25年4月26日,,,,,,9,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#3,03recycle/yoshi03-01,,3,,2013-05-10,平成25年5月10日,,,,,,7,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#4,03recycle/yoshi03-01,,4,,2013-05-17,平成25年5月17日,,,,,,10,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#5,03recycle/yoshi03-01,,5,,2013-05-27,平成25年5月27日,,,,,,10,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#6,03recycle/yoshi03-01,,6,,2013-06-14,平成25年6月14日,,,,,,7,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#7,03recycle/yoshi03-01,,7,,2013-07-31,平成25年7月31日,,,,,,13,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#8,03recycle/yoshi03-01,,8,,2014-02-13,平成26年2月13日,,,,,,7,link,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#9,03recycle/yoshi03-01,,9,,2014-03-31,平成26年3月31日,16:30-18:30,,,,,9,link+pdf,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#12,03recycle/yoshi03-01,,12,,2014-06-11,平成26年6月11日,10:00-11:56,1.今後の食品リサイクル制度のあり方について(とりまとめ(素案)),,,,6,link+pdf,/council/03recycle/yoshi03-01.html
+03recycle/yoshi03-01#13,03recycle/yoshi03-01,,13,,2014-06-30,平成26年6月30日,10:00-12:00,,,,,5,link+pdf,/council/03recycle/yoshi03-01.html
 03recycle/yoshi03-01#14,03recycle/yoshi03-01,,14,,2015-02-19,平成27年2月19日,15:00-17:00,,,,,10,link+pdf,/council/03recycle/yoshi03-01.html
 03recycle/yoshi03-01#15,03recycle/yoshi03-01,,15,,2015-03-12,平成27年3月12日,13:00-15:00,,,,,8,link+pdf,/council/03recycle/yoshi03-01.html
 03recycle/yoshi03-01#16,03recycle/yoshi03-01,,16,,2016-07-06,平成28年7月6日,13:00-14:59,,,,,11,link+pdf,/council/03recycle/yoshi03-01.html
@@ -800,11 +800,11 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 03recycle/yoshi03-01#29,03recycle/yoshi03-01,,29,,2024-09-17,令和6年9月17日,13:00-15:00,## 資料一覧委員名簿 | 食料・農業・農村政策審議会専門委員名簿(食料産業部会食品リサイクル小委員会) 中央環境審議会委員名簿(循環型社会部会食品リサイクル専門委員会)資料 | 食品リサイクル法に基づく基本方針等の見直しについて食品リサイクル法基本方針等の検討に関する意見書(﨑田委員)食品リサイクル法基本方針の見直しに対する意見書(山田委員)## 議事録午後1時00分 開会〇松﨑課長 それでは定刻になりましたので、ただ今から食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会、および中央環境審議会循環型社会部会食品リサイクル専門委員会の第27回合同会合を開催させていただきます。私、環境省環境再生資源循環局廃棄物適正処理推進課課長の松﨑と申します。よろしくお願いいたします。委員の皆さまにおかれましては、お忙しい中、会場へのご参加、Webでのご参加をいただきまして誠にありがとうございます。本合同会合の事務局、および議事進行は、農林水産省と環境省で持ち回りとさせていただいております。今回は環境省が事務局を務めさせていただきます。したがいまして、今回の座長につきましては、中央環境審議会循環型社会部会食品リサイクル専門委員会の石川座長にお願いいたします。ここで交代のありました委員の方をご紹介させていただきます。一般社団法人食品産業センター環境委員会 出口委員でございます。〇出口委員 食品産業センターから来ました。所属はハウス食品グループ本社となります。出口と申します。よろしくお願いします。〇松﨑課長 ありがとうございます。また、農林水産省の事務局も4月に交代いたしましたので、あわせてご紹介いたします。農林水産省大臣官房新事業食品産業部外食食文化課食品ロスリサイクル対策室 鈴木室長です。 / ○鈴木室長 鈴木でございます。よろしくお願いします。 / ○松﨑課長 続きまして、本日の委員の出席状況でございます。両審議会の委員数は、合計20名のうちWeb参加を含め17名の委員のご出席をいただいております。中央環境審議会循環型社会部会食品リサイクル専門委員会では、委員数15名のうちWeb参加を含め13名のご出席でございます。続きまして、食料・農業・農村政策審議会について農林水産省からお願いいたします。 / ○鈴木室長 食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会では、委員数10名のうちWeb参加を含め8名のご出席をいただいております。 / ○松﨑課長 ありがとうございます。なお、本日ご出席予定ということで今の人数をご紹介いたしましたが、うち、五十嵐委員、高木委員におかれましては、少し遅れての参加となります。五十嵐委員は対面で、高木委員はWebでとなりますことを申し添えておきます。それでは、以降の議事進行を石川座長にお願いいたします。よろしくお願いいたします。 / ○石川座長 皆さん、お忙しいところ、ご参加いただきましてありがとうございます。それでは早速議事に入りたいと思いますが、まず資料の確認をお願いしたいと思います。これは事務局からお願いします。 / ○松﨑課長 それでは、資料の確認をさせていただきます。本日は議事次第、委員名簿、資料1、崎田委員からの意見書、全国清掃事業連合会からの意見書につきまして、PC端末にお送りしてございます。不足等ございましたら事務局までご連絡いただきますよう、お願いいたします。よろしいでしょうか。資料は、会議の進行に合わせ画面に投影させていただきます。なお、本日の資料につきましては、原則全て公開とさせていただきます。また、合同会合終了後には、発言者名を示した議事録を作成し、各委員に配布、ご確認いただきました上で公開をさせていただきたいと思います。以上でございます。,,,,8,link+pdf,/council/03recycle/yoshi03-01.html
 03recycle/yoshi03-01#30,03recycle/yoshi03-01,,30,,2024-10-11,令和6年10月11日,15:00-17:00,## 資料一覧 / ・委員名簿 中央環境審議会委員名簿(循環型社会部会食品リサイクル専門委員会)食料・農業・農村政策審議会専門委員名簿(食料産業部会食品リサイクル小委員会) / ・資料1 今後の食品リサイクル制度のあり方について(案) / ・資料2 参考資料 / ・「今後の食品リサイクル制度のあり方について(案)」に関する意見書(鈴木委員)## 議事録午後3時00分 開会 / ○鈴木室長 それでは、定刻になりましたので、ただいまから食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会及び中央環境審議会循環型社会部会食品リサイクル専門委員会の第28回合同会合を開催させていただきたいと思います。本日、進行を務めさせていただきます、農林水産省の新事業・食品産業部外食・食文化課の鈴木でございます。どうぞよろしくお願いいたします。では、委員の皆様方におかれましてはお忙しい中、今日、天気はよかったと思いますけれども、会場に御参加いただきまして、また、ウェブ、オンラインで御参加を頂きまして、どうもありがとうございます。本会合の事務局及び議事進行は農林水産省、それから環境省で持ち回りとさせていただいておりまして、今回は農林水産省が事務を務めさせていただきます。したがいまして、今回の座長につきましては、従前どおり、食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会の渡辺座長にお願いいたしたいと思います。本日の委員の出席状況でございますが、両審議会の委員数は合わせて20名でありまして、ウェブ参加も含め、うち16名の委員の御出席を頂いております。食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会では、委員数10名のうちウェブ参加を含め、7名の御出席を頂いております。続きまして、中央環境審議会につきまして、環境省からお願いいたします。 / ○松﨑課長 中央環境審議会循環型社会部会食品リサイクル専門委員会では、委員数15名のうちウェブ参加を含め12名の御出席を頂いております。以上でございます。 / ○鈴木室長 ありがとうございました。それでは、以降の議事進行を渡辺座長にお願い申し上げます。,,,,8,link+pdf,/council/03recycle/yoshi03-01.html
 03recycle/yoshi03-01#31,03recycle/yoshi03-01,,31,,2024-12-16,令和6年12月16日,15:00-17:00,## 資料一覧 / ・委員名簿 中央環境審議会委員名簿(循環型社会部会食品リサイクル専門委員会)食料・農業・農村政策審議会専門委員名簿(食料産業部会食品リサイクル小委員会) / ・資料1 食品循環資源の再生利用等の促進に関する基本方針案のポイント / ・資料2 食品循環資源の再生利用等の促進に関する基本方針(案) / ・資料3 追加説明資料 / ・参考資料1 今後の食品リサイクル制度のあり方について(報告書) / ・参考資料2 「今後の食品リサイクル制度のあり方について(案)」に対する意見募集(パブリックコメント)結果## 議事録午後3時00分 開会〇松﨑課長 それでは定刻になりましたので、ただ今から食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会、および中央環境審議会循環型社会部会食品リサイクル専門委員会の第29回合同会合を開催させていただきます。私は、環境省環境再生・資源循環局廃棄物適正処理推進課長の松﨑でございます。よろしくお願いいたします。委員の皆さま方におかれましては、お忙しい中、会場へのご参加、またWebでのご参加をいただきまして誠にありがとうございます。本合同会合の事務局、および議事進行は、農林水産省と環境省で持ち回りとさせていただいております。今回は、環境省が事務局を務めさせていただきます。したがいまして、今回の座長につきましては、中央環境審議会循環型社会部会食品リサイクル専門委員会の石川座長にお願いいたします。本日の委員の出席状況でございます。両審議会の委員数は合計20名、このうち19名の委員のご出席をいただいております。中央環境審議会循環型社会部会食品リサイクル専門委員会では委員数15名全員のご出席をいただいております。続きまして、食料・農業・農村政策審議会について、農林水産省からお願いいたします。 / ○鈴木室長 農林水産省です。食料・農業・農村政策審議会食料産業部会食品リサイクル小委員会では、委員数10名のうち9名、1名、入江委員がちょっと遅れてまいりますけれども、ご出席いただきます。 / ○松﨑課長 ありがとうございます。なお、先ほど少しありましたが、入江委員、および鈴木委員に関しましては、少し遅れてご参加されると伺ってございます。それでは、以降の議事進行を石川座長にお願いいたします。 / ○石川座長 こんにちは。お忙しいところ、ありがとうございます。それでは早速議事に入りたいと思いますが、まず資料の確認を事務局にお願いいたします。 / ○松﨑課長 事務局から資料の確認をさせていただきます。本日は、議事次第、委員名簿、資料1、資料2、資料3、参考資料1、参考資料2につきまして、PC端末にお配りさせていただいております。不足などございましたら事務局までご連絡ください。資料は、会議の進行に合わせて画面に投影させていただきます。なお、本日の資料につきましては、原則全て公開とさせていただきます。また、合同会合終了後には、発言者名を示した議事録を作成し、各委員に配布、ご確認いただいた上で公開をさせていただきたいと存じます。 / ○石川座長 どうもありがとうございます。それでは早速資料の説明をお願いしたいと思います。これは環境省からお願いします。,,,,10,link+pdf,/council/03recycle/yoshi03-01.html
-03recycle/yoshi03-03#31,03recycle/yoshi03-03,,31,,2013-08-07,平成25年8月7日,,,,,,2,link,/council/03recycle/yoshi03-03.html
-03recycle/yoshi03-03#32,03recycle/yoshi03-03,,32,,2014-08-21,平成26年8月21日,,,,,,2,link,/council/03recycle/yoshi03-03.html
-03recycle/yoshi03-03#33,03recycle/yoshi03-03,,33,,2014-10-02,平成26年10月2日,,,,,,2,link,/council/03recycle/yoshi03-03.html
-03recycle/yoshi03-03#34,03recycle/yoshi03-03,,34,,2014-11-11,平成26年11月11日,,,,,,2,link,/council/03recycle/yoshi03-03.html
-03recycle/yoshi03-03#35,03recycle/yoshi03-03,,35,,2014-11-25,平成26年11月25日,,,,,,2,link,/council/03recycle/yoshi03-03.html
+03recycle/yoshi03-03#31,03recycle/yoshi03-03,,31,,2013-08-07,平成25年8月7日,10:00-12:15,,,,,34,link+pdf,/council/03recycle/yoshi03-03.html
+03recycle/yoshi03-03#32,03recycle/yoshi03-03,,32,,2014-08-21,平成26年8月21日,13:30-15:38,,,,,33,link+pdf,/council/03recycle/yoshi03-03.html
+03recycle/yoshi03-03#33,03recycle/yoshi03-03,,33,,2014-10-02,平成26年10月2日,13:30-16:00,,,,,11,link+pdf,/council/03recycle/yoshi03-03.html
+03recycle/yoshi03-03#34,03recycle/yoshi03-03,,34,,2014-11-11,平成26年11月11日,14:00-16:30,,,,,10,link+pdf,/council/03recycle/yoshi03-03.html
+03recycle/yoshi03-03#35,03recycle/yoshi03-03,,35,,2014-11-25,平成26年11月25日,14:00-16:30,,,,,11,link+pdf,/council/03recycle/yoshi03-03.html
 03recycle/yoshi03-03#36,03recycle/yoshi03-03,,36,,2015-01-14,平成27年1月14日,14:00-16:30,,,,,11,link+pdf,/council/03recycle/yoshi03-03.html
 03recycle/yoshi03-03#37,03recycle/yoshi03-03,,37,,2015-02-17,平成27年2月17日,14:00-16:30,,,,,11,link+pdf,/council/03recycle/yoshi03-03.html
 03recycle/yoshi03-03#38,03recycle/yoshi03-03,,38,,2015-03-25,平成27年3月25日,14:00-16:30,,,,,13,link+pdf,/council/03recycle/yoshi03-03.html
@@ -839,18 +839,18 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 03recycle/yoshi03-03#67,03recycle/yoshi03-03,,67,,2026-07-27,令和8年7月27日,,1.「自動車リサイクル制度の施行状況の評価・検討に関する報告書(案)」に対するパブリックコメントで寄せられた御意見の概要及びそれに対する考え方(案)について / 2.自動車リサイクル制度の施行状況の評価・検討に関する報告書(案)について,,,,8,link+pdf,/council/03recycle/yoshi03-03.html
 03recycle/yoshi03-19#1,03recycle/yoshi03-19,,1,,2026-02-13,令和8年2月13日,13:00-15:00,,,,,16,link+pdf,/council/03recycle/yoshi03-19.html
 03recycle/yoshi03-04#5,03recycle/yoshi03-04,,5,,2026-10-05,令和8年10月5日,,,,,,4,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#9,03recycle/yoshi03-04,,9,,2014-03-25,平成26年3月25日,,,,,,2,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#10,03recycle/yoshi03-04,,10,,2014-04-30,平成26年4月30日,,,,,,2,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#11,03recycle/yoshi03-04,,11,,2014-05-28,平成26年5月28日,,,,,,2,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#13,03recycle/yoshi03-04,,13,,2014-06-25,平成26年6月25日,,,,,,2,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#14,03recycle/yoshi03-04,,14,,2014-07-23,平成26年7月23日,,,,,,2,link,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-04#15,03recycle/yoshi03-04,,15,,2014-09-24,平成26年9月24日,,,,,,2,link,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#9,03recycle/yoshi03-04,,9,,2014-03-25,平成26年3月25日,,,,,,4,link,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#10,03recycle/yoshi03-04,,10,,2014-04-30,平成26年4月30日,16:00-18:24,,,,,6,link+pdf,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#11,03recycle/yoshi03-04,,11,,2014-05-28,平成26年5月28日,16:30-19:27,,,,,18,link+pdf,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#13,03recycle/yoshi03-04,,13,,2014-06-25,平成26年6月25日,16:30-19:10,,,,,9,link+pdf,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#14,03recycle/yoshi03-04,,14,,2014-07-23,平成26年7月23日,10:00-12:03,,,,,9,link+pdf,/council/03recycle/yoshi03-04.html
+03recycle/yoshi03-04#15,03recycle/yoshi03-04,,15,,2014-09-24,平成26年9月24日,10:00-12:00,,,,,10,link+pdf,/council/03recycle/yoshi03-04.html
 03recycle/yoshi03-04#18,03recycle/yoshi03-04,,18,,2016-01-20,平成28年1月20日,09:00-12:00,,,,,19,link+pdf,/council/03recycle/yoshi03-04.html
 03recycle/yoshi03-04#19,03recycle/yoshi03-04,,19,,2016-02-25,平成28年2月25日,13:00-15:35,,,,,9,link+pdf,/council/03recycle/yoshi03-04.html
 03recycle/yoshi03-04#20,03recycle/yoshi03-04,,20,,2016-03-16,平成28年3月16日,10:00-11:41,,,,,6,link+pdf,/council/03recycle/yoshi03-04.html
 03recycle/yoshi03-04#21,03recycle/yoshi03-04,,21,,2016-05-31,平成28年5月31日,16:30-18:00,,,,,11,link+pdf,/council/03recycle/yoshi03-04.html
-03recycle/yoshi03-06#6,03recycle/yoshi03-06,,6,,2014-06-24,平成26年6月24日,,,,,,2,link,/council/03recycle/yoshi03-06.html
-03recycle/yoshi03-06#7,03recycle/yoshi03-06,,7,,2014-12-02,平成26年12月2日,,,,,,2,link,/council/03recycle/yoshi03-06.html
+03recycle/yoshi03-06#6,03recycle/yoshi03-06,,6,,2014-06-24,平成26年6月24日,,,,,,12,link,/council/03recycle/yoshi03-06.html
+03recycle/yoshi03-06#7,03recycle/yoshi03-06,,7,,2014-12-02,平成26年12月2日,,,,,,12,link,/council/03recycle/yoshi03-06.html
 03recycle/yoshi03-06#8,03recycle/yoshi03-06,,8,,2015-02-04,平成27年2月4日,,,,,,9,link,/council/03recycle/yoshi03-06.html
 03recycle/yoshi03-06#9,03recycle/yoshi03-06,,9,,2015-11-16,平成27年11月16日,,,,,,16,link,/council/03recycle/yoshi03-06.html
 03recycle/yoshi03-06#10,03recycle/yoshi03-06,,10,,2024-12-24,令和6年12月24日,,,,,,18,link,/council/03recycle/yoshi03-06.html
@@ -869,7 +869,7 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 03recycle/yoshi03-08#6,03recycle/yoshi03-08,,6,,2019-11-08,令和元年11月8日,14:00-17:00,,,,,4,link+pdf,/council/03recycle/yoshi03-08.html
 03recycle/yoshi03-08#7,03recycle/yoshi03-08,,7,,2019-12-10,令和元年12月10日,13:00-15:10,,,,,6,link+pdf,/council/03recycle/yoshi03-08.html
 03recycle/yoshi03-08#8,03recycle/yoshi03-08,,8,,2020-05-25,令和2年5月25日,,1.小型家電リサイクル制度の施行状況の評価・検討に関する報告書について,,,,11,link+pdf,/council/03recycle/yoshi03-08.html
-03recycle/yoshi03-08#13,03recycle/yoshi03-08,,13,,2014-12-02,平成26年12月2日,,,,,,2,link,/council/03recycle/yoshi03-08.html
+03recycle/yoshi03-08#13,03recycle/yoshi03-08,,13,,2014-12-02,平成26年12月2日,13:00-15:30,,,,,18,link+pdf,/council/03recycle/yoshi03-08.html
 05hoken/yoshi05-01#1,05hoken/yoshi05-01,,1,,2001-03-07,平成13年3月7日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#2,05hoken/yoshi05-01,,2,,2001-04-12,平成13年4月12日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#3,05hoken/yoshi05-01,,3,,2001-05-11,平成13年5月11日,,,,,,1,link,/council/05hoken/yoshi05-01.html
@@ -971,55 +971,55 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-01#99,05hoken/yoshi05-01,,99,,2010-05-28,平成22年5月28日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#100,05hoken/yoshi05-01,,100,,2010-06-25,平成22年6月25日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#101,05hoken/yoshi05-01,,101,,2010-07-23,平成22年7月23日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#102,05hoken/yoshi05-01,,102,,2010-09-03,平成22年9月3日,,,,,,6,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#103,05hoken/yoshi05-01,,103,,2010-09-17,平成22年9月17日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#104,05hoken/yoshi05-01,,104,,2010-10-08,平成22年10月8日,,,,,,2,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#102,05hoken/yoshi05-01,,102,,2010-09-03,平成22年9月3日,,,,,,43,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#103,05hoken/yoshi05-01,,103,,2010-09-17,平成22年9月17日,,,,,,21,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#104,05hoken/yoshi05-01,,104,,2010-10-08,平成22年10月8日,,,,,,8,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#105,05hoken/yoshi05-01,,105,,2010-10-22,平成22年10月22日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#106,05hoken/yoshi05-01,,106,,2010-11-26,平成22年11月26日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#107,05hoken/yoshi05-01,,107,,2010-12-17,平成22年12月17日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#108,05hoken/yoshi05-01,,108,,2011-01-21,平成23年1月21日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#109,05hoken/yoshi05-01,,109,,2011-03-22,平成23年3月22日,,,,,,1,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#107,05hoken/yoshi05-01,,107,,2010-12-17,平成22年12月17日,,,,,,29,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#108,05hoken/yoshi05-01,,108,,2011-01-21,平成23年1月21日,,,,,,25,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#109,05hoken/yoshi05-01,,109,,2011-03-22,平成23年3月22日,13:15-14:45,,,,,1,link+pdf,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#110,05hoken/yoshi05-01,,110,,2011-04-22,平成23年4月22日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#111,05hoken/yoshi05-01,,111,,2011-05-27,平成23年5月27日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#112,05hoken/yoshi05-01,,112,,2011-06-10,平成23年6月10日,,,,,,2,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#112,05hoken/yoshi05-01,,112,,2011-06-10,平成23年6月10日,,,,,,13,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#113,05hoken/yoshi05-01,,113,,2011-06-24,平成23年6月24日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#114,05hoken/yoshi05-01,,114,,2011-07-22,平成23年7月22日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#115,05hoken/yoshi05-01,,115,,2011-09-15,平成23年9月15日,,,,,,2,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#114,05hoken/yoshi05-01,,114,,2011-07-22,平成23年7月22日,,,,,,19,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#115,05hoken/yoshi05-01,,115,,2011-09-15,平成23年9月15日,,,,,,17,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#116,05hoken/yoshi05-01,,116,,2011-09-16,平成23年9月16日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#117,05hoken/yoshi05-01,,117,,2011-10-28,平成23年10月28日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#118,05hoken/yoshi05-01,,118,,2011-11-25,平成23年11月25日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#119,05hoken/yoshi05-01,,119,,2011-12-16,平成23年12月16日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#120,05hoken/yoshi05-01,,120,,2012-01-27,平成24年1月27日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#120,05hoken/yoshi05-01,,120,,2012-01-27,平成24年1月27日,,,,,,21,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#121,05hoken/yoshi05-01,,121,,2012-03-23,平成24年3月23日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#122,05hoken/yoshi05-01,,122,,2012-04-27,平成24年4月27日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#123,05hoken/yoshi05-01,,123,,2012-05-25,平成24年5月25日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#124,05hoken/yoshi05-01,,124,,2012-06-22,平成24年6月22日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#125,05hoken/yoshi05-01,,125,,2012-07-27,平成24年7月27日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#125,05hoken/yoshi05-01,,125,,2012-07-27,平成24年7月27日,,,,,,33,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#126,05hoken/yoshi05-01,,126,,2012-09-14,平成24年9月14日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#127,05hoken/yoshi05-01,,127,,2012-10-12,平成24年10月12日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#128,05hoken/yoshi05-01,,128,,2012-11-16,平成24年11月16日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#129,05hoken/yoshi05-01,,129,,2012-12-21,平成24年12月21日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#130,05hoken/yoshi05-01,,130,,2013-02-15,平成25年2月15日,,,,,,1,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#129,05hoken/yoshi05-01,,129,,2012-12-21,平成24年12月21日,,,,,,14,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#130,05hoken/yoshi05-01,,130,,2013-02-15,平成25年2月15日,09:30-09:40,,,,,3,link+pdf,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#131,05hoken/yoshi05-01,,131,,2013-03-22,平成25年3月22日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#132,05hoken/yoshi05-01,,132,,2013-04-26,平成25年4月26日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#133,05hoken/yoshi05-01,,133,,2013-05-24,平成25年5月24日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#134,05hoken/yoshi05-01,,134,,2013-06-28,平成25年6月28日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#135,05hoken/yoshi05-01,,135,,2013-07-19,平成25年7月19日,,,,,,5,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#136,05hoken/yoshi05-01,,136,,2013-09-27,平成25年9月27日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#137,05hoken/yoshi05-01,,137,,2013-10-04,平成25年10月4日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#134,05hoken/yoshi05-01,,134,,2013-06-28,平成25年6月28日,,,,,,13,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#135,05hoken/yoshi05-01,,135,,2013-07-19,平成25年7月19日,,,,,,39,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#136,05hoken/yoshi05-01,,136,,2013-09-27,平成25年9月27日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#137,05hoken/yoshi05-01,,137,,2013-10-04,平成25年10月4日,,,,,,17,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#138,05hoken/yoshi05-01,,138,,2013-10-25,平成25年10月25日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#139,05hoken/yoshi05-01,,139,,2013-12-10,平成25年12月10日,,,,,,1,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#139,05hoken/yoshi05-01,,139,,2013-12-10,平成25年12月10日,16:50-17:00,,,,,1,link+pdf,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#140,05hoken/yoshi05-01,,140,,2013-12-20,平成25年12月20日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#141,05hoken/yoshi05-01,,141,,2014-01-17,平成26年1月17日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#142,05hoken/yoshi05-01,,142,,2014-03-28,平成26年3月28日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#143,05hoken/yoshi05-01,,143,,2014-04-18,平成26年4月18日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#144,05hoken/yoshi05-01,,144,,2014-05-23,平成26年5月23日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#145,05hoken/yoshi05-01,,145,,2014-06-27,平成26年6月27日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#145,05hoken/yoshi05-01,,145,,2014-06-27,平成26年6月27日,,,,,,16,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#146,05hoken/yoshi05-01,,146,,2014-07-18,平成26年7月18日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#147,05hoken/yoshi05-01,,147,,2014-09-26,平成26年9月26日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#148,05hoken/yoshi05-01,,148,,2014-10-24,平成26年10月24日,,,,,,1,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#149,05hoken/yoshi05-01,,149,,2014-11-28,平成26年11月28日,,,,,,3,link,/council/05hoken/yoshi05-01.html
-05hoken/yoshi05-01#150,05hoken/yoshi05-01,,150,,2014-12-19,平成26年12月19日,,,,,,3,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#149,05hoken/yoshi05-01,,149,,2014-11-28,平成26年11月28日,,,,,,30,link,/council/05hoken/yoshi05-01.html
+05hoken/yoshi05-01#150,05hoken/yoshi05-01,,150,,2014-12-19,平成26年12月19日,,,,,,17,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#151,05hoken/yoshi05-01,,151,,2015-01-23,平成27年1月23日,,,,,,1,link,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#152,05hoken/yoshi05-01,,152,,2015-03-31,平成27年3月31日,10:30-12:10,,,,,1,link+pdf,/council/05hoken/yoshi05-01.html
 05hoken/yoshi05-01#153,05hoken/yoshi05-01,,153,,2015-04-24,平成27年4月24日,,,,,,1,link,/council/05hoken/yoshi05-01.html
@@ -1153,12 +1153,12 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-02#12,05hoken/yoshi05-02,,12,,2007-03-23,平成19年3月23日,,,,,,1,link,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#13,05hoken/yoshi05-02,,13,,2008-02-22,平成20年2月22日,,,,,,1,link,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#14,05hoken/yoshi05-02,,14,,2009-03-17,平成21年3月17日,,,,,,1,link,/council/05hoken/yoshi05-02.html
-05hoken/yoshi05-02#15,05hoken/yoshi05-02,,15,,2010-03-31,平成22年3月31日,,,,,,1,link,/council/05hoken/yoshi05-02.html
-05hoken/yoshi05-02#16,05hoken/yoshi05-02,,16,,2010-12-27,平成22年12月27日,,,,,,1,link,/council/05hoken/yoshi05-02.html
+05hoken/yoshi05-02#15,05hoken/yoshi05-02,,15,,2010-03-31,平成22年3月31日,10:00-12:00,,,,,1,link+pdf,/council/05hoken/yoshi05-02.html
+05hoken/yoshi05-02#16,05hoken/yoshi05-02,,16,,2010-12-27,平成22年12月27日,15:00-16:50,,,,,1,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#17,05hoken/yoshi05-02,,17,,2011-12-27,平成23年12月27日,,,,,,1,link,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#18,05hoken/yoshi05-02,,18,,2012-12-25,平成24年12月25日,,,,,,1,link,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#19,05hoken/yoshi05-02,,19,,2013-12-27,平成25年12月27日,,,,,,1,link,/council/05hoken/yoshi05-02.html
-05hoken/yoshi05-02#20,05hoken/yoshi05-02,,20,,2014-12-24,平成26年12月24日,,,,,,2,link,/council/05hoken/yoshi05-02.html
+05hoken/yoshi05-02#20,05hoken/yoshi05-02,,20,,2014-12-24,平成26年12月24日,15:00-17:00,,,,,9,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#21,05hoken/yoshi05-02,,21,,2015-12-22,平成27年12月22日,10:00-12:00,,,,,9,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#22,05hoken/yoshi05-02,,22,,2016-12-20,平成28年12月20日,16:00-18:00,,,,,9,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#23,05hoken/yoshi05-02,,23,,2017-12-26,平成29年12月26日,16:00-18:00,,,,,10,link+pdf,/council/05hoken/yoshi05-02.html
@@ -1170,29 +1170,29 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-02#29,05hoken/yoshi05-02,,29,,2023-12-18,令和5年12月18日,14:00-16:16,,,,,15,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#30,05hoken/yoshi05-02,,30,,2024-12-20,令和6年12月20日,16:00-18:00,,,,,16,link+pdf,/council/05hoken/yoshi05-02.html
 05hoken/yoshi05-02#31,05hoken/yoshi05-02,,31,,2025-12-24,令和7年12月24日,10:00-12:02,,,,,16,link+pdf,/council/05hoken/yoshi05-02.html
-05hoken/yoshi05-09#102,05hoken/yoshi05-09,,102,,2013-02-20,平成25年2月20日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#103,05hoken/yoshi05-09,,103,,2013-03-11,平成25年3月11日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#104,05hoken/yoshi05-09,,104,,2013-04-25,平成25年4月25日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#105,05hoken/yoshi05-09,,105,,2013-05-23,平成25年5月23日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#106,05hoken/yoshi05-09,,106,,2013-06-19,平成25年6月19日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#107,05hoken/yoshi05-09,,107,,2013-07-30,平成25年7月30日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#108,05hoken/yoshi05-09,,108,,2013-08-21,平成25年8月21日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#109,05hoken/yoshi05-09,,109,,2013-09-18,平成25年9月18日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#110,05hoken/yoshi05-09,,110,,2013-10-16,平成25年10月16日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#111,05hoken/yoshi05-09,,111,,2013-11-14,平成25年11月14日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#112,05hoken/yoshi05-09,,112,,2013-12-18,平成25年12月18日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#113,05hoken/yoshi05-09,,113,,2014-01-23,平成26年1月23日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#114,05hoken/yoshi05-09,,114,,2014-02-25,平成26年2月25日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#115,05hoken/yoshi05-09,,115,,2014-03-19,平成26年3月19日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#116,05hoken/yoshi05-09,,116,,2014-04-22,平成26年4月22日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#117,05hoken/yoshi05-09,,117,,2014-05-20,平成26年5月20日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#118,05hoken/yoshi05-09,,118,,2014-06-24,平成26年6月24日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#119,05hoken/yoshi05-09,,119,,2014-07-22,平成26年7月22日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#120,05hoken/yoshi05-09,,120,,2014-08-15,平成26年8月15日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#121,05hoken/yoshi05-09,,121,,2014-09-30,平成26年9月30日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#122,05hoken/yoshi05-09,,122,,2014-10-29,平成26年10月29日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#123,05hoken/yoshi05-09,,123,,2014-11-18,平成26年11月18日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-09#124,05hoken/yoshi05-09,,124,,2014-12-16,平成26年12月16日,,,,,,1,link,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#102,05hoken/yoshi05-09,,102,,2013-02-20,平成25年2月20日,13:34-17:24,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#103,05hoken/yoshi05-09,,103,,2013-03-11,平成25年3月11日,17:00-19:32,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#104,05hoken/yoshi05-09,,104,,2013-04-25,平成25年4月25日,17:02-20:32,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#105,05hoken/yoshi05-09,,105,,2013-05-23,平成25年5月23日,17:00-19:15,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#106,05hoken/yoshi05-09,,106,,2013-06-19,平成25年6月19日,15:02-17:32,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#107,05hoken/yoshi05-09,,107,,2013-07-30,平成25年7月30日,17:04-20:48,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#108,05hoken/yoshi05-09,,108,,2013-08-21,平成25年8月21日,15:00-17:18,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#109,05hoken/yoshi05-09,,109,,2013-09-18,平成25年9月18日,15:00-17:49,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#110,05hoken/yoshi05-09,,110,,2013-10-16,平成25年10月16日,15:32-18:35,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#111,05hoken/yoshi05-09,,111,,2013-11-14,平成25年11月14日,17:00-20:25,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#112,05hoken/yoshi05-09,,112,,2013-12-18,平成25年12月18日,15:00-17:50,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#113,05hoken/yoshi05-09,,113,,2014-01-23,平成26年1月23日,17:00-19:19,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#114,05hoken/yoshi05-09,,114,,2014-02-25,平成26年2月25日,17:00-20:05,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#115,05hoken/yoshi05-09,,115,,2014-03-19,平成26年3月19日,17:02-20:54,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#116,05hoken/yoshi05-09,,116,,2014-04-22,平成26年4月22日,17:01-20:58,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#117,05hoken/yoshi05-09,,117,,2014-05-20,平成26年5月20日,17:02-20:22,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#118,05hoken/yoshi05-09,,118,,2014-06-24,平成26年6月24日,17:00-20:29,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#119,05hoken/yoshi05-09,,119,,2014-07-22,平成26年7月22日,16:59-20:19,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#120,05hoken/yoshi05-09,,120,,2014-08-15,平成26年8月15日,17:00-20:33,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#121,05hoken/yoshi05-09,,121,,2014-09-30,平成26年9月30日,17:00-20:36,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#122,05hoken/yoshi05-09,,122,,2014-10-29,平成26年10月29日,17:00-19:21,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#123,05hoken/yoshi05-09,,123,,2014-11-18,平成26年11月18日,17:00-19:51,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
+05hoken/yoshi05-09#124,05hoken/yoshi05-09,,124,,2014-12-16,平成26年12月16日,17:01-20:00,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
 05hoken/yoshi05-09#125,05hoken/yoshi05-09,,125,,2015-01-14,平成27年1月14日,13:30-16:05,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
 05hoken/yoshi05-09#126,05hoken/yoshi05-09,,126,,2015-02-03,平成27年2月3日,17:00-20:11,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
 05hoken/yoshi05-09#127,05hoken/yoshi05-09,,127,,2015-03-18,平成27年3月18日,14:59-17:32,,,,,1,link+pdf,/council/05hoken/yoshi05-09.html
@@ -1333,54 +1333,54 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-09#262,05hoken/yoshi05-09,,262,,2026-08-06,令和8年8月6日,,,,,,1,link,/council/05hoken/yoshi05-09.html
 05hoken/yoshi05-09#263,05hoken/yoshi05-09,,263,,2026-09-03,令和8年9月3日,,,,,,7,link,/council/05hoken/yoshi05-09.html
 05hoken/yoshi05-09#264,05hoken/yoshi05-09,,264,,2026-10-22,令和8年10月22日,,,,,,1,link,/council/05hoken/yoshi05-09.html
-05hoken/yoshi05-10#172,05hoken/yoshi05-10,,172,,2013-01-11,平成25年1月11日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#173,05hoken/yoshi05-10,,173,,2013-01-31,平成25年1月31日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#174,05hoken/yoshi05-10,,174,,2013-02-15,平成25年2月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#175,05hoken/yoshi05-10,,175,,2013-02-28,平成25年2月28日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#176,05hoken/yoshi05-10,,176,,2013-03-15,平成25年3月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#177,05hoken/yoshi05-10,,177,,2013-03-29,平成25年3月29日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#178,05hoken/yoshi05-10,,178,,2013-04-15,平成25年4月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#179,05hoken/yoshi05-10,,179,,2013-04-26,平成25年4月26日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#180,05hoken/yoshi05-10,,180,,2013-05-13,平成25年5月13日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#181,05hoken/yoshi05-10,,181,,2013-05-31,平成25年5月31日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#182,05hoken/yoshi05-10,,182,,2013-06-14,平成25年6月14日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#183,05hoken/yoshi05-10,,183,,2013-06-28,平成25年6月28日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#184,05hoken/yoshi05-10,,184,,2013-07-10,平成25年7月10日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#185,05hoken/yoshi05-10,,185,,2013-07-29,平成25年7月29日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#186,05hoken/yoshi05-10,,186,,2013-08-15,平成25年8月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#187,05hoken/yoshi05-10,,187,,2013-08-30,平成25年8月30日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#188,05hoken/yoshi05-10,,188,,2013-09-13,平成25年9月13日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#189,05hoken/yoshi05-10,,189,,2013-09-27,平成25年9月27日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#190,05hoken/yoshi05-10,,190,,2013-10-11,平成25年10月11日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#191,05hoken/yoshi05-10,,191,,2013-10-25,平成25年10月25日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#192,05hoken/yoshi05-10,,192,,2013-11-08,平成25年11月8日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#193,05hoken/yoshi05-10,,193,,2013-11-29,平成25年11月29日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#194,05hoken/yoshi05-10,,194,,2013-12-11,平成25年12月11日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#195,05hoken/yoshi05-10,,195,,2013-12-26,平成25年12月26日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#196,05hoken/yoshi05-10,,196,,2014-01-15,平成26年1月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#197,05hoken/yoshi05-10,,197,,2014-01-27,平成26年1月27日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#198,05hoken/yoshi05-10,,198,,2014-02-10,平成26年2月10日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#199,05hoken/yoshi05-10,,199,,2014-02-28,平成26年2月28日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#200,05hoken/yoshi05-10,,200,,2014-03-14,平成26年3月14日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#201,05hoken/yoshi05-10,,201,,2014-03-28,平成26年3月28日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#202,05hoken/yoshi05-10,,202,,2014-04-15,平成26年4月15日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#203,05hoken/yoshi05-10,,203,,2014-04-25,平成26年4月25日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#204,05hoken/yoshi05-10,,204,,2014-05-13,平成26年5月13日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#205,05hoken/yoshi05-10,,205,,2014-05-23,平成26年5月23日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#206,05hoken/yoshi05-10,,206,,2014-06-09,平成26年6月9日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#207,05hoken/yoshi05-10,,207,,2014-06-20,平成26年6月20日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#208,05hoken/yoshi05-10,,208,,2014-07-04,平成26年7月4日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#209,05hoken/yoshi05-10,,209,,2014-07-17,平成26年7月17日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#210,05hoken/yoshi05-10,,210,,2014-08-04,平成26年8月4日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#211,05hoken/yoshi05-10,,211,,2014-08-25,平成26年8月25日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#212,05hoken/yoshi05-10,,212,,2014-09-05,平成26年9月5日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#213,05hoken/yoshi05-10,,213,,2014-09-19,平成26年9月19日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#214,05hoken/yoshi05-10,,214,,2014-10-20,平成26年10月20日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#215,05hoken/yoshi05-10,,215,,2014-10-24,平成26年10月24日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#216,05hoken/yoshi05-10,,216,,2014-11-07,平成26年11月7日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#217,05hoken/yoshi05-10,,217,,2014-11-21,平成26年11月21日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#218,05hoken/yoshi05-10,,218,,2014-12-05,平成26年12月5日,,,,,,1,link,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-10#219,05hoken/yoshi05-10,,219,,2014-12-22,平成26年12月22日,,,,,,1,link,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#172,05hoken/yoshi05-10,,172,,2013-01-11,平成25年1月11日,17:00-19:10,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#173,05hoken/yoshi05-10,,173,,2013-01-31,平成25年1月31日,16:58-18:40,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#174,05hoken/yoshi05-10,,174,,2013-02-15,平成25年2月15日,17:00-18:59,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#175,05hoken/yoshi05-10,,175,,2013-02-28,平成25年2月28日,16:57-18:32,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#176,05hoken/yoshi05-10,,176,,2013-03-15,平成25年3月15日,17:00-18:17,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#177,05hoken/yoshi05-10,,177,,2013-03-29,平成25年3月29日,17:00-19:42,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#178,05hoken/yoshi05-10,,178,,2013-04-15,平成25年4月15日,16:58-19:00,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#179,05hoken/yoshi05-10,,179,,2013-04-26,平成25年4月26日,17:00-18:51,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#180,05hoken/yoshi05-10,,180,,2013-05-13,平成25年5月13日,17:00-18:31,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#181,05hoken/yoshi05-10,,181,,2013-05-31,平成25年5月31日,17:00-19:42,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#182,05hoken/yoshi05-10,,182,,2013-06-14,平成25年6月14日,17:00-18:56,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#183,05hoken/yoshi05-10,,183,,2013-06-28,平成25年6月28日,15:08-17:52,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#184,05hoken/yoshi05-10,,184,,2013-07-10,平成25年7月10日,13:32-15:24,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#185,05hoken/yoshi05-10,,185,,2013-07-29,平成25年7月29日,15:00-18:08,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#186,05hoken/yoshi05-10,,186,,2013-08-15,平成25年8月15日,17:01-20:01,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#187,05hoken/yoshi05-10,,187,,2013-08-30,平成25年8月30日,17:00-19:27,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#188,05hoken/yoshi05-10,,188,,2013-09-13,平成25年9月13日,16:59-19:12,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#189,05hoken/yoshi05-10,,189,,2013-09-27,平成25年9月27日,17:00-18:46,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#190,05hoken/yoshi05-10,,190,,2013-10-11,平成25年10月11日,16:59-18:15,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#191,05hoken/yoshi05-10,,191,,2013-10-25,平成25年10月25日,15:00-17:54,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#192,05hoken/yoshi05-10,,192,,2013-11-08,平成25年11月8日,16:58-18:45,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#193,05hoken/yoshi05-10,,193,,2013-11-29,平成25年11月29日,16:59-19:53,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#194,05hoken/yoshi05-10,,194,,2013-12-11,平成25年12月11日,15:00-17:01,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#195,05hoken/yoshi05-10,,195,,2013-12-26,平成25年12月26日,16:57-19:08,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#196,05hoken/yoshi05-10,,196,,2014-01-15,平成26年1月15日,14:59-17:10,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#197,05hoken/yoshi05-10,,197,,2014-01-27,平成26年1月27日,17:00-19:25,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#198,05hoken/yoshi05-10,,198,,2014-02-10,平成26年2月10日,17:00-18:55,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#199,05hoken/yoshi05-10,,199,,2014-02-28,平成26年2月28日,16:58-20:20,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#200,05hoken/yoshi05-10,,200,,2014-03-14,平成26年3月14日,17:00-19:37,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#201,05hoken/yoshi05-10,,201,,2014-03-28,平成26年3月28日,17:00-19:50,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#202,05hoken/yoshi05-10,,202,,2014-04-15,平成26年4月15日,16:59-19:51,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#203,05hoken/yoshi05-10,,203,,2014-04-25,平成26年4月25日,17:05-19:38,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#204,05hoken/yoshi05-10,,204,,2014-05-13,平成26年5月13日,15:00-17:10,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#205,05hoken/yoshi05-10,,205,,2014-05-23,平成26年5月23日,16:59-18:26,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#206,05hoken/yoshi05-10,,206,,2014-06-09,平成26年6月9日,15:00-18:05,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#207,05hoken/yoshi05-10,,207,,2014-06-20,平成26年6月20日,16:58-19:26,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#208,05hoken/yoshi05-10,,208,,2014-07-04,平成26年7月4日,17:00-20:55,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#209,05hoken/yoshi05-10,,209,,2014-07-17,平成26年7月17日,16:59-19:20,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#210,05hoken/yoshi05-10,,210,,2014-08-04,平成26年8月4日,14:58-17:23,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#211,05hoken/yoshi05-10,,211,,2014-08-25,平成26年8月25日,13:28-16:50,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#212,05hoken/yoshi05-10,,212,,2014-09-05,平成26年9月5日,16:59-19:05,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#213,05hoken/yoshi05-10,,213,,2014-09-19,平成26年9月19日,17:00-19:49,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#214,05hoken/yoshi05-10,,214,,2014-10-20,平成26年10月20日,14:59-18:00,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#215,05hoken/yoshi05-10,,215,,2014-10-24,平成26年10月24日,13:29-16:03,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#216,05hoken/yoshi05-10,,216,,2014-11-07,平成26年11月7日,16:59-19:09,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#217,05hoken/yoshi05-10,,217,,2014-11-21,平成26年11月21日,16:59-19:07,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#218,05hoken/yoshi05-10,,218,,2014-12-05,平成26年12月5日,16:58-18:48,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
+05hoken/yoshi05-10#219,05hoken/yoshi05-10,,219,,2014-12-22,平成26年12月22日,14:59-17:32,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
 05hoken/yoshi05-10#220,05hoken/yoshi05-10,,220,,2015-01-09,平成27年1月9日,17:00-19:26,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
 05hoken/yoshi05-10#221,05hoken/yoshi05-10,,221,,2015-01-21,平成27年1月21日,17:00-19:18,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
 05hoken/yoshi05-10#222,05hoken/yoshi05-10,,222,,2015-02-06,平成27年2月6日,16:58-19:48,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
@@ -1608,25 +1608,25 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-10#444,05hoken/yoshi05-10,,444,,2023-03-10,令和5年3月10日,13:30-15:33,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
 05hoken/yoshi05-10#445,05hoken/yoshi05-10,,445,,2023-03-15,令和5年3月15日,13:30-16:30,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
 05hoken/yoshi05-10#446,05hoken/yoshi05-10,,446,,2023-03-29,令和5年3月29日,15:59-18:48,,,,,1,link+pdf,/council/05hoken/yoshi05-10.html
-05hoken/yoshi05-11#24,05hoken/yoshi05-11,,24,,2013-01-18,平成25年1月18日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#25,05hoken/yoshi05-11,,25,,2013-02-25,平成25年2月25日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#26,05hoken/yoshi05-11,,26,,2013-03-22,平成25年3月22日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#27,05hoken/yoshi05-11,,27,,2013-05-10,平成25年5月10日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#28,05hoken/yoshi05-11,,28,,2013-06-05,平成25年6月5日,,,,,,1,link,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#24,05hoken/yoshi05-11,,24,,2013-01-18,平成25年1月18日,15:06-16:52,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#25,05hoken/yoshi05-11,,25,,2013-02-25,平成25年2月25日,15:32-17:51,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#26,05hoken/yoshi05-11,,26,,2013-03-22,平成25年3月22日,13:30-14:42,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#27,05hoken/yoshi05-11,,27,,2013-05-10,平成25年5月10日,15:01-16:11,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#28,05hoken/yoshi05-11,,28,,2013-06-05,平成25年6月5日,13:33-14:42,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#29,05hoken/yoshi05-11,,29,,2013-07-12,平成25年7月12日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#30,05hoken/yoshi05-11,,30,,2013-08-16,平成25年8月16日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#31,05hoken/yoshi05-11,,31,,2013-09-04,平成25年9月4日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#32,05hoken/yoshi05-11,,32,,2013-10-04,平成25年10月4日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#33,05hoken/yoshi05-11,,33,,2013-11-06,平成25年11月6日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#34,05hoken/yoshi05-11,,34,,2013-12-09,平成25年12月9日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#35,05hoken/yoshi05-11,,35,,2014-02-18,平成26年2月18日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#36,05hoken/yoshi05-11,,36,,2014-03-11,平成26年3月11日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#37,05hoken/yoshi05-11,,37,,2014-04-30,平成26年4月30日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#38,05hoken/yoshi05-11,,38,,2014-06-04,平成26年6月4日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#39,05hoken/yoshi05-11,,39,,2014-07-30,平成26年7月30日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#40,05hoken/yoshi05-11,,40,,2014-09-17,平成26年9月17日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#41,05hoken/yoshi05-11,,41,,2014-11-12,平成26年11月12日,,,,,,1,link,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-11#42,05hoken/yoshi05-11,,42,,2014-12-03,平成26年12月3日,,,,,,1,link,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#30,05hoken/yoshi05-11,,30,,2013-08-16,平成25年8月16日,14:59-16:38,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#31,05hoken/yoshi05-11,,31,,2013-09-04,平成25年9月4日,15:00-16:03,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#32,05hoken/yoshi05-11,,32,,2013-10-04,平成25年10月4日,13:29-14:15,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#33,05hoken/yoshi05-11,,33,,2013-11-06,平成25年11月6日,13:29-15:35,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#34,05hoken/yoshi05-11,,34,,2013-12-09,平成25年12月9日,17:35-20:16,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#35,05hoken/yoshi05-11,,35,,2014-02-18,平成26年2月18日,17:00-21:07,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#36,05hoken/yoshi05-11,,36,,2014-03-11,平成26年3月11日,17:01-18:00,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#37,05hoken/yoshi05-11,,37,,2014-04-30,平成26年4月30日,15:00-19:17,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#38,05hoken/yoshi05-11,,38,,2014-06-04,平成26年6月4日,15:00-18:11,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#39,05hoken/yoshi05-11,,39,,2014-07-30,平成26年7月30日,15:00-19:40,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#40,05hoken/yoshi05-11,,40,,2014-09-17,平成26年9月17日,15:00-17:21,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#41,05hoken/yoshi05-11,,41,,2014-11-12,平成26年11月12日,15:00-17:55,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
+05hoken/yoshi05-11#42,05hoken/yoshi05-11,,42,,2014-12-03,平成26年12月3日,13:28-14:28,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#43,05hoken/yoshi05-11,,43,,2015-02-18,平成27年2月18日,14:58-17:30,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#44,05hoken/yoshi05-11,,44,,2015-03-24,平成27年3月24日,16:58-19:01,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#45,05hoken/yoshi05-11,,45,,2015-05-20,平成27年5月20日,15:00-17:17,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
@@ -1722,8 +1722,8 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-11#135,05hoken/yoshi05-11,,135,,2023-01-06,令和5年1月6日,13:27-15:48,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#136,05hoken/yoshi05-11,,136,,2023-02-01,令和5年2月1日,14:58-17:22,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
 05hoken/yoshi05-11#137,05hoken/yoshi05-11,,137,,2023-03-07,令和5年3月7日,16:00-19:01,,,,,1,link+pdf,/council/05hoken/yoshi05-11.html
-05hoken/yoshi05-13#1,05hoken/yoshi05-13,,1,,2013-07-19,平成25年7月19日,,,,,,2,link,/council/05hoken/yoshi05-13.html
-05hoken/yoshi05-13#2,05hoken/yoshi05-13,,2,,2014-10-08,平成26年10月8日,,,,,,2,link,/council/05hoken/yoshi05-13.html
+05hoken/yoshi05-13#1,05hoken/yoshi05-13,,1,,2013-07-19,平成25年7月19日,16:00-18:00,,,,,14,link+pdf,/council/05hoken/yoshi05-13.html
+05hoken/yoshi05-13#2,05hoken/yoshi05-13,,2,,2014-10-08,平成26年10月8日,15:00-17:00,,,,,8,link+pdf,/council/05hoken/yoshi05-13.html
 05hoken/yoshi05-13#3,05hoken/yoshi05-13,,3,,2015-12-01,平成27年12月1日,17:00-19:00,,,,,7,link+pdf,/council/05hoken/yoshi05-13.html
 05hoken/yoshi05-13#4,05hoken/yoshi05-13,,4,,2016-11-16,平成28年11月16日,15:00-17:00,,,,,10,link+pdf,/council/05hoken/yoshi05-13.html
 05hoken/yoshi05-13#5,05hoken/yoshi05-13,,5,,2017-06-28,平成29年6月28日,13:30-15:30,,,,,9,link+pdf,/council/05hoken/yoshi05-13.html
@@ -1745,7 +1745,7 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 05hoken/yoshi05-14#6,05hoken/yoshi05-14,,6,,2023-06-27,令和5年6月27日,16:00-18:00,,,,,4,link+pdf,/council/05hoken/yoshi05-14.html
 06earth/yoshi06-09#1@2008-06-24,06earth/yoshi06-09,,1,,2008-06-24,平成20年6月24日,,,,,,2,link,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#1@2009-12-01,06earth/yoshi06-09,,1,,2009-12-01,平成21年12月1日,,,,,,2,link,/council/06earth/yoshi06-09.html
-06earth/yoshi06-09#1@2010-12-28,06earth/yoshi06-09,,1,,2010-12-28,平成22年12月28日,,,,,,2,link,/council/06earth/yoshi06-09.html
+06earth/yoshi06-09#1@2010-12-28,06earth/yoshi06-09,,1,,2010-12-28,平成22年12月28日,10:01-11:58,,,,,9,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#1@2018-01-26,06earth/yoshi06-09,,1,,2018-01-26,平成30年1月26日,10:00-12:00,,,,,20,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#1@2019-01-21,06earth/yoshi06-09,,1,,2019-01-21,平成31年1月21日,17:00-19:00,,,,,10,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#1@2021-03-01,06earth/yoshi06-09,,1,,2021-03-01,令和3年3月1日,10:30-12:00,,,,,9,link+pdf,/council/06earth/yoshi06-09.html
@@ -1765,10 +1765,10 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 06earth/yoshi06-09#2,06earth/yoshi06-09,,2,,2026-03-24,令和8年3月24日,10:00-12:00,,,,,16,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#3@2021-03-02,06earth/yoshi06-09,,3,,2021-03-02,令和3年3月2日,10:20-11:00,,,,,10,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09#3,06earth/yoshi06-09,,3,,2025-03-25,令和7年3月25日,17:00-19:00,,,,,16,link+pdf,/council/06earth/yoshi06-09.html
-06earth/yoshi06-09@2011-12-01,06earth/yoshi06-09,,,,2011-12-01,平成23年12月1日,,,,,,2,link,/council/06earth/yoshi06-09.html
-06earth/yoshi06-09@2012-12-03,06earth/yoshi06-09,,,,2012-12-03,平成24年12月3日,,,,,,2,link,/council/06earth/yoshi06-09.html
-06earth/yoshi06-09@2014-03-19,06earth/yoshi06-09,,,,2014-03-19,平成26年3月19日,,,,,,2,link,/council/06earth/yoshi06-09.html
-06earth/yoshi06-09@2014-12-19,06earth/yoshi06-09,,,,2014-12-19,平成26年12月19日,,,,,,2,link,/council/06earth/yoshi06-09.html
+06earth/yoshi06-09@2011-12-01,06earth/yoshi06-09,,,,2011-12-01,平成23年12月1日,10:00-12:11,,,,,11,link+pdf,/council/06earth/yoshi06-09.html
+06earth/yoshi06-09@2012-12-03,06earth/yoshi06-09,,,,2012-12-03,平成24年12月3日,12:59-15:02,,,,,12,link+pdf,/council/06earth/yoshi06-09.html
+06earth/yoshi06-09@2014-03-19,06earth/yoshi06-09,,,,2014-03-19,平成26年3月19日,15:00-17:00,,,,,13,link+pdf,/council/06earth/yoshi06-09.html
+06earth/yoshi06-09@2014-12-19,06earth/yoshi06-09,,,,2014-12-19,平成26年12月19日,,,,,,17,link,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09@2016-02-01,06earth/yoshi06-09,,,,2016-02-01,平成28年2月1日,15:00-17:00,,,,,19,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09@2017-03-22,06earth/yoshi06-09,,,,2017-03-22,平成29年3月22日,10:00-12:00,,,,,20,link+pdf,/council/06earth/yoshi06-09.html
 06earth/yoshi06-09@2019-03-08,06earth/yoshi06-09,,,,2019-03-08,平成31年3月8日,,,,,,8,link,/council/06earth/yoshi06-09.html
@@ -1781,11 +1781,11 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 06earth/yoshi06-07/フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）#2,06earth/yoshi06-07,フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）,2,,2026-04-07,令和 8年 4月 7日,14:00-16:00,(1)関係者よりヒアリング,経済産業省別館 1 階 第 104 各省庁共用会議室(オンライン併用),,,11,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）#3,06earth/yoshi06-07,フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）,3,,2026-05-12,令和 8年 5月12日,14:00-16:00,(1) フロン排出抑制に係る今後の対策の方向性について / ○今村室長    それでは、定刻となりましたので、産業構造審議会保安・消費生活用製品安全分科会化学物質政策小委員会フロン類対策ワーキンググループ中央環境審議会地球環境部会フルオロカーボン対策小委員会の第3回合同会議を開催いたします。お忙しいところお集まりいただきまして、ありがとうございます。今回は、経済産業省が事務局を担当いたします。経済産業省オゾン層保護等推進室の今村でございます。よろしくお願いいたします。本日は、産業構造審議会ワーキンググループと中央環境審議会小委員会のそれぞれの過半数の委員に御出席いただいております。定足数の要件を満たし、合同会議として成立していることを御報告いたします。なお、中環審の高村委員が御欠席となっております。また、中環審の鈴木委員の御退任に伴いまして、一般社団法人日本ビルヂング協会の深井様を委員として任命しております。今回より委員として御出席いただいておりますので、併せて御報告いたします。本会議は、対面とオンラインのハイブリッド開催とさせていただいております。開催の状況は、インターネットで同時配信しております。オンラインでの開催に当たり何点か御協力をお願いいたします。通信環境への負荷低減のため、カメラの映像はオフにしていただきますようお願いします。また、ハウリング等- 1 -,経済産業省別館1階 104 各省庁共用会議室(オンライン併用),,,10,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）#4,06earth/yoshi06-07,フルオロカーボン対策小委員会（産業構造審議会 保安・消費生活用製品安全分科会 化学物質政策小委員会 フロン類対策ワーキンググループ 合同会議）,4,,2026-06-26,令和 8年 6月26日,15:00-17:00,(1)中間とりまとめ案について,経済産業省別館 1 階 104 各省庁共用会議室(オンライン併用),,,6,link+pdf,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#1,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,1,,2010-07-27,平成22年 7月27日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#2,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,2,,2010-08-03,平成22年 8月 3日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#3,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,3,,2010-09-27,平成22年 9月27日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#4,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,4,,2010-12-13,平成22年12月13日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#5,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,5,,2011-02-23,平成23年 2月23日,,,,,,3,link,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#1,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,1,,2010-07-27,平成22年 7月27日,15:00-17:30,(1)フロン類等対策小委員会について / (2)フロン類等対策の現状について / (3)関係者からのヒアリング[1] / (4)その他閉会## 配付資料資料1-1 | 中央環境審議会地球環境部会フロン類等対策小委員会 委員名簿資料1-2 | フロン類等対策小委員会について資料1-3 | フロン類等対策小委員会の運営方針について資料2-1 | フロン類等対策の現状資料2-2 | 関係者からのヒアリング事項(案)資料3 | 群馬県におけるフロン回収対策の取組(目崎委員説明資料)資料4 | 冷凍空調業界のこれまでの温暖化防止対策への取組と今後の対策の在り方について(岸本委員説明資料)参考資料1 | 中央環境審議会関係法令等参考資料2 | フロン回収・破壊法に基づく平成21年度のフロン類の破壊量の集計結果について(お知らせ)[平成22年7月20日報道発表資料]参考資料3 | パンフレット「あなたのフロン、知らないうちに漏れていませんか?」参考資料4 | パンフレット「ノンフロン断熱材」参考資料5 | パンフレット「ノンフロンダストブロワー」## 議事録午後3時00分 開会,,,,16,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#2,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,2,,2010-08-03,平成22年 8月 3日,15:00-17:10,(1)関係者からのヒアリング[2] / (2)その他閉会## 配付資料資料1 | 中央環境審議会地球環境部会フロン類等対策小委員会 委員名簿資料2 | 第1回小委員会での委員からの意見・要望・質問について(案)資料3 | 大阪府におけるフロン類対策について(白谷委員説明資料)資料4-1 | フロン大気排出抑制対策 取組みの現状と今後の対策の在り方について ((社)日本冷凍空調設備工業連合会説明資料)資料4-2 | 冷媒排出抑制に向けた取り組みについて((社)日本冷凍空調学会説明資料)資料5 | フロン対策の課題と今後の政策提案(気候ネットワーク説明資料)## 議事録午後3時01分 開会 / ○高澤フロン等対策推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会地球環境部会フロン類等対策小委員会の第2回を開始いたします。お暑い中、ご出席いただきましてどうもありがとうございます。本日の委員の出欠の状況でございますが、浅岡委員と杉山委員が少し遅れるという連絡をいただいております。本日、小林委員、奥委員、西田委員の3名からご欠席という連絡をいただいております。過半数の委員にご出席いただいているところでございまして、定足数に達しております。また、本日のヒアリングの説明者といたしまして、社団法人日本冷凍空調設備工業連合会担当部長の石井様、同連合会と共同で冷媒フロン類の排出抑制に取り組んでおられる社団法人日本冷凍空調学会会長の片倉様、NPO法人気候ネットワークの桃井様にご出席いただいております。なお、本日の審議は公開とさせていただきます。では、以降の議事進行は富永委員長にお願いいたします。 / ○富永委員長 それでは、議事を進めさせていただきます。まず、事務局から配付資料の確認をお願いします。,,,,9,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#3,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,3,,2010-09-27,平成22年 9月27日,15:00-17:02,(1)フロン類等対策の課題の整理について / (2)その他閉会## 配付資料資料1 | 中央環境審議会地球環境部会フロン類等対策小委員会 委員名簿資料2 | 第1回及び第2回小委員会における意見等の概要資料3-1 | フロン類等対策の現状(修正版)資料3-2 | 都道府県におけるフロン回収・破壊法に関する実施体制及び取組状況資料3-3 | 使用時排出の原因・事例について資料3-4 | 世界における低GWP(地球温暖化係数)冷媒使用機器等の導入状況資料4 | フロン類等対策の現状と課題の整理(素案)参考資料1 | フロン類等対策小委員会(第2回)後の追加意見(松野委員提出資料)参考資料2 | 平成21年度オゾン層等の監視結果に関する年次報告書について [平成22年8月26日報道発表資料]]## 議事録午後3時00分 開会 / ○高澤フロン等対策推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会地球環境部会フロン類等対策小委員会の第3回を開始いたします。若干、遅れられている委員の方もいらっしゃるようなんですが、開始したいと思います。本日はお忙しい中、また、足元の悪い中ご出席いただき、ありがとうございます。本日の委員の出席状況でございますが、欠席とご連絡をいただいておりますのが浦野委員と坂本委員の2名になります。あと、小林委員からは遅れるというご連絡をいただいておりまして、あと、杉山委員と大塚委員も遅れているようでございますけれども、後程、到着されると思いますので、よろしくお願いいたします。なお、本日の審議は公開とさせていただきます。,,,,13,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#4,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,4,,2010-12-13,平成22年12月13日,15:00-17:05,(1)フロン類等対策の現状と課題及び今後の方向性について / (2)その他閉会## 配付資料資料1 | 中央環境審議会地球環境部会フロン類等対策小委員会 委員名簿資料2 | フロン類等対策の現状と課題及び今後の方向性について(案)参考資料1 | フロン類等対策の現状と課題の整理〔第3回資料の見え消し修正版〕参考資料2 | 平成21年度のフロン回収・破壊法に基づく業務用冷凍空調機器からのフロン類回収量等の集計結果について[平成22年12月6日報道発表資料]参考資料3-1 | フロン回収・破壊法による回収量(CO2換算参考値)参考資料3-2 | 第一種フロン類回収業者の登録及び回収の基準に関する規定(概要)参考資料3-3 | 各都道府県におけるフロン回収等推進協議会の設置状況参考資料3-4 | グリーン購入法に基づく環境物品等の調達の推進に関する基本方針 (フロン類関係の基準など)参考資料4-1 | 冷凍空調機器の冷媒漏えい防止ガイドライン制定について 〔(社)日本冷凍空調工業会提供資料〕参考資料4-2 | 業務用冷凍空調機器漏えい点検・修理に関わる規程・ガイドラインの概要 〔(社)日本冷凍空調設備工業連合会提供資料〕参考資料5 | オゾン層を破壊する物質に関するモントリオール議定書第22回締約国会合 (概要)〔平成22年11月12日 日本代表団〕参考資料6 | 中長期ロードマップ小委員会(第14回) 資料2(抜粋)参考資料7 | フロン類等対策の現状(第3回) 資料3-1## 議事録午後3時00分 開会 / ○高澤フロン等対策推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会地球環境部会フロン類等対策小委員会の第4回を開始いたします。,,,,17,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#5,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,5,,2011-02-23,平成23年 2月23日,16:00-17:50,(1)フロン類等対策の現状と課題及び今後の方向性について / (2)その他閉会## 配付資料資料1 | 中央環境審議会地球環境部会フロン類等対策小委員会 委員名簿資料2 | フロン類等対策の現状と課題及び今後の方向性について(中間整理)(案)参考資料1 | フロン類等対策の現状と課題及び今後の方向性について(中間整理)(案) 〔第4回資料の見え消し修正版〕参考資料2 | フロン類等対策の現状参考資料3 | 省エネ自然冷媒冷凍等装置導入促進事業(平成23年度)参考資料4 | 日冷工の温暖化防止と次世代冷媒への取り組み ((社)日本冷凍空調工業会作成資料)## 議事録午後4時01分 開会 / ○高澤フロン等対策推進室長 それでは、定刻となりましたので、ただいまから中央環境審議会地球環境部会フロン類等対策小委員会、第5回を開始いたします。まず、委員の交代がありましたので、お知らせいたします。社団法人建築業協会の西田委員にかわりまして、本日はご欠席でございますけれども、社団法人日本建設業団体連合会の米谷様に委員として就任いただいておりますので、ご報告させていただきます。次に、事務局側に人事異動がありましたのでご報告いたします。地球環境局長といたしまして、本年1月より、寺田にかわりまして鈴木が着任しております。 / ○鈴木地球環境局長 鈴木でございます。どうぞよろしくお願いいたします。 / ○高澤フロン等対策推進室長 次に、本日の委員の出欠の状況でございますが、欠席とご連絡いただいているのが浅岡委員、出野委員、奥委員、坂本委員、目崎委員、米谷委員でございますが、過半数の委員にご出席いただいておりますので、定足数に達していることをご報告いたします。また、本日の審議は公開とさせていただきます。,,,,10,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#6,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,6,,2017-03-24,平成29年 3月24日,13:00-16:00,,,,,20,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（単独開催）#7,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,7,,2017-06-29,平成29年 6月29日,15:00-17:00,,,,,8,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（単独開催）@2005-11-11,06earth/yoshi06-07,フロン類等対策小委員会（単独開催）,,,2005-11-11,平成17年11月11日,,,,,,3,link,/council/06earth/yoshi06-07.html
@@ -1796,10 +1796,10 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）#5,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）,5,,2006-01-25,平成18年 1月25日,,,,,,3,link,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）#6,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）,6,,2006-09-08,平成18年 9月 8日,,,,,,3,link,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）#7,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 化学・バイオ部会 地球温暖化防止対策小委員会 フロン回収・破壊WG合同会議）,7,,2006-11-27,平成18年11月27日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#1,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,1,,2013-08-01,平成25年 8月 1日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#2,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,2,,2014-01-17,平成26年 1月17日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#3,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,3,,2014-05-15,平成26年 5月15日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#4,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,4,,2014-08-29,平成26年 8月29日,,,,,,3,link,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#1,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,1,,2013-08-01,平成25年 8月 1日,15:00-17:00,(1)法改正の概要及び今後の政省令事項の検討等について / (2)再生業に係る許可基準等について / (3)その他,,,,12,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#2,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,2,,2014-01-17,平成26年 1月17日,10:00-12:00,(1)指針の骨子について / (2)管理者・充塡回収業・情報処理センターの取組の方向性について / (3)その他,,,,10,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#3,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,3,,2014-05-15,平成26年 5月15日,15:00-17:00,,,,,13,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#4,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,4,,2014-08-29,平成26年 8月29日,15:00-17:00,,,,,21,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#5,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,5,,2017-04-11,平成29年 4月11日,10:00-12:00,,,,,10,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#6,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,6,,2017-09-12,平成29年 9月12日,10:00-12:00,,,,,12,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#7,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,7,,2018-12-18,平成30年12月18日,10:00-12:00,,,,,16,link+pdf,/council/06earth/yoshi06-07.html
@@ -1809,21 +1809,21 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#11,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,11,,2021-11-29,令和3年11月29日,13:00-15:00,,,,,12,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#12,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,12,,2022-03-28,令和4年 3月28日,10:00-12:00,,,,,11,link+pdf,/council/06earth/yoshi06-07.html
 06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）#13,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会 製造産業分科会 化学物質政策小委員会 フロン類対策WG 合同会議）,13,,2022-06-10,令和4年 6月10日,,1.「平成 25 年改正フロン排出抑制法の施行状況の評価・検討に関する報告書(案)」に対するパブリックコメントで寄せられた御意見の概要及びそれに対する考え方(案)について / 2.平成 25 年改正フロン排出抑制法の施行状況の評価・検討に関する報告書(案)について,,,,8,link+pdf,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#1,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,1,,2011-07-19,平成23年 7月19日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#2,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,2,,2012-05-28,平成24年 5月28日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#3,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,3,,2012-08-07,平成24年 8月 7日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#4,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,4,,2012-09-24,平成24年 9月24日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#5,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,5,,2012-10-22,平成24年10月22日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#6,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,6,,2012-11-26,平成24年11月26日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#7,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,7,,2012-12-12,平成24年12月12日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#8,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,8,,2013-03-07,平成25年 3月 7日,,,,,,3,link,/council/06earth/yoshi06-07.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#1,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,1,,2013-08-28,平成25年8月28日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#2,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,2,,2013-10-31,平成25年10月31日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#3,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,3,,2014-01-20,平成26年1月20日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#4,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,4,,2014-03-03,平成26年3月3日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#5,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,5,,2014-07-08,平成26年7月8日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#6,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,6,,2014-08-27,平成26年8月27日,,,,,,2,link,/council/06earth/yoshi06-16.html
-06earth/yoshi06-16/旧：気候変動影響評価等小委員会#7,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,7,,2014-12-12,平成26年12月12日,,,,,,2,link,/council/06earth/yoshi06-16.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#1,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,1,,2011-07-19,平成23年 7月19日,15:00-18:00,,,,,15,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#2,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,2,,2012-05-28,平成24年 5月28日,15:00-17:30,(1)2回合同会議の開催について / (2)平成23年度のフロン類等対策に関する検討状況について / (3)2013年以降の対策・施策に関するフロン類等対策に係る議論について / (4)今後の検討事項について / (5)その他閉会## 配付資料資料1第2回合同会議の開催について資料2フロン類等対策に係る経済的手法の検討について資料3フロン回収・破壊法に関する課題及び対策について資料4冷媒管理体制構築のための実証モデル事業(平成23年度分)に関する中間報告資料52013年以降の地球温暖化対策に係る代替フロン等3ガス分野の検討について資料6今後の検討事項について参考資料1,,,,15,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#3,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,3,,2012-08-07,平成24年 8月 7日,15:00-17:30,,,,,8,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#4,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,4,,2012-09-24,平成24年 9月24日,15:00-17:20,(1)冷凍空調機器の冷媒管理について / (2)その他閉会## 配付資料資料1冷凍空調機器の冷媒管理のための政策のあり方について資料2冷媒管理体制実証モデル事業中間報告(概要)(一般社団法人 オゾン層・気候保護産業協議会提出資料)資料3日冷工の排出抑制の取り組みと冷媒管理の制度化に関して(一般社団法人 日本冷凍空調工業会提出資料)資料4冷媒管理についての取組と効果・必要性(一般社団法人 日本冷凍空調設備工業連合会提出資料)資料5フロン回収・破壊法の改正に向けて~使用時漏えい対策~(東京都提出資料)参考資料1今後のエネルギー・環境政策について,,,,11,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#5,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,5,,2012-10-22,平成24年10月22日,15:00-18:00,,,,,9,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#6,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,6,,2012-11-26,平成24年11月26日,15:00-17:30,(1)廃棄時回収等における取組の強化について / (2)「フロン類等対策の方向性について」(骨子案)について / (3)その他閉会## 配付資料資料1フロン回収・破壊法の解体工事に係る事前確認制度のあり方について(たたき台)資料2今後のフロン類等対策の方向性について(骨子)(案)参考資料1フロン類対策における関係事業者の取組の強化の方向(案)参考資料2これまでの審議会における委員からの主なご意見午後3時00分 開会 / ○和田地球温暖化対策課長 それでは、定刻となりましたので、まだお見えになっていない先生もいらっしゃるかとは思いますけども、産業構造審議会化学・バイオ部会地球温暖化防止対策小委員会、中央環境審議会地球環境部会フロン類等対策小委員会の第6回合同会議を開催いたします。本日の審議は、公開とさせていただきます。なお、本日は両小委員会とも過半数の委員にご出席いただいており、定足数に達しておりますので、ご承知おきをいただければと思います。フロン類等対策小委員会につきましては、浅岡委員、それから大西委員、奥委員、黒木委員、小林委員より、あらかじめご欠席のご連絡をいただいているところでございます。また、日本労働組合総連合会の花井委員の代理として、同じく同連合会より漆原様にご出席をいただいているところでございます。 / ○岩松オゾン層保護等推進室長 地球温暖化防止対策小委員会につきましては、河野委員よりご欠席の連絡をいただいております。なお、浅野委員におかれましては、遅れていらっしゃるというご連絡をいただいております。以上です。,,,,7,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#7,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,7,,2012-12-12,平成24年12月12日,15:00-17:00,,,,,6,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-07/フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）#8,06earth/yoshi06-07,フロン類等対策小委員会（産業構造審議会化学・バイオ部会 地球温暖化防止対策小委員会 合同会議）,8,,2013-03-07,平成25年 3月 7日,09:30-11:15,(1)「今後のフロン類等対策の方向性について」(案)に対するパブリックコメントの結果について / (2)「今後のフロン類等対策の方向性について」(案)について / (3)その他閉会## 配付資料資料1 パブリックコメントの結果について資料2 今後のフロン類等対策の方向性について(案)参考資料1 2011年における取組状況のまとめ(産業構造審議会化学・バイオ部会地球温暖化防止対策小委員会自主行動計画フォローアップWG資料2)参考資料2 フロン回収・破壊法に基づく業務用冷凍空調機器からのフロン類の回収量等の集計結果## 議事午前9時30分 開会 / ○和田地球温暖化対策課長 それでは、まだ若干遅れておられる先生方がいらっしゃいますけれども、定刻となりましたので、産業構造審議会化学・バイオ部会地球温暖化防止対策小委員会、中央環境審議会地球環境部会フロン類等対策小委員会の第8回合同会議を開催いたします。本日の審議は、公開とさせていただきます。あらかじめご承知おきください。本日は、両小委員会ともに過半数の委員に出席をいただいており、定足数に達しております。フロン類等対策小委員会につきましては、委員の交代がございましたので、ここで新たに委員に参画されました先生をご紹介いたします。まず初めに、福岡大学法学部教授の浅野委員でございます。 / ○浅野委員 よろしくお願いいたします。 / ○和田地球温暖化対策課長 続きまして高知工科大学環境理工学群教授、中根委員でございます。 / ○中根委員 中根でございます。よろしくお願いします。続きまして、トヨタ自動車株式会社環境部環境渉外室担当部長、長谷川委員でございます。,,,,7,link+pdf,/council/06earth/yoshi06-07.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#1,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,1,,2013-08-28,平成25年8月28日,09:30-12:00,,,,,15,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#2,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,2,,2013-10-31,平成25年10月31日,10:00-12:04,,,,,10,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#3,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,3,,2014-01-20,平成26年1月20日,09:30-11:43,,,,,10,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#4,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,4,,2014-03-03,平成26年3月3日,09:30-11:56,,,,,12,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#5,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,5,,2014-07-08,平成26年7月8日,14:00-15:53,,,,,14,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#6,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,6,,2014-08-27,平成26年8月27日,15:30-17:13,,,,,10,link+pdf,/council/06earth/yoshi06-16.html
+06earth/yoshi06-16/旧：気候変動影響評価等小委員会#7,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,7,,2014-12-12,平成26年12月12日,09:30-12:29,,,,,13,link+pdf,/council/06earth/yoshi06-16.html
 06earth/yoshi06-16/旧：気候変動影響評価等小委員会#8,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,8,,2015-01-20,平成27年1月20日,10:00-12:40,,,,,11,link+pdf,/council/06earth/yoshi06-16.html
 06earth/yoshi06-16/旧：気候変動影響評価等小委員会#9,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,9,,2015-03-02,平成27年3月2日,10:00-11:12,,,,,9,link+pdf,/council/06earth/yoshi06-16.html
 06earth/yoshi06-16/旧：気候変動影響評価等小委員会#10,06earth/yoshi06-16,旧：気候変動影響評価等小委員会,10,,2016-10-07,平成28年10月7日,10:00-12:00,資料1-1 気候変動影響評価等小委員会の設置について資料1-2 気候変動影響評価等小委員会委員名簿資料1-3 気候変動影響評価等小委員会の運営方針について資料2 気候変動の影響への適応に関する最近の動きについて資料3 気候変動影響評価等小委員会の当面の進め方について資料3別紙 補足資料### 参考資料参考資料1 日本における気候変動による影響の評価に関する報告と今後の課題について(意見具申)参考資料2 気候変動の影響への適応計画## 議事録午前 10時 開会竹本気候変動適応室長皆さん、おはようございます。定刻となりましたので、ただいまより第10回中央環境審議会地球環境部会気候変動影響評価等小委員会を開催いたします。初めに、環境省大臣官房審議官の森下よりご挨拶申し上げます。森下大臣官房審議官おはようございます。本日はお忙しい中お集まりいただきまして本当にありがとうございます。環境省の大臣官房審議官の地球環境局担当の森下でございます。どうぞよろしくお願いいたします。気候変動影響評価等小委員会の委員の皆様におかれましては、昨年3月に意見具申「日本における気候変動による影響の評価に関する報告と今後の課題について」を取りまとめていただきました。この場をお借かりしまして、委員の皆様方に改めてお礼を申し上げたいと思います。ありがとうございます。さて、近年、世界中で極端な気象現象が観測されております。我が国においても記録的な猛暑ですとか、大雨が発生しております。この8月の末には、観測史上初めて東北地方に台風が直接上陸をして大きな被害をもたらすなど、前例のない気象現象が発生しておるところでございます。お取りまとめをいただきました意見具申の中でも、将来さらなる気温の上昇や、大雨の頻度の増加、海面水温の上昇に加え、台風の強さが増すことが示されており、農業や自然災害など、さまざまな面で多様な影響が生じる可能性があることが示されております。このような気候変動の影響に対処するため、政府においては昨年11月に気候変動の影響への適応計画を閣議決定いたしております。しかしながら、まだ地球温暖化、そしてその影響についての科学的知見は十分とは言えません。継続的な観測・監視あるいは調査、研究を進めることで知見を充実していく必要があると考えております。また、政府の適応計画におきましては、概ね5年程度を目途に気候変動の影響の評価を実施し、必要に応じて計画の見直しを行うこととしております。,,,,11,link+pdf,/council/06earth/yoshi06-16.html
@@ -1917,11 +1917,11 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 07air-noise/yoshi07-11#7,07air-noise/yoshi07-11,,7,,2019-12-11,令和元年12月11日,10:00-11:59,,,,,2,link+pdf,/council/07air-noise/yoshi07-11.html
 07air-noise/yoshi07-11#8,07air-noise/yoshi07-11,,8,,2020-02-03,令和2年2月3日,13:00-15:07,,,,,15,link+pdf,/council/07air-noise/yoshi07-11.html
 07air-noise/yoshi07-11#9,07air-noise/yoshi07-11,,9,,2025-06-24,令和7年6月24日,,,,,,11,link,/council/07air-noise/yoshi07-11.html
-07air-noise/yoshi07-02#52,07air-noise/yoshi07-02,,52,,2013-03-14,平成25年3月14日,,,,,,2,link,/council/07air-noise/yoshi07-02.html
-07air-noise/yoshi07-02#53,07air-noise/yoshi07-02,,53,,2014-06-25,平成26年6月25日,,,,,,2,link,/council/07air-noise/yoshi07-02.html
-07air-noise/yoshi07-02#54,07air-noise/yoshi07-02,,54,,2014-09-05,平成26年9月5日,,,,,,2,link,/council/07air-noise/yoshi07-02.html
-07air-noise/yoshi07-02#55,07air-noise/yoshi07-02,,55,,2014-11-12,平成26年11月12日,,,,,,1,link,/council/07air-noise/yoshi07-02.html
-07air-noise/yoshi07-02#56,07air-noise/yoshi07-02,,56,,2014-12-22,平成26年12月22日,,,,,,2,link,/council/07air-noise/yoshi07-02.html
+07air-noise/yoshi07-02#52,07air-noise/yoshi07-02,,52,,2013-03-14,平成25年3月14日,09:58-11:52,,,,,6,link+pdf,/council/07air-noise/yoshi07-02.html
+07air-noise/yoshi07-02#53,07air-noise/yoshi07-02,,53,,2014-06-25,平成26年6月25日,10:00-11:30,,,,,9,link+pdf,/council/07air-noise/yoshi07-02.html
+07air-noise/yoshi07-02#54,07air-noise/yoshi07-02,,54,,2014-09-05,平成26年9月5日,15:00-16:20,,,,,7,link+pdf,/council/07air-noise/yoshi07-02.html
+07air-noise/yoshi07-02#55,07air-noise/yoshi07-02,,55,,2014-11-12,平成26年11月12日,10:00-12:00,,,,,1,link+pdf,/council/07air-noise/yoshi07-02.html
+07air-noise/yoshi07-02#56,07air-noise/yoshi07-02,,56,,2014-12-22,平成26年12月22日,10:00-11:47,,,,,5,link+pdf,/council/07air-noise/yoshi07-02.html
 07air-noise/yoshi07-02#57,07air-noise/yoshi07-02,,57,,2015-10-01,平成27年10月1日,10:00-11:34,,,,,10,link+pdf,/council/07air-noise/yoshi07-02.html
 07air-noise/yoshi07-02#58,07air-noise/yoshi07-02,,58,,2016-03-29,平成28年3月29日,14:00-15:52,,,,,10,link+pdf,/council/07air-noise/yoshi07-02.html
 07air-noise/yoshi07-02#59,07air-noise/yoshi07-02,,59,,2017-03-22,平成29年3月22日,10:00-12:00,,,,,14,link+pdf,/council/07air-noise/yoshi07-02.html
@@ -1935,9 +1935,9 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 07air-noise/yoshi07-02#67,07air-noise/yoshi07-02,,67,,2024-01-24,令和6年1月24日,13:08-15:00,,,,,5,link+pdf,/council/07air-noise/yoshi07-02.html
 07air-noise/yoshi07-02#68,07air-noise/yoshi07-02,,68,,2024-03-28,令和6年3月28日,13:28-15:38,,,,,4,link+pdf,/council/07air-noise/yoshi07-02.html
 07air-noise/yoshi07-02#69,07air-noise/yoshi07-02,,69,,2025-04-24,令和7年4月24日,13:00-15:00,,,,,4,link+pdf,/council/07air-noise/yoshi07-02.html
-07air-noise/yoshi07-01#14,07air-noise/yoshi07-01,,14,,2013-05-09,平成25年5月9日,,,,,,2,link,/council/07air-noise/yoshi07-01.html
-07air-noise/yoshi07-01#15,07air-noise/yoshi07-01,,15,,2014-05-29,平成26年5月29日,,,,,,2,link,/council/07air-noise/yoshi07-01.html
-07air-noise/yoshi07-01#16,07air-noise/yoshi07-01,,16,,2014-10-10,平成26年10月10日,,,,,,1,link,/council/07air-noise/yoshi07-01.html
+07air-noise/yoshi07-01#14,07air-noise/yoshi07-01,,14,,2013-05-09,平成25年5月9日,,,,,,8,link,/council/07air-noise/yoshi07-01.html
+07air-noise/yoshi07-01#15,07air-noise/yoshi07-01,,15,,2014-05-29,平成26年5月29日,15:00-16:49,,,,,12,link+pdf,/council/07air-noise/yoshi07-01.html
+07air-noise/yoshi07-01#16,07air-noise/yoshi07-01,,16,,2014-10-10,平成26年10月10日,14:30-17:30,,,,,1,link+pdf,/council/07air-noise/yoshi07-01.html
 07air-noise/yoshi07-01#17,07air-noise/yoshi07-01,,17,,2015-04-20,平成27年4月20日,10:00-11:15,,,,,11,link+pdf,/council/07air-noise/yoshi07-01.html
 07air-noise/yoshi07-01#18,07air-noise/yoshi07-01,,18,,2015-06-11,平成27年6月11日,15:00-17:36,,,,,8,link+pdf,/council/07air-noise/yoshi07-01.html
 07air-noise/yoshi07-01#19,07air-noise/yoshi07-01,,19,,2017-04-25,平成29年4月25日,15:00-16:57,,,,,10,link+pdf,/council/07air-noise/yoshi07-01.html
@@ -1992,17 +1992,17 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 12nature/yoshi12-01#16,12nature/yoshi12-01,,16,,2008-11-05,平成20年11月5日,,,,,,3,link,/council/12nature/yoshi12-01.html
 12nature/yoshi12-01#17,12nature/yoshi12-01,,17,,2009-07-09,平成21年7月9日,,,,,,3,link,/council/12nature/yoshi12-01.html
 12nature/yoshi12-01#18,12nature/yoshi12-01,,18,,2009-12-07,平成21年12月7日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#19,12nature/yoshi12-01,,19,,2010-07-21,平成22年7月21日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#20,12nature/yoshi12-01,,20,,2010-10-04,平成22年10月4日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#21,12nature/yoshi12-01,,21,,2011-07-11,平成23年7月11日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#22,12nature/yoshi12-01,,22,,2011-12-22,平成23年12月22日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#23,12nature/yoshi12-01,,23,,2012-06-13,平成24年6月13日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#24,12nature/yoshi12-01,,24,,2012-12-19,平成24年12月19日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#25,12nature/yoshi12-01,,25,,2013-03-26,平成25年3月26日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#26,12nature/yoshi12-01,,26,,2013-07-03,平成25年7月3日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#27,12nature/yoshi12-01,,27,,2014-01-27,平成26年1月27日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#28,12nature/yoshi12-01,,28,,2014-07-23,平成26年7月23日,,,,,,3,link,/council/12nature/yoshi12-01.html
-12nature/yoshi12-01#29,12nature/yoshi12-01,,29,,2014-12-24,平成26年12月24日,,,,,,3,link,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#19,12nature/yoshi12-01,,19,,2010-07-21,平成22年7月21日,13:30-15:50,,,,,24,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#20,12nature/yoshi12-01,,20,,2010-10-04,平成22年10月4日,15:00-18:00,,,,,49,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#21,12nature/yoshi12-01,,21,,2011-07-11,平成23年7月11日,16:20-17:15,,,,,19,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#22,12nature/yoshi12-01,,22,,2011-12-22,平成23年12月22日,10:30-12:30,,,,,16,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#23,12nature/yoshi12-01,,23,,2012-06-13,平成24年6月13日,15:00-16:30,,,,,20,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#24,12nature/yoshi12-01,,24,,2012-12-19,平成24年12月19日,10:00-12:00,,,,,54,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#25,12nature/yoshi12-01,,25,,2013-03-26,平成25年3月26日,17:30-18:45,,,,,18,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#26,12nature/yoshi12-01,,26,,2013-07-03,平成25年7月3日,16:00-17:30,,,,,8,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#27,12nature/yoshi12-01,,27,,2014-01-27,平成26年1月27日,13:00-15:30,,,,,17,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#28,12nature/yoshi12-01,,28,,2014-07-23,平成26年7月23日,14:00-16:00,,,,,11,link+pdf,/council/12nature/yoshi12-01.html
+12nature/yoshi12-01#29,12nature/yoshi12-01,,29,,2014-12-24,平成26年12月24日,13:00-16:00,,,,,21,link+pdf,/council/12nature/yoshi12-01.html
 12nature/yoshi12-01#30,12nature/yoshi12-01,,30,,2015-06-29,平成27年6月29日,10:00-11:45,,,,,11,link+pdf,/council/12nature/yoshi12-01.html
 12nature/yoshi12-01#31,12nature/yoshi12-01,,31,,2015-12-22,平成27年12月22日,14:00-17:00,,,,,46,link+pdf,/council/12nature/yoshi12-01.html
 12nature/yoshi12-01#32,12nature/yoshi12-01,,32,,2016-07-06,平成28年7月6日,10:00-12:00,,,,,22,link+pdf,/council/12nature/yoshi12-01.html
@@ -2041,21 +2041,21 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 12nature/yoshi12-03#8,12nature/yoshi12-03,,8,,2007-09-25,平成19年9月25日,,,,,,1,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#9,12nature/yoshi12-03,,9,,2008-12-26,平成20年12月26日,,,,,,1,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#10,12nature/yoshi12-03,,10,,2009-03-02,平成21年3月2日,,,,,,1,link,/council/12nature/yoshi12-03.html
-12nature/yoshi12-03#11,12nature/yoshi12-03,,11,,2011-07-11,平成23年7月11日,,,,,,2,link,/council/12nature/yoshi12-03.html
-12nature/yoshi12-03#14,12nature/yoshi12-03,,14,,2014-04-03,平成26年4月3日,,,,,,2,link,/council/12nature/yoshi12-03.html
+12nature/yoshi12-03#11,12nature/yoshi12-03,,11,,2011-07-11,平成23年7月11日,,,,,,8,link,/council/12nature/yoshi12-03.html
+12nature/yoshi12-03#14,12nature/yoshi12-03,,14,,2014-04-03,平成26年4月3日,13:00-15:00,,,,,12,link+pdf,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#15,12nature/yoshi12-03,,15,,2017-04-07,平成29年4月7日,,,,,,13,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#16,12nature/yoshi12-03,,16,,2018-03-28,平成30年3月28日,13:00-14:37,,環 境 省 第 2 ・ 3 会 議 室,(委員長) 下村 彰男 / (委 員) 石川 理夫 板寺 一洋 甘露寺泰雄 / 桑野 和泉 佐藤 好億 長岡 正喜 / 前田 眞治 / (環境省) 亀澤自然環境局長 / 正田大臣官房審議官 / 木村自然環境整備課長 / 山本温泉地保護利用推進室長 / 吉田温泉制度管理技術研究官,,10,link+pdf,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#19,12nature/yoshi12-03,,19,,2023-01-31,令和5年1月31日,,,,,,7,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#20,12nature/yoshi12-03,,20,,2024-09-17,令和6年9月17日,,,,,,15,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#21,12nature/yoshi12-03,,21,,2025-02-07,令和7年2月7日,,,,,,7,link,/council/12nature/yoshi12-03.html
 12nature/yoshi12-03#22,12nature/yoshi12-03,,22,,2025-12-15,令和7年12月15日,,,,,,10,link,/council/12nature/yoshi12-03.html
-12nature/yoshi12-03@2011-12-26,12nature/yoshi12-03,,,,2011-12-26,平成23年12月26日,,,,,,2,link,/council/12nature/yoshi12-03.html
-12nature/yoshi12-03@2012-03-16,12nature/yoshi12-03,,,,2012-03-16,平成24年3月16日,,,,,,2,link,/council/12nature/yoshi12-03.html
-12nature/yoshi12-05#1,12nature/yoshi12-05,,1,,2013-05-15,平成25年5月15日,,,,,,2,link,/council/12nature/yoshi12-05.html
-12nature/yoshi12-05#2,12nature/yoshi12-05,,2,,2013-07-17,平成25年7月17日,,,,,,2,link,/council/12nature/yoshi12-05.html
-12nature/yoshi12-05#3,12nature/yoshi12-05,,3,,2013-10-30,平成25年10月30日,,,,,,2,link,/council/12nature/yoshi12-05.html
-12nature/yoshi12-05#4,12nature/yoshi12-05,,4,,2014-09-03,平成26年9月3日,,,,,,2,link,/council/12nature/yoshi12-05.html
-12nature/yoshi12-05#5,12nature/yoshi12-05,,5,,2014-10-16,平成26年10月16日,,,,,,2,link,/council/12nature/yoshi12-05.html
+12nature/yoshi12-03@2011-12-26,12nature/yoshi12-03,,,,2011-12-26,平成23年12月26日,,,,,,7,link,/council/12nature/yoshi12-03.html
+12nature/yoshi12-03@2012-03-16,12nature/yoshi12-03,,,,2012-03-16,平成24年3月16日,,,,,,6,link,/council/12nature/yoshi12-03.html
+12nature/yoshi12-05#1,12nature/yoshi12-05,,1,,2013-05-15,平成25年5月15日,10:01-12:11,狩猟鳥獣の指定の解除等に関して / ○公述人の意見公述人賛否の別賛否に係る理由 / ・ウズラは、その個体数の減少が以前から指摘されており、この度の第4次レッドリストの改定に伴っての狩猟鳥獣の指定の解除は、種の存続にとって必要な措置であり賛成する。(公財)日本野鳥の会 会長賛成 / ・「重要生態系監視地域モニタリング推進事業(モニタリングサイト1000)」や「ガンカモ類の生息状況調査」、狩猟による捕獲数の減少などを指標として活用し、ウズラのようにレッドリストに掲載され絶滅のおそれが問題となる以前に、狩猟鳥獣から外す等の措置を今後取られたい。 / ・ウズラの減少は、狩猟圧と生息地の破壊が原因と考えられる。一方で多産でありかつ世代交代も早いことから保護によって速やかな個体数の回復も望めることから、十分な保護事業に取り組まれたい。 / ・平成24年8月28日に公表された環境省第4次レッドリストにおいて、絶滅危惧,環境省第2会議室,,,19,link+pdf,/council/12nature/yoshi12-05.html
+12nature/yoshi12-05#2,12nature/yoshi12-05,,2,,2013-07-17,平成25年7月17日,14:00-15:43,,,,,8,link+pdf,/council/12nature/yoshi12-05.html
+12nature/yoshi12-05#3,12nature/yoshi12-05,,3,,2013-10-30,平成25年10月30日,10:25-11:58,,,,,15,link+pdf,/council/12nature/yoshi12-05.html
+12nature/yoshi12-05#4,12nature/yoshi12-05,,4,,2014-09-03,平成26年9月3日,14:00-15:58,,,,,17,link+pdf,/council/12nature/yoshi12-05.html
+12nature/yoshi12-05#5,12nature/yoshi12-05,,5,,2014-10-16,平成26年10月16日,18:01-20:21,,明治大学駿河台キャンパス,約 200 人,,29,link+pdf,/council/12nature/yoshi12-05.html
 12nature/yoshi12-05#6,12nature/yoshi12-05,,6,,2015-03-23,平成27年3月23日,10:00-12:02,,,,,15,link+pdf,/council/12nature/yoshi12-05.html
 12nature/yoshi12-05#7,12nature/yoshi12-05,,7,,2015-04-22,平成27年4月22日,10:00-11:40,,,,,10,link+pdf,/council/12nature/yoshi12-05.html
 12nature/yoshi12-05#8,12nature/yoshi12-05,,8,,2015-10-28,平成27年10月28日,09:00-10:57,,,,,16,link+pdf,/council/12nature/yoshi12-05.html
@@ -2090,17 +2090,17 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 12nature/yoshi12-05#37,12nature/yoshi12-05,,37,,2026-08-19,令和8年8月19日,13:30-16:12,,,,,11,link+pdf,/council/12nature/yoshi12-05.html
 12nature/yoshi12-05#38,12nature/yoshi12-05,,38,,2026-09-15,令和8年9月15日,15:30-18:13,,,,,19,link+pdf,/council/12nature/yoshi12-05.html
 12nature/yoshi12-05#39,12nature/yoshi12-05,,39,,2026-10-19,令和8年10月19日,,,,,,3,link,/council/12nature/yoshi12-05.html
-12nature/yoshi12-04#1,12nature/yoshi12-04,,1,,2013-05-13,平成25年5月13日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#2,12nature/yoshi12-04,,2,,2013-06-10,平成25年6月10日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#3,12nature/yoshi12-04,,3,,2013-06-28,平成25年6月28日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#4,12nature/yoshi12-04,,4,,2013-08-07,平成25年8月7日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#5,12nature/yoshi12-04,,5,,2013-09-10,平成25年9月10日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#6,12nature/yoshi12-04,,6,,2013-10-16,平成25年10月16日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#7,12nature/yoshi12-04,,7,,2013-11-06,平成25年11月6日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#8,12nature/yoshi12-04,,8,,2014-01-15,平成26年1月15日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#9,12nature/yoshi12-04,,9,,2014-06-26,平成26年6月26日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#10,12nature/yoshi12-04,,10,,2014-07-31,平成26年7月31日,,,,,,2,link,/council/12nature/yoshi12-04.html
-12nature/yoshi12-04#11,12nature/yoshi12-04,,11,,2014-08-26,平成26年8月26日,,,,,,2,link,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#1,12nature/yoshi12-04,,1,,2013-05-13,平成25年5月13日,15:00-16:53,,,,,18,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#2,12nature/yoshi12-04,,2,,2013-06-10,平成25年6月10日,10:01-17:29,,,,,15,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#3,12nature/yoshi12-04,,3,,2013-06-28,平成25年6月28日,10:00-12:17,,,,,13,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#4,12nature/yoshi12-04,,4,,2013-08-07,平成25年8月7日,14:00-17:15,,,,,8,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#5,12nature/yoshi12-04,,5,,2013-09-10,平成25年9月10日,15:00-17:53,,,,,10,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#6,12nature/yoshi12-04,,6,,2013-10-16,平成25年10月16日,14:00-16:44,,,,,7,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#7,12nature/yoshi12-04,,7,,2013-11-06,平成25年11月6日,09:30-12:06,,,,,3,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#8,12nature/yoshi12-04,,8,,2014-01-15,平成26年1月15日,15:00-16:41,,,,,5,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#9,12nature/yoshi12-04,,9,,2014-06-26,平成26年6月26日,,,,,,13,link,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#10,12nature/yoshi12-04,,10,,2014-07-31,平成26年7月31日,10:00-12:24,,環境省第一会議室,(委員長) 石井 信夫 / (臨時委員) 尾崎 清明 小泉 透 染 英昭 / (専門委員) 磯部 力 坂田 宏志 羽山 伸一 / 福田 珠子 三浦 愼悟 / (環境省) 塚本自然環境局長 / 小川審議官 / 中島野生生物課長 / 江口総務課長 / 堀内鳥獣保護管理企画官,,9,link+pdf,/council/12nature/yoshi12-04.html
+12nature/yoshi12-04#11,12nature/yoshi12-04,,11,,2014-08-26,平成26年8月26日,14:00-16:58,,,,,11,link+pdf,/council/12nature/yoshi12-04.html
 12nature/yoshi12-04#12,12nature/yoshi12-04,,12,,2015-12-09,平成27年12月9日,13:30-16:08,,,,,44,link+pdf,/council/12nature/yoshi12-04.html
 12nature/yoshi12-04#13,12nature/yoshi12-04,,13,,2016-02-26,平成28年2月26日,10:00-16:06,,,,,53,link+pdf,/council/12nature/yoshi12-04.html
 12nature/yoshi12-04#14,12nature/yoshi12-04,,14,,2016-05-20,平成28年5月20日,10:00-12:58,,,,,7,link+pdf,/council/12nature/yoshi12-04.html
@@ -2196,13 +2196,13 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 20ari-yatsu/yoshi20#25,20ari-yatsu/yoshi20,,25,,2006-11-29,平成18年11月29日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
 20ari-yatsu/yoshi20#26,20ari-yatsu/yoshi20,,26,,2006-12-20,平成18年12月20日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
 20ari-yatsu/yoshi20#27,20ari-yatsu/yoshi20,,27,,2007-07-30,平成19年07月30日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#28,20ari-yatsu/yoshi20,,28,,2011-10-28,平成23年10月28日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#29,20ari-yatsu/yoshi20,,29,,2012-03-09,平成24年03月09日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#30,20ari-yatsu/yoshi20,,30,,2012-06-19,平成24年06月19日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#31,20ari-yatsu/yoshi20,,31,,2013-03-28,平成25年03月28日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#32,20ari-yatsu/yoshi20,,32,,2013-11-27,平成25年11月27日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#33,20ari-yatsu/yoshi20,,33,,2014-03-11,平成26年03月11日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
-20ari-yatsu/yoshi20#34,20ari-yatsu/yoshi20,,34,,2014-12-16,平成26年12月16日,,,,,,3,link,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#28,20ari-yatsu/yoshi20,,28,,2011-10-28,平成23年10月28日,15:00-17:00,,,,,14,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#29,20ari-yatsu/yoshi20,,29,,2012-03-09,平成24年03月09日,13:30-16:00,,,,,22,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#30,20ari-yatsu/yoshi20,,30,,2012-06-19,平成24年06月19日,10:00-12:00,,,,,11,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#31,20ari-yatsu/yoshi20,,31,,2013-03-28,平成25年03月28日,01:30-03:30,,,,,9,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#32,20ari-yatsu/yoshi20,,32,,2013-11-27,平成25年11月27日,03:00-05:00,,,,,9,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#33,20ari-yatsu/yoshi20,,33,,2014-03-11,平成26年03月11日,02:00-04:00,,,,,10,link+pdf,/council/20ari-yatsu/yoshi20.html
+20ari-yatsu/yoshi20#34,20ari-yatsu/yoshi20,,34,,2014-12-16,平成26年12月16日,02:00-04:00,,,,,9,link+pdf,/council/20ari-yatsu/yoshi20.html
 20ari-yatsu/yoshi20#35,20ari-yatsu/yoshi20,,35,,2015-03-23,平成27年03月23日,03:00-05:00,,,,,9,link+pdf,/council/20ari-yatsu/yoshi20.html
 20ari-yatsu/yoshi20#36,20ari-yatsu/yoshi20,,36,,2015-11-09,平成27年11月09日,,,,,,1,link,/council/20ari-yatsu/yoshi20.html
 20ari-yatsu/yoshi20#37,20ari-yatsu/yoshi20,,37,,2016-01-07,平成28年01月07日,10:00-12:00,,,,,17,link+pdf,/council/20ari-yatsu/yoshi20.html
@@ -2234,14 +2234,14 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 20ari-yatsu/yoshi20-01#7,20ari-yatsu/yoshi20-01,,7,,2005-12-22,平成17年12月22日,,,,,,3,link,/council/20ari-yatsu/yoshi20-01.html
 20ari-yatsu/yoshi20-01#8,20ari-yatsu/yoshi20-01,,8,,2006-05-18,平成18年05月18日,,,,,,3,link,/council/20ari-yatsu/yoshi20-01.html
 20ari-yatsu/yoshi20-01#9,20ari-yatsu/yoshi20-01,,9,,2006-09-11,平成18年09月11日,,,,,,3,link,/council/20ari-yatsu/yoshi20-01.html
-20ari-yatsu/yoshi20-02#1,20ari-yatsu/yoshi20-02,,1,,2012-09-10,平成24年09月10日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#2,20ari-yatsu/yoshi20-02,,2,,2012-12-21,平成24年12月21日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#3,20ari-yatsu/yoshi20-02,,3,,2013-03-01,平成25年03月01日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#4,20ari-yatsu/yoshi20-02,,4,,2013-07-08,平成25年07月08日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#5,20ari-yatsu/yoshi20-02,,5,,2013-10-28,平成25年10月28日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#6,20ari-yatsu/yoshi20-02,,6,,2014-02-20,平成26年02月20日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#7,20ari-yatsu/yoshi20-02,,7,,2014-06-30,平成26年06月30日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-02#8,20ari-yatsu/yoshi20-02,,8,,2014-11-17,平成26年11月17日,,,,,,3,link,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#1,20ari-yatsu/yoshi20-02,,1,,2012-09-10,平成24年09月10日,14:00-16:00,,,,,16,link+pdf,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#2,20ari-yatsu/yoshi20-02,,2,,2012-12-21,平成24年12月21日,10:00-12:00,,,,,12,link+pdf,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#3,20ari-yatsu/yoshi20-02,,3,,2013-03-01,平成25年03月01日,01:00-03:00,,,,,9,link+pdf,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#4,20ari-yatsu/yoshi20-02,,4,,2013-07-08,平成25年07月08日,10:00-12:00,,,,,13,link+pdf,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#5,20ari-yatsu/yoshi20-02,,5,,2013-10-28,平成25年10月28日,10:00-12:00,,,,,7,link+pdf,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#6,20ari-yatsu/yoshi20-02,,6,,2014-02-20,平成26年02月20日,,,,,,6,link,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#7,20ari-yatsu/yoshi20-02,,7,,2014-06-30,平成26年06月30日,,,,,,5,link,/council/20ari-yatsu/yoshi20-02.html
+20ari-yatsu/yoshi20-02#8,20ari-yatsu/yoshi20-02,,8,,2014-11-17,平成26年11月17日,,,,,,6,link,/council/20ari-yatsu/yoshi20-02.html
 20ari-yatsu/yoshi20-02#9,20ari-yatsu/yoshi20-02,,9,,2015-02-26,平成27年02月26日,10:00-12:00,,,,,7,link+pdf,/council/20ari-yatsu/yoshi20-02.html
 20ari-yatsu/yoshi20-02#11@2015-09-16,20ari-yatsu/yoshi20-02,,11,,2015-09-16,平成27年09月16日,,,,,,12,link,/council/20ari-yatsu/yoshi20-02.html
 20ari-yatsu/yoshi20-02#11,20ari-yatsu/yoshi20-02,,11,,2015-11-30,平成27年11月30日,10:00-12:00,,,,,16,link+pdf,/council/20ari-yatsu/yoshi20-02.html
@@ -2251,14 +2251,14 @@ former2013/13wild/yoshi13@2012-12-13,former2013/13wild/yoshi13,,,,2012-12-13,H24
 20ari-yatsu/yoshi20-02#15,20ari-yatsu/yoshi20-02,,15,,2016-09-15,平成28年09月15日,13:00-16:30,,,,,38,link+pdf,/council/20ari-yatsu/yoshi20-02.html
 20ari-yatsu/yoshi20-02#16,20ari-yatsu/yoshi20-02,,16,,2016-11-02,平成28年11月02日,13:30-16:30,,,,,39,link+pdf,/council/20ari-yatsu/yoshi20-02.html
 20ari-yatsu/yoshi20-02#17,20ari-yatsu/yoshi20-02,,17,,2016-11-25,平成28年11月25日,13:30-16:30,,,,,26,link+pdf,/council/20ari-yatsu/yoshi20-02.html
-20ari-yatsu/yoshi20-03#1,20ari-yatsu/yoshi20-03,,1,,2012-09-11,平成24年09月11日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#2,20ari-yatsu/yoshi20-03,,2,,2012-12-21,平成24年12月21日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#3,20ari-yatsu/yoshi20-03,,3,,2013-03-01,平成25年03月01日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#4,20ari-yatsu/yoshi20-03,,4,,2013-07-08,平成25年07月08日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#5,20ari-yatsu/yoshi20-03,,5,,2013-10-28,平成25年10月28日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#6,20ari-yatsu/yoshi20-03,,6,,2014-02-20,平成26年02月20日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#7,20ari-yatsu/yoshi20-03,,7,,2014-06-30,平成26年06月30日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
-20ari-yatsu/yoshi20-03#8,20ari-yatsu/yoshi20-03,,8,,2014-11-17,平成26年11月17日,,,,,,3,link,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#1,20ari-yatsu/yoshi20-03,,1,,2012-09-11,平成24年09月11日,10:00-12:00,,,,,16,link+pdf,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#2,20ari-yatsu/yoshi20-03,,2,,2012-12-21,平成24年12月21日,13:30-15:30,,,,,11,link+pdf,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#3,20ari-yatsu/yoshi20-03,,3,,2013-03-01,平成25年03月01日,10:00-12:00,,,,,10,link+pdf,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#4,20ari-yatsu/yoshi20-03,,4,,2013-07-08,平成25年07月08日,01:30-03:30,,,,,13,link+pdf,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#5,20ari-yatsu/yoshi20-03,,5,,2013-10-28,平成25年10月28日,01:30-03:30,,,,,8,link+pdf,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#6,20ari-yatsu/yoshi20-03,,6,,2014-02-20,平成26年02月20日,,,,,,9,link,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#7,20ari-yatsu/yoshi20-03,,7,,2014-06-30,平成26年06月30日,,,,,,7,link,/council/20ari-yatsu/yoshi20-03.html
+20ari-yatsu/yoshi20-03#8,20ari-yatsu/yoshi20-03,,8,,2014-11-17,平成26年11月17日,,,,,,7,link,/council/20ari-yatsu/yoshi20-03.html
 20ari-yatsu/yoshi20-03#9,20ari-yatsu/yoshi20-03,,9,,2015-02-26,平成27年02月26日,,,,,,7,link,/council/20ari-yatsu/yoshi20-03.html
 20ari-yatsu/yoshi20-03#10,20ari-yatsu/yoshi20-03,,10,,2015-09-16,平成27年09月16日,,,,,,16,link,/council/20ari-yatsu/yoshi20-03.html
 20ari-yatsu/yoshi20-03#11,20ari-yatsu/yoshi20-03,,11,,2015-11-30,平成27年11月30日,13:30-15:30,,,,,15,link+pdf,/council/20ari-yatsu/yoshi20-03.html
@@ -2338,7 +2338,7 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 36pet-junkan/yoshi36#5,36pet-junkan/yoshi36,,5,,2008-07-04,H20.07.04,,,,,,2,link,/council/36pet-junkan/yoshi36.html
 36pet-junkan/yoshi36#6,36pet-junkan/yoshi36,,6,,2009-05-28,H21.05.28,,,,,,2,link,/council/36pet-junkan/yoshi36.html
 36pet-junkan/yoshi36#7,36pet-junkan/yoshi36,,7,,2009-07-30,H21.07.30,,,,,,2,link,/council/36pet-junkan/yoshi36.html
-36pet-junkan/yoshi36#8,36pet-junkan/yoshi36,,8,,2010-03-24,H22.03.24,,,,,,2,link,/council/36pet-junkan/yoshi36.html
+36pet-junkan/yoshi36#8,36pet-junkan/yoshi36,,8,,2010-03-24,H22.03.24,10:00-12:00,,株式会社三菱総合研究所 2階 大会議室A,,,12,link+pdf,/council/36pet-junkan/yoshi36.html
 34asia-univ/yoshi34#1,34asia-univ/yoshi34,,1,,2007-07-23,H19.07.23,,,,,,1,link,/council/34asia-univ/yoshi34.html
 34asia-univ/yoshi34#2,34asia-univ/yoshi34,,2,,2007-08-27,H19.08.27,,,,,,1,link,/council/34asia-univ/yoshi34.html
 34asia-univ/yoshi34#3,34asia-univ/yoshi34,,3,,2007-09-20,H19.09.20,,,,,,1,link,/council/34asia-univ/yoshi34.html
@@ -2358,21 +2358,21 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 30kinyu/yoshi30#6,30kinyu/yoshi30,,6,,2006-06-19,H18.06.19,,,,,,1,link,/council/30kinyu/yoshi30.html
 30kinyu/yoshi30#7,30kinyu/yoshi30,,7,,2006-07-10,H18.07.10,,,,,,1,link,/council/30kinyu/yoshi30.html
 35hairyo-keiyaku/yoshi35/【ESCOワーキンググループ】#1@2007-09-05,35hairyo-keiyaku/yoshi35,【ESCOワーキンググループ】,1,,2007-09-05,平成19年9月5日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ESCOワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【ESCOワーキンググループ】,1,,2011-10-07,平成23年10月7日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ESCOワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【ESCOワーキンググループ】,1,,2011-10-07,平成23年10月7日,14:00-16:00,,,,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ESCOワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【ESCOワーキンググループ】,2,,2007-09-18,平成19年9月18日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ESCOワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【ESCOワーキンググループ】,3,,2007-10-02,平成19年10月2日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#1,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,1,,2013-08-26,平成25年8月26日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#2,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,2,,2013-10-02,平成25年10月2日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#3,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,3,,2013-11-28,平成25年11月28日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#1,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,1,,2013-08-08,平成25年8月8日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#2,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,2,,2013-10-11,平成25年10月11日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#3,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,3,,2013-12-06,平成25年12月6日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,1,,2011-10-04,平成23年10月4日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,2,,2011-10-25,平成23年10月25日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,3,,2011-11-18,平成23年11月18日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】#1,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,1,,2012-09-12,平成24年9月12日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】#2,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,2,,2012-11-08,平成24年11月8日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】@2012-06-28,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,,,2012-06-28,平成24年6月28日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#1,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,1,,2013-08-26,平成25年8月26日,,,,石井委員、大森委員、倉田委員、栗山委員、坂本委員(座長)、時田委員、永野委員 / (五十音順、敬称略) / ## 1.日時 / 平成25年8月26日(月)14:30~16:30 / ## 2.場所 / 三番町共有会議室 大会議室,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#2,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,2,,2013-10-02,平成25年10月2日,,,,石井委員、大森委員、倉田委員、栗山委員、坂本委員(座長)、時田委員、永野委員 / (五十音順、敬称略) / ## 1.日時 / 平成25年10月2日(水) 13時30分~15時50分 / ## 2.場所 / 法曹会館 富士の間,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ESCO専門委員会】#3,35hairyo-keiyaku/yoshi35,【ESCO専門委員会】,3,,2013-11-28,平成25年11月28日,,,,石井委員、大森委員、倉田委員、栗山委員、坂本委員(座長)、時田委員、永野委員 / (五十音順、敬称略) / ## 1.日時 / 平成25年11月28日(木) 15時~17時 / ## 2.場所 / 農林水産省三番町共用会議所大会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#1,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,1,,2013-08-08,平成25年8月8日,,,,小川委員、小林委員、坂井委員、鈴木委員(座長)、橋本委員 / (五十音順、敬称略) / ## 1.日時 / 平成25年8月8日(木) 15時~17時 / ## 2.場所 / 法曹会館 高砂の間,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#2,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,2,,2013-10-11,平成25年10月11日,,,,小川委員、小林委員、坂井委員、鈴木委員(座長)、橋本委員 / (五十音順、敬称略) / ## 1.日時 / 平成25年10月11日(金) 14時~16時 / ## 2.場所 / 農林水産省三番町共用会議所大会議室,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【地方公共団体普及促進専門委員会】#3,35hairyo-keiyaku/yoshi35,【地方公共団体普及促進専門委員会】,3,,2013-12-06,平成25年12月6日,10:00-12:00,,,小川委員、小林委員、坂井委員、鈴木委員(座長)、橋本委員 (五十音順、敬称略) / ## 1.日時 / 平成25年12月6日(金) 10時~12時 / ## 2.場所 / 中央合同庁舎第5号館 環境省第2・3会議室,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,1,,2011-10-04,平成23年10月4日,,,,大森委員、小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、浜野委員、平田委員、米谷委員(五十音順、敬称略) / オブザーバー: / 財団法人産業廃棄物処理事業振興財団 / ## 日時 / 平成23年10月4日(火)10時~12時00分 / ## 場所 / 経済産業省 別館1111号会議室,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,2,,2011-10-25,平成23年10月25日,10:00-12:00,,,大森委員、小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、浜野委員、平田委員、米谷委員(五十音順、敬称略) / ## 日時 / 平成23年10月25日(火)10時~12時 / ## 場所 / 経済産業省別館11階1111号会議室,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【廃棄物ワーキンググループ】,3,,2011-11-18,平成23年11月18日,10:00-12:00,,,大森委員、小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、浜野委員、平田委員、米谷委員(五十音順、敬称略) / ## 日時 / 平成23年11月18日(金)10時~12時 / ## 場所 / 中央合同庁舎第5号館22階 環境省第一会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】#1,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,1,,2012-09-12,平成24年9月12日,,,,小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、長谷川委員、浜野委員、米谷委員 / 欠席委員: / 大森委員 (五十音順、敬称略) / オブザーバー: / 公益財団法人産業廃棄物処理事業振興財団 / 出席省庁(テーブル): / 環境省廃棄物リサイクル対策課 / ## 日時 / 平成24年9月12日(水)10時~12時 / ## 場所 / 中央合同庁舎第5号館22階 環境省第一会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】#2,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,2,,2012-11-08,平成24年11月8日,,,,大森委員、小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、長谷川委員、浜野委員、 / 欠席委員: / 米谷委員 (五十音順、敬称略) / オブザーバー: / 公益財団法人産業廃棄物処理事業振興財団 / 出席省庁(テーブル): / 環境省廃棄物・リサイクル対策部産業廃棄物課 / ## 日時 / 平成24年11月8日(木)14時~16時 / ## 場所 / 経済産業省別館8階 825会議室,,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【廃棄物専門委員会】@2012-06-28,35hairyo-keiyaku/yoshi35,【廃棄物専門委員会】,,,2012-06-28,平成24年6月28日,,,,大森委員、小野寺委員、志村委員、辰巳委員、田中委員(座長)、長沢委員、仁井委員、浜野委員、米谷委員 / 欠席委員: / 長谷川委員 / (五十音順、敬称略) / ## 日時 / 平成24年6月28日(木) 10時~12時 / ## 場所 / 経済産業省別館10階1036号会議室,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【建築ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【建築ワーキンググループ】,1,,2007-09-13,平成19年9月13日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【建築ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【建築ワーキンググループ】,2,,2007-09-27,平成19年9月27日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【建築ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【建築ワーキンググループ】,3,,2007-10-04,平成19年10月4日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
@@ -2387,15 +2387,15 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/【建築物維持管理専門委員会】#1,35hairyo-keiyaku/yoshi35,【建築物維持管理専門委員会】,1,,2018-08-22,平成30年8月22日,10:00-12:00,,三田共用会議所 大会議室 C~E 事務局:本日はお忙しいところ御参集いただきまして、誠にありがとうございます。定刻 になりましたので、これより平成 30 年度第 1 回環境契約配慮法基本方針検討会建,興膳委員、成田委員、原委員、野城委員(座長) / 欠席委員:赤司委員、伊香賀委員 (五十音順、敬称略) / ## 議事録,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【建築物維持管理専門委員会】#2,35hairyo-keiyaku/yoshi35,【建築物維持管理専門委員会】,2,,2018-09-28,平成30年9月28日,13:30-15:30,,,赤司委員、伊香賀委員、興膳委員、成田委員、原委員、野城委員(座長) / (五十音順、敬称略) / ## 議事録,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【建築物維持管理専門委員会】#3,35hairyo-keiyaku/yoshi35,【建築物維持管理専門委員会】,3,,2018-10-19,平成30年10月19日,13:30-14:50,,農林水産省三番町共用会議所 第3・4会議室 事務局:本日はお忙しいところ御参集いただきまして、誠にありがとうございます。定刻 になりましたので、これより平成 30 年度環境配慮契約法基本方針検討会 第 3 回,興膳委員、成田委員、原委員、野城委員(座長) / 欠席委員:赤司委員、伊香賀委員 (五十音順、敬称略) / ## 議事録,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【法附則第２項に基づく専門委員会】#1,35hairyo-keiyaku/yoshi35,【法附則第２項に基づく専門委員会】,1,,2012-10-19,平成24年10月19日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【法附則第２項に基づく専門委員会】#2,35hairyo-keiyaku/yoshi35,【法附則第２項に基づく専門委員会】,2,,2012-12-05,平成24年12月5日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【法附則第２項に基づく専門委員会】#1,35hairyo-keiyaku/yoshi35,【法附則第２項に基づく専門委員会】,1,,2012-10-19,平成24年10月19日,10:00-12:00,,,石井委員、蔵品委員、鈴木委員(座長)、鈴木委員、永野委員(五十音順、敬称略) / ## 1.日時 / 平成24年10月19日(金)10時00分~12時00分 / ## 2.場所 / 経済産業省別館11階1111号会議室,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【法附則第２項に基づく専門委員会】#2,35hairyo-keiyaku/yoshi35,【法附則第２項に基づく専門委員会】,2,,2012-12-05,平成24年12月5日,14:00-16:00,,,石井委員、蔵品委員、鈴木委員(座長)、鈴木委員、永野委員(五十音順、敬称略) / ## 1.日時 / 平成24年12月5日(水)14時00分~16時00分 / ## 2.場所 / 経済産業省別館10階1014号会議室,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#1@2007-09-10,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,1,,2007-09-10,平成19年9月10日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#1@2008-10-02,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,1,,2008-10-02,平成20年10月2日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,1,,2010-09-24,平成22年9月24日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,1,,2010-09-24,平成22年9月24日,,,,和泉澤委員、大野委員、杉本委員、大聖座長、平野委員、本川委員、圓山委員、和田委員(五十音順、敬称略) / オブザーバー: / 経済産業省製造産業局自動車課長補佐、国土交通省自動車交通局技術安全部環境課長 / ## 日時 / 平成22年9月24日(金)15:00~16:40 / ## 場所 / 経済産業省別館1111会議室 / ## 1.開会,,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#2@2007-09-25,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,2,,2007-09-25,平成19年9月25日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,2,,2010-10-20,平成22年10月20日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,2,,2010-10-20,平成22年10月20日,,,,和泉澤委員、杉本委員、大聖座長、平野委員、本川委員、鎌田氏(圓山委員代理)、和田委員(五十音順、敬称略) / 欠席委員: / 大野委員 / オブザーバー: / 経済産業省製造産業局自動車課長補佐、国土交通省自動車交通局技術安全部環境課地球温暖化対策室長 / ## 日時 / 平成22年10月20日(水)13:00~15:00 / ## 場所 / 中央合同庁舎第4号館108号会議室 / ## 1.開会,,6,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#3@2007-10-03,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,3,,2007-10-03,平成19年10月3日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,3,,2010-11-22,平成22年11月22日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【自動車ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【自動車ワーキンググループ】,3,,2010-11-22,平成22年11月22日,,,,大野委員、杉本委員、大聖座長、平野委員、本川委員、圓山委員、和田委員(五十音順、敬称略) / 欠席委員: / 和泉澤委員 / オブザーバー: / 経済産業省製造産業局自動車課長補佐、国土交通省自動車交通局技術安全部環境課地球温暖化対策室長 / ## 日時 / 平成22年11月22日(月)10:30~11:40 / ## 場所 / 経済産業省別館1111号会議室 / ## 1.開会,,5,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【船舶ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【船舶ワーキンググループ】,1,,2009-10-01,平成21年10月1日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【船舶ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【船舶ワーキンググループ】,2,,2009-10-28,平成21年10月28日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【船舶ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【船舶ワーキンググループ】,3,,2009-11-20,平成21年11月20日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
@@ -2407,7 +2407,7 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/【電力ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【電力ワーキンググループ】,1,,2009-09-17,平成21年9月17日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【電力ワーキンググループ】,2,,2007-09-12,平成19年9月12日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【電力ワーキンググループ】,3,,2007-09-27,平成19年9月27日,,,,,,3,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2012-08-29,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2012-08-29,平成24年8月29日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2012-08-29,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2012-08-29,平成24年8月29日,,,,遠藤委員、小川委員、釜谷委員、酒井委員、松村委員、山地委員(座長) / (五十音順、敬称略) / ## 1.日時 / 平成24年8月29日(水)10時~12時 / ## 2.場所 / 経済産業省別館8階825号会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2016-07-12,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2016-07-12,平成28年7月12日,10:00-12:00,,,秋山委員、大野委員、小川(芳)委員、小川(喜)委員、髙村委員、辰巳委員、山地委員(座長) / 欠席委員:藤野委員、松村委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2017-08-29,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2017-08-29,平成29年8月29日,13:00-14:10,,,大野委員、小川(喜)委員、竹廣委員、辰巳委員、藤野委員、松村委員、山地委員(座長) / 欠席委員:小川(芳)委員、髙村委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2018-08-02,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2018-08-02,平成30年8月2日,10:00-12:00,,金融庁 13 階 共用第 1 特別会議室 事務局:本日はお忙しいところお集まりいただきまして、誠にありがとうございます。定 刻になりましたので、これより平成 30 年度環境配慮契約法基本方針検討会電力専門,大野委員、小川(芳)委員、小川(喜)委員、髙村委員、竹廣委員、 / 辰巳委員、藤野委員、松村委員、山地委員(座長) (五十音順、敬称略) / ## 議事録,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
@@ -2419,7 +2419,7 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2024-08-22,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2024-08-22,令和6年8月22日,15:00-17:00,,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところ、お時間をいただきまして、誠にありがとうございます。 定刻になりましたので、これより令和 6 年度第 1 回環境配慮契約法基本方針検討会,岩船委員、小川委員、髙村委員、藤野委員、松田委員、松村委員(座長) / 横川委員、米山委員 (五十音順、敬称略),,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1@2025-07-04,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2025-07-04,令和7年7月4日,09:30-11:30,資料1 | 令和7年度環境配慮契約法基本方針検討会 電力専門委員会委員名簿資料2 | 電気の供給を受ける契約における総合評価落札方式の導入について資料3 | 令和7年度環境配慮契約基本方針等検討スケジュール(案)参考資料 | 令和7年度環境配慮契約法基本方針検討会開催要領## 傍聴方法本委員会は、動画チャンネルでライブ配信を行います。【配信URL】https://youtube.com/live/q6BVuaYgn90?feature=share## 議事録議事録【418KB】,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところ、お時間をいただきまして、誠にありがとうございます。定刻 になりましたので、これより令和 7 年度第 1 回環境配慮契約法基本方針検討会電力専門,岩船委員、小川委員、髙村委員、藤野委員、松田委員、松村委員(座長)、 / 横川委員、米山委員(五十音順),,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#1,35hairyo-keiyaku/yoshi35,【電力専門委員会】,1,,2026-05-29,令和8年5月29日,09:00-10:30,資料1 | 令和8年度環境配慮契約法基本方針検討会電力専門委員会委員名簿資料2 | 電気の供給を受ける契約における総合評価落札方式の導入について資料3 | 令和8年度の検討事項及びスケジュール(案)参考資料1 | 環境配慮契約法基本方針(2026年3月)参考資料2 | 環境配慮契約法基本方針 関連資料(抜粋)―電気の供給を受ける契約―(2026年3月)参考資料3 | 契約書類のひな型(電気の供給を受ける契約)## 傍聴方法本委員会は、動画チャンネルでライブ配信を行います。【配信URL】https://www.youtube.com/live/PiETWmQp048## 議事録議事録【398KB】,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところ、お時間をいただきまして、誠にありがとうございます。定刻 になりましたので、これより令和 8 年度第 1 回環境配慮契約法基本方針検討会電力専門,岩船委員、小川委員、斎藤委員、藤野委員、松村委員(座長)、松本委員、 / 横川委員、米山委員(五十音順),,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2012-10-02,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2012-10-02,平成24年10月2日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2012-10-02,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2012-10-02,平成24年10月2日,09:30-11:30,,,遠藤委員、小川委員、釜谷委員、酒井委員、松村委員、山地委員(座長) (五十音順、敬称略) / ## 1.日時 / 平成24年10月2日(火)9時30分~11時30分 / ## 2.場所 / 経済産業省別館10階1014号会議室,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2016-08-25,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2016-08-25,平成28年8月25日,10:00-12:00,,,秋山委員、大野委員、小川(喜)委員、髙村委員、辰巳委員、藤野委員、松村委員、山地委員(座長) / 欠席委員:小川(芳)委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2017-09-28,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2017-09-28,平成29年9月28日,09:30-11:00,,,大野委員、小川(芳)委員、竹廣委員、髙村委員、辰巳委員、松村委員、山地委員(座長) / 参考人 :電気事業連合会 立地環境部副部長 小野瀬氏 / 欠席委員:小川(喜)委員、藤野委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2018-09-11,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2018-09-11,平成30年9月11日,10:00-12:00,,経済産業省別館 11 階 1111 各省庁共用会議室 事務局:本日はお忙しいところ御参集いただきまして、誠にありがとうございます。定刻 になりましたので、これより平成 30 年度環境配慮契約法基本方針検討会 電力専門,小川(喜)委員、髙村委員、竹廣委員、辰巳委員、松村委員、山地委員(座長) / 欠席委員:大野委員、小川(芳)委員、藤野委員 (五十音順、敬称略) / ## 議事録,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
@@ -2431,7 +2431,7 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2024-09-13,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2024-09-13,令和6年9月13日,10:00-12:00,,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところ、お時間をいただきまして、誠にありがとうございます。 定刻になりましたので、これより令和 6 年度第 2 回環境配慮契約法基本方針検討会,岩船委員、小川委員、髙村委員、藤野委員、松田委員、松村委員(座長) / 横川委員、米山委員 (五十音順、敬称略),,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2@2025-09-10,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2025-09-10,令和7年9月10日,09:00-11:00,資料1 | 令和7年度環境配慮契約法基本方針検討会 電力専門委員会委員名簿資料2 | 電気の供給を受ける契約における総合評価落札方式導入について資料3 | 令和6年度における電気の供給を受ける契約の締結実績について【暫定版】資料4 | 令和7年度環境配慮契約法基本方針等検討スケジュール(案)## 傍聴方法本委員会は、動画チャンネルでライブ配信を行います。【配信URL】https://youtube.com/live/EoC0NqMKnMs?feature=share## 議事録議事録【429KB】,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところ、お時間をいただきまして、誠にありがとうございます。定刻 になりましたので、これより令和 7 年度第 2 回環境配慮契約法基本方針検討会電力専門,岩船委員、小川委員、髙村委員、藤野委員、松田委員、松村委員(座長)、 / 横川委員、米山委員 (五十音順),,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#2,35hairyo-keiyaku/yoshi35,【電力専門委員会】,2,,2026-11-13,令和8年11月13日,10:00-12:00,資料1 | 令和8年度環境配慮契約法基本方針検討会電力専門委員会委員名簿資料2 | 総合評価落札方式の実施状況等について資料3 | 令和7年度における電気の供給を受ける契約の締結実績について【暫定版】資料4 | 令和8年度環境配慮契約法基本方針等検討スケジュール(案)参考資料 | 環境配慮契約法基本方針解説資料(電気の供給を受ける契約(抜粋))## 傍聴方法本委員会は、動画チャンネルでライブ配信を行います。【配信URL】https://youtube.com/live/oxHWwMa4E9## 議事録※会議終了後に掲載いたします。,,,,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【電力専門委員会】#3@2012-11-06,35hairyo-keiyaku/yoshi35,【電力専門委員会】,3,,2012-11-06,平成24年11月6日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【電力専門委員会】#3@2012-11-06,35hairyo-keiyaku/yoshi35,【電力専門委員会】,3,,2012-11-06,平成24年11月6日,10:00-12:00,,,遠藤委員、小川委員、釜谷委員、酒井委員、松村委員、山地委員(座長) (五十音順、敬称略) / ## 1.日時 / 平成24年11月6日(火)10時~12時 / ## 2.場所 / 経済産業省別館8階825号会議室,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#3@2016-10-17,35hairyo-keiyaku/yoshi35,【電力専門委員会】,3,,2016-10-17,平成28年10月17日,13:30-15:30,,,秋山委員、大野委員、小川(芳)委員、小川(喜)委員、髙村委員、辰巳委員、松村委員、山地委員(座長) / 欠席委員:藤野委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#3@2017-10-19,35hairyo-keiyaku/yoshi35,【電力専門委員会】,3,,2017-10-19,平成29年10月19日,09:30-11:15,,,大野委員、小川(喜)委員、竹廣委員、髙村委員、辰巳委員、藤野委員、松村委員、山地委員(座長) / 欠席委員:小川(芳)委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#3@2018-10-17,35hairyo-keiyaku/yoshi35,【電力専門委員会】,3,,2018-10-17,平成30年10月17日,15:30-17:00,,,大野委員、小川(芳)委員、小川(喜)委員、竹廣委員、辰巳委員、松村委員、山地委員(座長) / 欠席委員:髙村委員、藤野委員 (五十音順、敬称略) / ## 議事録,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
@@ -2442,13 +2442,13 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/【電力専門委員会】#4,35hairyo-keiyaku/yoshi35,【電力専門委員会】,4,,2019-03-20,平成31年3月20日,10:00-11:30,,環境省第1会議室,大野委員、小川(芳)委員、小川(喜)委員、辰巳委員、藤野委員、 / 松村委員、山地委員(座長) / 池田氏(参考人) / 欠席委員:髙村委員、竹廣委員 (五十音順、敬称略) / ## 議事録,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#1@2008-10-07,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,1,,2008-10-07,平成20年10月7日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#1@2009-11-18,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,1,,2009-11-18,平成21年11月18日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,1,,2010-09-16,平成22年9月16日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#1,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,1,,2010-09-16,平成22年9月16日,,,,秋鹿委員(座長)、一條委員、川村委員、後藤委員、斉藤委員、千葉委員、樋口委員、古川委員(五十音順、敬称略) / オブザーバー: / 経済産業省 商務情報政策局情報通信機器課長 / ## 日時 / 平成22年9月16日(木)9時~11時 / ## 場所 / 経済産業省別館8階 827号会議室 / ## 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#2@2008-10-24,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,2,,2008-10-24,平成20年10月24日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#2@2009-12-18,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,2,,2009-12-18,平成21年12月18日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,2,,2010-11-09,平成22年11月9日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#2,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,2,,2010-11-09,平成22年11月9日,,,,秋鹿委員(座長)、一條委員、川村委員、後藤委員、斉藤委員、千葉委員、樋口委員、古川委員(五十音順、敬称略) / オブザーバー: / 経済産業省 商務情報政策局情報通信機器課長 / ## 日時 / 平成22年11月9日(火)10時~12時 / ## 場所 / 中央合同庁舎第4号館 108号会議室,,5,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#3@2008-11-13,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,3,,2008-11-13,平成20年11月13日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#3@2010-01-19,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,3,,2010-01-19,平成22年1月19日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,3,,2010-12-14,平成22年12月14日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#3@2010-01-19,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,3,,2010-01-19,平成22年1月19日,10:00-11:20,,,秋鹿委員(座長)、一條委員、伊藤委員、川村委員、後藤委員、斉藤委員、樋口委員、古川委員(五十音順、敬称略) / ## 日時 / 平成22年1月19日(火)10時00分~11時20分 / ## 場所 / 中央合同庁舎5号館 環境省第1会議室 / ## 1.開会及びあいさつ,,5,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/【ＯＡ機器ワーキンググループ】#3,35hairyo-keiyaku/yoshi35,【ＯＡ機器ワーキンググループ】,3,,2010-12-14,平成22年12月14日,,,,秋鹿座長:委員(座長)、一條委員、川村委員、後藤委員、斉藤委員、千葉委員、樋口委員、古川委員 (五十音順、敬称略) / オブザーバー: / 経済産業省 商務情報政策局情報通信機器課長、 / 社団法人 電子情報技術産業協会 岩崎氏 / ## 日時 / 平成22年12月14日(火)9時~11時 / ## 場所 / 中央合同庁舎第5号館 環境省第1会議室 / ## 1.開会,,4,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/検討会議事次第資料#1@2019-10-02,35hairyo-keiyaku/yoshi35,検討会議事次第資料,1,,2019-10-02,令和元年10月2日,16:00-17:50,,中央合同庁舎第 5 号館 22 階 環境省第 1 会議室,秋鹿委員、赤司委員、田中委員、原委員、藤野委員、野城委員、山地委員、 / 山本委員(座長) / 欠席委員:大聖委員 (五十音順、敬称略) / ## 議事録,,13,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/検討会議事次第資料#1@2020-08-17,35hairyo-keiyaku/yoshi35,検討会議事次第資料,1,,2020-08-17,令和2年8月17日,,,,,,9,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/検討会議事次第資料#1@2021-08-03,35hairyo-keiyaku/yoshi35,検討会議事次第資料,1,,2021-08-03,令和3年8月3日,13:00-14:30,,インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局: 本日はお忙しいところお時間をいただきまして、誠にありがとうございます。定刻に なりましたので、これより令和 3 年度第 1 回環境配慮契約法基本方針検討会を開催いた,梅田委員(座長)、大聖委員、田中委員、藤野委員、野城委員、山地委員 / 欠席委員:秋鹿委員、赤司委員、原委員 / (五十音順、敬称略),,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
@@ -2472,32 +2472,32 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 35hairyo-keiyaku/yoshi35/検討会議事次第資料#3,35hairyo-keiyaku/yoshi35,検討会議事次第資料,3,,2025-12-26,令和7年12月26日,10:00-12:00,資料1 | 令和7年度環境配慮契約法基本方針検討会委員名簿資料2 | 電気の供給を受ける契約における総合評価落札方式の導入について資料3 | 国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針(改定案)資料4 | 電気の供給を受ける契約に関する基本方針解説資料(案)資料5ー1 | 建築物懇談会における検討事項等について(案)ー建築物懇談会取りまとめー資料5-2 | エネルギー消費量・温室効果ガス排出量の原単位によるベンチマーク指標(案)ー令和6年度実績データによる追加・更新ー資料6 | 令和7年度環境配慮契約法基本方針等検討スケジュール(案)資料7 | 令和8年度における環境配慮契約法基本方針等の検討方針・課題等について(案)参考資料1 | 電気の供給を受ける契約における総合評価落札方式の導入について -第3回電力専門委員会資料-参考資料2 | 建築物の維持管理に係る環境配慮契約のチェックリスト参考資料3 | 環境配慮契約のチェックリストの説明資料(イメージ)参考資料4 | 建築物の維持管理に関する契約 令和6年度実績調査票参考資料5 | 国及び独立行政法人等における環境配慮契約の締結実績について参考資料6 | 環境配慮契約による環境負荷低減効果の試算について## 傍聴方法本委員会は、動画チャンネルでライブ配信を行います。配信URLは以下のとおりです。https://youtube.com/live/TGr06mDE4GE?feature=share## 議事録議事録[456KB],インテージ秋葉原ビル 12 階会議室及び Web 会議 事務局:本日はお忙しいところ、ご参集いただきまして、誠にありがとうございます。定刻 になりましたので、これより令和 7 年度第 3 回環境配慮契約法基本方針検討会を,赤司委員、梅田委員(座長)、大聖委員、藤井委員、藤野委員、松村委員、野城委 / 員 (五十音順),,17,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1@2008-08-18,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2008-08-18,平成20年8月18日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1@2009-07-29,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2009-07-29,平成21年7月29日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#1@2010-09-08,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2010-09-08,平成22年9月8日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#1@2011-08-12,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2011-08-12,平成23年8月12日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#1@2012-07-12,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2012-07-12,平成24年7月12日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#1@2013-07-26,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2013-07-26,平成25年7月26日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#1@2014-09-01,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2014-09-01,平成26年9月1日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#1@2010-09-08,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2010-09-08,平成22年9月8日,,,,秋鹿委員、碓井委員、坂本委員、鈴木委員、野城委員、山本委員(座長)(五十音順、敬称略) / 欠席委員: / 乙間委員、大聖委員、山地委員 / ## 日時 / 平成22年9月8日(水)10:00~11:40 / ## 場所 / 中央合同庁舎第5号館22階 環境省第1会議室 / ## 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#1@2011-08-12,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2011-08-12,平成23年8月12日,,,,秋鹿委員、碓井委員、乙間委員、坂本委員、鈴木委員、大聖委員、田中委員、山地委員、山本委員(座長) / 欠席委員: / 野城委員 / (五十音順、敬称略) / ## 日時 / 平成23年8月12日(金)10時~11時30分 / ## 場所 / 中央合同庁舎 第5号館22階 環境省第1会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#1@2012-07-12,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2012-07-12,平成24年7月12日,,,,秋鹿委員、碓井委員、乙間委員、坂本委員、鈴木委員、田中委員、野城委員、 山地委員、山本委員(座長) / 欠席委員: / 大聖委員 (五十音順、敬称略) / ## 1.日時 / 平成24年7月12日(木)14時~16時 / ## 2.場所 / 中央合同庁舎第7号館13階 共用会議室1320室,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#1@2013-07-26,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2013-07-26,平成25年7月26日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、大聖委員、山本委員(座長) / 欠席委員: / 欠席委員:田中委員、野城委員、 山地委員 (五十音順、敬称略) / ## 1.日時 / 平成25年7月26日(木)14時~16時 / ## 2.場所 / 中央合同庁舎第5号館22階 環境省第1会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#1@2014-09-01,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2014-09-01,平成26年9月1日,14:00-15:30,,,秋鹿委員、赤司委員、乙間委員、鈴木委員、大聖委員、田中委員、野城委員、山本委員(座長) / 欠席委員:山地委員 (五十音順、敬称略) / ## 議事録 / 事務局,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1@2015-09-11,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2015-09-11,平成27年9月11日,13:30-15:00,,,秋鹿委員、鈴木委員、大聖委員、田中委員、藤野委員、野城委員、山地委員、 山本委員(座長) / 欠席委員:赤司委員 / (五十音順、敬称略) / ## 議事録,,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1@2016-07-06,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2016-07-06,平成28年7月6日,10:00-11:05,,,秋鹿委員、鈴木委員、大聖委員、山地委員、山本委員(座長) / 欠席委員:赤司委員、田中委員、藤野委員、野城委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,7,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1@2017-08-17,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2017-08-17,平成29年8月17日,14:00-15:30,,,秋鹿委員、赤司委員、大聖委員、田中委員、原委員、野城委員、山地委員、山本委員(座長) / 欠席委員:藤野委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,8,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#1,35hairyo-keiyaku/yoshi35,議事次第資料,1,,2018-06-25,平成30年6月25日,16:00-17:30,,,赤司委員、大聖委員、田中委員、原委員、藤野委員、野城委員、山地委員、山本委員(座長) / 欠席委員:秋鹿委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2@2008-11-27,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2008-11-27,平成20年11月27日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2@2009-12-01,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2009-12-01,平成21年12月1日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#2@2010-11-24,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2010-11-24,平成22年11月24日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#2@2011-12-02,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2011-12-02,平成23年12月2日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#2@2012-11-29,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2012-11-29,平成24年11月29日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#2@2013-10-31,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2013-10-31,平成25年10月31日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#2@2014-12-18,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2014-12-18,平成26年12月18日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#2@2010-11-24,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2010-11-24,平成22年11月24日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、大聖委員、野城委員、山本委員(座長) / 欠席委員: / 碓井委員、山地委員 / (五十音順、敬称略) / ## 日時 / 平成22年11月24日(水)14時~16時 / ## 場所 / 経済産業省別館 1111号会議室 / ## 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#2@2011-12-02,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2011-12-02,平成23年12月2日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、田中委員、山地委員、山本委員(座長) / 欠席委員: / 碓井委員、大聖委員、野城委員 (五十音順、敬称略) / ## 日時 / 平成23年12月2日(金)10時~11時30分 / ## 場所 / 経済産業省別館1111号会議室,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#2@2012-11-29,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2012-11-29,平成24年11月29日,,,,秋鹿委員、碓井委員、乙間委員、田中委員、野城委員、山地委員、山本委員(座長) / 欠席委員: / 坂本委員、鈴木委員、大聖委員 (五十音順、敬称略) / ## 1.日時 / 平成24年11月29日(木)13時~14時30分 / ## 2.場所 / 経済産業省別館10階 1014号会議室,,10,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#2@2013-10-31,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2013-10-31,平成25年10月31日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、大聖委員、田中委員、山地委員、山本委員(座長) / 欠席委員: / 野城委員 (五十音順、敬称略) / ## 1.日時 / 平成25年10月31日(木) 10時~11時40分 / ## 2.場所 / 中央合同庁舎第5号館22階 環境省第1会議室,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#2@2014-12-18,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2014-12-18,平成26年12月18日,13:00-14:30,,,,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2@2015-11-11,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2015-11-11,平成27年11月11日,13:00-14:35,,,秋鹿委員、赤司委員、鈴木委員、大聖委員、田中委員、藤野委員、山地委員、 山本委員(座長) / 欠席委員:野城委員 / (五十音順、敬称略) / ## 議事録,,6,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2@2016-10-26,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2016-10-26,平成28年10月26日,14:00-16:00,,,秋鹿委員、赤司委員、鈴木委員、田中委員、山地委員、山本委員(座長) / 欠席委員:大聖委員、藤野委員、野城委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2@2017-10-30,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2017-10-30,平成29年10月30日,14:00-15:40,,,秋鹿委員、田中委員、原委員、野城委員、山地委員、山本委員(座長) / 欠席委員:赤司委員、大聖委員、藤野委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#2,35hairyo-keiyaku/yoshi35,議事次第資料,2,,2018-10-29,平成30年10月29日,13:00-15:00,,,赤司委員、大聖委員、原委員、野城委員、山地委員、山本委員(座長) / 欠席委員:秋鹿委員、田中委員、藤野委員 (五十音順、敬称略) / ## 議事録,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#3@2009-01-27,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2009-01-27,平成21年1月27日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#3@2010-01-21,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2010-01-21,平成22年1月21日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#3@2011-01-05,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2011-01-05,平成23年1月5日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#3@2012-01-13,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2012-01-13,平成24年1月13日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#3@2013-01-11,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2013-01-11,平成25年1月11日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
-35hairyo-keiyaku/yoshi35/議事次第資料#3@2013-12-19,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2013-12-19,平成25年12月19日,,,,,,2,link,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#3@2010-01-21,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2010-01-21,平成22年1月21日,,,,秋鹿委員、碓井委員、大聖委員、坂本委員、鈴木委員、山本委員(座長) / 欠席委員: / 乙間委員、千田委員、野城委員、山地委員 (五十音順、敬称略) / ## 日時 / 平成22年1月21日(木)14時00分~16時00分 / ## 場所 / 中央合同庁舎4号館1階 108会議室 / ## 1.開会,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#3@2011-01-05,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2011-01-05,平成23年1月5日,,,,秋鹿委員、碓井委員、乙間委員、坂本委員、鈴木委員、大聖委員、山本委員(座長) / 欠席委員: / 野城委員、山地委員 / (五十音順、敬称略) / ## 日時 / 平成23年1月5日(水)10時~12時 / ## 場所 / 中央合同庁舎第5号館 環境省第一会議室 / ## 1.開会,,11,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#3@2012-01-13,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2012-01-13,平成24年1月13日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、田中委員、野城委員、山地委員、 山本委員(座長) / 欠席委員: / 碓井委員、大聖委員 (五十音順、敬称略) / ## 1.日時 / 平成24年1月13日(金)10時5分~11時30分 / ## 2.場所 / 中央合同庁舎第5号館 環境省第1会議室,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#3@2013-01-11,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2013-01-11,平成25年1月11日,,,,秋鹿委員、乙間委員、坂本委員、鈴木委員、田中委員、山地委員、山本委員(座長) / 欠席委員: / 碓井委員、大聖委員、野城委員(五十音順、敬称略) / ## 1.日時 / 平成25年1月11日(金)10時~12時 / ## 2.場所 / 農林水産省三番町共用会議所 大会議室,,13,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
+35hairyo-keiyaku/yoshi35/議事次第資料#3@2013-12-19,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2013-12-19,平成25年12月19日,,,,乙間委員、坂本委員、鈴木委員、大聖委員、田中委員、野城委員、山地委員、山本委員(座長) / 欠席委員: / 秋鹿委員 (五十音順、敬称略) / ## 1.日時 / 平成25年12月19日(木) 15時~17時 / ## 2.場所 / 経済産業省別館312号会議室,,14,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#3@2016-01-20,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2016-01-20,平成28年1月20日,15:00-16:20,,,秋鹿委員、赤司委員、鈴木委員、大聖委員、田中委員、野城委員、山地委員、 山本委員(座長) / 欠席委員:藤野委員 / (五十音順、敬称略) / ## 議事録,,9,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#3@2016-12-21,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2016-12-21,平成28年12月21日,10:00-12:00,,,秋鹿委員、大聖委員、藤野委員、野城委員、山地委員、山本委員(座長) / 欠席委員:赤司委員、鈴木委員、田中委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
 35hairyo-keiyaku/yoshi35/議事次第資料#3@2017-12-15,35hairyo-keiyaku/yoshi35,議事次第資料,3,,2017-12-15,平成29年12月15日,14:00-15:45,,,秋鹿委員、赤司委員、大聖委員、原委員、藤野委員、野城委員、山地委員、山本委員(座長) / 欠席委員:田中委員 / (五十音順、敬称略) / ## 議事録 / ### 1.開会,,12,link+pdf,/council/35hairyo-keiyaku/yoshi35.html
@@ -2573,20 +2573,20 @@ regional_symbiosis#1,regional_symbiosis,,1,第一回,2026-03-18,令和８年３�
 37ghg-mieruka/yoshi37/◆委員名簿#3,37ghg-mieruka/yoshi37,◆委員名簿,3,,2009-03-02,H21.03.02,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆委員名簿#3@2009-10-08,37ghg-mieruka/yoshi37,◆委員名簿,3,,2009-10-08,H21.10.08,,,,,,2,link,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆委員名簿#4,37ghg-mieruka/yoshi37,◆委員名簿,4,,2009-06-25,H21.06.25,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#4@2010-03-17,37ghg-mieruka/yoshi37,◆委員名簿,4,,2010-03-17,H22.03.17,,,,,,2,link,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#4@2010-03-17,37ghg-mieruka/yoshi37,◆委員名簿,4,,2010-03-17,H22.03.17,13:00-15:00,,ホテルルポール麹町2階 「サファイア」,【委員】安井座長、青柳委員、一方井委員、上妻委員、辰巳委員、本藤委員、森口委員(欠席:齋藤委員) / 【環境省】高橋地球温暖化対策課長、杉本課長補佐、水原係長 / 【傍聴者】全41名(一般:32名、報道関係:3名、他省庁:3名),,12,link+pdf,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆委員名簿#5,37ghg-mieruka/yoshi37,◆委員名簿,5,,2009-10-20,H21.10.20,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#5@2010-11-01,37ghg-mieruka/yoshi37,◆委員名簿,5,,2010-11-01,H22.11.01,,,,,,2,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#6,37ghg-mieruka/yoshi37,◆委員名簿,6,,2010-01-25,H22.01.25,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#6@2010-11-17,37ghg-mieruka/yoshi37,◆委員名簿,6,,2010-11-17,H22.11.17,,,,,,2,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#7,37ghg-mieruka/yoshi37,◆委員名簿,7,,2010-03-17,H22.03.17,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#7@2011-03-09,37ghg-mieruka/yoshi37,◆委員名簿,7,,2011-03-09,H23.03.09,,,,,,2,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#8,37ghg-mieruka/yoshi37,◆委員名簿,8,,2010-11-01,H22.11.01,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆委員名簿#9,37ghg-mieruka/yoshi37,◆委員名簿,9,,2011-01-26,H23.01.26,,,,,,3,link,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#5@2010-11-01,37ghg-mieruka/yoshi37,◆委員名簿,5,,2010-11-01,H22.11.01,10:00-12:15,,アルカディア市ヶ谷 7階 「白根」,【委員】 / 安井座長、青柳委員、上妻委員、本藤委員、森口委員 / (欠席:一方井委員、辰巳委員) / 【環境省】 / 地球温暖化対策課 杉本課長補佐、福井係長、小澤環境専門調査員 / (欠席:地球温暖化対策課 高橋課長) / 【事業者】 / 15名(7事業者・団体),,5,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#6,37ghg-mieruka/yoshi37,◆委員名簿,6,,2010-01-25,H22.01.25,10:00-12:00,,,,,6,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#6@2010-11-17,37ghg-mieruka/yoshi37,◆委員名簿,6,,2010-11-17,H22.11.17,10:00-12:15,,株式会社三菱総合研究所 4階 会議室(CR-C),【委員】 / 森口座長(代理)、青柳委員、上妻委員、辰巳委員、本藤委員 / (欠席:安井座長、一方井委員) / 【環境省】 / 地球温暖化対策課 高橋課長、杉本課長補佐、福井係長、小澤環境専門調査員 / 【事業者】 / 16名(7事業者・団体),,5,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#7,37ghg-mieruka/yoshi37,◆委員名簿,7,,2010-03-17,H22.03.17,10:00-12:00,,,,,10,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#7@2011-03-09,37ghg-mieruka/yoshi37,◆委員名簿,7,,2011-03-09,H23.03.09,15:30-18:00,,株式会社三菱総合研究所 4階 会議室(CR-A),【委員】 / 安井座長、青柳委員、一方井委員、上妻委員、本藤委員、森口委員 (欠席:辰巳委員) / 【環境省】 / 地球温暖化対策課 高橋課長、杉本課長補佐、福井係長、小澤環境専門調査員 / 【事業者】 / 17名(7事業者),,4,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#8,37ghg-mieruka/yoshi37,◆委員名簿,8,,2010-11-01,H22.11.01,13:00-15:00,,,,,7,link+pdf,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆委員名簿#9,37ghg-mieruka/yoshi37,◆委員名簿,9,,2011-01-26,H23.01.26,10:00-12:00,,,,,7,link+pdf,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#1,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,1,,2008-07-01,H20.07.01,,,,,,1,link,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#2,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,2,,2008-08-11,H20.08.11,,,,,,1,link,/council/37ghg-mieruka/yoshi37.html
 37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#3,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,3,,2008-09-08,H20.09.08,,,,,,1,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#4,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,4,,2010-03-30,H22.03.30,,,,,,1,link,/council/37ghg-mieruka/yoshi37.html
-37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#5,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,5,,2010-10-14,H22.10.14,,,,,,1,link,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#4,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,4,,2010-03-30,H22.03.30,,,,,,11,link,/council/37ghg-mieruka/yoshi37.html
+37ghg-mieruka/yoshi37/◆議事要旨・議事録一覧#5,37ghg-mieruka/yoshi37,◆議事要旨・議事録一覧,5,,2010-10-14,H22.10.14,,,,,,7,link,/council/37ghg-mieruka/yoshi37.html
 39yoki-flow/yoshi39#1,39yoki-flow/yoshi39,,1,,2008-07-30,H20.07.30,,,,,,1,link,/council/39yoki-flow/yoshi39.html
 39yoki-flow/yoshi39#2,39yoki-flow/yoshi39,,2,,2008-12-09,H20.12.09,,,,,,1,link,/council/39yoki-flow/yoshi39.html
 39yoki-flow/yoshi39#3,39yoki-flow/yoshi39,,3,,2009-03-16,H21.03.16,,,,,,1,link,/council/39yoki-flow/yoshi39.html
