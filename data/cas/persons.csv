@@ -4,7 +4,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 七条浩二,七條浩二,,full_name,sozei,sozei,,内閣官房  行政改革・効率化推進事務局⾧,0,,
 三村淳,三村淳,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,文部科学省 大臣官房国際課長,0,,
 三毛兼承,三毛兼承,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,4,2026-04-27,2026-10-27
-三浦,三浦,,full_name,kenkouiryou,kenkouiryou,,（株）産業革新機構 専務取締役,0,,
 上原明,上原明,,full_name,souyakuryoku,souyakuryoku,,大正製薬株式会社取締役会長,0,,
 上山康博,上山康博,,full_name,kanko_vision,kanko_vision,,株式会社百戦錬磨 代表取締役社長 | 一般社団法人日本ファームステイ協会代表理事・株式会社百戦錬磨代表取締役社長 | 株式会社百戦錬磨代表取締役社長,4,2016-10-18,2019-03-13
 上山隆大,上山隆大,,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,,政策研究大学院大学 客員教授,0,,
@@ -27,11 +26,11 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 中林一樹,中林一樹,,full_name,resilience,resilience,,明治大学危機管理研究ｾﾝﾀｰ特任教授,0,,
 中江有里,中江有里,,full_name,taii_tokurei,taii_tokurei,,女優・作家・歌手,0,,
 中西康博,中西康博,,full_name,kanko_vision,,,一般財団法人奈良県ビジターズビューロー専務理事,1,2019-04-17,2019-04-17
+中西真,中西真,,full_name,kenkouiryou,kenkouiryou,,東京大学医科学研究所 教授,0,,
 中西祐介,中西祐介,,full_name,cybersecurity_kakuryokaigi,cybersecurity_kakuryokaigi,,内閣官房副長官,0,,
 中野美奈子,中野美奈子,,full_name,kodomo_mirai,kodomo_mirai,,フリーアナウンサー,7,2023-04-07,2023-12-11
 丸子美記子,丸子美記子,,full_name,ainusuishin,ainusuishin,委員,関東ウタリ会会長,18,2016-05-13,2025-12-13
 丸谷浩史,丸谷浩史,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,株式会社日本経済新聞社常務執行役員 大阪本社代表,0,,
-久保,久保,,full_name,kenkouiryou,kenkouiryou,,（独）国際協力機構 民間連携事業部課長,0,,
 久貝卓,久貝 卓,久貝,full_name,keizai_anzen_hosyo_sc,,委員,日本商工会議所 常務理事 | 北村エコノミックセキュリティ 代表日本商工会議所 常務理事,7,2023-02-22,2023-10-11
 亀井善太郎,亀井善太郎,,full_name,gskaigi,gskaigi,,ＰＨＰ総研主席研究員,0,,
 二宮雅也,二宮雅也,,full_name,sdgs,sdgs,,日本経済団体連合会企業行動・CSR委員長,0,,
@@ -86,10 +85,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 加藤史子,加藤史子,,full_name,kanko_vision atarashii_chihousousei,atarashii_chihousousei,,WAmazing 株式会社代表取締役 | WAmazing 株式会社代表取締役社長 CEO,1,2020-06-19,2020-06-19
 加藤孝明,加藤孝明,,full_name,suisinkaigi,suisinkaigi,,東京大学生産技術研究所教授,0,,
 加藤忠,加藤忠,,full_name,ainusuishin,ainusuishin,委員,(公社)北海道アイヌ協会理事長,16,2016-05-13,2023-07-07
-勝野,勝野,,full_name,kenkouiryou,kenkouiryou,,文部科学省科学技術・学術政策局 科学技術・学術総括官,0,,
 北山浩士,北山浩士,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,厚生労働省 総括審議官（国際担当）,0,,
 北村滋,北村 滋,北村,full_name,keizai_anzen_hosyohousei/4index keizai_anzen_hosyo_sc,keizai_anzen_hosyohousei/4index keizai_anzen_hosyo_sc,委員,北村エコノミックセキュリティ 代表,10,2023-02-22,2024-01-17
-北野,北野,,full_name,kenkouiryou,kenkouiryou,,（一社）Medical Excellence JAPAN 理事,0,,
 北野宏明,北野宏明,,full_name,digitalmarket/kyosokaigi,digitalmarket/kyosokaigi,,株式会社ソニーコンピュータサイエン,0,,
 医約,医約,,full_name,zensedai_hosyo,zensedai_hosyo,,9000 人のうち総合診療専門医を目指す専攻医は 2.6%-3.1%に過ぎません。（言葉は悪,0,,
 十倉雅和,十倉雅和,,full_name,kodomo_mirai gx_jikkou_kaigi,kodomo_mirai gx_jikkou_kaigi,会長,日本経済団体連合会会長 | 原子力発電の稼働想定,8,2023-04-07,2023-12-11
@@ -112,9 +109,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 吉田正樹,吉田正樹,,full_name,novel_coronavirus/taisaku_honbu,novel_coronavirus/taisaku_honbu,,東京慈恵会医科大学感染症制御科教授,0,,
 吉田浩一郎,吉田浩一郎,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社クラウドワークス代表取締役社長兼 CEO,0,,
 吉田隆行,吉田隆行,,full_name,kodomo_mirai digital_gyozaikaikaku,kodomo_mirai,,全国町村会会長,3,2023-10-02,2023-12-11
-和泉,和泉,,full_name,kenkouiryou,kenkouiryou,,内閣官房健康・医療戦略室長,0,,
 和田寛,和田寛,,full_name,kanko_vision,,,白馬観光開発株式会社代表取締役社長,1,2019-05-20,2019-05-20
 唐池恒二,唐池恒二,,full_name,kanko_vision,,,九州旅客鉄道 | 九州旅客鉄道株式会社会長,4,2015-11-09,2016-07-26
+国土典宏,國土典宏,,full_name,kenkouiryou,kenkouiryou,,国立健康危機管理研究機構 理事長,0,,
 国土典宏意見,國土典宏意見,,full_name,zensedai_hosyo,zensedai_hosyo,,2024.5.27 開催の会議に出席できませんので書面にて意見を述べさせていただきます。大変,0,,
 国土強靱化推,国土強靱化推,,full_name,suisinkaigi,suisinkaigi,,進 会 議,0,,
 国島芳明,國島芳明,,full_name,kanko_vision,,,岐阜県高山市長,3,2015-12-07,2019-04-17
@@ -141,7 +138,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大串葉子,大串葉子,,full_name,suisinkaigi,suisinkaigi,,同志社大学大学院ビジネス研究科教授,0,,
 大原光博,大原光博,,full_name,business_jinken,business_jinken,,金融庁,0,,
 大友康裕,大友康裕,,full_name,suisinkaigi,suisinkaigi,,独立行政法人国立病院機構災害医療センター院長,0,,
-大坪,大坪,,full_name,kenkouiryou,kenkouiryou,,内閣官房健康・医療戦略室 次長,0,,
 大島真彦,大島眞彦,,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,,経済同友会 地経学委員会 委員長,0,,
 大木聖子,大木聖子,,full_name,suisinkaigi,suisinkaigi,,慶應義塾大学環境情報学部地震災害研究室准教授,0,,
 大槻奈那,大槻奈那,,full_name,digital_gyozaikaikaku,,,,2,2023-10-17,2024-04-16
@@ -155,12 +151,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大西連,大西連,,full_name,sdgs,sdgs,,自立生活サポートセンター・もやい理事長,0,,
 大西隆,大西隆,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,豊橋技術科学大学学長,0,,
 大西雅之,大西雅之,,full_name,ainusuishin kanko_vision,ainusuishin,委員,鶴雅グループ代表 | 鶴雅ホールディングス株式会社代表取締役社長,19,2015-11-09,2025-12-13
+大隅典子,大隅典子,,full_name,kenkouiryou,kenkouiryou,,独立行政法人日本学術振興会 理事,0,,
 大鶴知之,大鶴知之,,full_name,sdgs,sdgs,,農林水産省,0,,
 太田康裕,太田康裕,,full_name,kanko_vision,,,セガサミーゴルフエンタテインメント株式会社代表取締役社長,1,2017-04-24,2017-04-24
 太田洋,太田洋,,full_name,beneficial_ownership,beneficial_ownership,,弁護士,0,,
 奈尾基弘,奈尾基弘,,full_name,shushoku_katsudou,shushoku_katsudou,,経済産業省経済産業政策局長,0,,
 奈良由美子,奈良由美子,,full_name,ful/taisakusuisin,ful/taisakusuisin,,放送大学教養学部教授,0,,
-奈須野,奈須野,,full_name,kenkouiryou,kenkouiryou,,中小企業庁経営支援部長,0,,
 奥山千鶴子,奥山千鶴子,,full_name,kodomo_mirai,,,,8,2023-04-07,2023-12-11
 宇賀克也,宇賀 克也,宇賀,full_name,jyouhouhozen,,,駒澤大学法学部准教授,3,2014-01-17,2016-04-05
 宇野恵信,宇野惠信,,full_name,kanko_vision,,,公益財団法人福武財団事務局長,1,2019-12-10,2019-12-10
@@ -170,8 +166,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 宮崎晃吉,宮崎晃吉,,full_name,kanko_vision,kanko_vision,,「HAGISO」・「hanare」 代表 | 「HAGISO」・「hanare」代表/東京藝術大学非常勤講師 | 「HAGISO」・「hanare」代表,2,2016-10-18,2017-01-30
 宮崎緑,宮崎緑,,full_name,taii_tokurei,taii_tokurei,,千葉商科大学教授・国際教養学部長,0,,
 宮崎裕二,宮﨑裕二,,full_name,kanko_vision,,,ぴあ株式会社インバウンド事業開発室室長,1,2017-04-24,2017-04-24
+宮柱明日香,宮柱明日香,,full_name,kenkouiryou,kenkouiryou,,日本製薬工業協会 会長,0,,
 富田望,富田望,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,農林水産省 輸出・国際局長,0,,
-小川,小川,,full_name,kenkouiryou,kenkouiryou,,内閣官房健康・医療戦略室 次長,0,,
 小川真佐子,小川眞佐子,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,防衛省,0,,
 小林健,小林健,,full_name,kodomo_mirai atarashii_sihonsyugi,kodomo_mirai atarashii_sihonsyugi,,日本商工会議所会頭,7,2023-04-07,2023-12-11
 小林味愛,小林味愛,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社陽と人代表取締役,0,,
@@ -184,24 +180,25 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 小泉,小泉,,full_name,cybersecurity_kakuryokaigi nipponseichosenryaku,cybersecurity_kakuryokaigi nipponseichosenryaku,,進次郎 防衛大臣,0,,
 小田真弓,小田真弓,,full_name,kanko_vision,,,旅館 加賀屋 女将 | 旅館加賀屋女将,3,2015-11-09,2016-07-26
 小野寺五典,小野寺五典,,full_name,kokuminkaigi,kokuminkaigi,,税制調査会長,0,,
-小野田紀美,小野田紀美,,full_name,nipponseichosenryaku,nipponseichosenryaku,,内閣府特命担当大臣（経済安全保障）,0,,
+小野田紀美,小野田紀美,,full_name,kenkouiryou nipponseichosenryaku,kenkouiryou nipponseichosenryaku,,健康・医療戦略担当大臣 | 内閣府特命担当大臣（経済安全保障）,0,,
 尾崎正直,尾﨑正直,,full_name,cybersecurity_kakuryokaigi sozei chiikimirai resilience,cybersecurity_kakuryokaigi sozei chiikimirai resilience,,内閣官房副長官 | 高知県知事 | 内閣官房副⾧官（政務・衆）,0,,
 尾身茂,尾身茂,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,副座長,独立行政法人地域医療機能推進機構理事長,0,,
 屋井鉄雄,屋井鉄雄,,full_name,suisinkaigi,suisinkaigi,,東京科学大学特任教授・名誉教授,0,,
-山下,山下,,full_name,kenkouiryou,kenkouiryou,,（株）地域経済活性化支援機構 地域活性化支援部ディレクター,0,,
 山下良則,山下良則,,full_name,digital_gyozaikaikaku,,,,2,2023-10-17,2024-04-16
 山口博臣,山口博臣,,full_name,beneficial_ownership,beneficial_ownership,,日本労働組合総連合会経済政策局長,0,,
 山口寿一,山口寿一,,full_name,intelligent_features_kyoka boueiryoku_kaigi/sogoteki_kokuryoku cyber_anzen_hosyo,cyber_anzen_hosyo,,株式会社読売新聞グループ本社代表取締役社長,6,2026-04-27,2026-10-26
 山岡裕明,山岡裕明,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,八雲法律事務所弁護士,0,,
 山崎史郎,山崎史郎,,full_name,souyakuryoku,souyakuryoku,,内閣官房全世代型社会保障構築本部総括事務局長,0,,
 山崎幸二,山崎幸二,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,5,2026-04-27,2026-10-27
+山本佳世子,山本佳世子,,full_name,kenkouiryou,kenkouiryou,,早稲田大学大学総合研究センター 上級研究員（教授）,0,,
 山本信夫,山本 信夫,山本,full_name,coronavirus_yushiki,,会長,日本看護協会,1,2022-05-20,2022-05-20
+山本尚子,山本尚子,,full_name,kenkouiryou,kenkouiryou,,国際医療福祉大学 副学長,0,,
+山本章雄,山本章雄,,full_name,kenkouiryou,kenkouiryou,,一般社団法人日本医療機器産業連合会 会長,0,,
 山本輝之,山本輝之,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,成城大学法学部教授,0,,
 山本陽平,山本陽平,,full_name,kanko_vision,,,株式会社オマツリジャパン共同代表取締役,1,2018-04-18,2018-04-18
 山田拓,山田拓,,full_name,kanko_vision,,,株式会社美ら地球代表取締役,1,2017-04-24,2017-04-24
 山田香織,山田香織,,full_name,digitalmarket,digitalmarket,,フレッシュフィールズブルックハウスデリン,0,,
 山野智久,山野智久,,full_name,kanko_vision,,,アソビュー株式会社代表取締役社長,1,2018-04-18,2018-04-18
-岡崎,岡崎,,full_name,kenkouiryou,kenkouiryou,,経済産業省 商務・サービスグループヘルスケア産業課,0,,
 岡村秀人,岡村秀人,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,愛知県大府市  市長,0,,
 岡野正敬,岡野正敬,,full_name,business_jinken,business_jinken,,財務省,0,,
 岩坪威,岩坪威,,full_name,ninchisho_kankeisha ninchisho,ninchisho_kankeisha ninchisho,,国立研究開発法人国立精神・神経医療研究センター  所長 | 東京大学大学院医学系研究科 教授,0,,
@@ -224,7 +221,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 平良朝敬,平良朝敬,,full_name,kanko_vision,,,一般財団法人沖縄観光コンベンションビューロー会長,1,2018-02-20,2018-02-20
 平野未来,平野未来,,full_name,atarashii_sihonsyugi,atarashii_sihonsyugi,,株式会社シナモン代表取締役社長ＣＥＯ,0,,
 幸本智彦,幸本智彦,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,東京商工会議所議員,0,,
-広兼,廣兼,,full_name,kenkouiryou,kenkouiryou,,経済産業省 商務・サービスグループヘルスケア産業課,0,,
 広瀬陽子,廣瀬陽子,,full_name,intelligent_features_kyoka,,,,2,2026-09-28,2026-10-26
 後藤茂,後藤茂,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,之 厚生労働大臣,0,,
 成本迅,成本迅,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,京都府立医科大学大学院医学研究科精神機能病態学  教授,0,,
@@ -252,16 +248,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 春原治子,春原治子,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,一般社団法人日本認知症本人ワーキンググループ,0,,
 春日原大樹,春日原大樹,,full_name,business_jinken,business_jinken,,★  議長,0,,
 春日文子,春日文子,,full_name,sdgs,sdgs,,国立研究開発法人国立環境研究所特任フェロー,0,,
-春田,春田,,full_name,kenkouiryou,kenkouiryou,,内閣府地域経済活性化支援機構担当室 参事官補佐,0,,
 時沢忠,時澤忠,,full_name,kanko_vision,kanko_vision,,総務省地域力創造審議官,0,,
 有馬利男,有馬利男,,full_name,sdgs,sdgs,,グローバル・コンパクト・ネットワーク・ジャパン代表理事,0,,
-望月,望月,,full_name,kenkouiryou,kenkouiryou,,（株）日本貿易保険 営業第二部次長,0,,
 朝日雅也,朝日雅也,,full_name,nousui/noufuku_suishin_kaigi,,,埼玉県立大学名誉教授,2,2024-06-05,2025-06-26
 朝野和典,朝野和典,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,大阪大学大学院医学系研究科感染制御学教授,0,,
 木原,木原,,full_name,gskaigi kokuminkaigi,gskaigi kokuminkaigi,,稔 内閣官房長官,0,,
 木原稔,木原稔,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,（議長） | 内閣官房長官（議長） | 内閣官房⾧官,0,,
 木村旬,木村旬,,full_name,beneficial_ownership,beneficial_ownership,,（株）毎日新聞社論説委員,0,,
-末松,末松,,full_name,kenkouiryou,kenkouiryou,,（国研）日本医療研究開発機構 理事長,0,,
 末松信介,末松信介,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,文部科学大臣,0,,
 杉原佳尭,杉原佳尭,,full_name,kanko_vision,,,グーグル合同会社執行役員公共政策・政府渉外担当,1,2017-05-16,2017-05-16
 杉山尚美,杉山尚美,,full_name,kanko_vision,kanko_vision,,株式会社ぐるなび 執行役員 | 株式会社ぐるなび執行役員,1,2017-01-30,2017-01-30
@@ -287,6 +280,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 松多秀一,松多秀一,,full_name,business_jinken,business_jinken,,消費者庁,0,,
 松尾豊,松尾豊,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku nipponseichosenryaku atarashii_sihonsyugi digitalmarket/kyosokaigi,nipponseichosenryaku atarashii_sihonsyugi digitalmarket/kyosokaigi,,上席執行役員、チーフエコノミスト | 東京大学大学院工学系研究科教授 | 東京大学大学院  工学系研究科  教授,4,2026-04-27,2026-10-27
 松本,松本,,full_name,kokuminkaigi,kokuminkaigi,,尚 デジタル大臣,0,,
+松本吉郎,松本吉郎,,full_name,kenkouiryou,kenkouiryou,,日本医師会 会長,0,,
 松本尚,松本尚,,full_name,cybersecurity_kakuryokaigi sozei,cybersecurity_kakuryokaigi sozei,,内閣総理大臣補佐官 | 行政改革担当大臣,0,,
 松本正義,松本正義,,full_name,kanko_vision,,,一般財団法人関西観光本部理事長,1,2018-09-21,2018-09-21
 松本総務大臣,松本総務大臣,,full_name,kodomo_mirai,,,,4,2023-05-17,2023-06-13
@@ -302,7 +296,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 根本幸典,根本幸典,,full_name,sozei,sozei,,農林水産副大臣,0,,
 桑原悠,桑原悠,,full_name,atarashii_chihousousei,atarashii_chihousousei,,新潟県津南町長,0,,
 桜井彩乃,櫻井彩乃,,full_name,kodomo_mirai,kodomo_mirai,,GENCOURAGE 代表,8,2023-04-07,2023-12-11
-桜内,桜内,,full_name,kenkouiryou,kenkouiryou,,（独）日本貿易振興機構 ヘルスケア産業課課長代理,0,,
 梅村聡,梅村聡,,full_name,kokuminkaigi,kokuminkaigi,,税制調査会長,0,,
 梅沢高明,梅澤高明,,full_name,kanko_vision,,,A.T.カーニー株式会社日本法人会長 | A.T.カーニー株式会社日本法人会長/ナイトタイムエコノミー推進協議会理事,4,2018-04-18,2020-07-27
 梅津英明,梅津 英明,梅津,full_name,keizai_anzen_hosyo_sc,keizai_anzen_hosyo_sc,委員,森・濱田松本法律事務所 パートナー弁護士,10,2023-02-22,2024-01-17
@@ -327,11 +320,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 永井幸子,永井幸子,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,日本労働組合総連合会  総合政策推進局長,0,,
 永井庸次,永井庸次,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,公益社団法人全日本病院協会常任理事,0,,
 永井泰山,永井泰山,,full_name,kanko_vision,,,公益財団法人彫刻の森芸術文化財団事務局長,1,2019-12-10,2019-12-10
-永井良三,永井良三,,full_name,souyakuryoku,souyakuryoku,,自治医科大学学長,0,,
+永井良三,永井良三,,full_name,kenkouiryou souyakuryoku,kenkouiryou souyakuryoku,,自治医科大学 学長 | 自治医科大学学長,0,,
 永田祐介,永田祐介,,full_name,kanko_vision,,,蘇山郷館主,1,2020-01-15,2020-01-15
 永野,永野,,full_name,jyouhouhozen,jyouhouhozen,,秀雄（主査） 法政大学人間環境学部教授,0,,
 永野秀雄,永野 秀雄,永野,full_name,jyouhouhozen keizai_anzen_hosyo_sc,keizai_anzen_hosyo_sc,委員,法政大学人間環境学部 教授 | 主査 法政大学人間環境学部教授 | 主査 法政大学人間環境学部教授 野口貴公美 一橋大学副学長一橋大学大学院法学研究科教授,21,2014-01-17,2024-05-15
 江島真也,江島真也,,full_name,sdgs,sdgs,,（了）,0,,
+江崎禎英,江崎禎英,,full_name,kenkouiryou,kenkouiryou,,岐阜県 知事,0,,
 江崎道朗,江崎道朗,,full_name,intelligent_features_kyoka,,,,2,2026-09-28,2026-10-26
 江沢和彦,江澤和彦,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,公益社団法人日本医師会  常任理事,0,,
 江藤名保子,江藤名保子,,full_name,beneficial_ownership,beneficial_ownership,,学習院大学法学部教授,0,,
@@ -349,9 +343,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 津島淳,津島淳,,full_name,chiikimirai,chiikimirai,,構成員        内閣府副大臣（金融・経済財政政策担当）  岩田 和親,0,,
 浅野幸子,浅野幸子,,full_name,suisinkaigi,suisinkaigi,,減災と男女共同参画研修推進センター共同代表,0,,
 浅野耕太,浅野耕太,,full_name,resilience,resilience,,京都大学大学院人間・環境学研究科教授,0,,
-浜野,濱野,,full_name,kenkouiryou,kenkouiryou,,内閣官房内閣審議官,0,,
 涌井史郎,涌井史郎,,full_name,kanko_vision,,,東京都市大学環境情報学部教授,1,2017-04-06,2017-04-06
-淵上,淵上,,full_name,kenkouiryou,kenkouiryou,,文部科学省高等教育局国立大学法人支援課長,0,,
 清家篤,清家篤,,full_name,kodomo_mirai taii_tokurei,kodomo_mirai taii_tokurei,,日本赤十字社社長/慶應義塾学事顧問 | 日本私立学校振興･共済事業団理事長,8,2023-04-07,2023-12-11
 清水勉,清水 勉,清水,full_name,jyouhouhozen,jyouhouhozen,,日本弁護士連合会情報問題対策委員会委員,4,2014-01-17,2016-04-05
 清水賢治,清水賢治,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,4,2026-04-27,2026-10-27
@@ -375,7 +367,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 猪子寿之,猪子寿之,,full_name,kanko_vision,,,チームラボ代表,1,2019-10-01,2019-10-01
 生貝直人,生貝直人,,full_name,digitalmarket,digitalmarket,,一橋大学大学院 法学研究科 教授,0,,
 生駒芳子,生駒芳子,,full_name,kanko_vision,,,ファッションジャーナリスト・一般社団法人フュートゥラディションワオ代表理事,1,2016-07-26,2016-07-26
-田中,田中,,full_name,kenkouiryou,kenkouiryou,,（株）国際協力銀行 常務執行役員,0,,
 田中久美子,田中久美子,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,警察庁,0,,
 田中利則,田中利則,,full_name,cybersecurity_kakuryokaigi,cybersecurity_kakuryokaigi,,内閣官房副長官補,0,,
 田中弥生,田中弥生,,full_name,gskaigi,gskaigi,,東京大学客員教授,0,,
@@ -387,7 +378,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 田島健夫,田島健夫,,full_name,kanko_vision,,,雅叙苑観光有限会社代表取締役,1,2020-01-15,2020-01-15
 田島優子,田島優子,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,さわやか法律事務所  弁護士,0,,
 田川博己,田川博己,,full_name,kanko_vision,,,一般社団法人日本旅行業協会会長,1,2015-12-07,2015-12-07
-田所,田所,,full_name,kenkouiryou,kenkouiryou,,（独）中小企業基盤整備機構 理事,0,,
 田村明比古,田村明比古,,full_name,kanko_vision,kanko_vision,,観光庁長官,0,,
 田門浩,田門浩,,full_name,kyouseishakai,kyouseishakai,,弁護士,0,,
 由布和嘉子,由布和嘉子,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,公正取引委員会 事務総局官房審議官（国際）,0,,
@@ -399,7 +389,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 白石隆夫,白石隆夫,,full_name,business_jinken,business_jinken,,防衛省              防衛装備庁長官官房審議官,0,,
 皆川芳嗣,皆川芳嗣,,full_name,nousui/noufuku_suishin_kaigi,,,一般社団法人日本農福連携協会会長 | 農福連携等応援コンソーシアム会長,4,2019-04-25,2025-06-26
 真柄徹,真柄徹,,full_name,kanko_vision,,,クラブツーリズム株式会社取締役総務部長,1,2018-01-23,2018-01-23
-石井,石井,,full_name,kenkouiryou kanko_vision,kenkouiryou kanko_vision,,啓一 国土交通大臣 | 内閣府政策統括官（科学技術・イノベーション担当）付 企画官,0,,
+石井,石井,,full_name,kanko_vision,kanko_vision,,啓一 国土交通大臣,0,,
 石井至,石井至,,full_name,kanko_vision,,,石井兄弟社(旅行ガイド出版社)社長,4,2015-11-09,2016-07-26
 石原宏高,石原宏高,,full_name,kumahigai_taisaku,kumahigai_taisaku,,文部科学大臣,0,,
 石原進,石原進,,full_name,kanko_vision,,,一般社団法人九州観光推進機構会長,1,2018-08-31,2018-08-31
@@ -451,7 +441,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 総電力需要,総電力需要,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,約9300億kWh | 約1.4兆kWh,0,,
 繁田雅弘,繁田雅弘,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,東京慈恵会医科大学  名誉教授,0,,
 羽藤秀雄,羽藤 秀雄,羽藤,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,委員,住友電気工業株式会社 代表取締役 副社長 | 住友電気工業株式会社 代表取締役 専務取締役原一郎一般社団法人日本経済団体連合会 常務理事松本洋一郎,1,2023-02-08,2023-02-08
-翁百合,翁百合,,full_name,atarashii_sihonsyugi digital_gyozaikaikaku,atarashii_sihonsyugi,,株式会社日本総合研究所理事長,2,2023-10-17,2024-04-16
+翁百合,翁百合,,full_name,kenkouiryou atarashii_sihonsyugi digital_gyozaikaikaku,kenkouiryou atarashii_sihonsyugi,,株式会社日本総合研究所 シニアフェロー | 株式会社日本総合研究所理事長,2,2023-10-17,2024-04-16
 老川,老川,,full_name,jyouhouhozen,jyouhouhozen,,祥一（座長） 読売新聞グループ本社代表取締役会長・主筆,0,,
 老川祥一,老川 祥一,老川,full_name,jyouhouhozen,,座長,読売新聞グループ本社取締役最高顧問・主筆代理・国際担当 読売巨人軍取締役オーナー | 読売新聞グループ本社取締役最高顧問・主筆代理 国際担当(The Japan News 主筆) | 読売新聞グループ本社代表取締役会長・主筆代理 国際担当(The Japan News 主筆)読売新聞東京本社取締役論説委員長 | 読売新聞グループ本社代表取締役会長・主筆代理,7,2017-04-24,2025-06-03
 脇田隆字,脇田隆字,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,座長,国立感染症研究所所長,0,,
@@ -460,8 +450,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 臼田裕一郎,臼田裕一郎,,full_name,suisinkaigi,suisinkaigi,,国立研究開発法人防災科学技術研究所,0,,
 舘田一博,舘田一博,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,,東邦大学微生物・感染症学講座教授,0,,
 芳野友子,芳野友子,,full_name,kodomo_mirai nipponseichosenryaku atarashii_sihonsyugi atarashii_chihousousei,kodomo_mirai nipponseichosenryaku atarashii_sihonsyugi atarashii_chihousousei,,日本労働組合総連合会会長 | 五十音順,8,2023-04-07,2023-12-11
-若井,若井,,full_name,kenkouiryou,kenkouiryou,,（株）海外需要開拓支援機構 専務執行役員,0,,
 若宮健嗣,若宮健嗣,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,内閣府特命担当大臣（知的財産戦略）,0,,
+若山慎司,若山慎司,,full_name,kenkouiryou,kenkouiryou,,内閣府大臣政務官,0,,
 若者活躍,若者活躍,,full_name,kokuminkaigi,kokuminkaigi,,男女共同参画）,0,,
 英国が,英国が,,full_name,juten_keikaku,juten_keikaku,,2018 年に孤独担当大臣を任命したというニュースは世界レベルのニュースとなったが、その後の具体的な,0,,
 荒木泰臣,荒木泰臣,,full_name,kodomo_mirai,,,,5,2023-04-07,2023-06-13
@@ -476,14 +466,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 藤井大介,藤井大介,,full_name,kanko_vision,kanko_vision,,株式会社大田原ツーリズム 代表取締役 | 株式会社大田原ツーリズム代表取締役社長 | 株式会社ファーム・アンド・ファーム・カンパニー代表取締役/株式会社大田原ツーリズム代表取締役 | 株式会社大田原ツーリズム代表取締役,4,2016-09-05,2019-11-28
 藤原康弘,藤原康弘,,full_name,souyakuryoku,souyakuryoku,,独立行政法人医薬品医療機器総合機構理事長,0,,
 藤原義則,藤原義則,,full_name,kanko_vision,,,公益財団法人妻籠を愛する会理事長,1,2019-10-01,2019-10-01
-藤木,藤木,,full_name,kenkouiryou,kenkouiryou,,経済産業省大臣官房商務・サービス審議官,0,,
 藤沢久美,藤沢久美,,full_name,suisinkaigi,suisinkaigi,,株式会社国際社会経済研究所理事長,0,,
 藤田和子,藤田和子,,full_name,ninchisho_kankeisha ninchisho,ninchisho_kankeisha ninchisho,,一般社団法人日本認知症本人ワーキンググループ  相談役理事 | 一般社団法人 日本認知症本人ワーキンググループ 代表理事,0,,
 藤田尚子,藤田尚子,,full_name,ful/taisakusuisin,ful/taisakusuisin,,藤田法律事務所弁護士,0,,
 藤間則和,藤間則和,,full_name,nousui/noufuku_suishin_kaigi,,,一般社団法人全国農業協同組合中央会常務理事,1,2024-06-05,2024-06-05
 蝦名邦晴,蝦名邦晴,,full_name,kanko_vision,kanko_vision,,内閣官房内閣審議官（内閣官房副長官補付）兼観光庁次長,0,,
 蟹江憲史,蟹江憲史,,full_name,sdgs,sdgs,,慶應義塾大学大学院教授,0,,
-西川,西川,,full_name,kenkouiryou,kenkouiryou,,経済産業省 商務・サービスグループヘルスケア産業課課長,0,,
 西田直樹,西田直樹,,full_name,kanko_vision,kanko_vision,,内閣府地域経済活性化支援機構担当室長,0,,
 角南篤,角南篤,,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,,公益財団法人笹川平和財団 理事長,0,,
 諏訪貴子,諏訪貴子,,full_name,atarashii_sihonsyugi,atarashii_sihonsyugi,,ダイヤ精機株式会社代表取締役社長,0,,
@@ -493,10 +481,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 財務省),財務省),,full_name,kokuminkaigi,,,,1,2026-04-28,2026-04-28
 辰野勇,辰野勇,,full_name,kanko_vision,,,株式会社モンベル代表取締役会長,1,2018-12-03,2018-12-03
 辻伸弘,辻伸弘,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,SB テクノロジー株式会社プリンシパルセキュリティ,0,,
-近藤,近藤,,full_name,kenkouiryou,kenkouiryou,,（株）日本政策投資銀行 企業金融第６部課長,0,,
 近藤元博,近藤元博,,full_name,suisinkaigi,suisinkaigi,,愛知工業大学総合技術研究所教授,0,,
 近藤哲生,近藤哲生,,full_name,sdgs,sdgs,,国連開発計画駐日代表,0,,
-迫井,迫井,,full_name,kenkouiryou,kenkouiryou,,厚生労働省大臣官房審議官（医政、医薬品等産業振興、精神保健医療、災害対策担当）,0,,
 達谷窟庸野,達谷窟庸野,,full_name,business_jinken,business_jinken,,農林水産省,0,,
 遠藤久夫,遠藤久夫,,full_name,kodomo_mirai,kodomo_mirai,,学習院大学経済学部教授,8,2023-04-07,2023-12-11
 遠藤信博,遠藤信博,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,日本電気株式会社特別顧問,0,,
@@ -512,6 +498,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 金谷年展,金谷年展,,full_name,resilience,resilience,,東京工業大学ｿﾘｭｰｼｮﾝ研究機構特任教授,0,,
 金野幸雄,金野幸雄,,full_name,kanko_vision,kanko_vision,,一般社団法人ノオト 代表理事 | 一般社団法人ノオト代表理事,9,2016-07-26,2018-01-23
 釜萢敏,釜萢敏,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,,公益社団法人日本医師会常任理事,0,,
+鈴木,鈴木,,full_name,kenkouiryou,kenkouiryou,,隼人 内閣府副大臣,0,,
 鈴木一人,鈴木 一人,鈴木,full_name,boueiryoku_kaigi/sogoteki_kokuryoku keizai_anzen_hosyo_sc,keizai_anzen_hosyo_sc,委員,東京大学公共政策大学院 教授 | TMI 総合法律事務所 パートナー弁護士東京大学公共政策大学院 教授,13,2023-03-14,2026-09-17
 鈴木俊一,鈴木俊一,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,財務大臣、内閣府特命担当大臣（金融）,0,,
 鈴木基,鈴木基,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,,国立感染症研究所感染症疫学センター長,0,,
@@ -526,16 +513,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 長沢健一,長澤 健一,長澤,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,委員,高岡 IP 特許事務所 顧問、大阪工業大学 客員教授 | キヤノン株式会社 専務執行役員 知的財産法務本部長,1,2023-02-08,2023-02-08
 長谷川秀樹,長谷川秀樹,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,国立感染症研究所インフルエンザウイルス研究センター長,0,,
 長野県松本市,長野県松本市,,full_name,datsutanso,datsutanso,,市長,0,,
-間野博行,間野博行,,full_name,souyakuryoku,souyakuryoku,,国立研究開発法人国立がん研究センター研究所長,0,,
+間野博行,間野博行,,full_name,kenkouiryou souyakuryoku,kenkouiryou souyakuryoku,,国立がん研究センター 理事長 | 国立研究開発法人国立がん研究センター研究所長,0,,
 阪田渉,阪田渉,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,環境省自然環境局長      堀上  勝 | 内閣官房副長官補 | 内閣官房副⾧官補,0,,
 附則,附則,,full_name,beneficial_ownership,beneficial_ownership,,１．内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効率的なもの,0,,
 露木康浩,露木康浩,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,内閣官房副長官補 | 内閣官房副長官 | 内閣官房副⾧官（事務）,0,,
 青山直樹,青山直樹,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,日本商工会議所企画調査部  担当部長,0,,
 青木節子,青木 節子,青木,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,委員,千葉工業大学 審議役・特別教授 | 慶應義塾大学大学院法務研究科 教授北村滋北村エコノミックセキュリティ 代表久貝卓日本商工会議所 常務理事,1,2023-02-08,2023-02-08
 青柳一郎,青柳一郎,,full_name,kanko_vision,kanko_vision,,内閣府地方創生推進事務局審議官,0,,
-風木,風木,,full_name,kenkouiryou,kenkouiryou,,経済産業省大臣官房審議官（経済産業政策局担当）,0,,
-飯塚,飯塚,,full_name,kenkouiryou,kenkouiryou,,経済産業省 商務・サービスグループヘルスケア産業課,0,,
-飯島,飯島,,full_name,kenkouiryou,kenkouiryou,,外務省経済局審議官,0,,
 飯田祐二,飯田祐二,,full_name,shushoku_katsudou,shushoku_katsudou,,オブザーバー  一般社団法人日本経済団体連合会,0,,
 飯田陽一,飯田陽一,,full_name,cybersecurity_kakuryokaigi,cybersecurity_kakuryokaigi,,内閣サイバー官,0,,
 馬場重郎,馬場重郎,,full_name,intelligent_features_kyoka,,,,2,2026-09-28,2026-10-26

@@ -107,7 +107,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山本圭司,山本圭司,,full_name,mobility-working-group,mobility-working-group,,特定非営利活動法人 ITS Japan 会長,0,,
 山本昭雄,山本昭雄,,full_name,mobility-roadmap,mobility-roadmap,,特定非営利活動法人 ITS Japan 専務理事,0,,
 山本龍彦,山本龍彦,,full_name,global-data-governance global-data-governance-advisory,global-data-governance global-data-governance-advisory,委員,慶應義塾大学大学院法務研究科  教授 | 慶應義塾大学大学院法務研究科 教授,3,2024-03-25,2026-03-11
-岡本浩,岡本浩,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,東京電力パワーグリッド株式会社 代表取締役副社長 | 東京電力パワーグリッド株式会社代表取締役副社長,0,,
+岡本浩,岡本浩,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,東京電力パワーグリッド株式会社代表取締役副社長 | 東京電力パワーグリッド株式会社 代表取締役副社長,0,,
 岡本章宏,岡本章宏,,full_name,enrich-learning-content,enrich-learning-content,,教育出版株式会社 DX 事業開発本部本部長,0,,
 岡田幸彦,岡田幸彦,,full_name,ai-advisory-board,ai-advisory-board,,筑波大学  システム情報系／高等研究院人工知能科学センター,0,,
 岡田有策,岡田有策,,full_name,digital-system-reform-technology-based-regulatory-reform,digital-system-reform-technology-based-regulatory-reform,,慶應義塾大学理工学部管理工学科 教授,0,,
@@ -133,7 +133,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 扇裕毅,扇 裕毅,扇,full_name,base-registry-advisory-board,base-registry-advisory-board,,Japan Digital Design株式会社  Data Advisor | Japan Digital Design株式会社 Data Advisor,5,2025-03-31,2026-03-30
 手法,手法,,full_name,social-concept,social-concept,,・考 え方 を導 入 すべき。外 国 人 をセキュリティクリアランスを行 った上,0,,
 技術マップ,技術マップ,,full_name,administrative-research-wg-technology_based_regulatory_reform,administrative-research-wg-technology_based_regulatory_reform,,に 関する 一提案,0,,
-斉藤裕,齊藤裕,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,独立行政法人  情報処理推進機構（IPA） | 独立行政法人情報処理推進機構 理事長 | 独立行政法人情報処理推進機構理事長,0,,
+斉藤裕,齊藤裕,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,独立行政法人情報処理推進機構理事長 | 独立行政法人情報処理推進機構 理事長 | 独立行政法人  情報処理推進機構（IPA）,0,,
 斎藤洋平,齋藤洋平,,full_name,mynumber-digital-basis-wg,mynumber-digital-basis-wg,,フューチャー株式会社取締役 CTO,0,,
 方向,方向,,full_name,mobility-subworking-group,mobility-subworking-group,,[deg],0,,
 日高洋祐,日高洋祐,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,株式会社 MaaS Tech Japan 代表取締役 CEO,0,,
@@ -147,7 +147,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 村上明子,村上明子,,full_name,digital-cybersecurity,digital-cybersecurity,委員,ＳＯＭＰＯホールディングス株式会社執行役員常務グループ,2,2026-02-03,2026-07-02
 村井純,村井純,,full_name,administrative-research digital-days,administrative-research digital-days,,慶應義塾大学 教授 | 慶應義塾大学教授,0,,
 村岡嗣政,村岡嗣政,,full_name,ai_digital,ai_digital,,山口県知事,0,,
-村松洋佑,村松洋佑,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,一般社団法人ロボットフレンドリー施設推進機構 理事 | 一般社団法人ロボットフレンドリー施設推進機構理事,0,,
+村松洋佑,村松洋佑,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,一般社団法人ロボットフレンドリー施設推進機構理事 | 一般社団法人ロボットフレンドリー施設推進機構 理事,0,,
 村瀬恭通,村瀬恭通,,full_name,digital-transportation-society,digital-transportation-society,,パナソニック株式会社  モビリティソリューションズ担当  参与,0,,
 東原敏昭,東原敏昭,,full_name,digital-cybersecurity,digital-cybersecurity,委員,株式会社日立製作所取締役会長代表執行役,2,2026-02-03,2026-07-02
 松尾豊,松尾豊,,full_name,ai_digital digital-system-reform-technology-based-regulatory-reform,ai_digital digital-system-reform-technology-based-regulatory-reform,,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科 教授,0,,
@@ -181,7 +181,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 田中聖也,田中聖也,,full_name,local-governments,local-governments,,内閣官房内閣審議官（内閣官房副長官補付）,0,,
 田丸健三郎,田丸健三郎,,full_name,data-platform-sub-wg,data-platform-sub-wg,委員,日本マイクロソフト株式会社,2,,
 田原祐介,田原 祐介,田原,full_name,security-architecture,,委員,,2,2022-02-24,2022-03-15
-甲田恵子,甲田恵子,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,株式会社  AsMama  代表取締役社長 | 株式会社 AsMama 代表取締役社長,0,,
+甲田恵子,甲田恵子,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,株式会社 AsMama 代表取締役社長 | 株式会社  AsMama  代表取締役社長,0,,
 登大遊,登大遊,,full_name,digital-system-reform-technology-based-regulatory-reform,digital-system-reform-technology-based-regulatory-reform,,独立行政法人情報処理推進機構サイバー技術研究室 室長,0,,
 白坂成功,白坂成功,,full_name,digital-transportation-society,digital-transportation-society,,慶應義塾大学大学院  システムデザイン・マネジメント研究科  教授,0,,
 的改善,的改善,,full_name,social-concept,social-concept,,を行 うべき。リモートワークによるバーチャル移 民 や、国 内 外 多 拠,0,,
@@ -192,7 +192,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 石原大,石原大,,full_name,mobility-working-group,mobility-working-group,,国土交通省  公共交通政策審議官,0,,
 石原直子,石原直子,,full_name,digital-cybersecurity,digital-cybersecurity,委員,株式会社エクサウィザーズ はたらく AI＆DX 研究所 所長,2,2026-02-03,2026-07-02
 石坂芳実,石坂芳実,,full_name,education-authentication,education-authentication,,一般社団法人 ICT CONNECT 21 フェロー,0,,
-石田東生,石田東生,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,筑波大学  名誉教授・特命教授  （座長） | 筑波大学 名誉教授・学長特別補佐 （座長） | 筑波大学名誉教授・学長特別補佐,0,,
+石田東生,石田東生,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,筑波大学名誉教授・学長特別補佐 | 筑波大学 名誉教授・学長特別補佐 （座長） | 筑波大学  名誉教授・特命教授  （座長）,0,,
 神田雅透,神田雅透,,full_name,smartphone-mynumbercard data-security-wg,smartphone-mynumbercard data-security-wg,,独立行政法人情報処理推進機構 セキュリティセンター 技術評価部 部長 | 独立行政法人 情報処理推進機構 セキュリティセンター 技術評価部,0,,
 福永哲郎,福永哲郎,,full_name,digital-cybersecurity,digital-cybersecurity,,内閣府 科学技術・イノベーション推進事務局 統括官,0,,
 福田毅,福田毅,,full_name,local-governments,local-governments,,内閣府大臣官房審議官（経済社会システム担当）,0,,
@@ -227,7 +227,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 設問例,設問例,,full_name,local-governments-standardization-issues,local-governments-standardization-issues,,・標準化前後の変化,0,,
 設問構成,設問構成,,full_name,local-governments-standardization-issues,local-governments-standardization-issues,,・総論25問 | ・全44問,0,,
 豊田啓介,豊田啓介,,full_name,digital-system-reform-technology-based-regulatory-reform,digital-system-reform-technology-based-regulatory-reform,,東京大学生産技術研究所 特任教授,0,,
-越塚登,越塚登,,full_name,data-platform-sub-wg mobility-working-group mobility-roadmap,data-platform-sub-wg mobility-working-group mobility-roadmap,,東京大学大学院情報学環  教授 | 東京大学大学院 情報学環 教授 | 東京大学大学院情報学環教授（ご欠席）,0,,
+越塚登,越塚登,,full_name,data-platform-sub-wg mobility-working-group mobility-roadmap,data-platform-sub-wg mobility-working-group mobility-roadmap,,東京大学大学院情報学環  教授 | 東京大学大学院情報学環教授（ご欠席） | 東京大学大学院 情報学環 教授,0,,
 辻庸介,辻庸介,,full_name,global-data-governance-advisory,global-data-governance-advisory,委員,株式会社マネーフォワード 代表取締役社長 グループ CEO,3,2024-03-25,2026-03-11
 逢阪貴士,逢阪貴士,,full_name,digital-cybersecurity,digital-cybersecurity,,警察庁 サイバー警察局長,0,,
 遠藤信博,遠藤信博,,full_name,global-data-governance-advisory,global-data-governance-advisory,委員,日本電気株式会社 特別顧問,3,2024-03-25,2026-03-11
@@ -237,10 +237,10 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 野村靖仁,野村靖仁,,full_name,smartphone-mynumbercard,smartphone-mynumbercard,,NPO 法人地域情報化推進機構 副理事長,0,,
 金丸恭文,金丸恭文,,full_name,administrative-research,administrative-research,,フューチャー株式会社 代表取締役会長兼社長,0,,
 鈴木俊宏,鈴木俊宏,,full_name,global-data-governance,global-data-governance,,日本オラクル株式会社  事業戦略統括,0,,
-鈴木真二,鈴木真二,,full_name,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,,公益財団法人福島イノベーション・コースト構想推 | 一般社団法人総合研究奨励会 日本無人機運行管理コンソーシアム 代表 | 一般社団法人総合研究奨励会  日本無人機運行管理コンソーシアム代表,0,,
+鈴木真二,鈴木真二,,full_name,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,,公益財団法人福島イノベーション・コースト構想推 | 一般社団法人総合研究奨励会  日本無人機運行管理コンソーシアム代表 | 一般社団法人総合研究奨励会 日本無人機運行管理コンソーシアム 代表,0,,
 門林雄基,門林雄基,,full_name,ai-advisory-board data-security-wg,ai-advisory-board data-security-wg,,奈良先端科学技術大学院大学  教授 | 奈良先端科学技術大学院大学 教授（デジタル庁）,0,,
 隂山克典,隂山 克典,隂山,full_name,base-registry-advisory-board,base-registry-advisory-board,,日本司法書士会連合会  常任理事（総務） | 日本司法書士会連合会 常任理事(総務),5,2025-03-31,2026-03-30
-須田義大,須田義大,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,東京大学  生産技術研究所  教授 | 東京大学生産技術研究所教授  モビリティ・イノベーション連携研究機構長,0,,
+須田義大,須田義大,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,東京大学生産技術研究所教授  モビリティ・イノベーション連携研究機構長 | 東京大学  生産技術研究所  教授,0,,
 頻度,頻度,,full_name,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,,  親会,0,,
 高井潤,高井潤,,full_name,enrich-learning-content,enrich-learning-content,,【委員】◎座長、○座長代理                                   （50 音順）,0,,
 高倉健,高倉 健,高倉,full_name,base-registry-advisory-board,,,日本土地家屋調査士会連合会 専務理事,3,2025-03-31,2025-05-26
