@@ -1,3 +1,5 @@
 detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-11-21T12:16:26+00:00,roster_as_of_changed,kousei_nyusatu,,kousei_nyusatu/委員,令和8年10月28日,令和8年11月20日,/j/policy/agenda/meeting/kousei_nyusatu/index.html
 2026-11-21T12:16:26+00:00,member_added,kousei_nyusatu,,kousei_nyusatu/委員/辻岡信也,,針原辻岡法律事務所パートナー / 東京都市大学客員教授,/j/policy/agenda/meeting/kousei_nyusatu/index.html
+2026-12-02T17:32:08+00:00,meeting_added,jinji,jinji/再就職等監視分科会#90,jinji/再就職等監視分科会#90,,2026-10-22,/j/policy/agenda/meeting/jinji/giji_saishushoku.html
+2026-12-02T17:32:08+00:00,document_added,jinji,jinji/再就職等監視分科会#90,www.mod.go.jp/j/policy/agenda/meeting/jinji/pdf/giji_saishushoku_20261022.pdf,,議事要旨: 議事要旨（第90回 08.10.22）,/j/policy/agenda/meeting/jinji/giji_saishushoku.html

@@ -41,7 +41,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 加藤,加藤,3,"cfa, fsa, mhlw",3,"cfa:shingikai/kagaku_gijutsu/art, fsa:singi_zidousya/zid_base, mhlw:shingi-kousei_467561_00003",委員,豊 | 和 | 憲 治 一般社団法人日本自動車会議所保険特別委員長,3
 増田悦子,増田悦子,3,"cas, cao, mhlw",3,"cas:digitalmarket, cao:zei-cho, mhlw:shingi-kousei_127723_00001",,(公社)全国消費生活相談員協会 理事 | 公益社団法人全国消費生活相談員協会顧問 | 公益社団法人全国消費生活相談員協会理事長,0
 山口博臣,山口博臣,3,"cas, mof, fsa",3,"cas:beneficial_ownership, mof:customs_foreign_exchange/sub-foreign_exchange, fsa:revision_corporategovernance",,日本労働組合総連合会経済政策局長 | 日本労働組合総連合会  総合政策推進局,0
-岩村有広,岩村 有広,3,"mod, digital, env",3,"mod:jinji, digital:administrative-research-wg, env:05hoken/yoshi05-14",委員,（一社）日本経済団体連合会 常務理事 | 日本経済団体連合会 常務理事 | 一般社団法人日本経済団体連合会常務理事,18
+岩村有広,岩村 有広,3,"mod, digital, env",3,"mod:jinji, digital:administrative-research-wg, env:05hoken/yoshi05-14",委員,（一社）日本経済団体連合会 常務理事 | 日本経済団体連合会 常務理事 | 一般社団法人日本経済団体連合会常務理事,19
 松本,松本,3,"digital, cas, env",3,"digital:global-data-governance-advisory, cas:kokuminkaigi, env:12nature/yoshi12",,尚 デジタル大臣 | 啓朗※,0
 柳川範之,柳川範之,3,"mod, cas, fsa",3,"mod:drastic-reinforcement, cas:atarashii_sihonsyugi, fsa:impact",,東京大学大学院経済学研究科教授,5
 権丈英子,権丈英子,3,"cfa, mof, mhlw",3,"cfa:shingikai/kodomo_kosodate/kanri, mof:fiscal_system_council/sub-of_fiscal_system, mhlw:shingi-tingin_127940",委員,亜細亜大学経済学部長・教授,30
@@ -212,7 +212,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 山本輝之,山本輝之,2,"cas, mhlw",2,"cas:ful/yusikisyakaigi, mhlw:shingi-kousei_127745",,成城大学法学部教授 | 成城大学法学部　教授,0
 山田伸志,山田 伸志,2,"mod, env",2,"mod:futenma, env:former2013/08noise/yoshi08",,山梨大学名誉教授 | 山梨大学大学院医学工学総合研究部教授,0
 岡本賢三,岡本賢三,2,"env, mhlw",2,"env:05hoken/yoshi05-13, mhlw:shingi-rousei_126975",,独立行政法人労働者健康安全機構　北海道中央労災病院 | 長崎大学大学院  医歯薬学総合研究科  臨床腫瘍学,0
-峰ひろみ,峰 ひろみ,2,"mod, mhlw",2,"mod:jinji, mhlw:shingi-idou_127800_00002",審議会長・分科会長及び部会長 / 委員 / 分科会長,東京都立大学法科大学院 教授 | 東京都⽴大学法科大学院 教授,34
+峰ひろみ,峰 ひろみ,2,"mod, mhlw",2,"mod:jinji, mhlw:shingi-idou_127800_00002",審議会長・分科会長及び部会長 / 委員 / 分科会長,東京都立大学法科大学院 教授 | 東京都⽴大学法科大学院 教授,35
 川出敏裕,川出敏裕,2,"cfa, npa",2,"cfa:kodomokanren-jujisha, npa:traffic/council",,東京大学大学院法学政治学研究科教授,0
 川北英隆,川北英隆,2,"fsa, mhlw",2,"fsa:follow-up, mhlw:shingi-dokuritu_126767",,京都大学  名誉教授 | 京都大学大学院経営管理研究部教授,0
 川崎博子,川﨑 博子,2,"mod, mhlw",2,"mod:harassment, mhlw:shingi-rousei_471121",委員,ＥＮＥＯＳホールディングス（株）社外取締役 | 佐々木 かをり (株)イー・ウーマン代表取締役社長,7
@@ -694,7 +694,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 森戸英幸,森戸英幸,1,mhlw,2,"mhlw:shingi-hosho_126721, mhlw:shingi-hosho_413946",,慶應義塾大学大学院法務研究科教授 | 慶応義塾大学大学院法務研究科教授,0
 森昌平,森昌平,1,mhlw,2,"mhlw:shingi-chuo_128159, mhlw:shingi-chuo_128169",,日本医師会常任理事 | 日本薬剤師会副会長,0
 森正樹,森正樹,1,mhlw,2,"mhlw:shingi-kousei_127724, mhlw:shingi-kousei_467561_00004",,東海大学医学部 部長,0
-森永耕造,森永 耕造,1,mod,2,"mod:rinri, mod:jinji",委員,元人事院事務総長 | 元人事院 事務総長,35
+森永耕造,森永 耕造,1,mod,2,"mod:rinri, mod:jinji",委員,元人事院事務総長 | 元人事院 事務総長,36
 森田朗,森田朗,1,mof,2,"mof:customs_foreign_exchange/soukai, mof:customs_foreign_exchange/sub-of_customs",,津田塾大学総合政策学部教授 | 東京大学名誉教授,0
 森田香菜子,森田 香菜子,1,env,2,"env:02policy/yoshi02-06, env:02policy/yoshi_aratana",委員,慶應義塾大学大学院システムデザイン・マネジメント研究 | 慶應義塾大学 経済学部 准教授 | 国立研究開発法人森林研究・整備機構森林総合研究所生物多様性・,2
 植木浩二郎,植木浩二郎,1,mhlw,2,"mhlw:shingi-kousei_127751, mhlw:shingi-chuo_128167",,国立国際医療研究センター研究所糖尿病研究センター長 | 国立国際医療研究所 糖尿病研究センター長,0
@@ -2650,7 +2650,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 土岐,土岐,1,mhlw,1,mhlw:shingi-gan_128235,,ユ ウ イ チ ロ ウ 大阪大学医学部医学系研究科外科学講座消化器外科学教授,0
 土崎雄祐,土崎雄祐,1,cfa,1,cfa:shingikai/kodomo_ibasho/jidoukan,,全国児童館連絡協議会副会長,0
 土橋律,土橋律,1,mhlw,1,mhlw:shingi-rousei_126974,,（東京大学大学院工学系研究科教授）,0
-土田伸也,土田 伸也,1,mod,1,mod:jinji,委員,中央大学法科大学院 教授,17
+土田伸也,土田 伸也,1,mod,1,mod:jinji,委員,中央大学法科大学院 教授,18
 土田敦久,土田敦久,1,caa,1,caa:cepc/meeting_materials_7,,公益社団法人消費者関連専門家会議理事,0
 土田道夫,土田道夫,1,mhlw,1,mhlw:shingi-tingin_127939,,同志社大学法学部教授,0
 土肥信之,土肥信之,1,mhlw,1,mhlw:shingi-idou_127801,委員,,1
@@ -4078,7 +4078,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 永田貴子,永田貴子,1,mhlw,1,mhlw:shingi-hosho_126733,,横浜市健康福祉局担当部長,0
 永谷圭司,永谷 圭司,1,mod,1,mod:dstb,,筑波大学システム情報系教授,0
 永野,永野,1,cas,1,cas:jyouhouhozen,,秀雄（主査） 法政大学人間環境学部教授,0
-永野剛志,永野 剛志,1,mod,1,mod:jinji,委員,弁護士,34
+永野剛志,永野 剛志,1,mod,1,mod:jinji,委員,弁護士,35
 永野康己,永野康己,1,mhlw,1,mhlw:shingi-idou_127805,,永野薬局,0
 汐見稔幸,汐見稔幸,1,cfa,1,cfa:hoikujinzai,,一般社団法人全国保育士養成協議会会長,0
 江利子,江利子,1,env,1,env:02policy/yoshi02,,日本公認会計士協会 常務理事,0

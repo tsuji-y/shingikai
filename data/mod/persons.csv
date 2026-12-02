@@ -56,7 +56,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 喜多恒雄,喜多 恒雄,喜多,full_name,kiban,kiban,委員,日本経済新聞社参与 / 公益社団法人日本経済研究センター会長,4,2023-02-22,2023-07-12
 喜屋武臣市,喜屋武 臣市,喜屋武,full_name,chuuryu-kentou,chuuryu-kentou,,沖縄国際大学南島文化研究所特別研究員,0,,
 四ノ宮成祥,四ノ宮成祥,,full_name,vaccine,vaccine,,防衛医科大学校 微生物学講座 助教授,0,,
-土田伸也,土田 伸也,土田,full_name,jinji,jinji,委員,中央大学法科大学院 教授,17,2024-09-06,2026-09-03
+土田伸也,土田 伸也,土田,full_name,jinji,jinji,委員,中央大学法科大学院 教授,18,2024-09-06,2026-10-22
 堀内清,堀内 清,堀内,full_name,vaccine,vaccine,,前千葉県血清研究所 副所長,0,,
 堀田力,堀田 力,堀田,full_name,cho-sei,cho-sei,,弁護士,0,,
 堤富男,堤 富男,堤,full_name,sobi-gijutsuiten,sobi-gijutsuiten,,日本防衛装備工業会 理事長,0,,
@@ -101,9 +101,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 岩崎洋一,岩﨑 洋一,岩﨑,full_name,ts-ships,,,元海上自衛隊補給本部副本部長,3,2025-07-30,2025-09-29
 岩本愛吉,岩本 愛吉,岩本,full_name,dstb,dstb,,東京大学名誉教授,0,,
 岩本愛𠮷,岩本 愛𠮷,岩本,full_name,dstb,,委員,,1,2026-10-16,2026-10-16
-岩村有広,岩村 有広,岩村,full_name,jinji,jinji,委員,（一社）日本経済団体連合会 常務理事,18,2024-06-12,2026-09-03
+岩村有広,岩村 有広,岩村,full_name,jinji,jinji,委員,（一社）日本経済団体連合会 常務理事,19,2024-06-12,2026-10-22
 岩間陽子,岩間 陽子,岩間,full_name,shi-chu,shi-chu,委員,政策研究大学院大学教授,1,2024-04-23,2024-04-23
-峰ひろみ,峰 ひろみ,峰,full_name,jinji,jinji,審議会長・分科会長及び部会長 / 委員 / 分科会長,東京都立大学法科大学院 教授,34,2023-01-27,2026-09-03
+峰ひろみ,峰 ひろみ,峰,full_name,jinji,jinji,審議会長・分科会長及び部会長 / 委員 / 分科会長,東京都立大学法科大学院 教授,35,2023-01-27,2026-10-22
 島田和久,島田和久,,full_name,drastic-reinforcement,,,,10,2024-02-19,2025-09-19
 川井健,川井 健,川井,full_name,cho-teki cho-sei,cho-teki cho-sei,座長,帝京大学法学部教授 | 帝京大学法学部教授（元一橋大学長）,0,,
 川尻恵理子,川尻 恵理子,川尻,full_name,kousei_nyusatu,kousei_nyusatu,委員,ハロー法律事務所 弁護士,3,2025-12-19,2026-07-03
@@ -149,7 +149,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 桐村晋次,桐村 晋次,桐村,full_name,jinji-ken,jinji-ken,,日本経営倫理学会理事、古河物流株式会社相談役,0,,
 桜林美佐,桜林 美佐,桜林,full_name,seisan,seisan,,ジャーナリスト,0,,
 森本敏,森本 敏,森本,full_name,drastic-reinforcement bouei_gijutsu sobi-gijutsuiten,bouei_gijutsu sobi-gijutsuiten,,拓殖大学総長 | 拓殖大学 特任教授,11,2024-02-19,2026-03-10
-森永耕造,森永 耕造,森永,full_name,rinri jinji,rinri jinji,委員,元人事院事務総長 | 元人事院 事務総長,35,2023-01-27,2026-09-03
+森永耕造,森永 耕造,森永,full_name,rinri jinji,rinri jinji,委員,元人事院事務総長 | 元人事院 事務総長,36,2023-01-27,2026-10-22
 森聡,森 聡,森,full_name,space_domain,space_domain,委員,慶應義塾大学法学部 教授,3,2025-07-28,2026-07-28
 楠茂樹,楠 茂樹,楠,full_name,kousei_nyusatu,kousei_nyusatu,会長,筑波大学人文社会系 教授,2,2025-12-19,2026-03-11
 榊原定征,榊原定征,,full_name,drastic-reinforcement,,座長,,9,2024-02-19,2026-03-10
@@ -162,7 +162,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 武藤香織,武藤 香織,武藤,full_name,blood-transfusion,blood-transfusion,委員,東京大学医科学研究所公共政策研究分野教授,3,2023-10-17,2024-01-29
 水原敏博,水原 敏博,水原,full_name,cho-teki dangou,cho-teki dangou,,弁護士 水原法律事務所 | 水原法律事務所弁護士,0,,
 永谷圭司,永谷 圭司,永谷,full_name,dstb,dstb,,筑波大学システム情報系教授,0,,
-永野剛志,永野 剛志,永野,full_name,jinji,jinji,委員,弁護士,34,2023-01-27,2026-09-03
+永野剛志,永野 剛志,永野,full_name,jinji,jinji,委員,弁護士,35,2023-01-27,2026-10-22
 江畑謙介,江畑謙介,,full_name,bo-san cho-teki,bo-san cho-teki,,軍事評論家,0,,
 池田陽子,池田 陽子,池田,full_name,sds,sds,,弁護士（明大昭平・法律事務所）,7,2025-01-22,2026-02-03
 池田駿介,池田 駿介,池田,full_name,futenma,futenma,,東京工業大学名誉教授,0,,
