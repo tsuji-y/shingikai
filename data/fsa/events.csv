@@ -693,3 +693,180 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-11-27T04:18:44+00:00,member_added,digital_2026,,digital_2026/配付資料/松元暢子,,慶應義塾大学法学部教授,/singi/digital_2026/shiryo/20261020.html
 2026-11-27T04:18:44+00:00,member_added,digital_2026,,digital_2026/配付資料/森下哲朗,,上智大学法学部教授,/singi/digital_2026/shiryo/20261020.html
 2026-11-27T04:18:44+00:00,member_added,digital_2026,,digital_2026/配付資料/オブザーバー,,全国銀行協会 日本証券業協会 資産運用業協会 信託協会,/singi/digital_2026/shiryo/20261020.html
+2026-12-03T21:36:33+00:00,council_added,ai_2026,,ai_2026,,AI等の健全な利活用の推進に関する研究会,/singi/
+2026-12-03T21:36:33+00:00,council_added,tajusaimukondankai,,tajusaimukondankai,,多重債務問題対策推進懇談会,/singi/
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/gijiroku/20240430.html,,200,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/gijiroku/20240528.html,,200,/singi/vc/gijiroku/20240528.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/gijiroku/20240626.html,,200,/singi/vc/gijiroku/20240626.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/gijiroku/20260618.html,,200,/singi/vc/gijiroku/20260618.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/siryou/20240430.html,,200,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/siryou/20240528.html,,200,/singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/siryou/20240626.html,,200,/singi/vc/siryou/20240626.html
+2026-12-03T21:36:33+00:00,page_added,vc,,/singi/vc/siryou/20260618.html,,200,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,meeting_added,ai_2026,ai_2026#1,ai_2026#1,,「AI等の健全な利活用の推進に関する研究会」（第１回） 議事次第,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,meeting_added,vc,vc#1,vc#1,,「ベンチャーキャピタルに関する有識者会議」（第１回）議事録,/singi/vc/gijiroku/20240430.html /singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,meeting_added,vc,vc#2,vc#2,,「ベンチャーキャピタルに関する有識者会議」（第２回）議事録,/singi/vc/gijiroku/20240528.html /singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,meeting_added,vc,vc#3,vc#3,,「ベンチャーキャピタルに関する有識者会議」（第３回）議事録,/singi/vc/gijiroku/20240626.html /singi/vc/siryou/20240626.html
+2026-12-03T21:36:33+00:00,meeting_added,vc,vc#4,vc#4,,「ベンチャーキャピタルに関する有識者会議」（第４回）議事録,/singi/vc/gijiroku/20260618.html /singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html,,議事次第: 「AI等の健全な利活用の推進に関する研究会」（第１回） 議事次第,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/index.html,,その他: ホーム,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,twitter.com/share,,その他: Tweet,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/singi/ai_2026/shiryou/20261124/meibo.pdf,,名簿: メンバー等名簿,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/singi/ai_2026/shiryou/20261124/jimukyoku_1.pdf,,資料: 事務局説明資料,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/singi/ai_2026/shiryou/20261124/jimukyoku_2.pdf,,資料: 事務局参考資料,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/about/index.html,,資料: 金融庁について,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/about/profile/index.html,,その他: 大臣・副大臣・政務官,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/about/fsainfo.html,,資料: 金融庁の概要,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/about/kaikaku/index.html,,その他: 金融庁の改革,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/koueki/index.html,,その他: 所管の法人,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/budget/index.html,,その他: 予算・決算,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/seisaku/index.html,,その他: 政策評価,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/recruit/index.html,,その他: 採用情報,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/kouhou/index.html,,その他: 報道・広報,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/news/index.html,,資料: 報道発表資料,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/conference/index.html,,その他: 記者会見,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/conference/danwa/index.html,,発言: 大臣談話等,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/access/index.html,,その他: アクセスＦＳＡ（広報誌）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/paper/index.html,,報告書: 白書・年次報告,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/conference/danwa/index_kouen.html,,その他: 職員による講演等,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/frtc/kikou/index.html,,その他: 職員による寄稿等新しいウィンドウで開きます,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/user/index.html,,その他: 利用者の方へ,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/ordinary/chuui/chuui.html,,その他: 注意喚起情報,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/ronten/index.html,,その他: 業界団体との意見交換会において金融庁が提起した主な論点,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/popular.html,,その他: よく閲覧されているページ,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/policy/index.html,,その他: 政策・審議会,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/policy/summary.html,,その他: 金融行政方針,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/policy/fsa.html,,その他: 政府方針における金融庁関連の施策,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/news/r8/202609/260915.html,,その他: 政策テーマ等一覧（金融行政方針との関連）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/policy/index_sonota.html,,その他: 政策テーマ等一覧（全体）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/frtc/index.html,,その他: 金融研究センター新しいウィンドウで開きます,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/law/index.html,,規程: 法令・指針等,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/law/houshin.html,,その他: 基本方針・ディスカッションペーパー一覧,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/law/guide.html,,その他: 監督指針一覧,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/law/guide/kaisya/index.html,,その他: 事務ガイドライン（第三分冊：金融会社関係）一覧,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/common/law/kokuji.html,,規程: 告示・ガイドライン・Ｑ＆Ａ・法令解釈事例集一覧,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/status/index.html,,その他: 金融機関情報,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/index.html,,その他: 国際関係情報,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/internationalfinancialcenter/,,その他: 国際金融センター新しいウィンドウで開きます,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/glopac/index.html,,その他: 金融庁グローバル金融連携センター（GLOPAC）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/ifiar/20161207-1.html,,その他: 監査監督機関国際フォーラム（IFIAR）事務局への活動支援,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/fsf/index.html,,その他: 金融安定理事会（FSB）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/bis/bis_menu.html,,その他: バーゼル銀行監督委員会（BCBS）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/iai/index.html,,その他: 保険監督者国際機構（IAIS）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/ios/iosco_04.html,,その他: 証券監督者国際機構（IOSCO）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/fatf/fatf_menu.html,,その他: 金融活動作業部会（FATF）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/inter/etc/etc_menu.html,,その他: その他,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.fsa.go.jp/en/index.html,,その他: Global SiteFinancial Services Agency,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,x.com/fsa_JAPAN,,その他: 金融庁公式X（旧Twitter）（別ウィンドウ）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,ai_2026,ai_2026#1,www.youtube.com/channel/UCpIgZIDc-ptkZZTvzqlwGQg,,その他: 金融庁公式YouTubeチャンネル（別ウィンドウ）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,document_added,tajusaimukondankai,,www.fsa.go.jp/singi/tajusaimukondankai/01.pdf,,議事次第: PDF議事次第,/singi/tajusaimukondankai/index.html
+2026-12-03T21:36:33+00:00,document_added,tajusaimukondankai,,www.fsa.go.jp/singi/tajusaimukondankai/02.pdf,,議事録: PDF議事録,/singi/tajusaimukondankai/index.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/gijiroku/20240430.html,,議事録: 「ベンチャーキャピタルに関する有識者会議」（第１回）議事録,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/index.html,,その他: ホーム,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,twitter.com/share,,その他: Tweet,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/index.html,,資料: 金融庁について,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/profile/index.html,,その他: 大臣・副大臣・政務官,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/fsainfo.html,,資料: 金融庁の概要,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/kaikaku/index.html,,その他: 金融庁の改革,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/koueki/index.html,,その他: 所管の法人,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/budget/index.html,,その他: 予算・決算,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/seisaku/index.html,,その他: 政策評価,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/recruit/index.html,,その他: 採用情報,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/kouhou/index.html,,その他: 報道・広報,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/news/index.html,,資料: 報道発表資料,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/conference/index.html,,その他: 記者会見,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/conference/danwa/index.html,,発言: 大臣談話等,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/access/index.html,,その他: アクセスＦＳＡ（広報誌）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/paper/index.html,,報告書: 白書・年次報告,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/conference/danwa/index_kouen.html,,その他: 職員による講演等,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/frtc/kikou/index.html,,その他: 職員による寄稿等新しいウィンドウで開きます,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/user/index.html,,その他: 利用者の方へ,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/ordinary/chuui/chuui.html,,その他: 注意喚起情報,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/ronten/index.html,,その他: 業界団体との意見交換会において金融庁が提起した主な論点,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/popular.html,,その他: よく閲覧されているページ,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/policy/index.html,,その他: 政策・審議会,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/policy/summary.html,,その他: 金融行政方針,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/policy/fsa.html,,その他: 政府方針における金融庁関連の施策,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/news/r8/202609/260915.html,,その他: 政策テーマ等一覧（金融行政方針との関連）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/policy/index_sonota.html,,その他: 政策テーマ等一覧（全体）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/frtc/index.html,,その他: 金融研究センター新しいウィンドウで開きます,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/law/index.html,,規程: 法令・指針等,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/law/houshin.html,,その他: 基本方針・ディスカッションペーパー一覧,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/law/guide.html,,その他: 監督指針一覧,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/law/guide/kaisya/index.html,,その他: 事務ガイドライン（第三分冊：金融会社関係）一覧,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/law/kokuji.html,,規程: 告示・ガイドライン・Ｑ＆Ａ・法令解釈事例集一覧,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/status/index.html,,その他: 金融機関情報,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/index.html,,その他: 国際関係情報,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/internationalfinancialcenter/,,その他: 国際金融センター新しいウィンドウで開きます,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/glopac/index.html,,その他: 金融庁グローバル金融連携センター（GLOPAC）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/ifiar/20161207-1.html,,その他: 監査監督機関国際フォーラム（IFIAR）事務局への活動支援,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/fsf/index.html,,その他: 金融安定理事会（FSB）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/bis/bis_menu.html,,その他: バーゼル銀行監督委員会（BCBS）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/iai/index.html,,その他: 保険監督者国際機構（IAIS）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/ios/iosco_04.html,,その他: 証券監督者国際機構（IOSCO）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/fatf/fatf_menu.html,,その他: 金融活動作業部会（FATF）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/inter/etc/etc_menu.html,,その他: その他,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/en/index.html,,その他: Global SiteFinancial Services Agency,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,x.com/fsa_JAPAN,,その他: 金融庁公式X（旧Twitter）（別ウィンドウ）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.youtube.com/channel/UCpIgZIDc-ptkZZTvzqlwGQg,,その他: 金融庁公式YouTubeチャンネル（別ウィンドウ）,/singi/vc/gijiroku/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/singi/vc/gijiroku/20240528.html,,議事録: 「ベンチャーキャピタルに関する有識者会議」（第２回）議事録,/singi/vc/gijiroku/20240528.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/singi/vc/gijiroku/20240626.html,,議事録: 「ベンチャーキャピタルに関する有識者会議」（第３回）議事録,/singi/vc/gijiroku/20240626.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/gijiroku/20260618.html,,議事録: 「ベンチャーキャピタルに関する有識者会議」（第４回）議事録,/singi/vc/gijiroku/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/opinion/,,その他: ウェブサイト受付,/singi/vc/gijiroku/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430.html,,議事次第: ベンチャーキャピタルに関する有識者会議（第１回）議事次第,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/en/newsletter/weekly2024/585.html,,その他: English Summary,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/01_1.pdf,,資料: 開催趣旨について,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/01_2.pdf,,名簿: 有識者会議メンバー名簿,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/01_3.pdf,,規程: 有識者会議運営要領（案）,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/02_1.pdf,,資料: 事務局説明資料（これまでの経緯と取り巻く環境等）,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/02_2.pdf,,資料: 経済産業省説明資料,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/02_3.pdf,,資料: 日本ベンチャーキャピタル協会説明資料,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/02_4.pdf,,資料: 産業革新投資機構説明資料,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/02_5.pdf,,資料: 日本取締役協会説明資料,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/singi/vc/siryou/20240430/03.pdf,,資料: 事務局説明資料（ご議論いただきたい事項）,/singi/vc/siryou/20240430.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/singi/vc/siryou/20240528.html,,議事次第: ベンチャーキャピタルに関する有識者会議（第２回）議事次第,/singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/en/newsletter/weekly2024/589.html,,その他: English Summary新しいウィンドウで開きます,/singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/singi/vc/siryou/20240528/01.pdf,,資料: 事務局説明資料,/singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/singi/vc/siryou/20240528/02.pdf,,資料: Fintech協会説明資料,/singi/vc/siryou/20240528.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/singi/vc/siryou/20240626.html,,議事次第: ベンチャーキャピタルに関する有識者会議（第３回）議事次第,/singi/vc/siryou/20240626.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/en/newsletter/weekly2024/593.html,,その他: English Summaryopen new window,/singi/vc/siryou/20240626.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/singi/vc/siryou/20240626/01.pdf,,その他: 「ベンチャーキャピタルにおいて推奨・期待される事項（案）」,/singi/vc/siryou/20240626.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618.html,,議事次第: ベンチャーキャピタルに関する有識者会議（第４回）議事次第,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/01.pdf,,資料: 事務局説明資料（足下のVCを取り巻く環境、金融庁の取組）,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/02.pdf,,資料: 経済産業省説明資料,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/03.pdf,,資料: 日本ベンチャーキャピタル協会説明資料,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/04.pdf,,資料: 事務局説明資料（アンケート調査結果）,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/05.pdf,,資料: 事務局説明資料（ご議論いただきたい事項）,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#4,www.fsa.go.jp/singi/vc/siryou/20260618/06.pdf,,その他: 「ベンチャーキャピタルにおいて推奨・期待される事項（改訂案）」,/singi/vc/siryou/20260618.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/research/20240430-4/annex.pdf,,その他: its appendix,https://www.fsa.go.jp/en/newsletter/weekly2024/585.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/common/about/research/20240430-4/report.pdf,,その他: the compiled research report,https://www.fsa.go.jp/en/newsletter/weekly2024/585.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#1,www.fsa.go.jp/en/refer/legislation/legislation.pdf,,その他: Name of Laws and Regulations(PDF)open new window,https://www.fsa.go.jp/en/newsletter/weekly2024/585.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/common/about/pamphlet/game.pdf,,その他: Updated its pamphlet titled “Game companies are required to notify the Japanese authority (Local Finance Bureau) in accordance with the Payment Services Act.”open new window,https://www.fsa.go.jp/en/newsletter/weekly2024/589.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#2,www.fsa.go.jp/en/newsletter/accessfsa2024/247.pdf,,"その他: FSA publishes English translation of monthly magazine, Access FSA No.247",https://www.fsa.go.jp/en/newsletter/weekly2024/589.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/common/about/research/20240627/01.pdf,,"その他: a research report on methodologies for promotiong financial and economic edcuation in workplaces, etc.open new window",https://www.fsa.go.jp/en/newsletter/weekly2024/593.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/common/about/research/monitoring2023/report.pdf,,その他: assessment report on the FSA’s monitoring implementation status from the viewpoints of financial institutionsopen new window,https://www.fsa.go.jp/en/newsletter/weekly2024/593.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/news/r5/ginkou/20240627-2/01.pdf,,"その他: a reference casebook of financial institutions' initiatives to further promote lending practices that do not rely on personal guarantee provided by business owners in response to ""Reform Program* regarding Personal Guarantee Provided by Business Owners"" (provisional English title)open new window",https://www.fsa.go.jp/en/newsletter/weekly2024/593.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/news/r5/sonota/20240626/01.pdf,,その他: analysis report on financial institutions' IT system failuresopen new window,https://www.fsa.go.jp/en/newsletter/weekly2024/593.html
+2026-12-03T21:36:33+00:00,document_added,vc,vc#3,www.fsa.go.jp/singi/sonpo/houkokusyo.pdf,,"その他: a summary of discussions of the meetings held from March through June 2024 by the ""Expert Panel on Structural Issues and Competition in the Non-Life Insurance Sector""open new window",https://www.fsa.go.jp/en/newsletter/weekly2024/593.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/森下哲朗,,上智大学法学部教授,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/メンバー,,（ 有 識 者）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/伊藤錬,,Sakana AI 株式会社 共同創業者 代表取締役社長,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/宇井理人,,ブランズウィック・グループ パートナー,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/金光碧,,株式会社 bitFlyer Holdings 執行役員 CPO,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/殿村桂司,,弁護士（長島・大野・常松法律事務所）,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/西村卓,,AI セーフティ・インスティテュート 副所長兼事務局長,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/根本直子,,早稲田大学大学院経営管理研究科教授,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/松尾真一郎,,ジョージタウン大学研究教授,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_added,ai_2026,,ai_2026/配付資料/松尾豊,,東京大学大学院工学系研究科教授,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/森下哲朗,上智大学法学部教授,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/メンバー,（ 有 識 者）,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/伊藤錬,Sakana AI 株式会社 共同創業者 代表取締役社長,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/宇井理人,ブランズウィック・グループ パートナー,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/金光碧,株式会社 bitFlyer Holdings 執行役員 CPO,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/殿村桂司,弁護士（長島・大野・常松法律事務所）,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/西村卓,AI セーフティ・インスティテュート 副所長兼事務局長,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/根本直子,早稲田大学大学院経営管理研究科教授,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/松尾真一郎,ジョージタウン大学研究教授,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/松尾豊,東京大学大学院工学系研究科教授,,/singi/ai_2026/shiryou/20261124.html
+2026-12-03T21:36:33+00:00,profile_added,ai_2026,,ai_2026:趣旨,,近時、AIやブロックチェーン等の技術の進展により、金融取引の仕組みが変化する中、ブロックチェーン技術を基盤とする「オンチェーン金融」の社会実装や、金融機関等におけるAIの健全な利活用の促進に向けた取組を進めていくことが重要です。,/singi/ai_2026/index.html
+2026-12-03T21:36:33+00:00,profile_added,ai_2026,,ai_2026:趣旨,,こうした取組の一環として、「AI等の健全な利活用の推進に関する研究会」を開催し、有識者、金融機関、関係省庁等の幅広い関係者の参画を得て、多面的な観点から議論を行う予定です。,/singi/ai_2026/index.html

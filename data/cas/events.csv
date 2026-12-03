@@ -12778,3 +12778,539 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-02T17:32:10+00:00,document_added,kenkouiryou,kenkouiryou/健康・医療戦略推進会議#19,www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/siryou7.pdf,,開催案内: 「次世代医療機器開発推進協議会の開催について」の一部改正について,https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/gijisidai.html
 2026-12-02T17:32:10+00:00,document_added,kenkouiryou,kenkouiryou/健康・医療戦略推進会議#19,www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/siryou8.pdf,,開催案内: 「ゲノム医療実現推進協議会の開催について」の一部改正について,https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/gijisidai.html
 2026-12-02T17:32:10+00:00,document_added,kenkouiryou,kenkouiryou/健康・医療戦略推進会議#19,www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/siryou9.pdf,,開催案内: 「次世代医療ICT基盤協議会の開催について」の一部改正について,https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/suisinkaigi/dai19/gijisidai.html
+2026-12-03T21:37:12+00:00,council_renamed,kantei-pages,,kantei-pages,大雪に関する関係閣僚会議,令和８年１月21日からの大雪に関する関係閣僚会議,/jp/seisaku/index.html
+2026-12-03T21:37:12+00:00,council_section_changed,kantei-pages,,kantei-pages,あ,ら,/jp/seisaku/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20251118/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20251118/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20260629/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20260629/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20261028/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20261028/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20261106/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20261106/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20261116/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20261116/index.html
+2026-12-03T21:37:12+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/relatedInfo/260116/index.html,,200,/jp/seisaku/jinko_senryaku/relatedInfo/260116/index.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai15/index.html,,200,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai18/18gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai18/18gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai6/6gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai6/6gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai7/7gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai7/7gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html,,200,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/honbu/honbu.html,,200,/jp/seisakukaigi/kaiyou/honbu/honbu.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/kaisai.html,,200,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/kakonooshirase.html,,200,/jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,page_added,kaiyou,,/jp/seisakukaigi/kaiyou/sanyo/sanyo.html,,200,/jp/seisakukaigi/kaiyou/sanyo/sanyo.html
+2026-12-03T21:37:12+00:00,page_added,keikyou,,/jp/seisakukaigi/keikyou/kaisai.html,,200,/jp/seisakukaigi/keikyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,keikyou,keikyou/開催状況#58,keikyou/開催状況#58,,,/jp/seisakukaigi/keikyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,jinko_senryaku,jinko_senryaku/人口総合戦略に関する有識者会議#1,jinko_senryaku/人口総合戦略に関する有識者会議#1,,2026-10-28,/jp/seisaku/jinko_senryaku/contents/20261106/index.html
+2026-12-03T21:37:12+00:00,meeting_added,jinko_senryaku,jinko_senryaku/人口総合戦略に関する関係副大臣等会議・有識者会議#1,jinko_senryaku/人口総合戦略に関する関係副大臣等会議・有識者会議#1,,,/jp/seisaku/jinko_senryaku/contents/20261116/index.html
+2026-12-03T21:37:12+00:00,meeting_added,jinko_senryaku,jinko_senryaku/人口総合戦略に関する関係副大臣等会議・有識者会議#2,jinko_senryaku/人口総合戦略に関する関係副大臣等会議・有識者会議#2,,,/jp/seisaku/jinko_senryaku/contents/20261116/index.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#4,kaiyou#4,,第４回 2023-08-30,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#5,kaiyou#5,,第５回 2023-11-01,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#6,kaiyou#6,,第６回 2009-12-01,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#6@2012-05-24,kaiyou#6@2012-05-24,,第６回 2012-05-24,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#6@2023-11-29,kaiyou#6@2023-11-29,,第６回 2023-11-29,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#6@2023-12-04,kaiyou#6@2023-12-04,,2023-12-04,/jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#7,kaiyou#7,,第７回 2011-03-11,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#7@2012-06-20,kaiyou#7@2012-06-20,,第７回 2012-06-20,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#8,kaiyou#8,,第８回 2011-05-27,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#8@2012-07-30,kaiyou#8@2012-07-30,,第８回 2012-07-30,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#9,kaiyou#9,,第９回 2012-05-25,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#9@2012-09-27,kaiyou#9@2012-09-27,,第９回 2012-09-27,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#10@2012-10-31,kaiyou#10@2012-10-31,,第10回 2012-10-31,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#10,kaiyou#10,,第10回 2013-04-26,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#11@2012-12-05,kaiyou#11@2012-12-05,,第11回 2012-12-05,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#11,kaiyou#11,,第11回 2014-07-04,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#12@2013-03-27,kaiyou#12@2013-03-27,,第12回 2013-03-27,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#12,kaiyou#12,,第12回 2014-12-26,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#13@2013-07-03,kaiyou#13@2013-07-03,,第13回 2013-07-03,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#13,kaiyou#13,,第13回 2015-06-30,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#14@2013-09-26,kaiyou#14@2013-09-26,,第14回 2013-09-26,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#14,kaiyou#14,,第14回 2015-10-16,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#15@2013-12-11,kaiyou#15@2013-12-11,,第15回 2013-12-11,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#15,kaiyou#15,,第15回 2016-07-26,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#16@2014-04-24,kaiyou#16@2014-04-24,,第16回 2014-04-24,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#16,kaiyou#16,,第16回 2017-04-07,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#17@2014-06-25,kaiyou#17@2014-06-25,,第17回 2014-06-25,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#17,kaiyou#17,,第17回 2018-05-15,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#18@2014-09-30,kaiyou#18@2014-09-30,,第18回 2014-09-30,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#18,kaiyou#18,,第18回 2019-06-18,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#19@2014-12-18,kaiyou#19@2014-12-18,,第19回 2014-12-18,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#19,kaiyou#19,,第19回 2022-12-23,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#20@2015-03-12,kaiyou#20@2015-03-12,,第20回 2015-03-12,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#20,kaiyou#20,,第20回 2023-04-28,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html /jp/seisakukaigi/kaiyou/dai13/13gijisidai.html /jp/seisakukaigi/kaiyou/dai14/14gijisidai.html /jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#21@2015-04-02,kaiyou#21@2015-04-02,,第21回 2015-04-02,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#21,kaiyou#21,,第21回 2023-12-22,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#22@2015-07-22,kaiyou#22@2015-07-22,,第22回 2015-07-22,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#22,kaiyou#22,,第22回 2024-04-26,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#23@2015-09-16,kaiyou#23@2015-09-16,,第23回 2015-09-16,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#23,kaiyou#23,,第23回 2025-04-25,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#24@2015-10-13,kaiyou#24@2015-10-13,,第24回 2015-10-13,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#25,kaiyou#25,,第25回 2015-12-09,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#26,kaiyou#26,,第26回 2016-02-19,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#27,kaiyou#27,,第27回 2016-03-18,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#28,kaiyou#28,,第28回 2016-06-03,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#29,kaiyou#29,,第29回 2016-07-06,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#30,kaiyou#30,,第30回 2016-09-08,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#31,kaiyou#31,,第31回 2016-10-26,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#32,kaiyou#32,,第32回 2016-12-15,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#33,kaiyou#33,,第33回 2017-02-16,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#34,kaiyou#34,,第34回 2017-03-16,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#35,kaiyou#35,,第35回 2017-04-19,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#36,kaiyou#36,,第36回 2017-11-17,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#37,kaiyou#37,,第37回 2017-12-25,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#38,kaiyou#38,,第38回 2018-02-01,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#39,kaiyou#39,,第39回 2018-03-09,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#40,kaiyou#40,,第40回 2018-03-22,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#41,kaiyou#41,,第41回 2018-05-16,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#42,kaiyou#42,,第42回 2018-07-24,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#43,kaiyou#43,,第43回 2018-10-09,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#44,kaiyou#44,,第44回 2018-12-13,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#45,kaiyou#45,,第45回 2019-04-10,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#46,kaiyou#46,,第46回 2019-06-19,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#47,kaiyou#47,,第47回 2019-09-12,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#48,kaiyou#48,,第48回 2019-12-19,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#49,kaiyou#49,,第49回 2020-04-09,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#50,kaiyou#50,,第50回 2020-07-09,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#51,kaiyou#51,,第51回 2020-08-04,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#52,kaiyou#52,,第52回 2020-09-14,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#53,kaiyou#53,,第53回 2020-11-12,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#54,kaiyou#54,,第54回 2021-01-26,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#55,kaiyou#55,,第55回 2021-03-22,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#56,kaiyou#56,,第56回 2021-04-13,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#57,kaiyou#57,,第57回 2021-06-23,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#58,kaiyou#58,,第58回 2021-08-02,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#59,kaiyou#59,,第59回 2021-09-03,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#60,kaiyou#60,,第60回 2021-11-05,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#61,kaiyou#61,,第61回 2021-12-01,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#62,kaiyou#62,,第62回 2022-02-02,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#63,kaiyou#63,,第63回 2022-03-16,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#64,kaiyou#64,,第64回 2022-04-20,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#65,kaiyou#65,,第65回 2022-07-27,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#66,kaiyou#66,,第66回 2022-12-07,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#67,kaiyou#67,,第67回 2023-03-01,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#68,kaiyou#68,,第68回 2023-06-05,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#69,kaiyou#69,,第69回 2023-08-03,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#70,kaiyou#70,,第70回 2023-10-12,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#71,kaiyou#71,,第71回 2023-12-07,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#72,kaiyou#72,,第72回 2024-03-25,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#73,kaiyou#73,,第73回 2024-05-27,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#74,kaiyou#74,,第74回 2024-09-24,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#75,kaiyou#75,,第75回 2024-10-28,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#76,kaiyou#76,,第76回 2025-01-27,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#77,kaiyou#77,,第77回 2025-02-28,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#78,kaiyou#78,,第78回 2025-03-17,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#79,kaiyou#79,,第79回 2025-06-27,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#80,kaiyou#80,,第80回 2025-09-12,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#81,kaiyou#81,,第81回 2025-11-07,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#82,kaiyou#82,,第82回 2025-12-12,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#83,kaiyou#83,,第83回 2026-02-06,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#84,kaiyou#84,,第84回 2026-04-10,/jp/seisakukaigi/kaiyou/kaisai.html /jp/seisakukaigi/kaiyou/kakonooshirase.html
+2026-12-03T21:37:12+00:00,meeting_added,kaiyou,kaiyou#87,kaiyou#87,,第87回 2026-10-26,/jp/seisakukaigi/kaiyou/index.html /jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,keikyou,keikyou/開催状況#58,www.cas.go.jp/jp/seisakukaigi/keikyou/infra2030_kaisai.html,,その他: 開催状況（第５８回〜）,/jp/seisakukaigi/keikyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,keikyou,,www.cas.go.jp/jp/seisakukaigi/keikyou/dai58/siryou7.pdf,,その他: 「インフラシステム海外展開に関する新戦略策定に向けた懇談会」及び「インフラシステム海外展開戦略2025の推進に関する懇談会」（廃止）（PDF／38KB）,/jp/seisakukaigi/keikyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,jinko_senryaku,jinko_senryaku#1@2026-11-06,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261106/gijiyoushi.pdf,,議事要旨: 議事要旨（PDF／410 KB）,/jp/seisaku/jinko_senryaku/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html,,その他: 第87回総合海洋政策本部参与会議の開催,/jp/seisakukaigi/kaiyou/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai10/siryou1-1.pdf,,その他: �C�m��{�v��i�āj�ɂ���,/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai10/siryou1-2.pdf,,その他: �C�m��{�v��i�āj,/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai10/siryou2.pdf,,その他: �ᒪ���ۑS��{�v��Ɋ�Â���g�ɂ���,/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/siryou1-1.pdf,,その他: �嗤�I�̉����Ɍ���������̎�g���j,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/siryou1-2.pdf,,その他: �嗤�I�̉����ɂ���,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/siryou2.pdf,,その他: �u�r���I�o�ϐ��擙�̊C��Ǘ��݂̍�������`�[���v��������,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/siryou3.pdf,,その他: �ᒪ���ۑS��{�v��Ɋ�Â���g�ɂ���,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/siryou4.pdf,,その他: �����C�m�����{��������ɂ���,/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai12/siryou1.pdf,,資料: 「海洋管理のための離島の保全・管理のあり方に関する基本方針」の見直しについて,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#20,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai12/siryou2.pdf,,資料: 第20回「海の日」行事について,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai12/sankou.pdf,,規程: 海洋資源開発関連産業アクションプラン検討会議の設置について,/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/shiryou1_1.pdf,,資料: 海洋管理のための離島の保全・管理のあり方に関する基本方針の改正の概要,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/shiryou1_2.pdf,,資料: 海洋管理のための離島の保全・管理のあり方に関する基本方針の改正について,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/shiryou2.pdf,,資料: 低潮線保全基本計画に基づく取組について,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#20,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/shiryou3.pdf,,資料: 第20回「海の日」行事について,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/sankou.pdf,,報告書: 総合海洋政策本部参与会議意見書,/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai14/shiryou1_1.pdf,,資料: 「我が国の北極政策」の概要,/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai14/shiryou1_2.pdf,,その他: 我が国の北極政策,/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#20,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai14/sankou.pdf,,その他: 第20回「海の日」特別行事開催結果,/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/shiryou1_1.pdf,,資料: 我が国の海洋状況把握の能力強化に向けた取組（案）の概要,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/shiryou1_2.pdf,,その他: 我が国の海洋状況把握の能力強化に向けた取組（案）,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/shiryou2_1.pdf,,資料: 海洋管理のための離島の保全・管理のあり方に関する基本方針の一部改正（案）の概要,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/shiryou2_2.pdf,,その他: 海洋管理のための離島の保全・管理のあり方に関する基本方針の一部改正（案）,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/shiryou3.pdf,,資料: 低潮線保全基本計画に基づく取組について,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/sankou.pdf,,その他: 「海の日」行事“海と日本プロジェクト”開催状況,/jp/seisakukaigi/kaiyou/dai15/index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/shiryou1.pdf,,資料: 次期海洋基本計画の策定について,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/shiryou2_1.pdf,,資料: 有人国境離島地域の保全及び特定有人国境離島地域に係る地域社会の維持に関する基本的な方針（案）の概要,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/shiryou2_2.pdf,,その他: 有人国境離島地域の保全及び特定有人国境離島地域に係る地域社会の維持に関する基本的な方針（案）,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/shiryou3.pdf,,資料: 無主の離島の国有財産としての登録等について,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/shiryou4.pdf,,資料: 低潮線保全基本計画に基づき平成28年度に実施した主な取組について,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/sankou.pdf,,資料: 総合海洋政策本部について及び本部幹事会について,/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/shiryou1_1.pdf,,資料: 第３期海洋基本計画（案）について,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/shiryou1_2.pdf,,その他: 第３期海洋基本計画（案）,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/shiryou2_1.pdf,,資料: 我が国における海洋状況把握（ＭＤＡ）の能力強化に向けた今後の取組方針（案）について,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/shiryou2_2.pdf,,その他: 我が国における海洋状況把握（ＭＤＡ）の能力強化に向けた今後の取組方針（案）,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/shiryou3.pdf,,資料: 低潮線保全基本計画に基づき平成29年度に実施した主な取組について,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/sankou.pdf,,資料: 総合海洋政策本部について及び本部幹事会について,/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai18/shiryou1.pdf,,報告書: 総合海洋政策本部参与会議意見書の概要,/jp/seisakukaigi/kaiyou/dai18/18gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai18/shiryou2.pdf,,報告書: 総合海洋政策本部参与会議意見書,/jp/seisakukaigi/kaiyou/dai18/18gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/shiryou1-1.pdf,,報告書: 総合海洋政策本部参与会議意見書（概要）,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/shiryou1-2.pdf,,報告書: 総合海洋政策本部参与会議意見書（本文）,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/shiryou2.pdf,,その他: 第４期海洋基本計画の策定に向けた今後のスケジュール（想定）,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/sankou1.pdf,,資料: 海洋基本計画及び総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/sankou2.pdf,,資料: 総合海洋政策本部参与会議について,/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/01shiryou1-1.pdf,,資料: 第４期海洋基本計画（案）について（概要）,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/02shiryou1-2.pdf,,その他: 第４期海洋基本計画（案）（本文）,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/03shiryou2.pdf,,資料: 我が国の管轄海域の調査・確認の結果について（令和５年２月公表）,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/04shiryou3.pdf,,資料: 低潮線保全基本計画に基づき令和４年度までに実施した主な取組について,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/05sankoushiryou.pdf,,資料: 海洋基本計画及び総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/01shiryou1.pdf,,資料: 海洋開発重点戦略に係る重要ミッション（案）について,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/02shiryou2-1.pdf,,資料: 自律型無人探査機（AUV）の社会実装に向けた戦略（案）（概要）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/03shiryou2-2.pdf,,その他: 自律型無人探査機（AUV）の社会実装に向けた戦略（案）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo2_2.pdf,,報告書: AUV官民プラットフォーム提言書,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/04shiryou2-3.pdf,,資料: 自律型無人探査機（AUV）の社会実装に向けた戦略（案）（概要詳細）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/05shiryou3-1.pdf,,資料: 我が国の海洋状況把握（MDA）構想（案）（概要）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/06shiryou3-2.pdf,,その他: 我が国の海洋状況把握（MDA）構想（案）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/07shiryou3-3.pdf,,資料: 我が国の海洋状況把握（MDA）構想（案）（概要詳細）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/08sankoushiryou.pdf,,報告書: 「大陸棚の延長に向けた今後の取組方針」に関する進捗について（報告）,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/09sankoushiryou.pdf,,資料: 総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/10hatsugen.pdf,,名簿: 構成員発言,/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/01shiryou1-1.pdf,,資料: 海洋開発等重点戦略（案）（概要）,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/02shiryou1-2.pdf,,その他: 海洋開発等重点戦略（案）（本文）,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/03shiryou1-3.pdf,,資料: 海洋開発等重点戦略（案）（別紙（工程表））,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/04shiryou2.pdf,,資料: 低潮線保全基本計画に基づき令和５年度に実施した主な取組について,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/05sankoushiryou.pdf,,資料: 総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/06hatsugen.pdf,,名簿: 構成員発言,/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/01shiryou1.pdf,,資料: 海洋開発等重点戦略のフォローアップ等について（案）,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/02shiryou2.pdf,,資料: 低潮線保全計画に基づき令和６年度に実施した主な取組について,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/03shiryou3-1.pdf,,報告書: 総合海洋政策本部参与会議意見書（概要）,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/04shiryou3-2.pdf,,報告書: 総合海洋政策本部参与会議意見書,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/05sankoushiryou1-1.pdf,,資料: 海洋開発等重点戦略（概要）,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/06sankoushiryou1-2.pdf,,その他: 海洋開発等重点戦略（本文）,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/07sankoushiryou1-3.pdf,,その他: 海洋開発等重点戦略（工程表）※現行,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/08sankoushiryou2.pdf,,資料: 総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/01shiryou1-1.pdf,,資料: 海洋分野の「主要な製品・技術等」の官民投資ロードマップ（案）（概要）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/02shiryou1-2.pdf,,その他: 海洋分野の「主要な製品・技術等」の官民投資ロードマップ（案）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/03shiryou2.pdf,,資料: 海洋開発等重点戦略のフォローアップについて,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/04shiryou3.pdf,,資料: 低潮線保全計画に基づき令和７年度に実施した主な取組について,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/05shiryou4.pdf,,資料: 「我が国の北極政策」の状況について,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/06shiryou5-1.pdf,,報告書: 総合海洋政策本部参与会議意見書（概要）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/07shiryou5-2.pdf,,報告書: 総合海洋政策本部参与会議意見書,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/08sankoushiryou1-1.pdf,,資料: 海洋開発等重点戦略（概要）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/09sankoushiryou1-2.pdf,,その他: 海洋開発等重点戦略（本文）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/10sankoushiryou1-3.pdf,,その他: 海洋開発等重点戦略（工程表）,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/11sankoushiryou2.pdf,,資料: 総合海洋政策本部について,/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai6/siryou1.pdf,,その他: �u�C�m�Ǘ��̂��߂̗����̕ۑS�E�Ǘ��̂�����Ɋւ����{���j�i�āj�v�̊T�v,/jp/seisakukaigi/kaiyou/dai6/6gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai6/siryou2.pdf,,その他: �C�m�Ǘ��̂��߂̗����̕ۑS�E�Ǘ��̂�����Ɋւ����{���j�i�āj,/jp/seisakukaigi/kaiyou/dai6/6gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai7/siryou.pdf,,その他: �r���I�o�ϐ��擙�ɂ�����z���̒T���y�щȊw�I�����Ɋւ��鍡��̑Ή����j�i�āj,/jp/seisakukaigi/kaiyou/dai7/7gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai8/siryou1.pdf,,その他: �u�r���I�o�ϐ���y�ё嗤�I�̕ۑS�y�ї��p�̑��i�̂��߂̒ᒪ���̕ۑS�y�ы��_�{�݂̐������Ɋւ����{�v��v�̕����Q�Q�N�x�̐i���傭�󋵂ɂ���,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai8/siryou2.pdf,,その他: �u�r���I�o�ϐ���y�ё嗤�I�̕ۑS�y�ї��p�̑��i�̂��߂̒ᒪ���̕ۑS�y�ы��_�{�݂̐������Ɋւ����{�v��v�̕����Q�R�N�x�̎��{�����y�ѓ��v��̕ύX�ɂ���,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai8/sankousiryou.pdf,,その他: ��{�v��̐i���傭��,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai8/siryou3.pdf,,その他: �䂪���̊C�m�ی��̐ݒ�̂�����ɂ���,/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/siryou1.pdf,,その他: 海洋再生可能エネルギー利用促進に関する今後の取組方針（案）,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/siryou2.pdf,,資料: 新たな海洋基本計画の策定について,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/siryou3.pdf,,資料: 「排他的経済水域及び大陸棚の保全及び利用の促進のための低潮線の保全及び拠点施設の整備等に関する基本計画」の平成２３年度の進ちょく状況及び平成２４年度の実施事項について,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/siryou4.pdf,,資料: 我が国大陸棚延長に関する大陸棚限界委員会の勧告について,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/siryou5.pdf,,資料: 総合海洋政策本部幹事会について（案）,/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai24/24gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#23,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai23/23gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#22,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai22/22gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#21,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai21/21gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#20,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai20/20gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#19,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai19/19gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#18,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai18/18gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#17,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai17/17gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#16,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai16/16gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#15,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai15/index.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#14,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai14/14gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#13,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai13/13gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#12,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai12/12gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#11,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai11/11gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#10,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai10/10gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#9,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai9/9gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#8,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai8/8gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#7,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai7/7gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#6,www.cas.go.jp/jp/seisakukaigi/kaiyou/dai6/6gijisidai.html,,資料: 配布資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87gijigaiyou.pdf,,議事要旨: 議事概要,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#84,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai84/84index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#78,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai78/78index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#77,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#75,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#67,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/67index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#66,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/66index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#64,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/64index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#63,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/63index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#58,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai58/58index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#57,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai57/57index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#56,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai56/56index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#55,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai55/55index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#54,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai54/54index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#53,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai53/53index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#52,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai52/52index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#51,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai51/51index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#50,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai50/50index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#49,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai49/49index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#48,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai48/48index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#47,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai47/47index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#46,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai46/46index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#45,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai45/45index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#44,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai44/44index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#43,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai43/43index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#42,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai42/42index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#41,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai41/41index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#40,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai40/40index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#39,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai39/39index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#38,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai38/38index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#37,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai37/37index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#36,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai36/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#35,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai35/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#34,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai34/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#33,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai33/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#32,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai32/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#31,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai31/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#30,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai30/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#29,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai29/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#28,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai28/index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#27,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai27/27gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#26,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai26/26gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#25,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai25/25gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#24@2015-10-13,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai24/24gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#23@2015-09-16,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai23/23gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#22@2015-07-22,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai22/22gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#21@2015-04-02,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai21/21gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#20@2015-03-12,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai20/20gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#19@2014-12-18,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai19/19gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#18@2014-09-30,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai18/18gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#17@2014-06-25,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai17/17gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#16@2014-04-24,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai16/16gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#15@2013-12-11,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai15/15gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#14@2013-09-26,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai14/14gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#13@2013-07-03,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai13/13gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#12@2013-03-27,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai12/12gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#11@2012-12-05,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai11/11gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#10@2012-10-31,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai10/10gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#9@2012-09-27,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai9/9gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#8@2012-07-30,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai8/8gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#7@2012-06-20,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai7/7gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#6@2012-05-24,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai6/6gijisidai.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#6@2023-11-29,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/06/06index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html,,資料: 配付資料,/jp/seisakukaigi/kaiyou/kaisai.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/pdf/sanyo_member.pdf,,その他: 令和８年９月25日版,/jp/seisakukaigi/kaiyou/sanyo/sanyo.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/pdf/sanyo_konkyo.pdf,,その他: 総合海洋政策本部令（平成十九年政令第二百二号）,/jp/seisakukaigi/kaiyou/sanyo/sanyo.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/sanko_shiryo1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/sanko_shiryo2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/shiryo1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/shiryo2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/shiryo3_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/shiryo3_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#4,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/shiryo4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/04/04index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/sanko_shiryo.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo2_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo2_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo3_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo3_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo3_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo3_4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#5,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/shiryo5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/05/05index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#6@2023-11-29,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/06/sanko_shiryo.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/AUV_PT/06/06index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_4.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_5.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou2_6.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#59,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/shiryou3.pdf,,その他: 令和３年度総合海洋政策本部参与会議スケジュール（イメージ）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai59/59index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou2-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou2-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou2-3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou2-4.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/sankou2-5.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/shiryou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/shiryou2-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/shiryou2-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/shiryou3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#60,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/shiryou4.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai60/60index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/sankou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/sankou2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/sankou3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou3-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou3-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou4-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou4-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou4-3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#61,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/shiryou4-4.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai61/61index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/sankou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou3-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou3-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou3-3.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou3-4.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou3-5.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou4-1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou4-2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#62,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/shiryou5.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai62/62index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#63,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/sankou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/63index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#63,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/sankou2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/63index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#63,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/shiryou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai63/63index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#64,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/sankou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/64index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#64,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/sankou2.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/64index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#64,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/shiryou1.pdf,,資料: 同資料公表版,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai64/64index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/sankou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou1-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou1-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou2-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou2-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou3-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou3-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#65,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/shiryou5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai65/65index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#66,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/shiryou2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/66index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#66,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/shiryou3-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/66index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#66,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/shiryou3-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/66index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#66,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai66/66index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#67,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/67index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#67,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/shiryou3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/67index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#67,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/67index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#67,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/shiryou5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai67/67index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_1-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_1-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_2-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_2-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_2-3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_3-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_3-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_s1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#68,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/shiryou_s2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai68/68index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/shiryou_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/shiryou_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/shiryou_4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/shiryou_5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#69,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/shiryou_6.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai69/69index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/shiryou_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/shiryou_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/shiryou_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/shiryou_4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#70,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/shiryou_s1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai70/70index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou2-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou2-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou2-3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou3-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou3-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou3-3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#71,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai71/71index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou2-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou2-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou5-1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#72,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72shiryou5-2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai72/72index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73shiryou2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73shiryou3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73shiryou4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#73,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73shiryou5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai73/73index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_4.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_5.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou1_6.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou3_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou3_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou3_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou_s1_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#74,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74shiryou_s1_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai74/74index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#75,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75shiryou1_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#75,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75shiryou1_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#75,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75shiryou2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#75,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75shiryou_s.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai75/75index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76shiryou1_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76shiryou1_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76shiryou2_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76shiryou2_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#76,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76shiryou3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai76/76index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#77,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#77,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77shiryou2_1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#77,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77shiryou2_2.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#77,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77shiryou2_3.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai77/77index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#78,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai78/78shiryou1.pdf,,その他: PDF,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai78/78index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79shiryou_1.pdf,,資料: 第４期海洋基本計画に基づく工程表（素案）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79shiryou_2.pdf,,開催案内: 第23回総合海洋政策本部会合の開催について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79shiryou_3.pdf,,資料: 低潮線保全基本計画に基づき令和６年度に実施した主な取組について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79shiryou_4.pdf,,議事要旨: 世界海洋サミット/ワールドオーシャンサミット2025結果概要,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#79,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79shiryou_5.pdf,,資料: 関係府省庁の取組状況Ⅰ（新燃料船、自動運航船等）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai79/79index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_1.pdf,,資料: 参与会議の当面の進め方について（案）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_2_1.pdf,,資料: 令和８年度概算要求について＜海洋開発等重点戦略関連＞,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_2_2.pdf,,資料: 令和８年度概算要求について＜有人国境離島政策関連＞,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_2_3.pdf,,資料: 経済財政運営と改革の基本方針2025（抄）及び新しい資本主義のグランドデザイン及び実行計画2025年改訂版抄抄）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_3_1.pdf,,資料: JAMSTECが担う海洋観測・研究について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_3_2.pdf,,資料: 海洋エネルギー・鉱物資源開発の状況と今後の見通し,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_4_1.pdf,,資料: 海の日記念行事2025について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_4_2.pdf,,資料: 「海の日記念行事2025」秋篠宮皇嗣殿下,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_4_3.pdf,,資料: 「海の日」を迎えるにあたっての内閣総理大臣ビデオメッセージ,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_4_4.pdf,,資料: 第18回海洋立国推進功労者表彰について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_5.pdf,,資料: 日本財団 無人運航船プロジェクト MEGURI2040,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#80,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80shiryou_6.pdf,,資料: 第３回国連海洋会議における我が国の対応,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai80/80index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_1.pdf,,資料: 海運業、造船・舶用工業における人材確保・育成について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_2.pdf,,資料: 漁業の人材育成に関する水産庁の取組,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_3.pdf,,資料: 海洋教育に関する取組について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_4.pdf,,資料: 海上保安庁における人員確保・人材育成の取組,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_5.pdf,,資料: 海洋安全保障に係る防衛省の取り組み（国際連携・海洋人材育成を中心に）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_6.pdf,,資料: 民間（日本財団）における海洋教育・人材育成の取り組みについて,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_7.pdf,,資料: 海の辞典チラシ,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_8.pdf,,議事次第: 第10回海洋産業プラットフォーム会合次第,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#81,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81shiryou_9.pdf,,資料: 造船を巡る現状,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai81/81index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_1-1.pdf,,資料: 重要ミッション「自律型無人探査機（AUV）の開発・利用の推進」取組状況,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_1-2.pdf,,資料: AUV戦略の推進に関連する国土交通省の取組,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_2.pdf,,資料: 重要ミッション「海洋状況把握（MDA）及び情報の利活用の推進」取組状況,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_3-1.pdf,,資料: 「我が国の北極政策」の改訂と海洋開発等重点戦略工程表（北極関連）の改訂について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_3-2.pdf,,報告書: 令和６年度北極政策に関する調査事業（報告）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_3-3.pdf,,報告書: 大阪・関西万博における北極政策の発信（報告）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#82,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82shiryou_3-4.pdf,,資料: 北極域における研究開発について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai82/82index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_1-1.pdf,,資料: SIP 海洋プログラムの進捗について～日本のレアアース資源確保への挑戦～,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_1-2.pdf,,資料: 重要ミッション「特定離島である南鳥島とその周辺海域の開発の推進」について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_2.pdf,,資料: 重要ミッション「管轄海域の保全のための国境離島の状況把握」取組状況,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_3-1.pdf,,資料: 重要ミッションの実施状況の検証Ⅱ（洋上風力）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_3-2.pdf,,資料: 最近の洋上風力の動向,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_4.pdf,,資料: 令和８年度海洋関連予算政府予算案,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_5-1.pdf,,開催案内: 海洋ワーキンググループの開催について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_5-2.pdf,,議事次第: 第１回日本成長戦略会議海洋ワーキンググループ議事次第,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#83,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83shiryou_6.pdf,,資料: 日本成長戦略 造船WGおよび港湾ロジスティクスWGについて,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai83/83index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#84,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai84/84shiryou_1.pdf,,資料: 国際シンポジウム「新時代北極と日本の進路」,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai84/84index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#84,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai84/84shiryou_2.pdf,,報告書: 海洋新技術に関するスタディグループ（SG）報告書,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai84/84index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87sankou_1.pdf,,資料: 第４期海洋基本計画（概要）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87sankou_2.pdf,,資料: 第４期海洋基本計画に基づく工程表（令和７年度）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html
+2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87shiryou_1.pdf,,資料: 第４期海洋基本計画の進捗状況について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html

@@ -10,22 +10,22 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 武田洋子,武田洋子,4,"cas, cao, mof, mhlw",6,"cas:gskaigi, cas:kodomo_mirai, cao:zei-cho, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, mhlw:shingi-hosho_126721",委員,株式会社三菱総合研究所 常務研究理事 | 株式会社三菱総合研究所  執行役員（兼）研究理事  シンクタン | ㈱三菱総合研究所常務研究理事 | (株)三菱総合研究所常務研究理事 | (株)三菱総合研究所政策・経済研究センター,51
 オブザーバー,オブザーバー,3,"digital, cas, fsa",15,"digital:ai-digital-expert, digital:digital-cybersecurity, cas:chiikimirai, cas:counterintelligence, fsa:digital_2026, fsa:revision_corporategovernance, fsa:nisa_kaigi, fsa:stewardship, fsa:pqc, fsa:vc, fsa:sustainable_finance, fsa:impact, fsa:decarbonization, fsa:kakei, fsa:mdth_kon",,内閣府規制改革推進室 | 望月 明雄 内閣官房 デジタル行財政改革会議事務局長代理 | 人事院事務総局総括審議官 | 全国知事会事務総長 中島 正信 | 全国銀行協会 日本証券業協会 資産運用業協会 信託協会 | 一般社団法人日本取締役協会 | NISA 推進戦略協議会 | 東京証券取引所 信託協会 全国銀行協会 法務省 厚生労働省 | 一般社団法人金融 ISAC、CRYPTREC 事務局、公益財団法人金融 | 信託協会 スタートアップエコシステム協会 生命保険協会 | 財務省 経済産業省 環境省 日本銀行 | 内閣官房 内閣府 財務省 経済産業省 国土交通省 環境省 | 消費者庁 | 長 友 英 資 ㈱東京証券取引所 常務取締役（最高自主規制責任者・自主規制本部長）,0
 五十嵐隆,五十嵐 隆,3,"cfa, cas, mhlw",11,"cfa:shingikai, cfa:shingikai/seiiku_iryou, cas:ful/taisakusuisin, mhlw:shingi-hosho_126712, mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126716_00005, mhlw:shingi-kousei_556789, mhlw:other-kodomo_145015_00003, mhlw:shingi-kousei_467561_00003, mhlw:shingi-kousei_127746, mhlw:other-kodomo_145015_00006",委員 / 会長代理 / 座長,国立成育医療研究センター理事長 | 国立成育医療研究センター　理事長 | 国立成育医療研究センター 理事長 | 国立研究開発法人国立成育医療研究センター理事長 | 国立研究開発法人国立成育医療研究センター　理事長 | 国立研究開発法人国立成育医療研究センター  理事長 | （独）国立成育医療研究センター総長,12
+内閣府,内閣府,3,"digital, cfa, mof",8,"digital:digital-system-reform-technology-based-regulatory-reform, digital:local-governments-common-features, digital:local-governments-common-features-datalinkage-wt, digital:local-governments-common-features-application-management-wt, digital:local-governments-common-features-identification-management-wt, digital:procurement-reform, cfa:kodomonojisatsutaisaku-kaigi, mof:meeting_of_cbdcre",,科学技術・イノベーション推進事務局 | 子ども・子育て本部 | 規制改革推進室 | 科学技術・イノベーション推進事務局 イノベーション推進担当 | 孤独・孤立対策推進室長 江浪 武志 | 政策統括官（経済財政運営担当）,0
 冨山和彦,冨山和彦,3,"cas, mof, fsa",8,"cas:kodomo_mirai, cas:kanko_vision, cas:atarashii_sihonsyugi, cas:atarashii_chihousousei, mof:fiscal_system_council/sub-of_fiscal_system, fsa:follow-up, fsa:kinyuchukai, fsa:corporategovernance",委員,株式会社経営共創基盤 IGPI グループ会長/ | 株式会社 IGPI グループ会長 | (株)経営共創基盤代表取締役 CEO | 株式会社 IGPI グループ  会長 | ㈱経営共創基盤 代表取締役 CEO | ㈱経営共創基盤代表取締役ＣＥＯ,6
 永井良三,永井良三,3,"cas, cao, mhlw",8,"cas:kenkouiryou, cas:souyakuryoku, cao:scjarikata/kondankai, mhlw:shingi-hosho_126692, mhlw:shingi-hosho_126693, mhlw:shingi-kousei_127718, mhlw:shingi-idou_206419, mhlw:shingi-dokuritu_126767",,自治医科大学 学長 | 自治医科大学学長 | 自治医科大学長（循環器学） | 東京大学大学院医学系研究科教授,0
-内閣府,内閣府,3,"digital, cfa, mof",7,"digital:digital-system-reform-technology-based-regulatory-reform, digital:local-governments-common-features, digital:local-governments-common-features-datalinkage-wt, digital:local-governments-common-features-application-management-wt, digital:local-governments-common-features-identification-management-wt, cfa:kodomonojisatsutaisaku-kaigi, mof:meeting_of_cbdcre",,科学技術・イノベーション推進事務局 | 子ども・子育て本部 | 孤独・孤立対策推進室長 江浪 武志 | 政策統括官（経済財政運営担当）,0
-松尾豊,松尾豊,3,"digital, cas, fsa",7,"digital:ai_digital, digital:digital-system-reform-technology-based-regulatory-reform, cas:boueiryoku_kaigi/sogoteki_kokuryoku, cas:nipponseichosenryaku, cas:atarashii_sihonsyugi, cas:digitalmarket/kyosokaigi, fsa:index",,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科 教授 | 上席執行役員、チーフエコノミスト | 東京大学大学院  工学系研究科  教授,4
+松尾豊,松尾豊,3,"digital, cas, fsa",7,"digital:ai_digital, digital:digital-system-reform-technology-based-regulatory-reform, cas:boueiryoku_kaigi/sogoteki_kokuryoku, cas:nipponseichosenryaku, cas:atarashii_sihonsyugi, cas:digitalmarket/kyosokaigi, fsa:ai_2026",,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科 教授 | 上席執行役員、チーフエコノミスト | 東京大学大学院  工学系研究科  教授,4
 芳野友子,芳野友子,3,"cas, cao, mof",7,"cas:kodomo_mirai, cas:nipponseichosenryaku, cas:atarashii_sihonsyugi, cas:atarashii_chihousousei, cao:zei-cho, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system",委員,日本労働組合総連合会会長 | 五十音順,38
 上野山勝也,上野山 勝也,3,"mod, digital, cas",6,"mod:dstb, digital:ai-digital-expert, digital:digital-system-reform, digital:administrative-research-wg, cas:digital_gyozaikaikaku, cas:digitalmarket",委員,株式会社PKSHA Technology代表取締役 | 株式会社 PKSHA Technology 代表取締役 | （株式会社PKSHA Technology  代表取締役） | ㈱PKSHA Technology 代表取締役,1
 井上隆,井上 隆,3,"mod, cas, mhlw",6,"mod:jinji, cas:ninchisho_kankeisha, mhlw:other-hoken_474087_00004, mhlw:shingi-hosho_126719, mhlw:shingi-hosho_439756, mhlw:shingi-hosho_126734",分科会長及び部会長 / 委員 / 部会長,（一社）日本経済団体連合会 参与 | 一般社団法人日本経済団体連合会  専務理事 | 一般社団法人日本経済団体連合会常務理事 | 日本経済団体連合会専務理事,30
 十倉雅和,十倉雅和,3,"digital, cas, mof",6,"digital:administrative-research, cas:kodomo_mirai, cas:gx_jikkou_kaigi, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, mof:customs_foreign_exchange/soukai",会長 / 座長 / 委員,日本経済団体連合会 会長 | 日本経済団体連合会会長 | 原子力発電の稼働想定 | 住友化学(株)相談役 | (一社)日本経済団体連合会副会長(住友化学(株)代表取締役社長),18
 松本吉郎,松本吉郎,3,"cas, env, mhlw",6,"cas:kenkouiryou, env:01chuo/yoshi01, env:05hoken/yoshi05, mhlw:shingi-hosho_443308, mhlw:shingi-chuo_128153, mhlw:shingi-chuo_128169",,日本医師会 会長 | 右田  彰雄      （一社）日本経済団体連合会環境安全委員会地球環境部会長 | 公益社団法人日本医師会　常任理事 | 日本医師会常任理事 | 日本医師会 常任理事,0
+江沢和彦,江澤和彦,3,"cfa, cas, mhlw",6,"cfa:workinggroup, cas:ninchisho_kankeisha, mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126730, mhlw:shingi-hosho_126734, mhlw:shingi-hosho_126698_00022",,公益社団法人日本医師会常任理事 | 公益社団法人日本医師会  常任理事,0
 遠藤久夫,遠藤 久夫,3,"mod, cas, mhlw",6,"mod:kyumei, cas:kodomo_mirai, mhlw:shingi-hosho_126692, mhlw:shingi-hosho_353786, mhlw:shingi-hosho_126734, mhlw:shingi-idou_127788",座長 / 委員,学習院大学経済学部 教授 | 学習院大学経済学部教授 | 国立社会保障・人口問題研究所長 | 国立社会保障・人口問題研究所 所長,9
 久保野恵美子,久保野恵美子,3,"cfa, moj, mhlw",5,"cfa:shingikai/shakai_katei, cfa:shingikai/shakai_katei/tokubetsu-yoshi, cfa:shingikai/gyakutai_boushi, moj:shihouseido/housei10_00116, mhlw:shingi-hosho_126709",,東北大学大学院法学研究科教授,0
 佐藤主光,佐藤主光,3,"cao, mof, mhlw",5,"cao:zei-cho, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, mof:jishin_benkyoukai, mhlw:shingi-hosho_126734",委員,一橋大学大学院経済学研究科教授 | 一橋大学経済学研究科教授 | 一橋大学国際・公共政策大学院、大学院経済学研究科教授,41
 奥山千鶴子,奥山 千鶴子,3,"cfa, cas, mhlw",5,"cfa:sukoyaka21, cfa:shingikai/kodomo_kosodate, cfa:shingikai/kodomo_sodachi, cas:kodomo_mirai, mhlw:other-kodomo_145015_00006",委員,ＮＰＯ法人子育てひろば全国連絡協議会専務理事  NPO 法人びーのびーの会長 | N P O 法 人   子 育 て ひ ろ ば 全 国 連 絡 協 議 会 理 事 長 | NPO法人子育てひろば全国連絡協議会 理事長,12
 宮島香澄,宮島 香澄,3,"cfa, mof, mhlw",5,"cfa:shingikai, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, mof:customs_foreign_exchange/sub-of_customs, mhlw:index_13914",委員,前  日本テレビ報道局解説委員 | ジャーナリスト | 日本テレビ放送網（株）報道局解説委員 | 日本テレビ報道局　解説委員,43
 武藤香織,武藤 香織,3,"mod, cas, mhlw",5,"mod:blood-transfusion, cas:ful/yusikisyakaigi, cas:novel_coronavirus/taisaku_honbu, mhlw:shingi-kousei_472658_00001, mhlw:other-kodomo_145015_00003",委員,東京大学医科学研究所公共政策研究分野教授 | 東京大学医科学研究所教授,6
-江沢和彦,江澤和彦,3,"cfa, cas, mhlw",5,"cfa:workinggroup, cas:ninchisho_kankeisha, mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126730, mhlw:shingi-hosho_126734",,公益社団法人日本医師会常任理事 | 公益社団法人日本医師会  常任理事,0
 秋池玲子,秋池玲子,3,"cas, cao, mof",5,"cas:boueiryoku_kaigi/sogoteki_kokuryoku, cao:zei-cho, cao:invest-japan/committee, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system",委員,ボストン・コンサルティング・グループ日本共同代表 | ボストン・コンサルティング・グループ  日本共同代表,35
 五箇公一,五箇 公一,3,"mod, maff, env",4,"mod:futenma, maff:sizai, env:49wat-doj/yoshi49-04, env:12nature/yoshi12-08",,（独）国立環境研究所生物・生態系環境研究センター主席研究員 | 国 立 研 究 開 発 法 人 国 立 環 境 研 究 所 生 物 多 様 性 領 域 生 態 リ ス ク 評 価 | 臨時委員 | 国立研究開発法人国立環境研究所,0
 南場智子,南場 智子,3,"digital, cas, mof",4,"digital:administrative-research, cas:jyouhouhozen, cas:digital_gyozaikaikaku, mof:fiscal_system_council/sub-of_fiscal_system",委員,株式会社ディー・エヌ・エー 代表取締役会長 | 東京大学大学院法学政治学研究科教授駒澤大学法学部准教授日本弁護士連合会情報問題対策委員会委員長弁護士株式会社ディー・エヌ・エー取締役 ファウンダー | 株式会社ディー・エヌ・エー取締役 ファウンダー,8
@@ -49,6 +49,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 石山志保,石山志保,3,"cas, cao, env",3,"cas:atarashii_chihousousei, cao:zei-cho, env:03recycle/yoshi03",,福井県大野市長 | 大野市長 | 全国市長会環境対策特別委員会副委員長（福井県大野市長）,0
 落合陽一,落合陽一,3,"mod, digital, cas",3,"mod:drastic-reinforcement, digital:digital-days, cas:cyber_anzen_hosyo",,メディアアーティスト | 筑波大学デジタルネイチャー開発研究センター長/准,2
 諏訪貴子,諏訪 貴子,3,"mod, cas, mhlw",3,"mod:rinri, cas:atarashii_sihonsyugi, mhlw:shingi-rousei_126987",委員,ダイヤ精機株式会社 代表取締役 | ダイヤ精機株式会社代表取締役社長 | ダイヤ精機株式会社社長,12
+長谷川,長谷川,3,"digital, env, mhlw",3,"digital:procurement-reform, env:former2013/03haiki/yoshi03, mhlw:shingi-gan_128235",,和人（デジタル庁 ガバナンスマネージャー） | 浩（大日本印刷㈱包装総合開発センター環境包材対策室長） | カ ズ オ 特定非営利活動法人肺がん患者の会ワンステップ理事長,0
 高島宗一郎,髙島宗一郎,3,"digital, cas, cao",3,"digital:administrative-research, cas:gskaigi, cao:invest-japan/committee",,福岡市長,0
 高村ゆかり,髙村 ゆかり,2,"env, fsa",17,"env:01chuo/yoshi01, env:03recycle/yoshi03, env:05hoken/yoshi05, env:06earth/yoshi06, env:03recycle/yoshi03-16, env:06earth/yoshi06-09, env:06earth/yoshi06-07, env:06earth/yoshi06-16, env:06earth/yoshi06-19, env:06earth/yoshi06-23, env:02policy/yoshi_kihonteki, env:02policy/yoshi_aratana, env:valuechain_decarbonization, env:demandstimulation_decarbonization, fsa:transition_finance, fsa:sustainable_finance, fsa:decarbonization",委員,座長 | 東京大学未来ビジョン研究センター  教授 | 東京大学未来ビジョン研究センター教授 | 東京大学未来ビジョン研究センター 教授 | 国立大学法人東京大学 未来ビジョン研究センター 教授 | 東京大学国際高等研究所サステイナビリティ学連携研究機構教授 | 名古屋大学大学院環境学研究科教授 | 東京大学サステイナビリティ学連携研究機構教授 | 東京大学 未来ビジョン研究センター教授,5
 釜萢敏,釜萢敏,2,"cas, mhlw",11,"cas:ful/yusikisyakaigi, cas:novel_coronavirus/taisaku_honbu, mhlw:shingi-kousei_127714, mhlw:shingi-kousei_127716, mhlw:shingi-kousei_545793, mhlw:shingi-kousei_127717, mhlw:shingi-kousei_263447, mhlw:shingi-kousei_401608, mhlw:shingi-kousei_486923, mhlw:shingi-idou_127797, mhlw:shingi-idou_206419",,公益社団法人日本医師会常任理事 | （公社）日本医師会常任理事 | 公益社団法人日本医師会感染症危機管理対策担当常任理事 | （公社）日本医師会 常任理事,0
@@ -64,9 +65,11 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 横山徹爾,横山徹爾,2,"env, mhlw",6,"env:55mehg-epidemiol/yoshi55, env:o_info, mhlw:shingi-kousei_127751, mhlw:shingi-kousei_208248, mhlw:shingi-kousei_127752_00001, mhlw:shingi-kousei_127752_00007",,国立保健医療科学院生涯健康研究部  特任研究官 | 国立保健医療科学院 生涯健康研究部 特任研究官 | 国立保健医療科学院生涯健康研究部長 | 国立保健医療科学院 生涯健康研究部長,0
 秋山千枝子,秋山千枝子,2,"cfa, mhlw",6,"cfa:shingikai/seiiku_iryou, cfa:shingikai/kodomo_sodachi, cfa:shingikai/gyakutai_boushi, mhlw:shingi-hosho_126713, mhlw:shingi-kousei_127745, mhlw:other-kodomo_145015_00006",,医療法人社団千実会理事長  あきやま子どもクリニック院長 | 医療法人社団千実会あきやま子どもクリニック 院長 | あきやま子どもクリニック 院長 | 医療法人社団千実会理事長,0
 脇田隆字,脇田隆字,2,"cas, mhlw",6,"cas:ful/yusikisyakaigi, cas:novel_coronavirus/taisaku_honbu, mhlw:shingi-kousei_127714, mhlw:shingi-kousei_545793, mhlw:shingi-kousei_127717, mhlw:shingi-kousei_127765",座長,国立感染症研究所所長 | 国立感染症研究所　所長 | 国立感染症研究所長 | ◎ 部会長,0
+鳥潟美夏子,鳥潟美夏子,2,"cfa, mhlw",6,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126707, mhlw:shingi-hosho_126708, mhlw:shingi-hosho_336720, mhlw:shingi-hosho_126698_00022",,全国健康保険協会  理事 | 全国健康保険協会理事,0
 中山ひとみ,中山ひとみ,2,"cas, mhlw",5,"cas:ful/yusikisyakaigi, cas:novel_coronavirus/taisaku_honbu, mhlw:shingi-kousei_127713, mhlw:shingi-kousei_127714, mhlw:shingi-kousei_127717",,霞ヶ関総合法律事務所  弁護士 | 霞ヶ関総合法律事務所弁護士 | 霞ヶ関総合法律事務所 弁護士 | 霞ヶ関総合法律事務所・弁護士,0
 佐保昌一,佐保 昌一,2,"cfa, mhlw",5,"cfa:shingikai/kodomo_kosodate, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742, mhlw:shingi-hosho_443308, mhlw:shingi-hosho_126719",委員,NPO法人全国小規模保育協議会理事　認定NPO法人フローレンス会長 | 日本労働組合総連合会 総合政策推進局長 | 日本労働組合総連合会総合政策推進局長,1
 和田隆志,和田隆志,2,"digital, mhlw",5,"digital:digital-cybersecurity, mhlw:shingi-hosho_126716_00005, mhlw:shingi-kousei_127703, mhlw:shingi-kousei_127744, mhlw:shingi-kousei_206844",委員,金沢大学長 | 金沢大学　理事・副学長 | 慶應義塾大学商学部　教授 | 国立大学法人金沢大学長,2
+堀田聰子,堀田聰子,2,"cas, mhlw",5,"cas:ninchisho_kankeisha, mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742, mhlw:shingi-hosho_126698_00022",,慶應義塾大学大学院健康マネジメント研究科教授 | 慶応義塾大学大学院健康マネジメント研究科教授,0
 小国美也子,小國美也子,2,"cfa, mhlw",5,"cfa:kodomokanren-jujisha, mhlw:shingi-hosho_126709, mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005",座長,鎌倉女子大学児童学部子ども心理学科教授 | 鎌倉女子大学児童学部 教授 | 鎌倉女子大学児童学部教授,0
 岡明,岡明,2,"cfa, mhlw",5,"cfa:sukoyaka21, mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005, mhlw:shingi-hosho_126716_00008",座長,埼 玉 県 立 小 児 医 療 セ ン タ ー   病 院 長 | 東京大学大学院医学系研究科生殖・発達・加齢医学専攻 | 埼玉県立小児医療センター　病院長 | おか　あきら 埼玉県立小児医療センター病院長,0
 末吉里花,末吉里花,2,"env, caa",5,"env:03recycle/yoshi03, env:03recycle/yoshi03-15, env:regional_decarbonization, env:valuechain_decarbonization, caa:cepc/meeting_materials_7",委員,一般社団法人エシカル協会  代表理事 | 一般社団法人エシカル協会代表理事 | 一般社団法人エシカル協会 代表理事,8
@@ -74,11 +77,9 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 苛原稔,苛原 稔,2,"cfa, mhlw",5,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art, mhlw:shingi-kousei_556789, mhlw:other-kodomo_145015_00003, mhlw:shingi-kousei_467561_00003",委員,徳島大学大学院医歯薬学研究部  教授 | 徳島大学産科婦人科学分野教授,12
 菊池馨実,菊池馨実,2,"cfa, mhlw",5,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_443308, mhlw:other-hoken_474087_00004, mhlw:shingi-hosho_126721",,早稲田大学理事・法学学術院教授 | 早稲田大学法学学術院 教授 | 早稲田大学法学学術院教授,0
 野崎亜紀子,野崎亜紀子,2,"cfa, mhlw",5,"cfa:kyuyusei-hoshokin, cfa:jinkoninshinchuzetsu-ichijikin, cfa:shingikai/kagaku_gijutsu/nipt, mhlw:other-kodomo_145015_00008, mhlw:shingi-kousei_127747",委員,（のざき  あきこ） | （のざき あきこ） | 獨協大学法学部総合政策学科教授 | 京都薬科大学基礎科学系一般教育分野教授 | 京都薬科大学薬学部基礎科学系一般教育分野教授,5
-鳥潟美夏子,鳥潟美夏子,2,"cfa, mhlw",5,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126707, mhlw:shingi-hosho_126708, mhlw:shingi-hosho_336720",,全国健康保険協会  理事 | 全国健康保険協会理事,0
 内田恵理子,内田 恵理子,2,"cfa, mhlw",4,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art, mhlw:shingi-kousei_429941_00001, mhlw:shingi-kousei_429941_00002",委員,国立医薬品食品衛生研究所主任研究官 | 国立医薬品食品衛生研究所遺伝子医薬部  主任研究官 | 国立医薬品食品衛生研究所  遺伝子医薬部  主任研究官,6
 南砂,南砂,2,"cas, mhlw",4,"cas:ful/yusikisyakaigi, cas:souyakuryoku, mhlw:shingi-kousei_127717, mhlw:shingi-kousei_247499",,読売新聞東京本社常務取締役  調査研究本部長 | 読売新聞東京本社常務取締役調査研究担当 | 読売新聞東京本社常務取締役調査研究本部長,0
-及川ゆりこ,及川ゆりこ,2,"cas, mhlw",4,"cas:ninchisho_kankeisha, mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742",,公益社団法人日本介護福祉士会  会長 | 公益社団法人日本介護福祉士会会長,0
-堀田聰子,堀田聰子,2,"cas, mhlw",4,"cas:ninchisho_kankeisha, mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742",,慶應義塾大学大学院健康マネジメント研究科教授 | 慶応義塾大学大学院健康マネジメント研究科教授,0
+及川ゆりこ,及川ゆりこ,2,"cas, mhlw",4,"cas:ninchisho_kankeisha, mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742, mhlw:shingi-hosho_126698_00022",,公益社団法人日本介護福祉士会  会長 | 公益社団法人日本介護福祉士会会長,0
 増田寬也,増田寬也,2,"cas, mof",4,"cas:atarashii_chihousousei, cas:digital_gyozaikaikaku, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system",委員,株式会社野村総合研究所顧問 | (株)野村総合研究所顧問,21
 大場昭義,大場昭義,2,"env, fsa",4,"env:44esg-kinyu/yoshi44, fsa:stewardship, fsa:follow-up, fsa:corporategovernance",,一般社団法人日本投資顧問業協会 会長 | 一般社団法人日本投資顧問業協会  会長 | 東京海上ｱｾｯﾄﾏﾈｼﾞﾒﾝﾄ㈱代表取締役社長,0
 太田直樹,太田直樹,2,"digital, cao",4,"digital:mynumber-digital-basis-wg, digital:digital-days, digital:smartphone-mynumbercard, cao:zei-cho",座長代理,株式会社 New Stories 代表取締役 | 税理士,6
@@ -89,6 +90,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 松本亜樹子,松本 亜樹子,2,"cfa, mhlw",4,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art, mhlw:shingi-kousei_556789, mhlw:other-kodomo_145015_00003",委員,○:座長 | 特定非営利活動法人 Fine 理事長,10
 池田俊明,池田俊明,2,"cfa, mhlw",4,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126707, mhlw:shingi-hosho_126708, mhlw:shingi-hosho_336720",,国民健康保険中央会  常務理事 | 国民健康保険中央会常務理事,0
 河村小百合,河村小百合,2,"mof, mhlw",4,"mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, mhlw:shingi-hosho_126692, mhlw:shingi-hosho_439756",委員,(株)日本総合研究所調査部主席研究員 | 日本総合研究所調査部主任研究員 | 株式会社日本総合研究所調査部主席研究員,55
+清家武彦,清家武彦,2,"cfa, mhlw",4,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698, mhlw:shingi-hosho_413946, mhlw:shingi-hosho_126698_00022",,日本経済団体連合会  経済政策本部長 | 一般社団法人日本経済団体連合会経済政策本部長 | 日本経済団体連合会経済政策本部上席主幹,0
 田中里沙,田中里沙,2,"mof, env",4,"mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system, env:01chuo/yoshi01, env:06earth/yoshi06",委員,事業構想大学院大学学長 | 宣伝会議 取締役副社長兼編集室長、事業構想大学院大学学長,39
 石田東生,石田東生,2,"digital, env",4,"digital:mobility-working-group, digital:mobility-roadmap, digital:digital-transportation-society, env:06earth/yoshi06-09",,筑波大学名誉教授・学長特別補佐 | 筑波大学 名誉教授・学長特別補佐 （座長） | 筑波大学  名誉教授・特命教授  （座長） | 筑波大学特命教授・名誉教授,0
 阿久津英憲,阿久津 英憲,2,"cfa, mhlw",4,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art, mhlw:shingi-kousei_556789, mhlw:other-kodomo_145015_00003",委員,国立研究開発法人国立成育医療研究センター研究所 | 国立研究開発法人国立成育医療研究センター研究所生殖,11
@@ -100,6 +102,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 二宮雅也,二宮雅也,2,"cas, env",3,"cas:sdgs, env:12nature/yoshi12, env:12nature/yoshi12-08",,日本経済団体連合会企業行動・CSR委員長 | 臨時委員 経団連自然保護協議会 会長 | フタミヤ　マサヤ 臨時委員 経団連自然保護協議会　会長,0
 井本寛子,井本寛子,2,"cfa, mhlw",3,"cfa:shingikai/seiiku_iryou, mhlw:shingi-kousei_401608, mhlw:other-kodomo_145015_00006",,公益社団法人日本看護協会　常任理事 | （公社）日本看護協会 常任理事,0
 井田博幸,井田 博幸,2,"cfa, mhlw",3,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art, mhlw:shingi-hosho_126716",委員,東京慈恵会医科大学小児科学講座 教授,3
+伊藤悦郎,伊藤悦郎,2,"cfa, mhlw",3,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,健康保険組合連合会  常務理事 | 健康保険組合連合会常務理事,0
 佐藤英明,佐藤英明,2,"cao, mof",3,"cao:zei-cho, mof:customs_foreign_exchange/soukai, mof:customs_foreign_exchange/sub-of_customs",,慶應義塾大学大学院法務研究科教授,0
 倉田毅,倉田 毅,2,"mod, mhlw",3,"mod:vaccine, mod:seibutu, mhlw:shingi-kousei_127719",座長,国立感染症研究所 副所長 | 国立感染症研究所副所長 ［副座長］ | 富山県衛生研究所長,0
 前田正子,前田 正子,2,"cfa, mhlw",3,"cfa:shingikai, cfa:child-safety-kyoiku-hoiku, mhlw:shingi-hosho_126709",座長 / 委員,甲南大学マネジメント創造学部教授,4
@@ -126,12 +129,11 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 木村旬,木村旬,2,"cas, mof",3,"cas:beneficial_ownership, mof:fiscal_system_council/sub-of_fiscal_system, mof:customs_foreign_exchange/sub-foreign_exchange",委員,（株）毎日新聞社論説委員 | (株)毎日新聞社論説委員,46
 村井純,村井純,2,"digital, cas",3,"digital:administrative-research, digital:digital-days, cas:cyber_anzen_hosyo",,慶應義塾大学 教授 | 慶應義塾大学教授,0
 村山裕三,村山 裕三,2,"mod, mext",3,"mod:bouei_gijutsu, mod:seisan, mext:gijyutu/gijyutu0",,同志社大学大学院ビジネス研究科教授 | 同志社大学大学院ビジネス研究科長 | 同志社大学名誉教授,0
-根本直子,根本直子,2,"mof, fsa",3,"mof:customs_foreign_exchange/sub-foreign_exchange, fsa:decarbonization, fsa:index",,早稲田大学大学院経営管理研究科教授,0
+根本直子,根本直子,2,"mof, fsa",3,"mof:customs_foreign_exchange/sub-foreign_exchange, fsa:ai_2026, fsa:decarbonization",,早稲田大学大学院経営管理研究科教授,0
 桜井敬子,櫻井 敬子,2,"npa, mhlw",3,"npa:safetylife/stalker, mhlw:shingi-hosho_126692, mhlw:shingi-kousei_127719",,学習院大学法学部教授 | 学習院大学法学部法学科教授,6
-橋本和明,橋本和明,2,"cfa, mhlw",3,"cfa:Judicial-Review-Working-Team-on-Temporary-Protection, cfa:shingikai/gyakutai_boushi, mhlw:shingi-hosho_126713",,国際医療福祉大学医療福祉学研究科臨床心理学専攻 教授 | 国際医療福祉大学大学院教授 | 花園大学社会福祉学部臨床心理学科教授,0
+橋本和明,橋本和明,2,"cfa, mhlw",3,"cfa:Judicial-Review-Working-Team-on-Temporary-Protection, cfa:shingikai/gyakutai_boushi, mhlw:shingi-hosho_126713",,国際医療福祉大学大学院教授 | 国際医療福祉大学医療福祉学研究科臨床心理学専攻 教授 | 花園大学社会福祉学部臨床心理学科教授,0
 水口剛,水口剛,2,"env, fsa",3,"env:44esg-kinyu/yoshi44, fsa:sustainable_finance, fsa:impact",,高崎経済大学副学長、同大学経済学部 教授 | 高崎経済大学学長,0
 河野康子,河野康子,2,"cas, fsa",3,"cas:sdgs, fsa:singi_kinyu/base, fsa:kessai_kanmin",,一般社団法人全国消費者団体連絡会事務局長 | 一般財団法人日本消費者協会理事,0
-清家武彦,清家武彦,2,"cfa, mhlw",3,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_413946",,日本経済団体連合会  経済政策本部長 | 一般社団法人日本経済団体連合会経済政策本部長 | 日本経済団体連合会経済政策本部上席主幹,0
 渋沢健,渋澤健,2,"cas, fsa",3,"cas:atarashii_sihonsyugi, fsa:sustainable_finance, fsa:impact",,シブサワ・アンド・カンパニー株式会社代表取締役 | コモンズ投信株式会社取締役会長,0
 渡辺治雄,渡邉 治雄,2,"mod, mhlw",3,"mod:vaccine, mod:seibutu, mhlw:shingi-kousei_401608",座長,国立感染症研究所 細菌部長 | 国立感染症研究所細菌部長 | 国際医療福祉大学大学院医療福祉国際協力学分野 教授,0
 熊谷亮丸,熊谷亮丸,2,"cao, mof",3,"cao:zei-cho, mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system",委員,㈱大和総研副理事長 | (株)大和総研副理事長,44
@@ -166,7 +168,6 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 今村顕史,今村顕史,2,"cas, mhlw",2,"cas:ful/yusikisyakaigi, mhlw:shingi-kousei_403928",,東京都立駒込病院感染症センター長、感染症科部長 | がん・感染症センター都立駒込病院感染症科部長,0
 今田幸子,今田幸子,2,"moj, mhlw",2,"moj:1/shingikai_soukai, mhlw:shingi-rousei_127002",,元独立行政法人労働政策研究・ | （独）労働政策研究・研修機構特任研究員,0
 伊藤元重,伊藤 元重,2,"cao, env",2,"cao:invest-japan/committee, env:02policy/yoshi_aratana",委員,東京大学  名誉教授,1
-伊藤悦郎,伊藤悦郎,2,"cfa, mhlw",2,"cfa:shingikai/kodomo_kosodate/kanri, mhlw:shingi-hosho_126698_00022",,健康保険組合連合会  常務理事 | 健康保険組合連合会常務理事,0
 佐橋亮,佐橋亮,2,"cas, cao",2,"cas:intelligent_features_kyoka, cao:tochi-chosa/shingikai",,東京大学教授,2
 佐藤博樹,佐藤博樹,2,"cfa, mhlw",2,"cfa:hoikujinzai, mhlw:shingi-hosho_126721",,東京大学名誉教授 | 東京大学大学院情報学環教授,0
 佐藤孝弘,佐藤孝弘,2,"digital, cas",2,"digital:ai_digital, cas:digital_gyozaikaikaku",,山形県山形市長,0
@@ -195,6 +196,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 大須賀穣,大須賀穣,2,"cfa, mhlw",2,"cfa:shingikai/kagaku_gijutsu/art, mhlw:other-kodomo_145015_00003",委員,東京大学大学院医学系研究科教授,3
 宇南山卓,宇南山卓,2,"mof, mhlw",2,"mof:fiscal_system_council/sub-of_fiscal_system, mhlw:shingi-hosho_126702",委員,京都大学経済研究所教授,10
 宇賀克也,宇賀 克也,2,"cas, mhlw",2,"cas:jyouhouhozen, mhlw:shingi-kousei_127719",,駒澤大学法学部准教授 | 東京大学大学院 法学政治学研究科教授,3
+宮原邦之,宮原邦之,2,"maff, env",2,"maff:sizai, env:former2013/11seto/yoshi11",臨時委員,臨時委員,1
 宮木由貴子,宮木由貴子,2,"fsa, caa",2,"fsa:singi_zidousya/zid_base, caa:cepc/meeting_materials_7",,元第一生命経済研究所 | 株式会社第一ライフグループ,0
 宮本悦子,宮本悦子,2,"digital, mhlw",2,"digital:digital-cybersecurity, mhlw:shingi-idou_127805",,厚生労働省 人材開発統括官 | 北陸大学薬学部教授,0
 宮永俊一,宮永俊一,2,"mod, cao",2,"mod:drastic-reinforcement, cao:zei-cho",,三菱重工業㈱名誉顧問,8
@@ -233,7 +235,9 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 松浦民恵,松浦 民恵,2,"cfa, mhlw",2,"cfa:shingikai/kihon_seisaku, mhlw:shingi-tingin_127940",委員,法政大学キャリアデザイン学部教授,10
 松田妙子,松田妙子,2,"cfa, mhlw",2,"cfa:sukoyaka21, mhlw:shingi-hosho_126709",,N P O 法 人 せ た が や 子 育 て ネ ッ ト   代 表 理 事 | NPO法人子育てひろば全国連絡協議会理事,0
 柘植あづみ,柘植あづみ,2,"cfa, mhlw",2,"cfa:shingikai/kagaku_gijutsu/nipt, mhlw:other-kodomo_145015_00008",委員,明治学院大学副学長・社会学部教授 | 明治学院大学社会学部社会学科教授,5
+根岸寛光,根岸寛光,2,"maff, env",2,"maff:sizai, env:49wat-doj/yoshi49",臨時委員,公益社団法人緑の安全推進協会理事長,1
 梅津英明,梅津 英明,2,"cas, caa",2,"cas:keizai_anzen_hosyo_sc, caa:consumer_policy/information/food_loss/conference",委員,森・濱田松本法律事務所 パートナー弁護士 | 森・濱田松本法律事務所(ニューヨークオフィス)パートナー | 森・濱田松本法律事務所外国法共同事業(ニューヨークオフィス)パートナー,14
+梶川融,梶川融,2,"digital, cao",2,"digital:procurement-reform, cao:zei-cho",座長,太陽有限責任監査法人  代表社員  会長 | 太陽有限責任監査法人会長,0
 森内浩幸,森内浩幸,2,"cfa, mhlw",2,"cfa:shingikai/kagaku_gijutsu, mhlw:shingi-kousei_127721",,長崎大学高度感染症研究センター センター長 | 長崎大学小児科学教授,0
 植田健一,植田健一,2,"mof, fsa",2,"mof:customs_foreign_exchange/sub-foreign_exchange, fsa:ai_forum",,東京大学大学院経済学研究科兼公共政策大学院教授,0
 榊原定征,榊原定征,2,"mod, mof",2,"mod:drastic-reinforcement, mof:fiscal_system_council/sub-of_fiscal_system",座長 / 委員,,16
@@ -287,7 +291,6 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 野沢和弘,野澤和弘,2,"cfa, mhlw",2,"cfa:ijime-judaikayoin, mhlw:shingi-hosho_126730",,植草学園大学副学長（教授） | 植草学園大学副学長（教授）／一般社団法人スローコミュニケーション代表,0
 金子,金子,2,"cas, fsa",2,"cas:keizai_anzen_hosyo, fsa:singi_zidousya/zid_base",,原二郎 農林水産大臣 | 晃 浩 全日本自動車産業労働組合総連合会会長,0
 鈴木康裕,鈴木 康裕,2,"mod, cas",2,"mod:blood-transfusion, cas:kanko_vision",座長,国際医療福祉大学学長 | ライブラ株式会社代表取締役社長,5
-長谷川,長谷川,2,"env, mhlw",2,"env:former2013/03haiki/yoshi03, mhlw:shingi-gan_128235",,浩（大日本印刷㈱包装総合開発センター環境包材対策室長） | カ ズ オ 特定非営利活動法人肺がん患者の会ワンステップ理事長,0
 関ふ佐子,関ふ佐子,2,"mof, mhlw",2,"mof:fiscal_system_council/soukai, mhlw:shingi-chuo_128153",,神奈川大学法学部教授 | 横浜国立大学大学院国際社会科学研究院教授,0
 青木節子,青木 節子,2,"mod, cas",2,"mod:shi-chu, cas:keizai_anzen_hosyohousei/4index",委員,千葉工業大学特別教授 | 慶應義塾大学大学院教授 | 千葉工業大学 審議役・特別教授 | 慶應義塾大学大学院法務研究科 教授北村滋北村エコノミックセキュリティ 代表久貝卓日本商工会議所 常務理事,2
 高崎邦子,髙﨑邦子,2,"cfa, cas",2,"cfa:hoikujinzai, cas:kanko_vision",,株式会社 JTB 執行役員 DEIB 推進担当 | 株式会社 JTB 執行役員,1
@@ -345,6 +348,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 新保美香,新保美香,1,mhlw,4,"mhlw:shingi-hosho_126700, mhlw:shingi-hosho_126702, mhlw:shingi-hosho_443308, mhlw:shingi-hosho_126730",,明治学院大学教授 | 明治学院大学社会学部 教授 | 明治学院大学社会学部教授,0
 有村大士,有村 大士,1,cfa,4,"cfa:shingikai, cfa:shingikai/kihon_seisaku, cfa:shingikai/kodomo_sodachi, cfa:shingikai/kodomo_sodachi/hoikushi_shikaku",委員,日本社会事業大学社会福祉学部教授 | 日本社会事業大学 社会福祉学部 教授,24
 期間,期間,1,digital,4,"digital:local-governments-common-features, digital:local-governments-common-features-datalinkage-wt, digital:local-governments-common-features-application-management-wt, digital:local-governments-common-features-identification-management-wt",,10 月から 12 月まで,0
+東憲太郎,東憲太郎,1,mhlw,4,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126734, mhlw:shingi-idou_206419, mhlw:shingi-hosho_126698_00022",,公益社団法人全国老人保健施設協会会長,0
 松原由美,松原由美,1,mhlw,4,"mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742, mhlw:shingi-chuo_128153, mhlw:shingi-dokuritu_126772",,早稲田大学人間科学学術院准教授 | 株式会社明治安田生活福祉研究所主任研究員 | 早稲田大学人間科学学術院教授,0
 松岡直美,松岡直美,1,fsa,4,"fsa:singi_kigyou/top, fsa:revision_corporategovernance, fsa:stewardship, fsa:follow-up",,ソニー銀行(株)代表取締役副社長 | ソニー銀行株式会社  代表取締役副社長 | ソニーグループ株式会社 執行役員,0
 武井一浩,武井一浩,1,fsa,4,"fsa:revision_corporategovernance, fsa:stewardship, fsa:follow-up, fsa:corporategovernance",,西村あさひ法律事務所・外国法共同事業  弁護士 | 西村あさひ法律事務所・外国法共同事業 弁護士 | 弁護士（西村あさひ法律事務所）,0
@@ -422,14 +426,13 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 本田彰子,本田彰子,1,mhlw,3,"mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126716_00005, mhlw:shingi-kousei_127746",,聖隷クリストファー大学看護学部　教授 | 東京医科大学医学部看護学科 在宅看護学　教授 | 東京医科歯科大学大学院保健衛生学研究科教授,0
 本田麻由美,本田麻由美,1,mhlw,3,"mhlw:shingi-kousei_127746, mhlw:shingi-kousei_311909, mhlw:shingi-dokuritu_126769",,読売新聞東京本社編集局生活部次長 | 読売新聞東京本社社会保障部記者 | 読売新聞東京本社記者,0
 村宮汐莉,村宮 汐莉,1,cfa,3,"cfa:shingikai, cfa:ijime-judaikayoin, cfa:shingikai/kihon_seisaku",委員,地域・教育コーディネーター,12
-東憲太郎,東憲太郎,1,mhlw,3,"mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126734, mhlw:shingi-idou_206419",,公益社団法人全国老人保健施設協会会長,0
 松永和紀,松永和紀,1,env,3,"env:01chuo/yoshi01, env:05hoken/yoshi05, env:49wat-doj/yoshi49",,科学ジャーナリスト,0
 松田晋哉,松田晋哉,1,mhlw,3,"mhlw:index_13914, mhlw:shingi-hosho_353786, mhlw:shingi-chuo_128168",,産業医科大学医学部公衆衛生学　教授 | 産業医科大学医学部公衆衛生学教授 | 産業医科大学医学部教授,0
 枝広淳子,枝廣淳子,1,env,3,"env:01chuo/yoshi01, env:03recycle/yoshi03, env:24woman/yoshi24",,大学院大学至善館教授、幸せ経済社会研究所所長 | 環境ジャーナリスト,0
 根村玲子,根村玲子,1,env,3,"env:03recycle/yoshi03-19, env:03recycle/yoshi03-04, env:demandstimulation_decarbonization",,公益社団法人日本消費生活アドバイザー・コンサルタント・相談員協会 | 公益社団法人日本消費生活アドバイザー・コンサルタント・相談員協会環境委員会委員長,0
 桑名正隆,桑名正隆,1,mhlw,3,"mhlw:shingi-hosho_126716_00008, mhlw:shingi-kousei_127744, mhlw:shingi-kousei_206844",,日本医科大学大学院医学研究科　アレルギー膠原病内科学分野　教授 | 日本医科大学大学院医学研究科 アレルギー膠原病内科学分野 | 日本医科大学大学院医学研究科 アレルギー膠原病内科学分野 教授,0
 梅沢明弘,梅澤明弘,1,mhlw,3,"mhlw:shingi-kousei_247499, mhlw:shingi-kousei_429941, mhlw:shingi-kousei_429941_00001",座長,国立研究開発法人国立成育医療研究センター研究所  副所長 | 国立成育医療研究センター  研究所長,0
-森下哲朗,森下哲朗,1,fsa,3,"fsa:digital_2026, fsa:kessai_kanmin, fsa:index",,上智大学法学部教授 | 上智大学法科大学院教授,0
+森下哲朗,森下哲朗,1,fsa,3,"fsa:ai_2026, fsa:digital_2026, fsa:kessai_kanmin",,上智大学法学部教授 | 上智大学法科大学院教授,0
 森尾友宏,森尾友宏,1,mhlw,3,"mhlw:shingi-kousei_284075, mhlw:shingi-chuo_128167, mhlw:0000167071_450973_00001",座長,東京科学大学 理事・副学長（国際担当） | 東京科学大学高等研究府  免疫・分子医学研究室  特別教授,0
 森幸子,森幸子,1,mhlw,3,"mhlw:shingi-hosho_126716, mhlw:shingi-kousei_127724, mhlw:shingi-kousei_467561_00004",,一般社団法人日本難病・疾病団体協議会　理事 | 一般社団法人日本難病・疾病団体協議会 代表理事,0
 森本敏,森本 敏,1,mod,3,"mod:drastic-reinforcement, mod:bouei_gijutsu, mod:sobi-gijutsuiten",,拓殖大学総長 | 拓殖大学 特任教授,11
@@ -442,6 +445,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 津谷典子,津谷典子,1,mhlw,3,"mhlw:shingi-hosho_126692, mhlw:shingi-hosho_126693, mhlw:shingi-hosho_126704",,慶應義塾大学経済学部教授 | 慶應義塾大学教授,0
 浅利美鈴,浅利美鈴,1,env,3,"env:03recycle/yoshi03-17, env:03recycle/yoshi03-14, env:07air-noise/yoshi07-10",,大学共同利用機関法人人間文化研究機構総合地球環境学研究所 教授 | ⼤学共同利⽤機関法⼈⼈間⽂化研究機構総合地球環境学研究所教授 | 京都大学大学院 地球環境学堂 准教授,0
 浅見真理,浅見真理,1,env,3,"env:49wat-doj/yoshi49, env:02policy/yoshi02-06, env:49wat-doj/yoshi49-04",,国立保健医療科学院 生活環境研究部 上席主任研究官 | 国立研究開発法人国立環境研究所 | 国立保健医療科学院生活環境研究部上席主任研究官,0
+浜田和則,濵田和則,1,mhlw,3,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126734, mhlw:shingi-hosho_126698_00022",,一般社団法人日本介護支援専門員協会副会長,0
 清水貴子,清水貴子,1,mhlw,3,"mhlw:shingi-idou_127788, mhlw:shingi-idou_127792, mhlw:shingi-idou_364600",,聖隷福祉事業団 顧問 | 聖隷福祉事業団顧問 | 社会福祉法人聖隷福祉事業団総合病院聖隷浜松病院,0
 清水順子,清水順子,1,mof,3,"mof:customs_foreign_exchange/soukai, mof:customs_foreign_exchange/sub-of_customs, mof:customs_foreign_exchange/sub-foreign_exchange",,学習院大学経済学部教授,0
 渡部俊也,渡部 俊也,1,cas,3,"cas:intelligent_features_kyoka, cas:keizai_anzen_hosyohousei/4index, cas:keizai_anzen_hosyo_sc",委員 / 座長,東京大学未来ビジョン研究センター 教授 | 東京大学未来ビジョン研究センター 教授【座長】 | 日本労働組合総連合会総合政策推進局総合局長法政大学人間環境学部 教授日本商工会議所 常務理事一般社団法人 日本経済団体連合会 常務理事明星大学経営学部 教授東京大学未来ビジョン研究センター 教授【座長】,12
@@ -452,6 +456,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 矢内真理子,矢内真理子,1,mhlw,3,"mhlw:shingi-hosho_126716, mhlw:shingi-kousei_127717, mhlw:shingi-kousei_533473",,東京都福祉保健局技監 | 東京都福祉保健局 技監,0
 石川広己,石川広己,1,mhlw,3,"mhlw:shingi-hosho_126693, mhlw:shingi-hosho_126716, mhlw:shingi-chuo_128166",,公益社団法人日本医師会 常任理事 | 公益社団法人日本医師会常任理事 | 日本医師会  常任理事,0
 石毛美夏,石毛美夏,1,mhlw,3,"mhlw:shingi-hosho_126716_00008, mhlw:shingi-kousei_127744, mhlw:shingi-kousei_206844",,日本大学医学部小児科学系小児科学分野　准教授 | 日本大学医学部小児科学系小児科学分野 准教授,0
+石田路子,石田路子,1,mhlw,3,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126734, mhlw:shingi-hosho_126698_00022",,NPO法人高齢社会をよくする女性の会理事(名古屋学芸大学看護学部教授) | ＮＰＯ法人高齢社会をよくする女性の会副理事長（名古屋学芸大学客員教授）,0
 神野直彦,神野直彦,1,mhlw,3,"mhlw:shingi-hosho_126692, mhlw:shingi-hosho_126721, mhlw:shingi-hosho_439756",座長 / 部会長,東京大学名誉教授 | 日本社会事業大学学長・東京大学名誉教授,8
 篠木幹子,篠木幹子,1,env,3,"env:03recycle/yoshi03, env:03recycle/yoshi03-04, env:03recycle/yoshi03-08",,中央大学総合政策学部 教授 | 中央大学総合政策学部教授,0
 織朱實,織朱實,1,env,3,"env:03recycle/yoshi03-17, env:03recycle/yoshi03-04, env:39yoki-flow/yoshi39",,上智大学大学院地球環境学研究科 教授 | 上智大学大学院地球環境学研究科教授 | (関東学院大学法学部教授),0
@@ -505,6 +510,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 二塚信,二塚信,1,env,2,"env:55mehg-epidemiol/yoshi55, env:o_info",,熊本大学  名誉教授,0
 五十嵐邦彦,五十嵐邦彦,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126772",,公認会計士,0
 井上真理子,井上眞理子,1,cfa,2,"cfa:hoikujinzai, cfa:shingikai/kodomo_sodachi/hoikushi_shikaku",,洗足こども短期大学科長補佐、教授 | 洗足こども短期大学教授,0
+今井準幸,今井準幸,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,民間介護事業推進委員会代表委員,0
 今村聡,今村聡,1,mhlw,2,"mhlw:shingi-kousei_311909, mhlw:shingi-chuo_128153",,公益社団法人日本医師会副会長 | 日本医師会副会長,0
 仙賀裕,仙賀裕,1,mhlw,2,"mhlw:other-isei_338805_00003, mhlw:shingi-idou_206419",,日本病院会副会長 | 一般社団法人日本病院会副会長,0
 仮野忠男,仮野 忠男,1,mod,2,"mod:jinji-ken, mod:dangou",,政治ジャーナリスト | 政治ジャーナリスト（前毎日新聞社論説委員）,0
@@ -525,6 +531,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 内山聖,内山聖,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126769",,新潟大学医学部長 | 新潟大学医学部小児科教授,0
 内田勝彦,内田勝彦,1,cfa,2,"cfa:kyuyusei-hoshokin, cfa:hoshokin-yuseishujutsu",,（うちだ  かつひこ）,0
 内田貴和,内田貴和,1,fsa,2,"fsa:ai_forum, fsa:kessai_kanmin",,三井物産（株）代表取締役専務執行役員 CFO | 株式会社みずほフィナンシャルグループ社外取締役,0
+内閣官房,内閣官房,1,digital,2,"digital:procurement-reform, digital:global-data-governance-advisory",,副長官補室 | デジタル行財政改革会議事務局,0
 円谷昭一,円谷昭一,1,fsa,2,"fsa:revision_corporategovernance, fsa:follow-up",,一橋大学大学院経営管理研究科  教授,0
 冨田俊基,冨田俊基,1,mof,2,"mof:fiscal_system_council/sub-of_fiscal_system, mof:fiscal_system_council/sub-of_filp",委員,(株)野村資本市場研究所客員研究員,13
 前葉泰幸,前葉泰幸,1,cas,2,"cas:ful/taisakusuisin, cas:ful/yusikisyakaigi",,津市長,0
@@ -552,6 +559,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 和美,和美,1,env,2,"env:02policy/yoshi02, env:03recycle/yoshi03-01",,(一社)徳島地域エネルギー 代表理事 | 農事組合法人百姓倶楽部代表理事,0
 土井真一,土井真一,1,moj,2,"moj:1/kanbou_houkyo_kyougikai_index, moj:shihouseido/housei10_00116",,進 委 員 会 委 員 長 | 京都大学大学院法学研究科教授,14
 坂上博,坂上博,1,mhlw,2,"mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126716_00005",,読売新聞東京本社調査研究本部 主任研究員,0
+坂下哲也,坂下哲也,1,digital,2,"digital:procurement-reform, digital:data-security-wg",委員,一般財団法人日本情報経済社会推進協会  常務理事 | 一般財団法人日本情報経済社会推進協会 常務理事,1
 坂元龍三,坂元龍三,1,mof,2,"mof:customs_foreign_exchange/soukai, mof:customs_foreign_exchange/sub-of_customs",,(公社)関西経済連合会副会長(東洋紡(株)代表取締役会長) | （公社）関西経済連合会理事（東洋紡（株）相談役）,0
 城内実,城内実,1,cas,2,"cas:nipponseichosenryaku, cas:kokuminkaigi",,内閣官房長官（副議長） | 全世代型社会保障改革担当大臣,0
 堀井亮,堀井 亮,1,env,2,"env:06earth/yoshi06-23, env:02policy/yoshi_kihonteki",委員,大阪大学社会経済研究所  教授 | 大阪大学社会経済研究所教授 | 大阪大学社会経済研究所 教授,3
@@ -570,6 +578,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 大隅有紗,大隅 有紗,1,cfa,2,"cfa:shingikai, cfa:shingikai/kihon_seisaku",委員,,3
 太田康広,太田 康広,1,mod,2,"mod:keiyaku_seido, mod:keihiritsu",会長代理 / 委員,慶應義塾大学大学院経営管理研究科教授 | 慶應義塾大学大学院経営管理研究科／ビジネス・スクール 教授,2
 奈良信雄,奈良信雄,1,mhlw,2,"mhlw:shingi-idou_364600, mhlw:shingi-idou_341268",,順天堂大学・東京医科歯科大学 | 順天堂大学特任教授,0
+奥塚正典,奥塚正典,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,大分県国民健康保険団体連合会理事長（中津市長）,0
 奥田晴宏,奥田晴宏,1,mhlw,2,"mhlw:shingi-kousei_127716, mhlw:shingi-kousei_127765",,国立医薬品食品衛生研究所所長,0
 宇都宮保典,宇都宮保典,1,mhlw,2,"mhlw:shingi-hosho_126708, mhlw:shingi-hosho_336720",,東京内科医会会長,0
 守島基博,守島基博,1,mhlw,2,"mhlw:shingi-rousei_126980_00007, mhlw:shingi-rousei_471121",座長,学習院大学経済学部経営学科教授、一橋大学名誉教授 | 大阪大学大学院経済学研究科教授,0
@@ -594,6 +603,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 小枝達也,小枝達也,1,cfa,2,"cfa:shingikai/hoiku_senmon, cfa:shingikai/kagaku_gijutsu",,鳥取県立総合療育センター  院長 | 鳥取県立総合療育センター 院長,0
 小沢孝一郎,小澤孝一郎,1,mhlw,2,"mhlw:shingi-idou_127804, mhlw:shingi-idou_127805",,広島大学大学院医系科学研究科 教授・副学長 | 広島大学薬学部教授,0
 小泉,小泉,1,cas,2,"cas:cybersecurity_kakuryokaigi, cas:nipponseichosenryaku",,進次郎 防衛大臣,0
+小泉立志,小泉立志,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,公益社団法人全国老人福祉施設協議会副会長,0
 小笠原靖治,小笠原靖治,1,mhlw,2,"mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742",,公益社団法人日本介護福祉士養成施設協会理事 | 公益社団法人日本介護福祉士養成施設協会副会長,0
 小野田紀美,小野田紀美,1,cas,2,"cas:kenkouiryou, cas:nipponseichosenryaku",,健康・医療戦略担当大臣 | 内閣府特命担当大臣（経済安全保障）,0
 尾形裕也,尾形裕也,1,mhlw,2,"mhlw:shingi-hosho_353786, mhlw:shingi-chuo_128168",,九州大学大学院医学研究院 医療経営・管理学講座教授 | 東京大学政策ビジョン研究センター特任教授,0
@@ -637,6 +647,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 庄子,庄子,1,env,2,"env:former2013/03haiki/yoshi03, env:19keizai/yoshi19",,幹雄鹿島建設株式会社代表取締役副社長 | 幹雄（(社)日本経済団体連合会環境安全委員会廃棄物・ﾘｻｲｸﾙ部会長）,0
 張替秀郎,張替秀郎,1,mhlw,2,"mhlw:shingi-hosho_126716_00008, mhlw:shingi-kousei_127747",,東北大学大学院医学系研究科血液・免疫病学分野教授 | 東北大学 大学院医学系研究科血液・免疫病学分野 教授,0
 志方俊之,志方 俊之,1,mod,2,"mod:vaccine, mod:seibutu",,帝京大学法学部教授 | 帝京大学教授,0
+志田信也,志田信也,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,公益社団法人認知症の人と家族の会副代表理事,0
 志賀口大輔,志賀口大輔,1,cfa,2,"cfa:hoikujinzai, cfa:shingikai/kodomo_kosodate",,社会福祉法人日本保育協会前青年部長,0
 愛甲哲也,愛甲哲也,1,env,2,"env:12nature/yoshi12, env:12nature/yoshi12-08",,臨時委員 北海道大学大学院農学研究院 准教授 | アイコウ　テツヤ 臨時委員 北海道大学大学院農学研究院 准教授,0
 成田友代,成田友代,1,mhlw,2,"mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005",,東京都保健医療局 技監,0
@@ -677,9 +688,10 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 松元暢子,松元暢子,1,fsa,2,"fsa:singi_kigyou/top, fsa:digital_2026",,慶應義塾大学法学部教授,0
 松原洋一,松原洋一,1,mhlw,2,"mhlw:shingi-kousei_127724, mhlw:shingi-kousei_467561_00004",,国立成育医療研究センター 理事,0
 松尾亜紀子,松尾 亜紀子,1,mod,2,"mod:seisaku, mod:bouei_gijutsu",委員,慶應義塾大学 / 理工学部教授 | 慶応義塾大学理工学部教授 | 慶應義塾大学 理工学部教授,6
-松尾真一郎,松尾真一郎,1,fsa,2,"fsa:digital_2026, fsa:index",,ジョージタウン大学研究教授,0
+松尾真一郎,松尾真一郎,1,fsa,2,"fsa:ai_2026, fsa:digital_2026",,ジョージタウン大学研究教授,0
 松山晃文,松山晃文,1,mhlw,2,"mhlw:shingi-kousei_247499, mhlw:shingi-kousei_429941",,学校法人藤田医科大学  医学部再生医療学講座  教授 | 次世代創薬創生センター長,0
 松島常,松島常,1,cfa,2,"cfa:kyuyusei-hoshokin, cfa:hoshokin-yuseishujutsu",,（まつしま  ひさし）,0
+松島紀由,松島紀由,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,公益財団法人全国老人クラブ連合会常務理事,0
 松崎剛,松﨑 剛,1,cfa,2,"cfa:shingikai/kodomo_kosodate, cfa:shingikai/shakai_katei",委員,桑名市子ども未来部子ども総合センターセンター長,1
 松本尚,松本尚,1,cas,2,"cas:cybersecurity_kakuryokaigi, cas:sozei",,内閣総理大臣補佐官 | 行政改革担当大臣,0
 松波正寿,松波正壽,1,env,2,"env:former2013/07air/yoshi07, env:former2013/08noise/yoshi08",,（社)日本自動車連盟副会長(兼専務理事) | （社）日本自動車連盟副会長兼専務理事,0
@@ -727,7 +739,6 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 沼尾波子,沼尾波子,1,mhlw,2,"mhlw:shingi-hosho_126700, mhlw:shingi-kousei_127713",,東洋大学国際学部国際地域学科教授 | 日本大学経済学部教授,0
 波多野邦道,波多野邦道,1,digital,2,"digital:mobility-working-group, digital:mobility-roadmap",,一般社団法人日本自動車工業会,0
 浜崎慎,濵﨑慎,1,env,2,"env:05hoken/yoshi05-09, env:05hoken/yoshi05-13",,福岡大学　病院病理部　准教授 | 福岡大学医学部 病理学講座 教授,0
-浜田和則,濵田和則,1,mhlw,2,"mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126734",,一般社団法人日本介護支援専門員協会副会長,0
 浜田真樹,浜田真樹,1,cfa,2,"cfa:Judicial-Review-Working-Team-on-Temporary-Protection, cfa:shingikai/shakai_katei/tokubetsu-yoshi",,浜田・木村法律事務所 弁護士,0
 清古愛弓,清古愛弓,1,mhlw,2,"mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005",,葛飾区保健所長 | 葛飾区健康部長兼保健所長,0
 清水涼子,清水涼子,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126768",,関西大学大学院会計研究科教授（公認会計士）,0
@@ -746,10 +757,12 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 田中亘,田中亘,1,fsa,2,"fsa:stewardship, fsa:jyouhouteikyou",,東京大学社会科学研究所 教授 | 東京大学社会科学研究所教授,0
 田中充,田中充,1,env,2,"env:02policy/yoshi02-12, env:06earth/yoshi06-16",,法政大学社会学部教授 | 学校法人法政大学社会学部・同大学院政策科学研究科 教授,0
 田中宏明,田中宏明,1,env,2,"env:49wat-doj/yoshi49, env:49wat-doj/yoshi49-17",,京都大学大学院工学研究科附属流域圏総合環境質研究センター教授 | 京都大学大学院工学研究科附属,0
+田中志子,田中志子,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,一般社団法人日本慢性期医療協会常任理事,0
 田中滋,田中滋,1,mhlw,2,"mhlw:shingi-hosho_126692, mhlw:shingi-hosho_353786",委員,慶應義塾大学大学院教授 | 慶応義塾大学名誉教授,1
 田宮菜奈子,田宮菜奈子,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126768",,筑波大学大学院人間総合科学研究科教授,0
 田村善之,田村善之,1,mof,2,"mof:customs_foreign_exchange/sub-of_customs, mof:customs_foreign_exchange/sub-foreign_exchange",,東京大学大学院法学政治学研究科教授・北海道大学名誉教授 | 東京大学大学院法学政治学研究科教授,0
 田極春美,田極春美,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126770",,三菱UFJリサーチ＆コンサルティング株式会社主任研究員,0
+田母神裕美,田母神裕美,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,公益社団法人日本看護協会常任理事,0
 田辺国昭,田辺国昭,1,mhlw,2,"mhlw:other-hoken_474087_00004, mhlw:shingi-chuo_128153",座長,東京大学大学院法学政治学研究科教授,0
 町野静,町野静,1,env,2,"env:03recycle/yoshi03-04, env:03recycle/yoshi03-18",,弁護士法人イノベンティア 弁護士,0
 當真淳,當眞 淳,1,cfa,2,"cfa:shingikai/kodomo_kosodate, cfa:shingikai/kodomo_kosodate/kanri",委員,宜野座村長,1
@@ -763,7 +776,6 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 石井智康,石井 智康,1,cfa,2,"cfa:shingikai, cfa:shingikai/kihon_seisaku",委員,石井食品株式会社代表取締役社長執行役員 | 日本社会事業大学社会福祉学部教授,6
 石塚真由美,石塚真由美,1,env,2,"env:05hoken/yoshi05-01, env:49wat-doj/yoshi49-04",,北海道大学大学院獣医学研究院 | 国立大学法人北海道大学大学院獣医学研究院,0
 石川雅紀,石川雅紀,1,env,2,"env:03recycle/yoshi03-01, env:03recycle/yoshi03-04",,叡啓大学ソーシャルシステムデザイン学部 特任教授 | 神戸大学大学院経済学研究科教授,0
-石田路子,石田路子,1,mhlw,2,"mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126734",,NPO法人高齢社会をよくする女性の会理事(名古屋学芸大学看護学部教授) | ＮＰＯ法人高齢社会をよくする女性の会副理事長（名古屋学芸大学客員教授）,0
 石踊紳一郎,石踊紳一郎,1,mhlw,2,"mhlw:shingi-hosho_126700, mhlw:shingi-hosho_224742",,公益社団法人全国老人福祉施設協議会副会長,0
 石黒知恵子,石黒知恵子,1,mhlw,2,"mhlw:shingi-kousei_284075, mhlw:0000167071_450973_00001",,国立健康危機管理研究機構 データサイエンス部 臨床疫学研究室長,0
 祖父江元,祖父江元,1,mhlw,2,"mhlw:shingi-dokuritu_126767, mhlw:shingi-dokuritu_126769",,名古屋大学大学院医学系研究科教授,0
@@ -792,7 +804,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 荒井和子,荒井和子,1,cfa,2,"cfa:kyuyusei-hoshokin, cfa:jinkoninshinchuzetsu-ichijikin",,（あらい  かずこ）,0
 荒井耕,荒井耕,1,mhlw,2,"mhlw:shingi-chuo_128153, mhlw:shingi-chuo_128169",,一橋大学大学院経営管理研究科教授,0
 荒戸照世,荒戸照世,1,mhlw,2,"mhlw:shingi-kousei_247499, mhlw:shingi-kousei_429941_00002",,北海道大学病院臨床研究開発センター  教授,0
-荻野構一,荻野構一,1,mhlw,2,"mhlw:shingi-hosho_126698_00022, mhlw:shingi-hosho_126719",,日本薬剤師会常務理事 | 公益社団法人日本薬剤師会副会長,0
+荻野構一,荻野構一,1,mhlw,2,"mhlw:shingi-hosho_126719, mhlw:shingi-hosho_126698_00022",,日本薬剤師会常務理事 | 公益社団法人日本薬剤師会副会長,0
 莇生田和哉,莇生田和哉,1,cfa,2,"cfa:shingikai/iken_senmon, cfa:shingikai/kodomo_sodachi",,大学生,0
 菅原晶子,菅原晶子,1,digital,2,"digital:administrative-research-wg, digital:mynumber-digital-basis-wg",,経済同友会常務理事・政策統括,0
 菅原薫,菅原 薫,1,mod,2,"mod:rinri, mod:harassment",委員,日本テレビ放送網株式会社 報道局政治部次長（兼）解説委員 | 日本テレビ放送網（株）解説委員,6
@@ -826,6 +838,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 酒井郁子,酒井郁子,1,mhlw,2,"mhlw:shingi-idou_206419, mhlw:shingi-chuo_128165",,国立大学法人  千葉大学教授 | 千葉大学大学院看護学研究科看護システム管理学専攻,0
 野上康子,野上康子,1,mhlw,2,"mhlw:shingi-idou_127792, mhlw:shingi-idou_127794",,公益社団法人医療系大学間共用試験実施評価機構研究部専門員 | 教育測定研究所研究開発本部教育測定評価室  副室長,0
 野口暉夫,野口暉夫,1,mhlw,2,"mhlw:shingi-chuo_128167, mhlw:shingi-chuo_128167_00018",,国立研究開発法人国立循環器病研究センター | 国立循環器病研究センター 副院長／心臓血管内科 部長,0
+野村圭介,野村圭介,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,公益社団法人日本歯科医師会常務理事,0
 野村文和,野村文和,1,cfa,2,"cfa:child-safety-kyoiku-hoiku, cfa:shingikai/kodomo_sodachi/azukari_service",,東京都福祉局子供・子育て支援部認証・認可外保育施設担当課長,0
 野村浩子,野村浩子,1,mof,2,"mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_filp",,東京家政学院大学特別招聘教授・(公財)日本女性学習財団理事長 | 東京家政学院大学特別招聘教授,0
 鈴木一人,鈴木 一人,1,cas,2,"cas:boueiryoku_kaigi/sogoteki_kokuryoku, cas:keizai_anzen_hosyo_sc",委員,東京大学公共政策大学院 教授 | TMI 総合法律事務所 パートナー弁護士東京大学公共政策大学院 教授,13
@@ -835,6 +848,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 鈴木忠樹,鈴木忠樹,1,mhlw,2,"mhlw:shingi-kousei_284075, mhlw:0000167071_450973_00001",,国立健康危機管理研究機構  国立感染症研究所 感染病理部  部長 | 国立健康危機管理研究機構  国立感染症研究所  感染病理部  部長,0
 鍋島一樹,鍋島一樹,1,env,2,"env:05hoken/yoshi05-09, env:05hoken/yoshi05-13",,福岡大学　医学部　病理学講座　教授、病理部診療部長 | 医療法人徳洲会 福岡徳洲会病院 病理診断センター センター長,0
 長八田進二,長八田進二,1,fsa,2,"fsa:jyouhouteikyou, fsa:governance_code",,青山学院大学名誉教授,0
+長内繁樹,長内繁樹,1,mhlw,2,"mhlw:shingi-hosho_126698, mhlw:shingi-hosho_126698_00022",,全国市長会（豊中市長）,0
 長嶋比呂志,長嶋 比呂志,1,cfa,2,"cfa:shingikai/kagaku_gijutsu, cfa:shingikai/kagaku_gijutsu/art",委員,明治大学農学部専任教授,6
 長沢仁志,長澤仁志,1,mof,2,"mof:fiscal_system_council/soukai, mof:fiscal_system_council/sub-of_fiscal_system",委員,日本郵船(株)取締役会長,2
 長谷川雅巳,長谷川雅巳,1,fsa,2,"fsa:transition_finance, fsa:decarbonization",,一般社団法人日本経済団体連合会 環境エネルギー本部長,0
@@ -1090,10 +1104,9 @@ digital:global-data-governance-advisory:南部,南部,1,digital,1,digital:global
 digital:global-data-governance-advisory:大橋,大橋,1,digital,1,digital:global-data-governance-advisory,委員,,2
 digital:global-data-governance-advisory:小島,小島,1,digital,1,digital:global-data-governance-advisory,委員,,1
 digital:local-governments-character-specification:※敬称略,※敬称略,1,digital,1,digital:local-governments-character-specification,座長,,3
-digital:procurement-reform:城山,城山,1,digital,1,digital:procurement-reform,委員,,1
-digital:procurement-reform:川沢,川澤,1,digital,1,digital:procurement-reform,委員,,1
-digital:procurement-reform:庄司,庄司,1,digital,1,digital:procurement-reform,座長,,1
-digital:procurement-reform:石川,石川,1,digital,1,digital:procurement-reform,委員,,1
+digital:procurement-reform:城山,城山,1,digital,1,digital:procurement-reform,委員,,2
+digital:procurement-reform:庄司,庄司,1,digital,1,digital:procurement-reform,座長,,3
+digital:procurement-reform:石川,石川,1,digital,1,digital:procurement-reform,委員,,3
 digital:smartphone-mynumbercard:有識者小尾,有識者小尾,1,digital,1,digital:smartphone-mynumbercard,座長,,2
 digital:smartphone-mynumbercard:有識者手塚,有識者手塚,1,digital,1,digital:smartphone-mynumbercard,座長,,6
 digital:trust-dx-sub-wg:太田大州デジタルトラスト協議会渉外,太田大州デジタルトラスト協議会渉外,1,digital,1,digital:trust-dx-sub-wg,部会長,,11
@@ -1918,7 +1931,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 ヒロユキ,ヒロユキ,1,mhlw,1,mhlw:shingi-gan_128235,,特定非営利活動法人キュアサルコーマ理事長,0
 フクダ,フクダ,1,mhlw,1,mhlw:shingi-rousei_126984,,ユウイチ 福田 雄一 | 一般社団法人日本建設業連合会常務取締役,0
 マツモト,マツモト,1,env,1,env:12nature/yoshi12,,ヒロアキ 環境省 大臣官房審議官,0
-メンバー,メンバー,1,fsa,1,fsa:index,,（ 有 識 者）,0
+メンバー,メンバー,1,fsa,1,fsa:ai_2026,,（ 有 識 者）,0
 メンバー小城,メンバー小城,1,fsa,1,fsa:kinyuchukai,,武 彦 ㈱日本人材機構 代表取締役社長,0
 メンバー引頭,メンバー引頭,1,fsa,1,fsa:kaikeikansanoarikata,,麻 実 ㈱大和総研常務執行役員,0
 メンバー石原,メンバー石原,1,fsa,1,fsa:governance_code,,秀 威 日鉄物産（株）取締役副社長,0
@@ -2057,6 +2070,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 中村誠司,中村誠司,1,mhlw,1,mhlw:shingi-idou_341268,,九州大学大学院歯学研究院教授,0
 中村豪,中村 豪,1,mod,1,mod:kousei_nyusatu,会長代理,東京経済大学経済学部 教授,2
 中村邦子,中村邦子,1,cas,1,cas:nousui/noufuku_suishin_kaigi,,社会福祉法人白鳩会常務理事,3
+中村雅美,中村雅美,1,maff,1,maff:sizai,委員,,1
 中条高昭,中條 高昭,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 中板育美,中板育美,1,mhlw,1,mhlw:shingi-kousei_533473,,公益社団法人日本看護学会常任理事,0
 中林一樹,中林一樹,1,cas,1,cas:resilience,,明治大学危機管理研究ｾﾝﾀｰ特任教授,0
@@ -2186,11 +2200,11 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 仁田道夫,仁田道夫,1,mhlw,1,mhlw:shingi-rousei_214638,,明 治 大 学 副 学 長 （ 国 際 交 流 担 当 ）,0
 今井佳昭,今井佳昭,1,env,1,env:03recycle/yoshi03-08,,小型家電リサイクル認定事業者協議会会長代行,0
 今井正道,今井正道,1,env,1,env:03recycle/yoshi03-08,,一般社団法人情報通信ネットワーク産業協会常務理事,0
-今井準幸,今井準幸,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,民間介護事業推進委員会代表委員,0
 今井耕輔,今井耕輔,1,mhlw,1,mhlw:shingi-hosho_126716_00008,,いまい　こうすけ 防衛医科大学校小児科学講座教授,0
 今川拓郎,今川拓郎,1,digital,1,digital:mobility-working-group,,総務省 総合通信基盤局長,0
 今村啓一,今村啓一,1,cas,1,cas:ful/yusikisyakaigi,,日本放送協会解説委員長,0
 今村孝子,今村孝子,1,mhlw,1,mhlw:shingi-kousei_127719,,山口県健康福祉部長,0
+今村文典,今村文典,1,mhlw,1,mhlw:shingi-hosho_126698,,公益社団法人日本介護福祉士会会長,0
 今枝宗一郎,今枝宗一郎,1,cas,1,cas:sozei,,デジタル副大臣,0
 今泉忠明,今泉忠明,1,env,1,env:14animal/yoshi14,,㈱ ね こ の 博 物 館 館 長,0
 今真一郎,今真一郎,1,fsa,1,fsa:transition_finance,,日本生命保険相互会社 財務企画部 担当課長,0
@@ -2238,7 +2252,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 伊藤茂男,伊藤茂男,1,env,1,env:07air-noise/yoshi07-10,,一般財団法人電力中央研究所 研究アドバイザー,0
 伊藤裕子,伊藤裕子,1,env,1,env:02policy/yoshi02-06,,専門委員,0
 伊藤邦雄,伊藤邦雄,1,fsa,1,fsa:transition_finance,,一橋大学 CFO 教育センター長,0
-伊藤錬,伊藤錬,1,fsa,1,fsa:index,,Sakana AI 株式会社 共同創業者 代表取締役社長,0
+伊藤錬,伊藤錬,1,fsa,1,fsa:ai_2026,,Sakana AI 株式会社 共同創業者 代表取締役社長,0
 伊藤陽一,伊藤陽一,1,mhlw,1,mhlw:shingi-kousei_247499,,大学共同利用機関法人 情報・システム研究機構  統計数理研究所  医療健康データ科,0
 伊藤隆一,伊藤隆一,1,cfa,1,cfa:shingikai/seiiku_iryou,,公益社団法人日本小児科医会　会長,0
 伊達美和子,伊達美和子,1,mof,1,mof:fiscal_system_council/sub-of_fiscal_system,委員,,12
@@ -2260,6 +2274,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 佐々木泰子,佐々木泰子,1,cao,1,cao:scjarikata/kondankai,,お茶の水女子大学長（社会言語学）,0
 佐々木洋平,佐々木洋平,1,env,1,env:former2013/13wild/yoshi13,,社 団 法 人 岩 手 県 猟 友 会 会 長,0
 佐々木清子,佐々木清子,1,cfa,1,cfa:shingikai/kagaku_gijutsu,,台東区つばさ福祉会,0
+佐々木珠美,佐々木珠美,1,maff,1,maff:sizai,委員,,1
 佐々木真一,佐々木眞一,1,cas,1,cas:resilience,,トヨタ自動車（株）取締役副社長,0
 佐々木紀,佐々木紀,1,cas,1,cas:sozei,,国土交通副大臣,0
 佐々木英夫,佐々木英夫,1,mhlw,1,mhlw:shingi-shippei_127695,,財団法人 広島原爆障害対策協議会健康管理・増進センター所長,0
@@ -2375,7 +2390,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 内藤晃,内藤晃,1,mhlw,1,mhlw:shingi-rousei_126980_00007,,航空連合会長,0
 内藤由紀子,内藤由紀子,1,mhlw,1,mhlw:shingi-kousei_127723_00001,,北里大学医療衛生学部教授,0
 内藤貴昭,内藤 貴昭,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
-内閣官房,内閣官房,1,digital,1,digital:global-data-governance-advisory,,デジタル行財政改革会議事務局,0
 冨士幸蔵,冨士幸蔵,1,mhlw,1,mhlw:shingi-chuo_128167,,昭和大学横浜市北部病院泌尿器科 教授,0
 冨田哲郎,冨田哲郎,1,cas,1,cas:taii_tokurei,,東日本旅客鉄道株式会社取締役会長,0
 冨田稔,冨田 稔,1,mod,1,mod:jinji-ken,,元１等海佐 元艦船補給処副処長,0
@@ -2655,7 +2669,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 土田道夫,土田道夫,1,mhlw,1,mhlw:shingi-tingin_127939,,同志社大学法学部教授,0
 土肥信之,土肥信之,1,mhlw,1,mhlw:shingi-idou_127801,委員,,1
 地域と共同化,地域と共同化,1,digital,1,digital:social-concept,,したりする仕 事 はこれからますます増 えることが想 定 される。そ,0
-坂下哲也,坂下哲也,1,digital,1,digital:data-security-wg,,一般財団法人日本情報経済社会推進協会 常務理事,0
 坂下多身,坂下多身,1,cfa,1,cfa:workinggroup,,一般社団法人日本経済団体連合会労働法制本部統括主幹,0
 坂下英明,坂下英明,1,mhlw,1,mhlw:shingi-idou_341268,,明海大学歯学部教授,0
 坂井建雄,坂井建雄,1,mhlw,1,mhlw:shingi-idou_364600,,順天堂大学,0
@@ -2708,6 +2721,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 塚越豊,塚越 豊,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 塩入みほも,塩入 みほも,1,cas,1,cas:jyouhouhozen,,日本弁護士連合会情報問題対策委員会委員,4
 塩生朋子,塩生朋子,1,mhlw,1,mhlw:shingi-hosho_198345,委員,タカハシ  サトシ,9
+塩田康一,塩田康一,1,mhlw,1,mhlw:shingi-hosho_126698,,全国知事会（鹿児島知事）,0
 塩田正純,塩田正純,1,env,1,env:former2013/08noise/yoshi08,,工学院大学工学部建築学科教授,0
 塩田淳,塩田淳,1,fsa,1,fsa:chuukinken,,チュワードシップ・ESG 担当 兼 調査部長兼日本株式運用部長,0
 塩野誠,塩野誠,1,cas,1,cas:digitalmarket,,㈱経営共創基盤 共同経営者/マネージング,0
@@ -2871,7 +2885,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 夫馬賢治,夫馬 賢治,1,env,1,env:02policy/yoshi_kihonteki,委員,信州大学グリーン社会協創機構  特任教授 | 信州大学グリーン社会協創機構 特任教授,3
 奈尾基弘,奈尾基弘,1,cas,1,cas:shushoku_katsudou,,経済産業省経済産業政策局長,0
 奈良由美子,奈良由美子,1,cas,1,cas:ful/taisakusuisin,,放送大学教養学部教授,0
-奥塚正典,奥塚正典,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,大分県国民健康保険団体連合会理事長（中津市長）,0
 奥宮京子,奥宮 京子,1,mod,1,mod:sobi-gijutsuiten,,田辺総合法律事務所 弁護士,0
 奥山修,奥山修,1,mhlw,1,mhlw:shingi-hosho_126733,,医療法人清風会茨木病院看護部長,0
 奥山宏臣,奥山宏臣,1,mhlw,1,mhlw:shingi-hosho_126716_00008,,おくやま　ひろおみ 大阪大学大学院医学系研究科外科学講座小児成育外科教授,0
@@ -2896,7 +2909,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 奥隆善,奥隆善,1,maff,1,maff:sizai,,農 業 者 兼 全 国 新 品 種 育 成 者 の 会 監 事,0
 姫野博昭,姫野 博昭,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 孝彦,孝彦,1,mhlw,1,mhlw:shingi-kousei_127753,,大分県福祉保健部健康づくり支援課母子保健班課長補佐,0
-宇井理人,宇井理人,1,fsa,1,fsa:index,,ブランズウィック・グループ パートナー,0
+宇井理人,宇井理人,1,fsa,1,fsa:ai_2026,,ブランズウィック・グループ パートナー,0
 宇佐美伸治,宇佐美伸治,1,mhlw,1,mhlw:index_13914,,日本歯科医師会　常務理事,0
 宇佐美郁治,宇佐美郁治,1,env,1,env:05hoken/yoshi05-13,,独立行政法人労働者健康安全機構 旭労災病院 院長,0
 宇地原栄斗,宇地原栄斗,1,cfa,1,cfa:shingikai/kodomo_ibasho,,NPO法人 Learning for All 子ども支援事業部 エリアマネージャー,0
@@ -2942,7 +2955,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 宮内宏,宮内宏,1,digital,1,digital:smartphone-mynumbercard,,宮内・水町 IT 法律事務所 弁護士,0
 宮前多佳子,宮前多佳子,1,mhlw,1,mhlw:shingi-hosho_126716_00008,,みやまえ　たかこ 東京女子医科大学膠原病リウマチ内科学講座准教授,0
 宮原幸一郎,宮原幸一郎,1,env,1,env:44esg-kinyu/yoshi44,,株式会社東京証券取引所 代表取締役社長,0
-宮原邦之,宮原邦之,1,env,1,env:former2013/11seto/yoshi11,,臨時委員,0
 宮口英樹,宮口英樹,1,mhlw,1,mhlw:shingi-idou_127800_00002,,広島大学大学院医系科学研究科 教授,0
 宮園浩平,宮園浩平,1,cas,1,cas:keizai_anzen_hosyohousei/4index,,総合科学技術・イノベーション会議 常勤議員,0
 宮園雅敬,宮園雅敬,1,mhlw,1,mhlw:shingi-hosho_163664_00006,,企業年金連合会理事長,0
@@ -3106,7 +3118,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 小沢紀美子,小澤紀美子,1,env,1,env:former2013/07air/yoshi07,,東京学芸大学教育学部教授,0
 小沢聡子,小澤聡子,1,env,1,env:05hoken/yoshi05-09,,横浜労災病院 アスベスト疾患ブロックセンター長,0
 小泉悠,小泉 悠,1,mod,1,mod:space_domain,委員,東京大学先端科学技術研究センター 准教授,2
-小泉立志,小泉立志,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,公益社団法人全国老人福祉施設協議会副会長,0
 小泉透,小泉透,1,env,1,env:12nature/yoshi12,,コイズミ　トオル 臨時委員,0
 小湊幸彦,小湊幸彦,1,env,1,env:20ari-yatsu/yoshi20-04,,鹿児島県水産技術開発センター  所長,0
 小熊栄,小熊栄,1,env,1,env:06earth/yoshi06-07,,日本労働組合総連合会社会政策局長,0
@@ -3139,6 +3150,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 小野行雄,小野行雄,1,fsa,1,fsa:governance_code,,公認会計士,0
 小長谷有紀,小長谷有紀,1,env,1,env:12nature/yoshi12,,コナガヤ　ユキ 臨時委員 独立行政法人日本学術振興会常任監事,0
 小阪和誠,小阪和誠,1,mhlw,1,mhlw:shingi-hosho_126730,,日本メンタルヘルスピアサポート専門員研修機構代表理事,0
+小高根利明,小高根利明,1,maff,1,maff:sizai,臨時委員,,1
 小黒一正,小黒一正,1,mof,1,mof:fiscal_system_council/sub-of_fiscal_system,委員,法政大学経済学部教授,29
 尾島俊之,尾島俊之,1,mhlw,1,mhlw:shingi-kousei_127752_00001,,浜松医科大学医学部健康社会医学講座 教授,0
 尾島俊雄,尾島俊雄,1,env,1,env:31kankyo-mati/yoshi31,,早稲田大学 教授,0
@@ -3176,6 +3188,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 山口有紗,山口有紗,1,cfa,1,cfa:shingikai/shakai_katei/care-needs,,子どもの虐待防止センター医師,0
 山口登守,山口登守,1,mhlw,1,mhlw:shingi-rousei_126976,,日本労働組合総連合会総合労働局労働条件局長,0
 山口芳裕,山口 芳裕,1,mod,1,mod:kyumei,,杏林大学医学部 教授,0
+山名宗悟,山名宗悟,1,mhlw,1,mhlw:shingi-hosho_126698,,全国町村会行政委員会副委員長（兵庫県神河町長）,0
 山地憲治,山地憲治,1,env,1,env:35hairyo-keiyaku/yoshi35,座長 / 委員,公益財団法人地球環境産業技術研究機構理事・研究所長,69
 山宮道代,山宮 道代,1,mod,1,mod:rinri,委員,田辺総合法律事務所 弁護士,15
 山岡裕明,山岡裕明,1,cas,1,cas:cyber_anzen_hosyo,,八雲法律事務所弁護士,0
@@ -3222,6 +3235,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 山本隆一,山本隆一,1,mhlw,1,mhlw:index_13914,座長,一般財団法人医療情報システム開発センター　理事長,0
 山本龍生,山本龍生,1,mhlw,1,mhlw:shingi-idou_127794,,神奈川歯科大学  副学長,0
 山根,山根,1,moj,1,moj:1/shingikai_soukai,,委 員,0
+山根洋右,山根洋右,1,maff,1,maff:sizai,臨時委員,,1
 山田,山田,1,mhlw,1,mhlw:shingi-chuo_128167_00005,,清 文 やまだ　きよふみ,0
 山田一郎,山田 一郎,1,mod,1,mod:kondankai,,（財）空港環境整備協会理事、航空環境研究センター所長,0
 山田久,山田久,1,mhlw,1,mhlw:shingi-rousei_471121,,法政大学経営大学院イノベーション・マネジメント研究科教授(兼)(株)日本総合研究所客員研究員,0
@@ -3235,6 +3249,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 山田昭,山田 昭,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 山田正,山田正,1,env,1,env:06earth/yoshi06-16,,学校法人中央大学理工学部・同大学院理工学研究科 教授,0
 山田正記,山田 正記,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
+山田武志,山田武志,1,mhlw,1,mhlw:shingi-hosho_126698,,公益社団法人日本薬剤師会常務理事,0
 山田洋,山田洋,1,mhlw,1,mhlw:shingi-idou_127805,,一橋大学法学研究科教授,0
 山田直子,山田直子,1,mhlw,1,mhlw:other-kodomo_145015_00006,,埼玉県立常盤高等学校 校長,0
 山田真知子,山田真知子,1,env,1,env:20ari-yatsu/yoshi20,,北九州市環境科学研究所アクア研究センター主査,0
@@ -3246,6 +3261,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 山科章,山科章,1,mhlw,1,mhlw:shingi-shippei_127695,,東京医科大学病院副院長,0
 山谷信夫,山谷信夫,1,cfa,1,cfa:shingikai/gyakutai_boushi,,NPO 法人 Giving Tree  ピアカウンセラー,0
 山野佳則,山野佳則,1,mhlw,1,mhlw:shingi-kousei_401608,,日本製薬工業協会産業政策委員会イノベーション推進部会 部会長特別補佐,0
+山野優子,山野優子,1,maff,1,maff:sizai,委員,,1
 山野則子,山野則子,1,mhlw,1,mhlw:shingi-hosho_126709,,大阪府立大学 学長補佐,0
 山野智久,山野智久,1,cas,1,cas:kanko_vision,,アソビュー株式会社代表取締役社長,1
 山際淳,山際淳,1,mhlw,1,mhlw:shingi-hosho_126734,,民間介護事業推進委員会代表委員,0
@@ -3375,6 +3391,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 川村涼太郎,川村涼太郎,1,cfa,1,cfa:shingikai/gyakutai_boushi,,一般社団法人 Masterpiece  職員,0
 川村隆浩,川村隆浩,1,digital,1,digital:global-data-governance,,国立研究開発法人農業・食品産業技術総合研究機構,0
 川村雅文,川村雅文,1,mhlw,1,mhlw:shingi-chuo_128167,,帝京大学医学部長 外科学講座教授,0
+川沢良子,川澤良子,1,digital,1,digital:procurement-reform,委員,Social Policy Lab 株式会社  代表取締役,3
 川浪雅光,川浪雅光,1,mhlw,1,mhlw:shingi-idou_341268,,北海道大学名誉教授,0
 川添雄彦,川添雄彦,1,cas,1,cas:cyber_anzen_hosyo,,日本電信電話株式会社代表取締役副社長 副社長執行,0
 川畑仁人,川畑仁人,1,mhlw,1,mhlw:shingi-chuo_128167,,聖マリアンナ医科大学リウマチ・膠原病・アレルギー内科 主任教授,0
@@ -3409,6 +3426,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 平塚明,平塚明,1,mhlw,1,mhlw:shingi-idou_127805,,前　徳島文理大学香川薬学部教授,0
 平尾,平尾,1,env,1,env:39yoki-flow/yoshi39,,雅彦（東京大学大学院工学系研究科教授）,0
 平山敏弘,平山敏弘,1,digital,1,digital:digital-talent-development-policy,,（多摩大学経営情報学部 教授）,0
+平山春樹,平山春樹,1,mhlw,1,mhlw:shingi-hosho_126698,,日本労働組合総連合会総合政策推進局生活福祉局長,0
 平岡正司,平岡正司,1,env,1,env:06earth/yoshi06-09,,日本化学工業協会技術委員会委員長,0
 平岡裕治,平岡 裕治,1,mod,1,mod:dangou,,元航空幕僚長,0
 平川祥子,平川 祥子,1,cfa,1,cfa:kigyou-shudou,委員,,2
@@ -3488,7 +3506,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 徹治,徹治,1,env,1,env:02policy/yoshi02,,臨時委員,0
 志濟聡子,志濟聡子,1,digital,1,digital:digital-cybersecurity,委員,合同会社アイシスコンサルティング代表,2
 志甫徹,志甫 徹,1,mod,1,mod:bo-san,,日本大学教授,0
-志田信也,志田信也,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,公益社団法人認知症の人と家族の会副代表理事,0
 志賀剛一,志賀 剛一,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 志賀律子,志賀律子,1,mhlw,1,mhlw:shingi-tingin_127940,,株式会社麻布タマヤ代表取締役,0
 忽那ゆみ代,忽那 ゆみ代,1,cfa,1,cfa:kigyou-shudou,委員,,2
@@ -3632,6 +3649,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 曽谷保博,曽谷保博,1,env,1,env:06earth/yoshi06-09,,日本鉄鋼連盟環境・エネルギー政策委員会委員長,0
 月尾嘉男,月尾嘉男,1,mod,1,mod:bo-san,,東京大学教授,0
 有地栄一郎,有地榮一郎,1,mhlw,1,mhlw:shingi-idou_341268,,愛知学院大学歯学部教授,0
+有川博,有川博,1,digital,1,digital:procurement-reform,,日本大学  総合科学研究所  客員教授,0
 有川正洋,有川正洋,1,cfa,1,cfa:kokoseido-keizokutekimieruka,,横須賀市 民生局 福祉こども部 子育て支援課長,0
 有江力,有江力,1,maff,1,maff:sizai,,国 立 大 学 法 人 東 京 農 工 大 学 名 誉 教 授,0
 有泉和紀,有泉和紀,1,env,1,env:03recycle/yoshi03-16,,全国知事会（山梨県森林環境部環境整備課長）,0
@@ -3668,6 +3686,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 木村容子,木村容子,1,cfa,1,cfa:shingikai/shakai_katei,,明星大学人文学部常勤教授,0
 木村富士男,木村富士男,1,env,1,env:06earth/yoshi06-16,,国立大学法人筑波大学 名誉教授,0
 木村康則,木村 康則,1,mod,1,mod:space_domain,委員,国立研究開発法人 科学技術振興機構（JST） 研究開発戦略センター（CRDS）上席フェロー | 科学技術振興機構(JST)研究開発戦略センター上席フェロー | 国立研究開発法人 科学技術振興機構(JST)研究開発戦略センター上席フェロー,3
+木村康紀,木村康紀,1,digital,1,digital:procurement-reform,,日本橋東京法律事務所  代表弁護士,0
 木村文裕,木村文裕,1,mhlw,1,mhlw:shingi-kousei_311909,,国立研究開発法人国立循環器病研究センター理事長,0
 木村清延,木村清延,1,mhlw,1,mhlw:shingi-rousei_126975,,北海道中央労災病院/北海道大学,0
 木村滋,木村 滋,1,digital,1,digital:security-architecture,委員,シスコシステムズ合同会社 セキュリティ事業担当 エバンジェリスト/ア,2
@@ -3688,6 +3707,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 本多真,本多真,1,mhlw,1,mhlw:shingi-hosho_126694,,東京都医学総合研究所・精神行動医学研究分野・睡眠障害プロジェ,0
 本寺大志,本寺大志,1,mhlw,1,mhlw:shingi-dokuritu_126771,,株式会社ヘイコンサルティンググループプリンシパル,0
 本山正人,本山 正人,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
+本山直樹,本山直樹,1,maff,1,maff:sizai,委員,,1
 本橋豊,本橋豊,1,mhlw,1,mhlw:shingi-idou_364600,,京都府立医科大学・京都府健康福祉部,0
 本田勝彦,本田勝彦,1,mhlw,1,mhlw:shingi-hosho_126692,,日本たばこ産業(株)相談役,0
 本田文子,本田文子,1,mhlw,1,mhlw:shingi-chuo_128154,,東京大学大学院経済学研究科教授,0
@@ -3747,8 +3767,10 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 村瀬佳史,村瀬佳史,1,cas,1,cas:shushoku_katsudou,,内閣官房内閣審議官,0
 村瀬恭通,村瀬恭通,1,digital,1,digital:digital-transportation-society,,パナソニック株式会社  モビリティソリューションズ担当  参与,0
 村田哲太郎,村田哲太郎,1,cas,1,cas:kanko_vision,,株式会社スリー・ボックス 代表取締役 | 株式会社スリー・ボックス代表取締役,2
+村田恵美,村田恵美,1,maff,1,maff:sizai,臨時委員,,1
 村田祐介,村田祐介,1,fsa,1,fsa:vc,,インキュベイトファンド株式会社 代表パートナー,0
 村谷敬,村谷敬,1,env,1,env:45chikyu-saiene-inove/yoshi45,,村谷法務行政書士事務所,0
+東京都,東京都,1,digital,1,digital:procurement-reform,,デジタルサービス局,0
 東宮秀夫,東宮秀夫,1,mhlw,1,mhlw:index_13914,,一般財団法人　医薬品医療機器レギュラトリーサイエンス財団　研修事業本部長,0
 東岡,東岡,1,env,1,env:12nature/yoshi12,,礼治※,0
 東江由起夫,東江由起夫,1,mhlw,1,mhlw:shingi-hosho_336720,,日本義肢装具士協会会長,0
@@ -3790,7 +3812,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 松岡正樹,松岡正樹,1,mhlw,1,mhlw:shingi-kousei_311909,,公益社団法人国民健康保険中央会審議役,0
 松島正浩,松島正浩,1,mhlw,1,mhlw:shingi-shippei_127695,,東邦大学名誉教授,0
 松島潔,松島潔,1,mhlw,1,mhlw:shingi-idou_341268,,日本大学松戸歯学部教授,0
-松島紀由,松島紀由,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,公益財団法人全国老人クラブ連合会常務理事,0
 松崎信,松﨑 信,1,mod,1,mod:cho-teki,,公認会計士 監査法人トーマツ,0
 松本伊知朗,松本 伊知朗,1,cfa,1,cfa:shingikai/kihon_seisaku,委員,,11
 松本佐弥香,松本 佐弥香,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
@@ -3889,8 +3910,8 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 栗田真広,栗田 真広,1,mod,1,mod:cap_build,委員,中京大学講師 | 中京大学,1
 栗田裕作,栗田 裕作,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 栗田裕夫,栗田 裕夫,1,mod,1,mod:arikata,,前セブン・イレブン・ジャパン社長、元陸将,0
-根岸寛光,根岸寛光,1,env,1,env:49wat-doj/yoshi49,,公益社団法人緑の安全推進協会理事長,0
 根岸達也,根岸達也,1,env,1,env:06earth/yoshi06-07,,群馬県環境森林部環境保全課長,0
+根本,根本,1,digital,1,digital:procurement-reform,,直樹（デジタル庁 ガバナンスマネージャー）,0
 根本かおる,根本かおる,1,cas,1,cas:sdgs,,国連広報センター所長,0
 根本勝則,根本勝則,1,env,1,env:06earth/yoshi06-19,,（一社）日本経済団体連合会専務理事,0
 根本幸典,根本幸典,1,cas,1,cas:sozei,,農林水産副大臣,0
@@ -3930,7 +3951,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 梅田靖,梅田靖,1,env,1,env:03recycle/yoshi03-19,座長,東京大学大学院工学系研究科人工物工学研究センター教授,0
 梶原夏子,梶原夏子,1,env,1,env:05hoken/yoshi05-01,,国立研究開発法人国立環境研究所 資源循 環領域,0
 梶原敦子,梶原敦子,1,fsa,1,fsa:transition_finance,,株式会社日本格付研究所 サステナブル・ファイナンス評価部長,0
-梶川融,梶川融,1,cao,1,cao:zei-cho,,太陽有限責任監査法人会長,0
 梶浦秀樹,梶浦秀樹,1,cas,1,cas:kanko_vision,,株式会社庵プロデュース代表取締役,1
 棚田京一,棚田京一,1,cas,1,cas:kanko_vision,,トヨタ自動車株式会社顧問・デルフィス株式会社顧問,1
 棚田和也,棚田和也,1,env,1,env:34asia-univ/yoshi34,,東京都環境局環境政策部副参事（環境政策担当）,0
@@ -4039,7 +4059,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 武田康祐,武田康祐,1,cas,1,cas:sdgs,,渡部  良一,0
 武田洋幸,武田洋幸,1,mhlw,1,mhlw:shingi-kousei_467561_00003,委員,東京大学大学院理学系研究科 教授（日本学術会議ゲノム編集委員会委員長）,1
 武石恵美子,武石恵美子,1,mhlw,1,mhlw:shingi-tingin_127939,,法政大学キャリアデザイン学部教授,0
-殿村桂司,殿村桂司,1,fsa,1,fsa:index,,弁護士（長島・大野・常松法律事務所）,0
+殿村桂司,殿村桂司,1,fsa,1,fsa:ai_2026,,弁護士（長島・大野・常松法律事務所）,0
 比佐守男,比佐 守男,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 比嘉里奈,比嘉里奈,1,cfa,1,cfa:kodomokanren-jujisha,,公益社団法人日本 PTA 全国協議会,0
 比良竜虎,比良竜虎,1,cas,1,cas:kanko_vision,,HMI ホテルグループ代表取締役社長,1
@@ -4218,6 +4238,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 清田次郎,清田次郎,1,cas,1,cas:beneficial_ownership,,（一社）全国銀行協会委員会室長（みずほ銀行執行役員全銀協会長行室長）,0
 清野聡子,清野聡子,1,env,1,env:20ari-yatsu/yoshi20,,東京大学大学院総合文化研究科助手,0
 渡慶次道隆,渡慶次道隆,1,env,1,env:valuechain_decarbonization,,,0
+渡戸秀行,渡戸秀行,1,maff,1,maff:sizai,臨時委員,,1
 渡會睦子,渡會睦子,1,mhlw,1,mhlw:shingi-kousei_403928,,東京医療保健大学医療保健学部教授,0
 渡瀬博俊,渡瀬博俊,1,mhlw,1,mhlw:shingi-kousei_403928,,墨田区保健所長,0
 渡辺三枝子,渡辺 三枝子,1,mod,1,mod:mental,,筑波大学教授,0
@@ -4324,6 +4345,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 猪熊律子,猪熊律子,1,mhlw,1,mhlw:shingi-hosho_353786,,読売新聞東京本社社会保障部部長,0
 猪股裕紀洋,猪股裕紀洋,1,mhlw,1,mhlw:shingi-kousei_127745,,独立行政法人労働者健康安全機構熊本労災病院 院長,0
 猪野憲一,猪野 憲一,1,npa,1,npa:safetylife/stalker,,,5
+猪飼隆,猪飼隆,1,maff,1,maff:sizai,委員,,1
 猿田吉秀,猿田吉秀,1,env,1,env:03recycle/yoshi03,,全国知事会（長野県環境部長）,0
 玄田有史,玄田有史,1,mhlw,1,mhlw:shingi-rousei_126987,,東京大学社会科学研究所教授,0
 玄馬顕一,玄馬顕一,1,env,1,env:05hoken/yoshi05-13,,公立学校共済組合　中国中央病院　腫瘍内科部長,0
@@ -4352,7 +4374,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 田中勝,田中勝,1,env,1,env:35hairyo-keiyaku/yoshi35,座長 / 委員,株式会社廃棄物工学研究所代表取締役研究所長,39
 田中哲,田中哲,1,mhlw,1,mhlw:shingi-hosho_126713,,子どもと家族のメンタルクリニックやまねこ院長,0
 田中弥生,田中弥生,1,cas,1,cas:gskaigi,,東京大学客員教授,0
-田中志子,田中志子,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,一般社団法人日本慢性期医療協会常任理事,0
 田中恵美,田中恵美,1,maff,1,maff:zyuizi,,静岡県動物愛護センター 所長,0
 田中明子,田中明子,1,mext,1,mext:gijyutu/gijyutu0,委員,国立研究開発法人 産業技術総合研究所 地質調査総合センター,1
 田中明彦,田中明彦,1,cas,1,cas:sdgs,,東京大学東洋文化研究所教授,0
@@ -4396,11 +4417,11 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 田村猛夏,田村猛夏,1,env,1,env:05hoken/yoshi05-13,,独立行政法人国立病院機構　奈良医療センター　副院長,0
 田村綾子,田村綾子,1,cfa,1,cfa:workinggroup,,学校法人聖学院大学理事長・聖学院大学心理福祉学部教授,0
 田村豊,田村豊,1,mhlw,1,mhlw:shingi-kousei_401608,,酪農学園大学動物薬教育研究センター 教授,0
-田母神裕美,田母神裕美,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,公益社団法人日本看護協会常任理事,0
 田沢元章,田澤元章,1,moj,1,moj:hourei-shiryou-hanrei/housei03_00006,,専修大学法学部教授,0
 田沼千秋,田沼千秋,1,mhlw,1,mhlw:shingi-rousei_126976,,（株）グリーンハウス代表取締役社長,0
 田沼順子,田沼順子,1,mhlw,1,mhlw:shingi-kousei_403928,,国際医療福祉大学医学部感染症学／国際医療福祉大学大,0
 田波俊明,田波俊明,1,mof,1,mof:customs_foreign_exchange/soukai,,全国農業協同組合中央会副会長,0
+田畑勝洋,田畑勝洋,1,maff,1,maff:sizai,臨時委員,,1
 田畑興介,田畑興介,1,mhlw,1,mhlw:shingi-hosho_126707,,全国柔道整復師連合会理事・保険部長,0
 田辺恵子,田辺恵子,1,env,1,env:03recycle/yoshi03-04,,主婦連合会副会長,0
 田辺晴山,田邉 晴山,1,mod,1,mod:kyumei,,救急振興財団救急救命東京研修所 教授,0
@@ -4551,6 +4572,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 神山智美,神山智美,1,env,1,env:03recycle/yoshi03-16,,富山大学学術研究部社会科学系 教授,0
 神崎浩昭,神﨑 浩昭,1,mod,1,mod:keiyaku_seido,委員,弁護士法人 一番町綜合法律事務所 代表弁護士,1
 神川晃,神川晃,1,mhlw,1,mhlw:other-kodomo_145015_00006,,公益社団法人日本小児科医会　会長,0
+神戸市,神戸市,1,digital,1,digital:procurement-reform,,経済観光局 新産業創造課,0
 神村大輔,神村 大輔,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 神橋一彦,神橋一彦,1,cas,1,cas:jyouhouhozen,,立教大学法学部教授,0
 神津信一,神津信一,1,env,1,env:06earth/yoshi06-19,,日本税理士会連合会会長,0
@@ -4630,6 +4652,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 竹内よし子,竹内よし子,1,env,1,env:34asia-univ/yoshi34,,(特活)えひめグローバルネットワーク代表,0
 竹内努,竹内努,1,digital,1,digital:local-governments,,法務省民事局長,0
 竹内和雄,竹内和雄,1,cfa,1,cfa:internet-kaigi,,兵庫県立大学環境人間学部 教授,0
+竹内妙子,竹内妙子,1,maff,1,maff:sizai,臨時委員,,1
 竹内直人,竹内直人,1,fsa,1,fsa:transition_finance,,第一生命保険株式会社 総合審査部長,0
 竹内純子,竹内純子,1,env,1,env:06earth/yoshi06-09,,ＮＰＯ法人国際環境経済研究所理事・主席研究員,0
 竹内英一郎,竹内 英一郎,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
@@ -4674,6 +4697,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 米山隆之,米山隆之,1,mhlw,1,mhlw:shingi-idou_341268,,日本大学歯学部教授,0
 米山高生,米山高生,1,fsa,1,fsa:keizaikachi,,東京経済大学経営学部  教授,0
 米盛葉子,米盛葉子,1,env,1,env:05hoken/yoshi05-09,,千葉労災病院 病理診断科 副部長,0
+米谷民雄,米谷民雄,1,maff,1,maff:sizai,臨時委員,,1
 米谷秀子,米谷秀子,1,env,1,env:06earth/yoshi06-07,,（一社）日本建設業連合会,0
 粟野秀慈,粟野秀慈,1,mhlw,1,mhlw:shingi-idou_127794,,九州歯科大学  理事長・学長,0
 糸谷欽一郎,糸谷欽一郎,1,mhlw,1,mhlw:shingi-rousei_126983,,日本港湾労働組合連合会中央執行委員長,0
@@ -4893,6 +4917,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 蟻田功,蟻田 功,1,mod,1,mod:vaccine,,（財）国際保健医療交流センター 理事長,0
 行岡哲男,行岡 哲男,1,mod,1,mod:kyumei,,日本救急医学会 代表理事,0
 行方美彦,行方 美彦,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
+行本峰子,行本峰子,1,maff,1,maff:sizai,臨時委員,,1
 西井,西井,1,mhlw,1,mhlw:shingi-chuo_128167_00005,,修 にしい　おさむ,0
 西亜由美,西亜由美,1,maff,1,maff:sizai,専門委員,,22
 西口敏宏,西口 敏宏,1,mod,1,mod:cho-sei,,一橋大学イノベーション研究センター教授,0
@@ -4906,7 +4931,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 西川一八,西川 一八,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 西村亮平,西村亮平,1,env,1,env:14animal/kangoshi_1-01_00001,,東京大学大学院農学生命科学研究科教授,0
 西村修,西村修,1,env,1,env:49wat-doj/yoshi49-17,,東北大学大学院工学研究科教授,0
-西村卓,西村卓,1,fsa,1,fsa:index,,AI セーフティ・インスティテュート 副所長兼事務局長,0
+西村卓,西村卓,1,fsa,1,fsa:ai_2026,,AI セーフティ・インスティテュート 副所長兼事務局長,0
 西村博之,西村博之,1,digital,1,digital:digital-days,,東京プラス株式会社 代表取締役,0
 西村周三,西村周三,1,mhlw,1,mhlw:shingi-hosho_126692,,国立社会保障・人口問題研究所長,0
 西村幸夫,西村幸夫,1,mlit,1,mlit:s103_kokudoseisaku,,東京大学先端科学技術研究センター教授,0
@@ -4971,7 +4996,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 赤司泰義,赤司泰義,1,env,1,env:35hairyo-keiyaku/yoshi35,委員,東京大学大学院工学系研究科教授,37
 赤尾太郎,赤尾 太郎,1,mext,1,mext:chousa/kaihatu/016,,弁護士,0
 赤川安正,赤川安正,1,mhlw,1,mhlw:shingi-shippei_127701,,歯科口腔外科  奥羽大学学長,0
-赤松美紀,赤松美紀,1,maff,1,maff:sizai,委員 / 部会長,,12
+赤松美紀,赤松美紀,1,maff,1,maff:sizai,臨時委員 / 委員 / 部会長,,13
 赤池,赤池,1,mhlw,1,mhlw:shingi-kousei_430263,,昭紀（副部会長）,0
 赤沢学,赤沢学,1,mhlw,1,mhlw:shingi-kousei_284965,,明治薬科大学公衆衛生・疫学教授,0
 赤穂啓子,赤穂啓子,1,env,1,env:06earth/yoshi06-07,,日刊工業新聞  大阪支社編集局長,0
@@ -5056,7 +5081,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 野村さちい,野村さちい,1,mhlw,1,mhlw:shingi-hosho_126719,,つながるひろがる子どもの救急代表,0
 野村亜紀子,野村亜紀子,1,fsa,1,fsa:nisa_kaigi,,株式会社野村資本市場研究所  主席研究員,0
 野村修也,野村修也,1,fsa,1,fsa:monitoring,,中央大学法科大学院教授,0
-野村圭介,野村圭介,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,公益社団法人日本歯科医師会常務理事,0
 野村浩二,野村浩二,1,env,1,env:06earth/yoshi06-09,,慶應義塾大学産業研究所教授,0
 野村由美子,野村由美子,1,mhlw,1,mhlw:shingi-kousei_127747,,中日新聞電子メディア局中日プラス運営部長,0
 野村裕之,野村裕之,1,fsa,1,fsa:impact,,株式会社かんぽ生命保険 執行役員 兼 運用企画部長,0
@@ -5078,7 +5102,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 金井司,金井司,1,fsa,1,fsa:impact,,三井住友信託銀行株式会社 フェロー役員,0
 金井正美,金井正美,1,mext,1,mext:gijyutu/gijyutu0,,東京科学大学大学院医歯学総合研究科教授,0
 金倉譲,金倉譲,1,mhlw,1,mhlw:0000090645_286044,委員,大阪大学大学院医学系研究科教授,2
-金光碧,金光碧,1,fsa,1,fsa:index,,株式会社 bitFlyer Holdings 執行役員 CPO,0
+金光碧,金光碧,1,fsa,1,fsa:ai_2026,,株式会社 bitFlyer Holdings 執行役員 CPO,0
 金原寿秀,金原壽秀,1,mof,1,mof:customs_foreign_exchange/sub-of_customs,,(一社)全国農業協同組合中央会副会長理事,0
 金城正信,金城正信,1,env,1,env:03recycle/yoshi03-18,,一般社団法人小型家電リサイクル協会 会長,0
 金子信博,金子信博,1,env,1,env:49wat-doj/yoshi49-05,,福島大学農学群食農学類 教授,0
@@ -5094,6 +5118,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 金尾義治,金尾義治,1,mhlw,1,mhlw:shingi-idou_127805,,福山大学薬学部教授,0
 金岡京子,金岡京子,1,fsa,1,fsa:sonpo,,東京海洋大学理事・副学長,0
 金川修造,金川修造,1,mhlw,1,mhlw:shingi-kousei_284965,,国立研究開発法人国立国際医療研究センター国際感染症,0
+金庭俊之,金庭俊之,1,maff,1,maff:sizai,臨時委員,,1
 金森勝雄,金森勝雄,1,mhlw,1,mhlw:other-kodomo_145015_00006,,富山県舟橋村　村長,0
 金沢一郎,金澤一郎,1,mhlw,1,mhlw:shingi-kousei_127746,座長,国際医療福祉大学　大学院長,0
 金沢秀子,金澤秀子,1,mhlw,1,mhlw:shingi-idou_127805,,慶應義塾大学薬学部教授,0
@@ -5153,7 +5178,6 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 鎌田耕一,鎌田耕一,1,mhlw,1,mhlw:shingi-rousei_127002,,東洋大学法学部教授,0
 鎌田麗子,鎌田麗子,1,mhlw,1,mhlw:shingi-kousei_127747,,・患者,0
 鏑木奈津子,鏑木奈津子,1,mhlw,1,mhlw:shingi-hosho_126700,,上智大学総合人間科学部社会福祉学科准教授,0
-長内繁樹,長内繁樹,1,mhlw,1,mhlw:shingi-hosho_126698_00022,,全国市長会（豊中市長）,0
 長友孝文,長友孝文,1,mhlw,1,mhlw:shingi-idou_127805,,新潟薬科大学薬学部教授,0
 長堀隆一,長堀隆一,1,mhlw,1,mhlw:shingi-idou_359142,,東京慈恵会医科大学循環器内科,0
 長島公之,長島公之,1,mhlw,1,mhlw:index_13914,,日本医師会　常任理事,0
@@ -5207,6 +5231,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 附則,附則,1,cas,1,cas:beneficial_ownership,,１．内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効率的なもの,0
 陶山えつ子,陶山えつ子,1,cfa,1,cfa:shingikai/shougaiji_shien,,一般社団法人日本難病・疾病団体協議会 こどもの未来を考える部会 部会長,0
 隂山克典,隂山 克典,1,digital,1,digital:base-registry-advisory-board,,日本司法書士会連合会  常任理事（総務） | 日本司法書士会連合会 常任理事(総務),5
+隅屋輝佳,隅屋輝佳,1,digital,1,digital:procurement-reform,,世界経済フォーラム第四次産業革命日本センター,0
 隆一,隆一,1,mhlw,1,mhlw:shingi-rousei_126981,,東京大学大学院法学政治学研究科教授,0
 隆司,隆司,1,cao,1,cao:index,,座長代理 柿,0
 隈元雄介,隈元雄介,1,mhlw,1,mhlw:shingi-chuo_128167_00018,,北里大学医学部 一般・小児・肝胆膵外科主任教授 消化器外科,0
@@ -5230,6 +5255,7 @@ ppc:kondankai:石井,石井,1,ppc,1,ppc:kondankai,会長代理,,2
 青木康展,青木康展,1,env,1,env:07air-noise/yoshi07-11,,国立研究開発法人国立環境研究所,0
 青木茂樹,青木茂樹,1,mhlw,1,mhlw:shingi-chuo_128167,,所属・役職,0
 青木裕佳子,青木裕佳子,1,env,1,env:03recycle/yoshi03-16,,（公社）日本消費生活アドバイザー・コンサルタント・相談員協会 環境委員会,0
+青木邦夫,青木邦夫,1,maff,1,maff:sizai,臨時委員,,1
 青柳一郎,青柳一郎,1,cas,1,cas:kanko_vision,,内閣府地方創生推進事務局審議官,0
 青砥英一,青砥英一,1,cfa,1,cfa:shingikai/gyakutai_boushi,,千葉県松戸市子ども部長,0
 青竹美佳,青竹美佳,1,moj,1,moj:shihouseido/housei10_00116,,大阪大学大学院高等司法研究科教授,0

@@ -45,8 +45,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 共有すべき,共有すべき,,full_name,administrative-research-wg-technology_based_regulatory_reform,administrative-research-wg-technology_based_regulatory_reform,,Best {Current} Practices,0,,
 具体的な取組,具体的な取組,,full_name,social-concept,social-concept,,として、どのような人 材 がどの程 度 必 要 かについて、デジタル,0,,
 内田奈緒美,内田奈緒美,,full_name,enrich-learning-content,enrich-learning-content,,一般社団法人教科書協会デジタル化専門委員会委員長,0,,
-内閣官房,内閣官房,,full_name,global-data-governance-advisory,global-data-governance-advisory,,デジタル行財政改革会議事務局,0,,
-内閣府,内閣府,,full_name,digital-system-reform-technology-based-regulatory-reform local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,digital-system-reform-technology-based-regulatory-reform local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,,科学技術・イノベーション推進事務局 | 子ども・子育て本部,0,,
+内閣官房,内閣官房,,full_name,procurement-reform global-data-governance-advisory,procurement-reform global-data-governance-advisory,,副長官補室 | デジタル行財政改革会議事務局,0,,
+内閣府,内閣府,,full_name,digital-system-reform-technology-based-regulatory-reform local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt procurement-reform,digital-system-reform-technology-based-regulatory-reform local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt procurement-reform,,科学技術・イノベーション推進事務局 | 子ども・子育て本部 | 規制改革推進室 | 科学技術・イノベーション推進事務局 イノベーション推進担当,0,,
 分な体制,分な体制,,full_name,social-concept,social-concept,,と、優 秀 なデジタル人 材 が民 間 とデジタル庁 を行 き来 できる環 境 の,0,,
 前田典彦,前田 典彦,前田,full_name,security-architecture,,委員,,2,2022-02-24,2022-03-15
 加毛明,加毛明,,full_name,ai-digital-expert,ai-digital-expert,,東京大学大学院法学政治学研究科 教授,0,,
@@ -68,7 +68,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 和田隆志,和田隆志,,full_name,digital-cybersecurity,digital-cybersecurity,委員,金沢大学長,2,2026-02-03,2026-07-02
 国本知里,國本知里,,full_name,digital-talent-development-policy,digital-talent-development-policy,,（シンシアリー株式会社 代表取締役・,0,,
 地域と共同化,地域と共同化,,full_name,social-concept,social-concept,,したりする仕 事 はこれからますます増 えることが想 定 される。そ,0,,
-坂下哲也,坂下哲也,,full_name,data-security-wg,data-security-wg,,一般財団法人日本情報経済社会推進協会 常務理事,0,,
+坂下哲也,坂下哲也,,full_name,procurement-reform data-security-wg,procurement-reform data-security-wg,委員,一般財団法人日本情報経済社会推進協会  常務理事 | 一般財団法人日本情報経済社会推進協会 常務理事,1,2026-11-18,2026-11-18
 坂本修一,坂本修一,,full_name,local-governments,local-governments,,文部科学省大臣官房サイバーセキュリティ・政策立案総括審議官,0,,
 域事業者に開,域事業者に開,,full_name,social-concept,social-concept,,放 していくことで、世 界 に通 じる地 域 IT 人 材 の育 成 を目 指 す,0,,
 堀口圭,堀口圭,,full_name,digital-system-reform-wg-legal-practice administrative-research-wg-legal-practice-team,digital-system-reform-wg-legal-practice administrative-research-wg-legal-practice-team,,FRAIM（株）代表取締役,0,,
@@ -119,6 +119,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 崎村夏彦,崎村 夏彦,崎村,full_name,security-architecture,,委員,,2,2022-02-24,2022-03-15
 川原圭博,川原圭博,,full_name,digital-system-reform-technology-based-regulatory-reform,digital-system-reform-technology-based-regulatory-reform,,東京大学大学院工学系研究科 教授,0,,
 川村隆浩,川村隆浩,,full_name,global-data-governance,global-data-governance,,国立研究開発法人農業・食品産業技術総合研究機構,0,,
+川沢良子,川澤良子,,full_name,procurement-reform,procurement-reform,委員,Social Policy Lab 株式会社  代表取締役,3,2022-08-01,2026-11-18
 川端由美,川端由美,,full_name,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap digital-transportation-society,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap digital-transportation-society,,ジャーナリスト | 自動車ジャーナリスト・環境ジャーナリスト,0,,
 平山敏弘,平山敏弘,,full_name,digital-talent-development-policy,digital-talent-development-policy,,（多摩大学経営情報学部 教授）,0,,
 平本健二,平本健二,,full_name,digital-system-reform-technology-based-regulatory-reform,digital-system-reform-technology-based-regulatory-reform,,独立行政法人情報処理推進機構デジタル基盤センター,0,,
@@ -138,9 +139,11 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 方向,方向,,full_name,mobility-subworking-group,mobility-subworking-group,,[deg],0,,
 日高洋祐,日高洋祐,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,株式会社 MaaS Tech Japan 代表取締役 CEO,0,,
 早川智之,早川智之,,full_name,mobility-working-group,mobility-working-group,,警察庁 交通局長,0,,
+有川博,有川博,,full_name,procurement-reform,procurement-reform,,日本大学  総合科学研究所  客員教授,0,,
 望月健太,望月健太,,full_name,data-platform-sub-wg,data-platform-sub-wg,委員,法律事務所 LAB-01 ニューヨーク州弁護士,2,,
 期間,期間,,full_name,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,,10 月から 12 月まで,0,,
 木村公彦,木村公彦,,full_name,digital-cybersecurity,digital-cybersecurity,,内閣官房 国家サイバー統括室 統括官,0,,
+木村康紀,木村康紀,,full_name,procurement-reform,procurement-reform,,日本橋東京法律事務所  代表弁護士,0,,
 木村滋,木村 滋,木村,full_name,security-architecture,,委員,シスコシステムズ合同会社 セキュリティ事業担当 エバンジェリスト/ア,2,2022-02-24,2022-03-15
 材の活躍等,材の活躍等,,full_name,social-concept,social-concept,,）を関 係 者 が広 く認 識 し、対 応 できる人 材 像 についてレベル・,0,,
 村上敬亮,村上敬亮,,full_name,mobility-working-group,mobility-working-group,,デジタル庁 統括官（国民向けサービスグループ担当）,0,,
@@ -149,6 +152,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 村岡嗣政,村岡嗣政,,full_name,ai_digital,ai_digital,,山口県知事,0,,
 村松洋佑,村松洋佑,,full_name,mobility-working-group mobility-roadmap,mobility-working-group mobility-roadmap,,一般社団法人ロボットフレンドリー施設推進機構理事 | 一般社団法人ロボットフレンドリー施設推進機構 理事,0,,
 村瀬恭通,村瀬恭通,,full_name,digital-transportation-society,digital-transportation-society,,パナソニック株式会社  モビリティソリューションズ担当  参与,0,,
+東京都,東京都,,full_name,procurement-reform,procurement-reform,,デジタルサービス局,0,,
 東原敏昭,東原敏昭,,full_name,digital-cybersecurity,digital-cybersecurity,委員,株式会社日立製作所取締役会長代表執行役,2,2026-02-03,2026-07-02
 松尾豊,松尾豊,,full_name,ai_digital digital-system-reform-technology-based-regulatory-reform,ai_digital digital-system-reform-technology-based-regulatory-reform,,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科 教授,0,,
 松本,松本,,full_name,global-data-governance-advisory,global-data-governance-advisory,,尚 デジタル大臣,0,,
@@ -156,6 +160,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 板谷越英美,板谷越 英美,板谷越,full_name,base-registry-advisory-board,base-registry-advisory-board,,株式会社DATALE  代表取締役 | 株式会社DATALE 代表取締役,5,2025-03-31,2026-03-30
 柳沢尚幸,柳澤尚幸,,full_name,base-registry-advisory-board,base-registry-advisory-board,,日本土地家屋調査士会連合会 専務理事,0,,
 柴山吉報,柴山吉報,,full_name,ai-advisory-board,ai-advisory-board,,独立行政法人情報処理推進機構  デジタル基盤センター  エキスパ,0,,
+根本,根本,,full_name,procurement-reform,procurement-reform,,直樹（デジタル庁 ガバナンスマネージャー）,0,,
+梶川融,梶川融,,full_name,procurement-reform,procurement-reform,座長,太陽有限責任監査法人  代表社員  会長,0,,
 森信茂樹,森信茂樹,,full_name,mynumber-digital-basis-wg,mynumber-digital-basis-wg,,東京財団政策研究所研究主幹,0,,
 森山光一,森山光一,,full_name,smartphone-mynumbercard,smartphone-mynumbercard,,FIDO アライアンス 執行評議会メンバー・ボードメンバー・FIDO Japan WG 座長,0,,
 森真弘,森真弘,,full_name,digital-cybersecurity,digital-cybersecurity,,厚生労働省 大臣官房医薬産業振興・医療情報審議官,0,,
@@ -193,6 +199,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 石原直子,石原直子,,full_name,digital-cybersecurity,digital-cybersecurity,委員,株式会社エクサウィザーズ はたらく AI＆DX 研究所 所長,2,2026-02-03,2026-07-02
 石坂芳実,石坂芳実,,full_name,education-authentication,education-authentication,,一般社団法人 ICT CONNECT 21 フェロー,0,,
 石田東生,石田東生,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,筑波大学名誉教授・学長特別補佐 | 筑波大学 名誉教授・学長特別補佐 （座長） | 筑波大学  名誉教授・特命教授  （座長）,0,,
+神戸市,神戸市,,full_name,procurement-reform,procurement-reform,,経済観光局 新産業創造課,0,,
 神田雅透,神田雅透,,full_name,smartphone-mynumbercard data-security-wg,smartphone-mynumbercard data-security-wg,,独立行政法人情報処理推進機構 セキュリティセンター 技術評価部 部長 | 独立行政法人 情報処理推進機構 セキュリティセンター 技術評価部,0,,
 福永哲郎,福永哲郎,,full_name,digital-cybersecurity,digital-cybersecurity,,内閣府 科学技術・イノベーション推進事務局 統括官,0,,
 福田毅,福田毅,,full_name,local-governments,local-governments,,内閣府大臣官房審議官（経済社会システム担当）,0,,
@@ -238,8 +245,10 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 金丸恭文,金丸恭文,,full_name,administrative-research,administrative-research,,フューチャー株式会社 代表取締役会長兼社長,0,,
 鈴木俊宏,鈴木俊宏,,full_name,global-data-governance,global-data-governance,,日本オラクル株式会社  事業戦略統括,0,,
 鈴木真二,鈴木真二,,full_name,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,digital-system-reform-technology-based-regulatory-reform mobility-working-group mobility-roadmap,,公益財団法人福島イノベーション・コースト構想推 | 一般社団法人総合研究奨励会  日本無人機運行管理コンソーシアム代表 | 一般社団法人総合研究奨励会 日本無人機運行管理コンソーシアム 代表,0,,
+長谷川,長谷川,,full_name,procurement-reform,procurement-reform,,和人（デジタル庁 ガバナンスマネージャー）,0,,
 門林雄基,門林雄基,,full_name,ai-advisory-board data-security-wg,ai-advisory-board data-security-wg,,奈良先端科学技術大学院大学  教授 | 奈良先端科学技術大学院大学 教授（デジタル庁）,0,,
 隂山克典,隂山 克典,隂山,full_name,base-registry-advisory-board,base-registry-advisory-board,,日本司法書士会連合会  常任理事（総務） | 日本司法書士会連合会 常任理事(総務),5,2025-03-31,2026-03-30
+隅屋輝佳,隅屋輝佳,,full_name,procurement-reform,procurement-reform,,世界経済フォーラム第四次産業革命日本センター,0,,
 須田義大,須田義大,,full_name,mobility-working-group mobility-roadmap digital-transportation-society,mobility-working-group mobility-roadmap digital-transportation-society,,東京大学生産技術研究所教授  モビリティ・イノベーション連携研究機構長 | 東京大学  生産技術研究所  教授,0,,
 頻度,頻度,,full_name,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,local-governments-common-features local-governments-common-features-datalinkage-wt local-governments-common-features-application-management-wt local-governments-common-features-identification-management-wt,,  親会,0,,
 高井潤,高井潤,,full_name,enrich-learning-content,enrich-learning-content,,【委員】◎座長、○座長代理                                   （50 音順）,0,,
@@ -264,10 +273,9 @@ global-data-governance-advisory:南部,南部,南部,surname_only,global-data-go
 global-data-governance-advisory:大橋,大橋,大橋,surname_only,global-data-governance-advisory,,委員,,2,2024-03-25,2024-08-27
 global-data-governance-advisory:小島,小島,小島,surname_only,global-data-governance-advisory,,委員,,1,2024-03-25,2024-03-25
 local-governments-character-specification:※敬称略,※敬称略,※敬称略,surname_only,local-governments-character-specification,,座長,,3,,
-procurement-reform:城山,城山,城山,surname_only,procurement-reform,,委員,,1,2026-10-21,2026-10-21
-procurement-reform:川沢,川澤,川澤,surname_only,procurement-reform,,委員,,1,2026-10-21,2026-10-21
-procurement-reform:庄司,庄司,庄司,surname_only,procurement-reform,,座長,,1,2026-10-21,2026-10-21
-procurement-reform:石川,石川,石川,surname_only,procurement-reform,,委員,,1,2026-10-21,2026-10-21
+procurement-reform:城山,城山,城山,surname_only,procurement-reform,,委員,,2,2022-08-01,2026-10-21
+procurement-reform:庄司,庄司,庄司,surname_only,procurement-reform,,座長,,3,2022-08-01,2026-11-18
+procurement-reform:石川,石川,石川,surname_only,procurement-reform,,委員,,3,2022-08-01,2026-11-18
 smartphone-mynumbercard:有識者小尾,有識者小尾,有識者小尾,surname_only,smartphone-mynumbercard,,座長,,2,2025-11-07,2026-11-05
 smartphone-mynumbercard:有識者手塚,有識者手塚,有識者手塚,surname_only,smartphone-mynumbercard,,座長,,6,2022-08-03,2025-03-26
 trust-dx-sub-wg:太田大州デジタルトラスト協議会渉外,太田大州デジタルトラスト協議会渉外,太田大州デジタルトラスト協議会渉外,surname_only,trust-dx-sub-wg,,部会長,,11,2021-11-18,2022-06-29

@@ -1,6 +1,7 @@
 meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendees,page,n_documents,found_by,source
 singi_kinyu/base_tousin#9,singi_kinyu/base_tousin,,9,,2000-12-21,平成12年12月21日,,,,,,6,link,/singi/singi_kinyu/base_tousin.html
 singi_zidousya/zid_base#152,singi_zidousya/zid_base,,152,,,,,,,,,2,link,/singi/singi_zidousya/zid_base.html
+ai_2026#1,ai_2026,,1,「AI等の健全な利活用の推進に関する研究会」（第１回） 議事次第,,,,,,,https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html,51,page,/singi/ai_2026/shiryou/20261124.html
 digital_2026#1,digital_2026,,1,「デジタル・分散型金融への対応のあり方等に関する研究会」（令和８事務年度第１回）議事要旨,,,,,,,https://www.fsa.go.jp/singi/digital_2026/gizi/261020.html,54,page,/singi/digital_2026/gizi/261020.html /singi/digital_2026/shiryo/20261020.html
 digital_2026#2,digital_2026,,2,「デジタル・分散型金融への対応のあり方等に関する研究会」（令和８事務年度第２回）議事次第,,,,,,,https://www.fsa.go.jp/singi/digital_2026/shiryo/20261102.html,53,page,/singi/digital_2026/shiryo/20261102.html
 digital_2026#3,digital_2026,,3,「デジタル・分散型金融への対応のあり方等に関する研究会」（令和８事務年度第３回）議事次第,,,,,,,https://www.fsa.go.jp/singi/digital_2026/shiryo/20261126.html,53,page,/singi/digital_2026/shiryo/20261126.html
@@ -13,6 +14,10 @@ stewardship#3,stewardship,,3,,2013-10-18,平成25年10月18日(金)15時00分~17
 stewardship#4,stewardship,,4,,2013-11-27,平成25年11月27日(水)9時00分~11時00分,09:00-11:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 おはようございます。ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第4回)会合を開催いたします。皆様、ご多忙のところご参集いただきましてまことにありがとうございます。,,,11,link+pdf,/singi/stewardship/index.html
 stewardship#5,stewardship,,5,,2013-12-26,平成25年12月26日(木)14時00分~14時30分,14:00-14:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 それでは、定刻となりましたので、ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第5回)会合を開催いたします。年末のお忙しいところ、皆様におかれましては、ご参集いただきまして、まことにありがとうございます。,,,3,link+pdf,/singi/stewardship/index.html
 stewardship#6,stewardship,,6,,2014-02-26,平成26年2月26日(水)16時30分~17時30分,16:30-17:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 ただいまより、日本版スチュワードシップ・コードに関する有識者検討会(第6回)会合を開催いたします。皆様、ご多忙のところご参集いただきまして、まことにありがとうございます。,,,8,link+pdf,/singi/stewardship/index.html
+vc#1,vc,,1,「ベンチャーキャピタルに関する有識者会議」（第１回）議事録,,,,,,,https://www.fsa.go.jp/singi/vc/gijiroku/20240430.html,62,page,/singi/vc/gijiroku/20240430.html /singi/vc/siryou/20240430.html
+vc#2,vc,,2,「ベンチャーキャピタルに関する有識者会議」（第２回）議事録,,,,,,,https://www.fsa.go.jp/singi/vc/gijiroku/20240528.html,55,page,/singi/vc/gijiroku/20240528.html /singi/vc/siryou/20240528.html
+vc#3,vc,,3,「ベンチャーキャピタルに関する有識者会議」（第３回）議事録,,,,,,,https://www.fsa.go.jp/singi/vc/gijiroku/20240626.html,57,page,/singi/vc/gijiroku/20240626.html /singi/vc/siryou/20240626.html
+vc#4,vc,,4,「ベンチャーキャピタルに関する有識者会議」（第４回）議事録,,,,,,,https://www.fsa.go.jp/singi/vc/gijiroku/20260618.html,56,page,/singi/vc/gijiroku/20260618.html /singi/vc/siryou/20260618.html
 japan_corporate_governance_forum#1,japan_corporate_governance_forum,,1,,,,,,,,,1,link,/singi/japan_corporate_governance_forum/index.html
 japan_corporate_governance_forum#3,japan_corporate_governance_forum,,3,,,,,,,,,1,link,/singi/japan_corporate_governance_forum/index.html
 japan_corporate_governance_forum#4,japan_corporate_governance_forum,,4,,,,,,,,,1,link,/singi/japan_corporate_governance_forum/index.html
@@ -70,4 +75,3 @@ singi_hyoutei/singi_hyoutei#13,singi_hyoutei/singi_hyoutei,,13,,,,,,,,,2,link,/s
 singi_hyoutei/singi_hyoutei#14,singi_hyoutei/singi_hyoutei,,14,,,,,,,,,4,link,/singi/singi_hyoutei/singi_hyoutei.html
 singi_hyoutei/singi_hyoutei#15,singi_hyoutei/singi_hyoutei,,15,,,,,,,,,2,link,/singi/singi_hyoutei/singi_hyoutei.html
 singi_zeisei/si_zeisei#1,singi_zeisei/si_zeisei,,1,,2003-10-24,平成15年10月24日,,,,,,1,link,/singi/singi_zeisei/si_zeisei.html
-index#1,index,,1,「AI等の健全な利活用の推進に関する研究会」（第１回） 議事次第,,,,,,,https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html,51,page,/singi/ai_2026/shiryou/20261124.html
