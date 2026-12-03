@@ -593,6 +593,66 @@ class ShardedArchivingTest(unittest.TestCase):
             with self.assertRaises(fetch_subpages.Blocked):
                 fetch_subpages.fetch_subpages(ag, include_discovered=False, interval=0, fetcher=fetcher_all_403)
 
+    def test_archive_rest_api_ensure_and_upload_with_retry(self):
+        import io
+        import urllib.error
+
+        calls = []
+        sleeps = []
+
+        class FakeResp:
+            def __init__(self, status: int, body: bytes):
+                self.status = status
+                self._body = body
+
+            def read(self):
+                return self._body
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        upload_attempts = {"n": 0}
+
+        def fake_opener(req, context=None, timeout=0):
+            calls.append((req.get_method(), req.full_url))
+            if req.get_method() == "GET" and "/releases/tags/test-tag" in req.full_url:
+                if len(calls) == 1:
+                    raise urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, io.BytesIO(b"{}"))
+                return FakeResp(200, json.dumps({
+                    "id": 999,
+                    "assets": [{"id": 77, "name": "bundle.tar.gz"}],
+                }).encode("utf-8"))
+            if req.get_method() == "POST" and req.full_url.endswith("/releases"):
+                return FakeResp(201, json.dumps({"id": 999, "assets": []}).encode("utf-8"))
+            if req.get_method() == "DELETE" and req.full_url.endswith("/releases/assets/77"):
+                return FakeResp(204, b"")
+            if req.get_method() == "POST" and "uploads.github.com" in req.full_url:
+                upload_attempts["n"] += 1
+                if upload_attempts["n"] == 1:
+                    raise urllib.error.HTTPError(req.full_url, 408, "Timeout", {}, io.BytesIO(b"timeout"))
+                return FakeResp(201, b'{"id": 88}')
+            raise AssertionError(f"unexpected call: {req.get_method()} {req.full_url}")
+
+        rel = archive_pdfs._rest_ensure_release(
+            "test-tag", "tsuji-y/shingikai", "T", "N",
+            token="dummy", opener=fake_opener, retry_backoff=(1.0,), sleep_fn=sleeps.append,
+        )
+        self.assertEqual(rel["id"], 999)
+
+        with tempfile.TemporaryDirectory() as td:
+            f = Path(td) / "bundle.tar.gz"
+            f.write_bytes(b"fake-gzip-bytes")
+            archive_pdfs._rest_upload_asset(
+                "test-tag", f, "tsuji-y/shingikai", clobber=True,
+                token="dummy", opener=fake_opener, retry_backoff=(1.0, 2.0), sleep_fn=sleeps.append,
+            )
+        self.assertEqual(upload_attempts["n"], 2)
+        self.assertEqual(sleeps, [1.0])
+        self.assertTrue(any(m == "DELETE" and "/assets/77" in u for m, u in calls))
+
 
 if __name__ == "__main__":
     unittest.main()

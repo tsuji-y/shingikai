@@ -17,16 +17,22 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import http.client
+import json
+import os
 import re
 import shutil
+import ssl
 import subprocess
 import sys
 import tarfile
 import tempfile
 import time
+import urllib.error
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_files  # noqa: E402
@@ -85,12 +91,179 @@ def needs_upload(row: dict[str, str], files_dir: Path = fetch_files.FILES_DIR) -
 
 
 UPLOAD_RETRY_BACKOFF = (10.0, 20.0, 40.0, 80.0)
+_CACHED_GH_TOKEN: str | None = None
+
+
+def _use_rest_api(runner) -> bool:
+    """macOS のプロキシ CA（SSL_CERT_FILE）環境では Go 製 gh が SSL_CERT_FILE を読まないため、標準 REST API を使う。"""
+    return runner is subprocess.run and sys.platform == "darwin" and bool(os.environ.get("SSL_CERT_FILE"))
+
+
+def _github_token() -> str:
+    global _CACHED_GH_TOKEN
+    if _CACHED_GH_TOKEN:
+        return _CACHED_GH_TOKEN
+    tok = (os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or "").strip()
+    if not tok:
+        tok = subprocess.check_output(["gh", "auth", "token"], text=True).strip()
+    if not tok:
+        raise RuntimeError("GitHub 認証トークンが取得できません（GH_TOKEN または gh auth login を確認してください）")
+    _CACHED_GH_TOKEN = tok
+    return tok
+
+
+def _rest_ssl_context() -> ssl.SSLContext:
+    cafile = os.environ.get("SSL_CERT_FILE") or None
+    return ssl.create_default_context(cafile=cafile)
+
+
+def _rest_json(method: str, url: str, *, payload: dict | None = None,
+               token: str = "", opener=urllib.request.urlopen,
+               retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+               sleep_fn=time.sleep) -> tuple[int, dict]:
+    headers = {
+        "Authorization": f"Bearer {token or _github_token()}",
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "shingikai-archive/1.0",
+    }
+    data = None
+    if payload is not None:
+        data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    ctx = _rest_ssl_context()
+    for attempt in range(len(retry_backoff) + 1):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with opener(req, context=ctx, timeout=60) as resp:
+                raw = resp.read()
+                return resp.status, (json.loads(raw.decode("utf-8")) if raw else {})
+        except urllib.error.HTTPError as e:
+            body_raw = e.read()
+            if e.code in (408, 429, 500, 502, 503, 504) and attempt < len(retry_backoff):
+                wait_s = retry_backoff[attempt]
+                print(f"[archive] GitHub API HTTP {e.code} (attempt {attempt + 1})。{wait_s:.0f}秒後に再試行します", file=sys.stderr, flush=True)
+                sleep_fn(wait_s)
+                continue
+            try:
+                parsed = json.loads(body_raw.decode("utf-8")) if body_raw else {}
+            except Exception:
+                parsed = {"message": body_raw.decode("utf-8", errors="replace")[:300]}
+            return e.code, parsed
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError) as e:
+            if attempt >= len(retry_backoff):
+                raise
+            wait_s = retry_backoff[attempt]
+            print(f"[archive] GitHub API 通信失敗 ({e})。{wait_s:.0f}秒後に再試行します", file=sys.stderr, flush=True)
+            sleep_fn(wait_s)
+    raise RuntimeError("unreachable")  # pragma: no cover
+
+
+def _rest_ensure_release(tag: str, repo_slug: str, title: str, notes: str, *,
+                         token: str = "", opener=urllib.request.urlopen,
+                         retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+                         sleep_fn=time.sleep) -> dict:
+    tok = token or _github_token()
+    get_url = f"https://api.github.com/repos/{repo_slug}/releases/tags/{quote(tag, safe='')}"
+    status, data = _rest_json("GET", get_url, token=tok, opener=opener, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+    if status == 200:
+        return data
+    if status != 404:
+        raise RuntimeError(f"Release 確認失敗 ({tag}): HTTP {status} {data}")
+    create_url = f"https://api.github.com/repos/{repo_slug}/releases"
+    c_status, c_data = _rest_json(
+        "POST", create_url,
+        payload={"tag_name": tag, "name": title, "body": notes},
+        token=tok, opener=opener, retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+    )
+    if c_status in (200, 201):
+        return c_data
+    # 並列プロセスによる同時作成競合（422 already_exists）は再 GET で吸収
+    if c_status == 422:
+        status2, data2 = _rest_json("GET", get_url, token=tok, opener=opener, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+        if status2 == 200:
+            return data2
+    raise RuntimeError(f"Release 作成失敗 ({tag}): HTTP {c_status} {c_data}")
+
+
+def _rest_upload_asset(tag: str, asset_path: Path, repo_slug: str, *, clobber: bool = True,
+                       token: str = "", opener=urllib.request.urlopen,
+                       retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+                       sleep_fn=time.sleep) -> None:
+    tok = token or _github_token()
+    get_url = f"https://api.github.com/repos/{repo_slug}/releases/tags/{quote(tag, safe='')}"
+    status, rel = _rest_json("GET", get_url, token=tok, opener=opener, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+    if status != 200:
+        raise RuntimeError(f"Release 取得失敗 ({tag}): HTTP {status} {rel}")
+    rel_id = rel["id"]
+    if clobber:
+        for existing in rel.get("assets") or []:
+            if existing.get("name") == asset_path.name:
+                del_url = f"https://api.github.com/repos/{repo_slug}/releases/assets/{existing['id']}"
+                _rest_json("DELETE", del_url, token=tok, opener=opener, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+                break
+
+    ctype = "application/pdf" if asset_path.name.lower().endswith(".pdf") else "application/gzip"
+    upload_url = f"https://uploads.github.com/repos/{repo_slug}/releases/{rel_id}/assets?name={quote(asset_path.name, safe='')}"
+    size = asset_path.stat().st_size
+    ctx = _rest_ssl_context()
+
+    for attempt in range(len(retry_backoff) + 1):
+        headers = {
+            "Authorization": f"Bearer {tok}",
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "shingikai-archive/1.0",
+            "Content-Type": ctype,
+            "Content-Length": str(size),
+        }
+        try:
+            with asset_path.open("rb") as fp:
+                req = urllib.request.Request(upload_url, data=fp, headers=headers, method="POST")
+                with opener(req, context=ctx, timeout=600) as resp:
+                    resp.read()
+                    return
+        except urllib.error.HTTPError as e:
+            body_raw = e.read()
+            if e.code in (408, 429, 500, 502, 503, 504) and attempt < len(retry_backoff):
+                wait_s = retry_backoff[attempt]
+                print(
+                    f"[archive] Release アップロード失敗 HTTP {e.code} (attempt {attempt + 1}/{len(retry_backoff) + 1})。"
+                    f"{wait_s:.0f}秒後に再試行します: {asset_path.name}",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                sleep_fn(wait_s)
+                continue
+            raise RuntimeError(
+                f"Release アセット送信失敗 ({tag}/{asset_path.name}): HTTP {e.code} {body_raw.decode('utf-8', errors='replace')[:300]}"
+            ) from e
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError) as e:
+            if attempt >= len(retry_backoff):
+                raise
+            wait_s = retry_backoff[attempt]
+            print(
+                f"[archive] Release アップロード通信失敗 ({e}, attempt {attempt + 1}/{len(retry_backoff) + 1})。"
+                f"{wait_s:.0f}秒後に再試行します: {asset_path.name}",
+                file=sys.stderr,
+                flush=True,
+            )
+            sleep_fn(wait_s)
 
 
 def _run_gh_with_retry(cmd: list[str], *, runner=subprocess.run,
                        retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
                        sleep_fn=time.sleep) -> subprocess.CompletedProcess:
     """GitHub Releases の一時的な通信障害（HTTP 408/5xx/接続断）に対して指数バックオフで再試行する。"""
+    if _use_rest_api(runner) and len(cmd) >= 5 and cmd[:3] == ["gh", "release", "upload"]:
+        tag = cmd[3]
+        asset_path = Path(cmd[4])
+        repo_slug = cmd[cmd.index("--repo") + 1] if "--repo" in cmd else detect_repo_slug()
+        clobber = "--clobber" in cmd
+        _rest_upload_asset(
+            tag, asset_path, repo_slug, clobber=clobber,
+            retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+        )
+        return subprocess.CompletedProcess(cmd, 0)
+
     for attempt in range(len(retry_backoff) + 1):
         try:
             res = runner(cmd, check=True)
@@ -114,6 +287,12 @@ def _run_gh_with_retry(cmd: list[str], *, runner=subprocess.run,
 def ensure_release(tag: str, repo_slug: str, title: str, notes: str, *, runner=subprocess.run,
                    retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
                    sleep_fn=time.sleep) -> None:
+    if _use_rest_api(runner):
+        _rest_ensure_release(
+            tag, repo_slug, title, notes,
+            retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+        )
+        return
     check = runner(
         ["gh", "release", "view", tag, "--repo", repo_slug],
         stdout=subprocess.DEVNULL,
