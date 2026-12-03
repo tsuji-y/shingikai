@@ -47,6 +47,7 @@ INTERVAL = 2.0
 MAX_BYTES = 10 * 1024 * 1024
 TIMEOUT = 60
 RETRY_BACKOFF = (3.0, 6.0, 12.0, 24.0, 48.0)
+CONSECUTIVE_403_LIMIT = 3
 
 SUBPAGE_FIELDS = [
     "url", "council_id", "meeting_id", "meeting_date", "doc_type",
@@ -360,8 +361,10 @@ def fetch_html(url: str, *, if_modified_since: str = "", user_agent: str = USER_
             cf = e.headers.get("cf-mitigated", "") if e.headers else ""
             if e.code == 304:
                 return check_updates.FetchResponse(status=304, fetched_at=fetched_at)
-            if e.code in (403, 429) or cf:
+            if e.code == 429 or cf:
                 raise Blocked(f"{url}: HTTP {e.code}" + (f" ({cf})" if cf else "")) from e
+            if e.code == 403:
+                return check_updates.FetchResponse(status=403, fetched_at=fetched_at, error=e.reason or "Forbidden")
             if e.code in (404, 410):
                 return check_updates.FetchResponse(status=e.code, fetched_at=fetched_at, error=e.reason or "")
             if 500 <= e.code < 600 and attempt < len(retry_backoff):
@@ -388,7 +391,8 @@ def fetch_subpages(ag: agencies.AgencyConfig, *, limit: int = 0, retry: bool = F
                    council: str = "", since_year: int = 0, until_year: int = 0,
                    include_discovered: bool = True, dry_run: bool = False,
                    interval: float = INTERVAL, fetcher=fetch_html,
-                   fail_log: Path | None = None) -> SubpageSummary:
+                   fail_log: Path | None = None,
+                   max_consecutive_403: int = CONSECUTIVE_403_LIMIT) -> SubpageSummary:
     """未取得の下位 HTML を取得し、本文テキスト抽出と PDF リンク抽出を実行する。"""
     manifest_rows = read_manifest(ag.subpages_manifest)
     link_rows = read_links(ag.subpage_links_csv)
@@ -425,9 +429,16 @@ def fetch_subpages(ag: agencies.AgencyConfig, *, limit: int = 0, retry: bool = F
     allowed_hosts = set(ag.hosts)
     texts_dirty = False
     links_dirty = False
+    consecutive_403 = 0
 
     for i, t in enumerate(todo, 1):
         resp = fetcher(t.url, if_modified_since="")
+        if resp.status == 403:
+            consecutive_403 += 1
+            if consecutive_403 >= max_consecutive_403:
+                raise Blocked(f"{t.url}: HTTP 403 が {consecutive_403} 件連続")
+        else:
+            consecutive_403 = 0
         summary.checked += 1
         row = {
             "url": t.url,

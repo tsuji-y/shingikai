@@ -527,6 +527,10 @@ class ShardedArchivingTest(unittest.TestCase):
                 "https://www.maff.go.jp/j/council/seisaku/eisei/bukai_64/bukai_64.html",
                 cfg["maff"]["excluded_urls"],
             )
+            self.assertIn(
+                "https://www.maff.go.jp/j/council/seisaku/syokusan/recycle/R4_1/gizi231027.html",
+                cfg["maff"]["excluded_urls"],
+            )
             (repo / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
             ag = agencies.get_agency("maff", repo=repo)
             ag.data_dir.mkdir(parents=True, exist_ok=True)
@@ -548,6 +552,46 @@ class ShardedArchivingTest(unittest.TestCase):
                 excluded_urls={"https://www.maff.go.jp/j/council/a.pdf"},
             )
             self.assertEqual(pdf_targets, [])
+
+    def test_fetch_subpages_tolerates_isolated_403_and_blocks_consecutive_403(self):
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            cfg = json.loads((REPO / "agencies.json").read_text(encoding="utf-8"))
+            cfg["maff"]["excluded_urls"] = []
+            (repo / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+            ag = agencies.get_agency("maff", repo=repo)
+            ag.data_dir.mkdir(parents=True, exist_ok=True)
+            (ag.data_dir / "documents.csv").write_text(
+                "council_id,meeting_id,section,title,doc_type,url,host,format,text,pages,chars,source,doc_key\n"
+                "c1,c1#1,,P1,議事録,https://www.maff.go.jp/j/council/a1.html,www.maff.go.jp,html,,,,/j/council/index.html,k1\n"
+                "c1,c1#2,,P2,議事録,https://www.maff.go.jp/j/council/a2.html,www.maff.go.jp,html,,,,/j/council/index.html,k2\n"
+                "c1,c1#3,,P3,議事録,https://www.maff.go.jp/j/council/a3.html,www.maff.go.jp,html,,,,/j/council/index.html,k3\n",
+                encoding="utf-8",
+            )
+
+            # 単発 403 の後に 200 が返れば遮断扱いせず継続・台帳記録する
+            def fetcher_isolated(url, if_modified_since=""):
+                if url.endswith("a1.html"):
+                    return check_updates.FetchResponse(status=403, fetched_at="2026-12-02T00:00:00+00:00", error="Forbidden")
+                return check_updates.FetchResponse(
+                    status=200, body=b"<html><body><h1>OK</h1><p>content body text</p></body></html>",
+                    fetched_at="2026-12-02T00:00:01+00:00",
+                )
+
+            res = fetch_subpages.fetch_subpages(ag, include_discovered=False, interval=0, fetcher=fetcher_isolated)
+            self.assertEqual(len(res.saved), 2)
+            self.assertEqual(len(res.failed), 1)
+            manifest = fetch_subpages.read_manifest(ag.subpages_manifest)
+            self.assertEqual(manifest["https://www.maff.go.jp/j/council/a1.html"]["status"], "403")
+
+            # 3 件連続 403 はドメイン遮断として Blocked を送出する
+            ag.subpages_manifest.unlink()
+
+            def fetcher_all_403(url, if_modified_since=""):
+                return check_updates.FetchResponse(status=403, fetched_at="2026-12-02T00:00:00+00:00", error="Forbidden")
+
+            with self.assertRaises(fetch_subpages.Blocked):
+                fetch_subpages.fetch_subpages(ag, include_discovered=False, interval=0, fetcher=fetcher_all_403)
 
 
 if __name__ == "__main__":

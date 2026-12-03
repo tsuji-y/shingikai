@@ -60,6 +60,17 @@ class LinkTest(unittest.TestCase):
                           by_id["a:能勢"]["last_date"]), ("surname_only", 2, "2024-01-10", "2024-03-05"))
         self.assertEqual(members[0]["person_id"], "太田達也")
 
+    def test_linking_handles_unlisted_council_ids_without_type_error(self):
+        members = [
+            member("listed_a", "山田 太郎", "教授"),
+            member("unlisted_z", "山田 太郎", "委員"),
+            member("listed_b", "山田 太郎", "座長"),
+        ]
+        people = persons.link(members, [], {}, {"listed_a": 0, "listed_b": 1})
+        by_id = {p["person_id"]: p for p in people}
+        self.assertEqual(by_id["山田太郎"]["councils"], "listed_a listed_b unlisted_z")
+        self.assertEqual(by_id["山田太郎"]["roster_councils"], "listed_a listed_b unlisted_z")
+
 
 class AffiliationLinesTest(unittest.TestCase):
     def test_affiliation_on_the_following_lines(self):

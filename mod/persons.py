@@ -165,11 +165,13 @@ class People:
 
     def rows(self, order: dict[str, int]) -> list[dict]:
         out = []
+        fallback = len(order)
         for p in self.by_id.values():
             dates = sorted(p["dates"])
             out.append({"person_id": p["person_id"], "name": p["name"], "surname": p["surname"],
-                        "basis": p["basis"], "councils": " ".join(sorted(p["councils"], key=order.get)),
-                        "roster_councils": " ".join(sorted(p["roster_councils"], key=order.get)),
+                        "basis": p["basis"],
+                        "councils": " ".join(sorted(p["councils"], key=lambda c: (order.get(c, fallback), c))),
+                        "roster_councils": " ".join(sorted(p["roster_councils"], key=lambda c: (order.get(c, fallback), c))),
                         "roles": " / ".join(p["roles"]), "affiliations": " | ".join(p["affiliations"]),
                         "n_meetings": len(p["meetings"]), "first_date": dates[0] if dates else "",
                         "last_date": dates[-1] if dates else ""})

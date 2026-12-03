@@ -76,7 +76,8 @@
     "max_depth": 2,
     "rss_feeds": {},
     "excluded_urls": [
-      "https://www.maff.go.jp/j/council/seisaku/eisei/bukai_64/bukai_64.html"
+      "https://www.maff.go.jp/j/council/seisaku/eisei/bukai_64/bukai_64.html",
+      "https://www.maff.go.jp/j/council/seisaku/syokusan/recycle/R4_1/gizi231027.html"
     ]
   },
   "mof": {

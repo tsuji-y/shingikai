@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -349,6 +350,18 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
     idx_list = list(index_urls or [build_db.ROOT + "index.html"])
     index_url = idx_list[0]
     councils_obj = build_db.Councils(after.councils or before.councils)
+    old_c_ids = {r["council_id"] for r in before.councils}
+    new_c_ids = {r["council_id"] for r in after.councils}
+    added_c_ids = new_c_ids - old_c_ids
+
+    def reassigned_council(src: str, old_cid: str) -> str:
+        """新規会議体の追加で src の所属会議体が変わっていれば移行先 council_id を返す。"""
+        if not src or not added_c_ids:
+            return ""
+        c_after = councils_obj.of(src)
+        if c_after and c_after["council_id"] != old_cid and c_after["council_id"] in added_c_ids:
+            return c_after["council_id"]
+        return ""
 
     changed_councils: set[str] = set()
     for p in changed_pages:
@@ -362,7 +375,6 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
         changed_councils |= doc_councils.get(dk, set())
 
     # 1. councils.csv
-    new_c_ids = {r["council_id"] for r in after.councils}
     for r in before.councils:
         if r["council_id"] not in new_c_ids:
             explained = bool(set(idx_list) & changed_pages)
@@ -373,26 +385,40 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
 
     # 2. council_profiles.csv
     new_profiles = set(_profile_map(after.profiles))
+    new_profile_keys_by_src = {(p["council_id"], p["key"], p.get("source", "")) for p in after.profiles}
     for key, r in _profile_map(before.profiles).items():
         if key not in new_profiles:
             src = r.get("source", "")
-            explained = src in changed_pages
+            moved_to = reassigned_council(src, r["council_id"])
+            if src in changed_pages:
+                explained, reason = True, "変更ページ"
+            elif moved_to and (moved_to, r["key"], src) in new_profile_keys_by_src:
+                explained, reason = True, f"会議体再分類 ({moved_to})"
+                changed_councils.add(r["council_id"])
+            else:
+                explained, reason = False, "元ページは未変更"
             report.disappeared.append(DisappearedRow(
-                "council_profiles.csv", f"{r['council_id']}:{r['key']}", src, explained,
-                "変更ページ" if explained else "元ページは未変更",
+                "council_profiles.csv", f"{r['council_id']}:{r['key']}", src, explained, reason,
             ))
 
     # 3. members.csv
     new_members = set(_member_map(after.members))
+    new_member_keys_by_src = {(m["council_id"], m["name"], m.get("source", "")) for m in after.members}
     for key, r in _member_map(before.members).items():
         if key not in new_members:
             src = r.get("source", "")
-            explained = src in changed_pages or (
+            moved_to = reassigned_council(src, r["council_id"])
+            if src in changed_pages or (
                 r["council_id"] in changed_councils and bool(changed_doc_keys or (changed_pages - set(before.pages)))
-            )
+            ):
+                explained, reason = True, "変更ページまたは新規取得資料"
+            elif moved_to and (moved_to, r["name"], src) in new_member_keys_by_src:
+                explained, reason = True, f"会議体再分類 ({moved_to})"
+                changed_councils.add(r["council_id"])
+            else:
+                explained, reason = False, "元ページは未変更"
             report.disappeared.append(DisappearedRow(
-                "members.csv", f"{r['council_id']}/{r['name']}", src, explained,
-                "変更ページまたは新規取得資料" if explained else "元ページは未変更",
+                "members.csv", f"{r['council_id']}/{r['name']}", src, explained, reason,
             ))
 
     # 4. meetings.csv
@@ -401,7 +427,12 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
         (r["council_id"], r.get("body", ""), r["date"]): r["meeting_id"]
         for r in after.meetings if r.get("number") != "" and r.get("date")
     }
+    new_meetings_by_council_src: set[tuple[str, str]] = set()
+    for r in after.meetings:
+        for s in r.get("source", "").split():
+            new_meetings_by_council_src.add((r["council_id"], s))
     merged_meeting_ids: set[str] = set()
+    reassigned_meetings: dict[str, str] = {}
     old_meeting_sources = {r["meeting_id"]: set(r.get("source", "").split()) for r in before.meetings}
     for r in before.meetings:
         mid = r["meeting_id"]
@@ -409,11 +440,21 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
             srcs = old_meeting_sources[mid]
             merged_to = (new_numbered_by_date.get((r["council_id"], r.get("body", ""), r["date"]))
                          if r.get("number") == "" and r.get("date") else None)
+            moved_to = ""
+            for s in sorted(srcs):
+                cand = reassigned_council(s, r["council_id"])
+                if cand and (cand, s) in new_meetings_by_council_src:
+                    moved_to = cand
+                    break
             if srcs & changed_pages:
                 explained, reason = True, "変更ページ"
             elif merged_to and (changed_doc_keys or changed_pages):
                 explained, reason = True, f"会議統合 ({merged_to})"
                 merged_meeting_ids.add(mid)
+            elif moved_to:
+                explained, reason = True, f"会議体再分類 ({moved_to})"
+                reassigned_meetings[mid] = moved_to
+                changed_councils.add(r["council_id"])
             else:
                 explained, reason = False, "元ページは未変更"
             report.disappeared.append(DisappearedRow("meetings.csv", mid, " ".join(sorted(srcs)), explained, reason))
@@ -433,12 +474,19 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
                 or target_path in after.pages
                 and target_path not in before.pages
             )
-            explained = src in changed_pages or dk in changed_doc_keys or promoted_to_page
-            reason = "変更ページ・doc_key変更・会議ページ昇格" if explained else "元ページは未変更"
+            moved_to = reassigned_council(src, d["council_id"])
+            if src in changed_pages or dk in changed_doc_keys or promoted_to_page:
+                explained, reason = True, "変更ページ・doc_key変更・会議ページ昇格"
+            elif moved_to and (moved_to, dk) in new_doc_keys:
+                explained, reason = True, f"会議体再分類 ({moved_to})"
+                changed_councils.add(d["council_id"])
+            else:
+                explained, reason = False, "元ページは未変更"
             report.disappeared.append(DisappearedRow("documents.csv", f"{d['council_id']}:{dk}", src, explained, reason))
 
     # 6. attendance.csv
     new_att = {(a["meeting_id"], a.get("group", ""), a["name_raw"]) for a in after.attendance}
+    new_att_by_council = {(a.get("council_id", ""), a.get("group", ""), a["name_raw"]) for a in after.attendance}
     for a in before.attendance:
         key = (a["meeting_id"], a.get("group", ""), a["name_raw"])
         if key not in new_att:
@@ -446,12 +494,15 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
             src_dk = build_db.doc_key(src) if src.startswith("http") else ""
             src_path = src[len(base_url):] if src.startswith(base_url) else src
             meeting_srcs = old_meeting_sources.get(a["meeting_id"], set())
+            moved_to = reassigned_meetings.get(a["meeting_id"], "")
             if src_dk and src_dk in changed_doc_keys:
                 explained, reason = True, "資料(doc_key)の変更"
             elif src_path in changed_pages or (meeting_srcs & changed_pages):
                 explained, reason = True, "変更ページ"
             elif a["meeting_id"] in merged_meeting_ids:
                 explained, reason = True, "会議統合"
+            elif moved_to and (moved_to, a.get("group", ""), a["name_raw"]) in new_att_by_council:
+                explained, reason = True, f"会議体再分類 ({moved_to})"
             else:
                 explained, reason = False, "元ページ・資料とも未変更"
             report.disappeared.append(DisappearedRow(
@@ -462,7 +513,7 @@ def check_regressions(before: Snapshot, after: Snapshot, changed_pages: set[str]
     new_persons = {p["person_id"] for p in after.persons}
     for p in before.persons:
         if p["person_id"] not in new_persons:
-            p_councils = {c.strip() for c in p.get("councils", "").split(",") if c.strip()}
+            p_councils = {c for c in re.split(r"[\s,]+", p.get("councils", "").strip()) if c}
             explained = bool(p_councils & changed_councils)
             reason = "関連会議体の変更" if explained else "関連会議体は未変更"
             report.disappeared.append(DisappearedRow(
@@ -529,7 +580,7 @@ def find_stale_rss_pages(rss_path: Path = DATA / "rss_items.csv",
 
 
 def format_issue_body(events: list[dict[str, str]], new_warnings: list[str] | None = None,
-                      title_note: str = "") -> str:
+                      title_note: str = "", *, max_events: int = 100, max_warnings: int = 50) -> str:
     """変更通知用の Issue 本文（Markdown）を組み立てる。"""
     lines = ["## 検知した変更", ""]
     if title_note:
@@ -546,20 +597,44 @@ def format_issue_body(events: list[dict[str, str]], new_warnings: list[str] | No
         "| 種類 | 会議体 | 会議 | 対象 | 変更前 | 変更後 |",
         "|---|---|---|---|---|---|",
     ])
-    for ev in events[:100]:
+    for ev in events[:max_events]:
         def esc(s: str) -> str:
             return s.replace("|", "\\|").replace("\n", " ")[:120]
         lines.append(
             f"| `{ev['event_type']}` | `{ev['council_id']}` | `{ev['meeting_id']}` | "
             f"{esc(ev['target_key'])} | {esc(ev['before'])} | {esc(ev['after'])} |"
         )
-    if len(events) > 100:
-        lines.append(f"\n（ほか {len(events) - 100} 件。全件は `data/mod/events.csv` を参照）")
+    if len(events) > max_events:
+        lines.append(f"\n（ほか {len(events) - max_events} 件。全件は各省庁の `events.csv` を参照）")
     if new_warnings:
         lines.extend(["", "## 新たに増えた build_db の警告", ""])
-        for w in new_warnings:
+        for w in new_warnings[:max_warnings]:
             lines.append(f"- {w}")
+        if len(new_warnings) > max_warnings:
+            lines.append(f"\n（ほか {len(new_warnings) - max_warnings} 件の警告を省略）")
     return "\n".join(lines) + "\n"
+
+
+def truncate_issue_body(body: str, max_chars: int = 60000, *, run_url: str = "") -> str:
+    """GitHub Issue の本文上限（65,536 文字）に収まるよう安全に切り詰める。"""
+    if len(body) <= max_chars:
+        return body
+    footer_lines = [
+        "",
+        "---",
+        "",
+        f"> 本文が GitHub Issue の文字数上限に近づいたため先頭のみ表示しています（元サイズ: {len(body):,} 文字）。",
+        "> 全件は Actions 実行サマリーおよび各省庁の `data/<agency>/events.csv` を参照してください。",
+    ]
+    if run_url:
+        footer_lines.append(f"> 実行ログ: {run_url}")
+    footer = "\n".join(footer_lines) + "\n"
+    budget = max(0, max_chars - len(footer))
+    head = body[:budget]
+    nl = head.rfind("\n")
+    if nl > budget // 2:
+        head = head[:nl]
+    return head.rstrip() + "\n" + footer
 
 
 def main() -> int:
@@ -568,7 +643,22 @@ def main() -> int:
                     help="RSS 告知から一定日数たっても未取り込みのページを表示する")
     ap.add_argument("--grace-days", type=int, default=3, help="取り込み漏れの猶予日数（既定 3 日）")
     ap.add_argument("--markdown", action="store_true", help="Markdown 形式で出力する")
+    ap.add_argument("--truncate-body", type=Path, default=None,
+                    help="Issue 本文ファイルを GitHub 上限内に切り詰める")
+    ap.add_argument("--out", type=Path, default=None, help="--truncate-body の出力先パス")
+    ap.add_argument("--max-chars", type=int, default=60000, help="--truncate-body の上限文字数（既定 60000）")
+    ap.add_argument("--run-url", default="", help="--truncate-body の省略注記に添える Actions 実行 URL")
     args = ap.parse_args()
+
+    if args.truncate_body is not None:
+        raw = args.truncate_body.read_text(encoding="utf-8")
+        trimmed = truncate_issue_body(raw, max_chars=args.max_chars, run_url=args.run_url)
+        if args.out is not None:
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            args.out.write_text(trimmed, encoding="utf-8", newline="\n")
+        else:
+            sys.stdout.write(trimmed)
+        return 0
 
     if args.check_stale_rss:
         stale = find_stale_rss_pages(grace_days=args.grace_days)

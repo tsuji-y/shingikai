@@ -341,12 +341,20 @@ jobs:
             exit 0
           fi
           git commit -m "Update council database ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
-          git pull --rebase
-          git push
+          for attempt in 1 2 3; do
+            if git pull --rebase && git push; then
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              exit 1
+            fi
+            sleep 5
+          done
 
       - name: Create notification issue if events, warnings, or failures occurred
         id: notify
         if: inputs.dry_run != true
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           FAILED_AGENCIES: ${{ steps.merge.outputs.failed_agencies }}
@@ -356,6 +364,11 @@ jobs:
             exit 0
           fi
           cat /tmp/update_summary.md >> "$GITHUB_STEP_SUMMARY"
+          python3 mod/events.py \
+            --truncate-body /tmp/update_summary.md \
+            --out /tmp/issue_body.md \
+            --max-chars 60000 \
+            --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           TODAY="$(TZ=Asia/Tokyo date +%Y-%m-%d)"
           if [ -n "$FAILED_AGENCIES" ]; then
             TITLE="[更新][一部失敗] 省庁審議会データベースの更新（${TODAY}）"
@@ -364,7 +377,7 @@ jobs:
           fi
           ISSUE_URL=$(gh issue create \
             --title "$TITLE" \
-            --body-file /tmp/update_summary.md)
+            --body-file /tmp/issue_body.md)
           ISSUE_NUM="${ISSUE_URL##*/}"
           echo "issue_number=$ISSUE_NUM" >> "$GITHUB_OUTPUT"
 

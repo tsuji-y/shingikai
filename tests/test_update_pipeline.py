@@ -492,6 +492,55 @@ class EndToEndUpdateAndRegressionTest(unittest.TestCase):
         rep_ok = events.check_regressions(before, after, changed_pages={REAL_RINRI})
         self.assertTrue(rep_ok.ok)
 
+    def test_regression_check_allows_reclassification_to_newly_added_council(self):
+        page_src = "/singi/ai_2026/shiryou/20261124.html"
+        c_index = {"council_id": "index", "section": "一覧", "name": "一覧",
+                   "link": "/singi/index.html", "note": "", "first_seen": ""}
+        c_ai = {"council_id": "ai_2026", "section": "研究会", "name": "AI研究会",
+                "link": "/singi/ai_2026/index.html", "note": "", "first_seen": ""}
+        doc_url = "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124/meibo.pdf"
+        dk = build_db.doc_key(doc_url)
+        before = events.Snapshot(
+            councils=[c_index],
+            members=[{"council_id": "index", "body": "", "group": "", "name": "森下哲朗", "source": page_src}],
+            meetings=[{"meeting_id": "index#1", "council_id": "index", "body": "", "number": "1",
+                       "date": "2026-11-24", "source": page_src}],
+            documents=[{"council_id": "index", "meeting_id": "index#1", "url": doc_url,
+                        "doc_key": dk, "source": page_src}],
+        )
+        after_moved = events.Snapshot(
+            councils=[c_index, c_ai],
+            members=[{"council_id": "ai_2026", "body": "", "group": "", "name": "森下哲朗", "source": page_src}],
+            meetings=[{"meeting_id": "ai_2026#1", "council_id": "ai_2026", "body": "", "number": "1",
+                       "date": "2026-11-24", "source": page_src}],
+            documents=[{"council_id": "ai_2026", "meeting_id": "ai_2026#1", "url": doc_url,
+                        "doc_key": dk, "source": page_src}],
+        )
+        rep_ok = events.check_regressions(before, after_moved, changed_pages=set(), index_urls=["/singi/index.html"])
+        self.assertTrue(rep_ok.ok, rep_ok.unexplained)
+
+        # 再分類先に行が存在しない（本当に欠落した）場合は引き続き失敗にする
+        after_dropped = events.Snapshot(councils=[c_index, c_ai], members=[], meetings=[], documents=[])
+        rep_fail = events.check_regressions(before, after_dropped, changed_pages=set(), index_urls=["/singi/index.html"])
+        self.assertFalse(rep_fail.ok)
+        self.assertEqual(len(rep_fail.unexplained), 3)
+
+    def test_truncate_issue_body_and_warning_cap(self):
+        warnings = [f"warn-{i}" for i in range(80)]
+        body = events.format_issue_body([], new_warnings=warnings, max_warnings=10)
+        self.assertIn("- warn-9", body)
+        self.assertNotIn("- warn-10", body)
+        self.assertIn("ほか 70 件の警告を省略", body)
+
+        short = "## OK\n- small\n"
+        self.assertEqual(events.truncate_issue_body(short, max_chars=1000), short)
+
+        big = "## 更新に失敗した省庁 (1 件)\n" + ("- line item 0123456789\n" * 5000)
+        trimmed = events.truncate_issue_body(big, max_chars=2000, run_url="https://example.test/runs/1")
+        self.assertLessEqual(len(trimmed), 2000)
+        self.assertTrue(trimmed.startswith("## 更新に失敗した省庁"))
+        self.assertIn("https://example.test/runs/1", trimmed)
+
 
 class WatchdogAndCheckAccessTest(unittest.TestCase):
     def test_find_stale_rss_pages(self):
