@@ -10,6 +10,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 上沼紫野,上沼紫野,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,LM 虎ノ門南法律事務所弁護士,0,,
 上野,上野,,full_name,cybersecurity_kakuryokaigi nipponseichosenryaku kokuminkaigi,cybersecurity_kakuryokaigi nipponseichosenryaku kokuminkaigi,,賢一郎 厚生労働大臣,0,,
 上野山勝也,上野山勝也,,full_name,digital_gyozaikaikaku digitalmarket,digital_gyozaikaikaku digitalmarket,,株式会社 PKSHA Technology 代表取締役 | ㈱PKSHA Technology 代表取締役,0,,
+上野貴弘,上野貴弘,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,（一財）電力中央研究所 社会経済研究所,0,,
 下坂朝子,下坂朝子,,full_name,beneficial_ownership,beneficial_ownership,,（一社）日本経済団体連合会国際協力本部長,0,,
 且田久美,且田久美,,full_name,nousui/noufuku_suishin_kaigi,,,株式会社九神ファームめむろ取締役(エフピコダックス株式会社 障がい者雇用責任者),2,2019-04-25,2019-06-04
 世古洋介,世古洋介,,full_name,kanko_vision,,,三井不動産株式会社執行役員ホテル・リゾート本部長,1,2016-07-26,2016-07-26
@@ -51,6 +52,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 代理),代理),,full_name,shushoku_katsudou,,,,1,2020-10-29,2020-10-29
 仲上竜太,仲上竜太,,full_name,digitalmarket,digitalmarket,,(一社)日本スマートフォンセキュリティ協会,0,,
 伊永大輔,伊永大輔,,full_name,digitalmarket,digitalmarket,,東北大学大学院 法学研究科 教授,0,,
+伊藤さゆり,伊藤さゆり,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,株式会社ニッセイ基礎研究所 経済研究部 常務理事,0,,
 伊藤定勉,伊藤定勉,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,豊郷町長,0,,
 伊集院幼,伊集院幼,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,鹿児島県大和村  村長,0,,
 会田卓司,会田卓司,,full_name,nipponseichosenryaku,nipponseichosenryaku,,クレディ・アグリコル証券会社東京支店,0,,
@@ -89,7 +91,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 北村滋,北村 滋,北村,full_name,keizai_anzen_hosyohousei/4index keizai_anzen_hosyo_sc,keizai_anzen_hosyohousei/4index keizai_anzen_hosyo_sc,委員,北村エコノミックセキュリティ 代表,10,2023-02-22,2024-01-17
 北野宏明,北野宏明,,full_name,digitalmarket/kyosokaigi,digitalmarket/kyosokaigi,,株式会社ソニーコンピュータサイエン,0,,
 医約,医約,,full_name,zensedai_hosyo,zensedai_hosyo,,9000 人のうち総合診療専門医を目指す専攻医は 2.6%-3.1%に過ぎません。（言葉は悪,0,,
-十倉雅和,十倉雅和,,full_name,kodomo_mirai gx_jikkou_kaigi,kodomo_mirai gx_jikkou_kaigi,会長,日本経済団体連合会会長 | 原子力発電の稼働想定,8,2023-04-07,2023-12-11
+十倉雅和,十倉雅和,,full_name,kodomo_mirai,kodomo_mirai,,日本経済団体連合会会長,8,2023-04-07,2023-12-11
 午後,午後,,full_name,juten_keikaku,juten_keikaku,,7 時、宇都宮市医師会の「社会支援部会」が始まった。医療現場で出会う孤独や貧困などの困難を抱,0,,
 南場智子,南場 智子,南場,full_name,jyouhouhozen digital_gyozaikaikaku,,,東京大学大学院法学政治学研究科教授駒澤大学法学部准教授日本弁護士連合会情報問題対策委員会委員長弁護士株式会社ディー・エヌ・エー取締役 ファウンダー | 株式会社ディー・エヌ・エー取締役 ファウンダー,5,2014-01-17,2023-10-17
 南砂,南砂,,full_name,ful/yusikisyakaigi souyakuryoku,ful/yusikisyakaigi souyakuryoku,,読売新聞東京本社常務取締役  調査研究本部長 | 読売新聞東京本社常務取締役調査研究担当,0,,
@@ -109,6 +111,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 吉田正樹,吉田正樹,,full_name,novel_coronavirus/taisaku_honbu,novel_coronavirus/taisaku_honbu,,東京慈恵会医科大学感染症制御科教授,0,,
 吉田浩一郎,吉田浩一郎,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社クラウドワークス代表取締役社長兼 CEO,0,,
 吉田隆行,吉田隆行,,full_name,kodomo_mirai digital_gyozaikaikaku,kodomo_mirai,,全国町村会会長,3,2023-10-02,2023-12-11
+吉高まり三菱,吉高まり三菱,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,UFJ リサーチ＆コンサルティング株式会社,0,,
 和田寛,和田寛,,full_name,kanko_vision,,,白馬観光開発株式会社代表取締役社長,1,2019-05-20,2019-05-20
 唐池恒二,唐池恒二,,full_name,kanko_vision,,,九州旅客鉄道 | 九州旅客鉄道株式会社会長,4,2015-11-09,2016-07-26
 国土典宏,國土典宏,,full_name,kenkouiryou,kenkouiryou,,国立健康危機管理研究機構 理事長,0,,
@@ -141,7 +144,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大島真彦,大島眞彦,,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,,経済同友会 地経学委員会 委員長,0,,
 大木聖子,大木聖子,,full_name,suisinkaigi,suisinkaigi,,慶應義塾大学環境情報学部地震災害研究室准教授,0,,
 大槻奈那,大槻奈那,,full_name,digital_gyozaikaikaku,,,,2,2023-10-17,2024-04-16
-大橋弘,大橋弘,,full_name,gskaigi keizai_anzen_hosyohousei/4index,gskaigi keizai_anzen_hosyohousei/4index,,東京大学副学長・大学院経済学研究科教授 | 東京大学大学院経済学研究科 教授,0,,
+大橋弘,大橋弘,,full_name,gskaigi gx_jikkou_kaigi keizai_anzen_hosyohousei/4index,gskaigi gx_jikkou_kaigi keizai_anzen_hosyohousei/4index,,東京大学副学長・大学院経済学研究科教授 | 東京大学  副学長・大学院経済学研究科  教授 | 東京大学大学院経済学研究科 教授,0,,
 大橋真由美,大橋真由美,,full_name,taii_tokurei,taii_tokurei,,上智大学法学部教授,0,,
 大沢淳,大澤淳,,full_name,intelligent_features_kyoka,,,,2,2026-09-28,2026-10-26
 大田原博亮,大田原博亮,,full_name,kanko_vision,,,株式会社地域経済活性化支援機構(REVIC)執行役員・マネージングディレクター,1,2020-01-15,2020-01-15
@@ -214,6 +217,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 川浜昇,川濵昇,,full_name,digitalmarket/kyosokaigi digitalmarket,digitalmarket/kyosokaigi digitalmarket,,追手門学院大学 法学部教授 | 追手門学院大学 法学部 教授,0,,
 川添雄彦,川添雄彦,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,日本電信電話株式会社代表取締役副社長 副社長執行,0,,
 川辺健太郎,川邊健太郎,,full_name,atarashii_sihonsyugi,atarashii_sihonsyugi,,LINE ヤフー株式会社代表取締役会長,0,,
+工藤拓毅,工藤拓毅,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,（一財）日本エネルギー経済研究所 理事,0,,
 市原麻衣子,市原麻衣子,,full_name,intelligent_features_kyoka,,,,1,2026-10-26,2026-10-26
 市川恵一,市川恵一,,full_name,cybersecurity_kakuryokaigi,cybersecurity_kakuryokaigi,,国家安全保障局長,0,,
 常本照樹,常本照樹,,full_name,ainusuishin,ainusuishin,委員 / 部会長,北海道大学アイヌ･先住民研究センター長,18,2016-05-13,2025-12-13
@@ -249,7 +253,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 春日原大樹,春日原大樹,,full_name,business_jinken,business_jinken,,★  議長,0,,
 春日文子,春日文子,,full_name,sdgs,sdgs,,国立研究開発法人国立環境研究所特任フェロー,0,,
 時沢忠,時澤忠,,full_name,kanko_vision,kanko_vision,,総務省地域力創造審議官,0,,
+有村俊秀,有村俊秀,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,早稲田大学政治経済学術院 教授・環境経済経営研究所 所長,0,,
 有馬利男,有馬利男,,full_name,sdgs,sdgs,,グローバル・コンパクト・ネットワーク・ジャパン代表理事,0,,
+望月愛子,望月愛子,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,株式会社経営共創基盤（ＩＧＰＩ）共同経営者 取締役ＣＦＯ,0,,
 朝日雅也,朝日雅也,,full_name,nousui/noufuku_suishin_kaigi,,,埼玉県立大学名誉教授,2,2024-06-05,2025-06-26
 朝野和典,朝野和典,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,大阪大学大学院医学系研究科感染制御学教授,0,,
 木原,木原,,full_name,gskaigi kokuminkaigi,gskaigi kokuminkaigi,,稔 内閣官房長官,0,,
@@ -438,7 +444,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 経済,経済,,full_name,chiikihatarakikata,chiikihatarakikata,,全国4位,0,,
 総務副大臣,総務副大臣,,full_name,kumahigai_taisaku,kumahigai_taisaku,,高橋 克法（代理出席）,0,,
 総務省,総務省,,full_name,kokuminkaigi,,,,2,2026-04-06,2026-04-28
-総電力需要,総電力需要,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,約9300億kWh | 約1.4兆kWh,0,,
 繁田雅弘,繁田雅弘,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,東京慈恵会医科大学  名誉教授,0,,
 羽藤秀雄,羽藤 秀雄,羽藤,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,委員,住友電気工業株式会社 代表取締役 副社長 | 住友電気工業株式会社 代表取締役 専務取締役原一郎一般社団法人日本経済団体連合会 常務理事松本洋一郎,1,2023-02-08,2023-02-08
 翁百合,翁百合,,full_name,kenkouiryou atarashii_sihonsyugi digital_gyozaikaikaku,kenkouiryou atarashii_sihonsyugi,,株式会社日本総合研究所 シニアフェロー | 株式会社日本総合研究所理事長,2,2023-10-17,2024-04-16
@@ -475,6 +480,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 西田直樹,西田直樹,,full_name,kanko_vision,kanko_vision,,内閣府地域経済活性化支援機構担当室長,0,,
 角南篤,角南篤,,full_name,keizai_anzen_hosyohousei/4index,keizai_anzen_hosyohousei/4index,,公益財団法人笹川平和財団 理事長,0,,
 諏訪貴子,諏訪貴子,,full_name,atarashii_sihonsyugi,atarashii_sihonsyugi,,ダイヤ精機株式会社代表取締役社長,0,,
+諸富徹,諸富徹,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,京都大学大学院経済学研究科  教授,0,,
 谷口清州,谷口清州,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,独立行政法人国立病院機構三重病院臨床研究部長,0,,
 豊田雅子,豊田雅子,,full_name,kanko_vision,,,NPO法人尾道空き家プロジェクト代表,1,2016-09-05,2016-09-05
 財務省,財務省,,full_name,kokuminkaigi,,,,1,2026-04-06,2026-04-06
@@ -527,6 +533,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 高崎邦子,髙﨑邦子,,full_name,kanko_vision,,,株式会社 JTB 執行役員,1,2020-07-27,2020-07-27
 高市,高市,,full_name,kokuminkaigi,kokuminkaigi,,早苗 内閣総理大臣,0,,
 高市早苗,高市早苗,,full_name,nipponseichosenryaku,nipponseichosenryaku,,内閣総理大臣（議長）,0,,
+高村ゆかり,高村ゆかり,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,東京大学未来ビジョン研究センター 教授,0,,
 高橋はるみ,高橋はるみ,,full_name,ainusuishin sozei,ainusuishin sozei,委員,財務大臣政務官 | 北海道知事,4,2016-05-13,2018-12-19
 高橋則広,髙橋則広,,full_name,sdgs,sdgs,,年金積立金管理運用独立行政法人理事長,0,,
 高橋博之,高橋博之,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社雨風太陽代表取締役社長,0,,
