@@ -13314,3 +13314,31 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87sankou_1.pdf,,資料: 第４期海洋基本計画（概要）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html
 2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87sankou_2.pdf,,資料: 第４期海洋基本計画に基づく工程表（令和７年度）,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html
 2026-12-03T21:37:12+00:00,document_added,kaiyou,kaiyou#87,www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87shiryou_1.pdf,,資料: 第４期海洋基本計画の進捗状況について,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai87/87index.html
+2026-12-04T11:06:14+00:00,council_added,chiikimirai_yushikishakaigi,,chiikimirai_yushikishakaigi,,地域未来戦略有識者会議,/jp/seisaku/index.html
+2026-12-04T11:06:14+00:00,page_added,chiikimirai_yushikishakaigi,,/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html,,200,/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html
+2026-12-04T11:06:14+00:00,page_added,chiikimirai_yushikishakaigi,,/jp/seisaku/chiikimirai_yushikishakaigi/index.html,,200,/jp/seisaku/chiikimirai_yushikishakaigi/index.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai1/gijishidai.html,,200,/jp/seisaku/gskaigi/dai1/gijishidai.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai2/gijishidai.html,,200,/jp/seisaku/gskaigi/dai2/gijishidai.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai3/gijishidai.html,,200,/jp/seisaku/gskaigi/dai3/gijishidai.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai4/gijishidai.html,,200,/jp/seisaku/gskaigi/dai4/gijishidai.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai5/gijishidai.html,,200,/jp/seisaku/gskaigi/dai5/gijishidai.html
+2026-12-04T11:06:14+00:00,page_added,gskaigi,,/jp/seisaku/gskaigi/dai6/gijishidai.html,,200,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,meeting_added,gskaigi,gskaigi#6,gskaigi#6,,第６回会合 2026-12-04,/jp/seisaku/gskaigi/index.html /jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,meeting_added,nipponseichosenryaku,nipponseichosenryaku/新着#2,nipponseichosenryaku/新着#2,,2026-12-04,/jp/seisaku/nipponseichosenryaku/index.html
+2026-12-04T11:06:14+00:00,meeting_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi#1,chiikimirai_yushikishakaigi#1,,第１回地域未来戦略有識者会議議事次第,/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html
+2026-12-04T11:06:14+00:00,meeting_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi@2026-11-19,chiikimirai_yushikishakaigi@2026-11-19,,2026-11-19,/jp/seisaku/chiikimirai_yushikishakaigi/index.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/gijishidai.html,,議事次第: 議事次第・配布資料,/jp/seisaku/gskaigi/index.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/shiryo1-1.pdf,,報告書: 令和８年秋の年次公開検証の取りまとめ（案）（PDF／367KB）,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/shiryo1-2.pdf,,報告書: 「令和８年秋の年次公開検証の取りまとめ」のポイント（PDF／411KB）,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/shiryo2-1.pdf,,資料: 基金のガバナンス強化に向けた方向性について（案）（PDF／83KB）,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/shiryo2-2.pdf,,その他: 「基金のガバナンス強化に向けた方向性」のポイント（PDF／896KB）,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,gskaigi,gskaigi#6,www.cas.go.jp/jp/seisaku/gskaigi/dai6/sanko.pdf,,資料: 基金ルールの見直しについて（令和８年７月30日行政改革推進会議資料）（PDF／270KB）,/jp/seisaku/gskaigi/dai6/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/新着#2,www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/gijishidai.html,,その他: 2026年12月４日 第２回官民戦略投資連携フォーラムを開催しました。,/jp/seisaku/nipponseichosenryaku/index.html
+2026-12-04T11:06:14+00:00,document_added,chiikimirai_yushikishakaigi,,www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/pdf/konkyo.pdf,,開催案内: 地域未来戦略有識者会議の開催について（PDF／200KB）,/jp/seisaku/chiikimirai_yushikishakaigi/index.html
+2026-12-04T11:06:14+00:00,document_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi@2026-11-19,www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html,,議事次第: 議事次第・資料,/jp/seisaku/chiikimirai_yushikishakaigi/index.html
+2026-12-04T11:06:14+00:00,document_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi@2026-11-19,www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijigaiyo.pdf,,議事要旨: 議事概要（PDF／785KB）,/jp/seisaku/chiikimirai_yushikishakaigi/index.html
+2026-12-04T11:06:14+00:00,document_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi#1,www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.pdf,,議事次第: 議事次第（PDF／45KB）,/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html
+2026-12-04T11:06:14+00:00,document_added,chiikimirai_yushikishakaigi,chiikimirai_yushikishakaigi#1,www.cas.go.jp/jp/seisaku/chiikimirai_yushikishakaigi/dai1/shiryo1.pdf,,資料: 【第１回 地域未来戦略有識者会議 資料】地域未来戦略について（PDF／4.6MB）,/jp/seisaku/chiikimirai_yushikishakaigi/dai1/gijisidai.html
+2026-12-04T11:06:14+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/新着#2,www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/gijishidai.pdf,,議事次第: 議事次第,https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/新着#2,www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/shiryou1.pdf,,開催案内: 官民戦略投資連携フォーラムの開催について,https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/gijishidai.html
+2026-12-04T11:06:14+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/新着#2,www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/shiryou2.pdf,,資料: 官民ファイナンスの課題と方向性,https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kinyu/forum/dai2/gijishidai.html
