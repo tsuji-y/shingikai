@@ -715,6 +715,82 @@ class ShardedArchivingTest(unittest.TestCase):
             self.assertEqual(len(hits), 1)
             self.assertEqual(hits[0]["meeting_id"], "ai#5")
 
+    def test_fetch_files_tolerates_isolated_403_and_blocks_consecutive_403(self):
+        import io
+        import urllib.error
+
+        # fetch() 単体: 通常の 403 は Blocked を出さず status="403" を返す（429 / cf-mitigated は即時 Blocked）
+        def opener_plain_403(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, io.BytesIO(b""))
+
+        row403, body403 = fetch_files.fetch("https://www.maff.go.jp/j/a.pdf", opener=opener_plain_403)
+        self.assertEqual(row403["status"], "403")
+        self.assertIsNone(body403)
+
+        def opener_cf_403(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {"cf-mitigated": "challenge"}, io.BytesIO(b""))
+
+        with self.assertRaises(fetch_files.Blocked):
+            fetch_files.fetch("https://www.maff.go.jp/j/a.pdf", opener=opener_cf_403)
+
+        def opener_429(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, io.BytesIO(b""))
+
+        with self.assertRaises(fetch_files.Blocked):
+            fetch_files.fetch("https://www.maff.go.jp/j/a.pdf", opener=opener_429)
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            docs = root / "documents.csv"
+            manifest = root / "files.csv"
+            files_dir = root / "files"
+            docs.write_text(
+                "council_id,meeting_id,section,title,doc_type,url,host,format,text,pages,chars,source,doc_key\n"
+                "c1,c1#1,,P1,資料,https://www.maff.go.jp/j/a1.pdf,www.maff.go.jp,pdf,,,,/j/index.html,k1\n"
+                "c1,c1#2,,P2,資料,https://www.maff.go.jp/j/a2.pdf,www.maff.go.jp,pdf,,,,/j/index.html,k2\n"
+                "c1,c1#3,,P3,資料,https://www.maff.go.jp/j/a3.pdf,www.maff.go.jp,pdf,,,,/j/index.html,k3\n",
+                encoding="utf-8",
+            )
+
+            # 単発 403 の後に 200 が返れば遮断扱いせず継続・台帳記録する
+            def fetcher_isolated(url):
+                if url.endswith("a1.pdf"):
+                    return (
+                        {"url": url, "status": "403", "content_type": "", "last_modified": "",
+                         "fetched_at": "2026-12-04T00:00:00+00:00", "bytes": "", "sha256": "", "note": "Forbidden"},
+                        None,
+                    )
+                body = b"%PDF-1.4\nbody"
+                return (
+                    {"url": url, "status": "200", "content_type": "application/pdf", "last_modified": "",
+                     "fetched_at": "2026-12-04T00:00:01+00:00", "bytes": str(len(body)),
+                     "sha256": hashlib.sha256(body).hexdigest(), "note": ""},
+                    body,
+                )
+
+            res = fetch_files.fetch_new(
+                docs, manifest, files_dir, hosts=["www.maff.go.jp"], interval=0, fetcher=fetcher_isolated,
+            )
+            self.assertEqual(len(res.saved), 2)
+            self.assertEqual(len(res.failed), 1)
+            saved_manifest = fetch_files.read_manifest(manifest)
+            self.assertEqual(saved_manifest["https://www.maff.go.jp/j/a1.pdf"]["status"], "403")
+
+            # 3 件連続 403 はドメイン遮断として Blocked を送出する
+            manifest.unlink()
+
+            def fetcher_all_403(url):
+                return (
+                    {"url": url, "status": "403", "content_type": "", "last_modified": "",
+                     "fetched_at": "2026-12-04T00:00:00+00:00", "bytes": "", "sha256": "", "note": "Forbidden"},
+                    None,
+                )
+
+            with self.assertRaises(fetch_files.Blocked):
+                fetch_files.fetch_new(
+                    docs, manifest, files_dir, hosts=["www.maff.go.jp"], interval=0, fetcher=fetcher_all_403,
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

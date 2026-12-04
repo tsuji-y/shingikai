@@ -46,10 +46,11 @@ USER_AGENT = "pdf-fetcher/1.0"
 INTERVAL = 2.0  # 秒
 MAX_BYTES = 50 * 1024 * 1024
 RETRY_BACKOFF = (2.0, 4.0, 8.0)
+CONSECUTIVE_403_LIMIT = 3
 
 
 class Blocked(RuntimeError):
-    """403・429。続けて取りに行かない。"""
+    """連続 403・429・ボット検証。続けて取りに行かない。"""
 
 
 @dataclass
@@ -214,10 +215,14 @@ def fetch(url: str, max_bytes: int = MAX_BYTES, *, if_modified_since: str = "",
                 body = resp.read(max_bytes + 1)
         except urllib.error.HTTPError as e:
             row["status"] = str(e.code)
+            cf = e.headers.get("cf-mitigated", "") if e.headers else ""
             if e.code == 304:
                 return row, None
-            if e.code in (403, 429) or (e.headers and e.headers.get("cf-mitigated")):
-                raise Blocked(f"{url}: HTTP {e.code}") from e
+            if e.code == 429 or cf:
+                raise Blocked(f"{url}: HTTP {e.code}" + (f" ({cf})" if cf else "")) from e
+            if e.code == 403:
+                row["note"] = e.reason or "Forbidden"
+                return row, None
             if 500 <= e.code < 600 and attempt < len(retry_backoff):
                 time.sleep(retry_backoff[attempt])
                 continue
@@ -252,8 +257,9 @@ def fetch_new(documents: Path = DOCUMENTS, manifest: Path = MANIFEST, files_dir:
               since_year: int = 0, until_year: int = 0,
               excluded_urls: set[str] | None = None,
               dry_run: bool = False, interval: float = INTERVAL,
-              fetcher=fetch) -> FetchSummary:
-    """未取得の PDF を取得する。403・429 なら Blocked を送出する。"""
+              fetcher=fetch,
+              max_consecutive_403: int = CONSECUTIVE_403_LIMIT) -> FetchSummary:
+    """未取得の PDF を取得する。連続 403・429・cf-mitigated なら Blocked を送出する。"""
     rows = read_manifest(manifest)
     all_urls = targets(
         documents, council=council, hosts=hosts, doc_types=doc_types,
@@ -273,9 +279,16 @@ def fetch_new(documents: Path = DOCUMENTS, manifest: Path = MANIFEST, files_dir:
             print(f"  [dry-run] {url}", flush=True)
         return summary
 
+    consecutive_403 = 0
     for i, url in enumerate(todo, 1):
         old = rows.get(url)
         row, body = fetcher(url)
+        if row["status"] == "403":
+            consecutive_403 += 1
+            if consecutive_403 >= max_consecutive_403:
+                raise Blocked(f"{url}: HTTP 403 が {consecutive_403} 件連続")
+        else:
+            consecutive_403 = 0
         summary.checked += 1
         if body is not None:
             try:
@@ -308,7 +321,8 @@ def fetch_new(documents: Path = DOCUMENTS, manifest: Path = MANIFEST, files_dir:
 def check_replaced(documents: Path = DOCUMENTS, manifest: Path = MANIFEST, files_dir: Path = FILES_DIR, *,
                    limit: int = 0, council: str = "", hosts: list[str] | None = None,
                    doc_types: set[str] | None = None, dry_run: bool = False,
-                   interval: float = INTERVAL, fetcher=fetch) -> FetchSummary:
+                   interval: float = INTERVAL, fetcher=fetch,
+                   max_consecutive_403: int = CONSECUTIVE_403_LIMIT) -> FetchSummary:
     """取得済み PDF を条件付き取得で照合し、差し替えを検知する。"""
     rows = read_manifest(manifest)
     all_urls = targets(documents, council=council, hosts=hosts, doc_types=doc_types)
@@ -317,12 +331,21 @@ def check_replaced(documents: Path = DOCUMENTS, manifest: Path = MANIFEST, files
         to_check = to_check[:limit]
     summary = FetchSummary()
     dirty = False
+    consecutive_403 = 0
     print(f"PDF 差し替え照合: 対象 {len(to_check)} 件"
           + ("（dry-run）" if dry_run else ""), flush=True)
 
     for i, url in enumerate(to_check, 1):
         old = rows[url]
         row, body = fetcher(url, if_modified_since=old.get("last_modified", ""))
+        if row["status"] == "403":
+            consecutive_403 += 1
+            if consecutive_403 >= max_consecutive_403:
+                if dirty and not dry_run:
+                    write_manifest(rows, manifest)
+                raise Blocked(f"{url}: HTTP 403 が {consecutive_403} 件連続")
+        else:
+            consecutive_403 = 0
         summary.checked += 1
         if row["status"] == "304":
             pass
