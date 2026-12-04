@@ -154,7 +154,7 @@ env,環境省,05hoken/yoshi05-09,環境保健部会,石綿健康被害判定小�
 maff,農林水産省,work_kaizen,経営局,農業の労働環境改善に向けた政策の在り方に関する検討会,9,2024-10-01,2026-10-22,61,,https://www.maff.go.jp/j/study/work_kaizen.html
 cas,内閣官房,axkaigi,あ,AX社会実装関係府省庁連絡会議,1,2026-10-21,2026-10-21,15,,https://www.cas.go.jp/jp/seisaku/axkaigi/index.html
 cas,内閣官房,kyouginoba,か,国と地方の協議の場,57,2011-06-13,2026-10-20,170,,https://www.cas.go.jp/jp/seisaku/kyouginoba
-mext,文部科学省,chukyo/chukyo0,審議会,中央教育審議会,20,2019-01-25,2026-10-20,159,,https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/index.htm
+mext,文部科学省,chukyo/chukyo0,審議会,中央教育審議会,20,2019-01-25,2026-10-20,281,,https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/index.htm
 cfa,こども家庭庁,kodomokosodateshienhyojunka,こども家庭庁,子ども・子育て支援システム標準化検討会等,10,2024-10-23,2026-10-19,70,,https://www.cfa.go.jp/councils/kodomokosodateshienhyojunka
 env,環境省,12nature/yoshi12-05,自然環境部会,野生生物小委員会,39,2013-05-15,2026-10-19,587,,https://www.env.go.jp/council/12nature/yoshi12-05.html
 mlit,国土交通省,s504_firstclass01,中央建築士審査会,一級建築士試験制度の見直しに関する小委員会,1,2026-10-19,2026-10-19,1,住宅局建築指導課（内39527）,https://www.mlit.go.jp/policy/shingikai/s504_firstclass01.html
@@ -517,6 +517,7 @@ mhlw,厚生労働省,shingi-idou_127790_00010,医道審議会,医師分科会医
 maff,農林水産省,service_kentou,統計部,公共サービス改革法に基づく民間委託統計調査に関する技術検討会,25,2008-03-27,2024-10-04,140,,https://www.maff.go.jp/j/study/service_kentou/index.html
 env,環境省,12nature/yoshi12-09,自然環境部会,自然再興の実現に向けた民間等の活動促進に関する小委員会,5,2023-10-13,2024-09-26,48,,https://www.env.go.jp/council/12nature/yoshi12-09.html
 mod,防衛省,human_resource,委員会・検討会等,人的基盤の抜本的強化に関する検討委員会,3,2024-07-08,2024-08-19,3,,https://www.mod.go.jp/j/policy/agenda/meeting/human_resource/index.html
+maff,農林水産省,dai3sya,農村振興局,事業評価第三者委員会等,3,2008-07-01,2024-07-18,404,,https://www.maff.go.jp/j/study/dai3sya/index.html
 cas,内閣官房,digitalmarket,た,デジタル市場競争本部,106,2019-09-27,2024-06-28,285,,https://www.cas.go.jp/jp/seisakukaigi/digitalmarket/index.html
 mof,財務省,ebpm_benkyoukai,税制,法人税のEBPMに関する勉強会,6,2023-10-18,2024-06-19,10,,https://www.mof.go.jp/about_mof/councils/ebpm_benkyoukai/index.html
 cas,内閣官房,global_south,か,グローバルサウス諸国との連携強化推進会議,2,2023-10-17,2024-06-11,11,,https://www.cas.go.jp/jp/seisaku/global_south/index.html
@@ -1215,7 +1216,6 @@ fsa,金融庁,zeiseikenkyu,研究会・有識者会議等（上記を含む全�
 maff,農林水産省,250609,大臣官房,望ましい営農型太陽光発電に関する検討会,0,,,25,,https://www.maff.go.jp/j/study/250609.html
 maff,農林水産省,affrc-docs,農林水産技術会議事務局,各種委員会等情報,0,,,0,,https://www.affrc.maff.go.jp/docs/commitee.htm
 maff,農林水産省,affrc-hyouka,国立研究開発法人審議会,農業部会,0,,,0,,https://www.affrc.maff.go.jp/docs/hyouka/kokuritu.htm
-maff,農林水産省,dai3sya,農村振興局,事業評価第三者委員会等,3,,,404,,https://www.maff.go.jp/j/study/dai3sya/index.html
 maff,農林水産省,hoken,農林水産省,農漁業保険審査会,0,,,23,,https://www.maff.go.jp/j/council/hoken/index.html
 maff,農林水産省,jfa-council,農林水産省,水産政策審議会,0,,,0,,https://www.jfa.maff.go.jp/j/council/index.html
 maff,農林水産省,jfa-study,水産庁,水産関連検討会等一覧,0,,,0,,https://www.jfa.maff.go.jp/j/study/

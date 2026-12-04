@@ -1,15 +1,15 @@
 meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendees,page,n_documents,found_by,source
-chukyo/chukyo0#121,chukyo/chukyo0,,121,第121回【開催日時：平成31年1月25日（金曜日）10時00分～12時00分】,2019-01-25,平成31年1月25日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#121,chukyo/chukyo0,,121,第121回【開催日時：平成31年1月25日（金曜日）10時00分～12時00分】,2019-01-25,平成31年1月25日,10:00-12:00,,,,,19,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
 chukyo/chukyo0#123,chukyo/chukyo0,,123,,,,,,,,,1,link,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#128,chukyo/chukyo0,,128,第128回【開催日時：令和3年3月12日（金曜日）16時00分～18時00分】,2021-03-12,令和3年3月12日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#129,chukyo/chukyo0,,129,第129回【開催日時：令和3年12月10日（金曜日）16時00分～18時00分】,2021-12-10,令和3年12月10日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#130,chukyo/chukyo0,,130,第130回【開催日時：令和4年2月7日（月曜日）16時00分～18時00分】,2022-02-07,令和4年2月7日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#131,chukyo/chukyo0,,131,第131回【開催日時：令和4年10月28日（金曜日）14時30分～16時30分】,2022-10-28,令和4年10月28日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#132,chukyo/chukyo0,,132,第132回【開催日時：令和4年12月19日（月曜日）16時00分～17時00分】,2022-12-19,令和4年12月19日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#133,chukyo/chukyo0,,133,第133回【開催日時：令和5年1月27日（金曜日）15時00分～16時30分】,2023-01-27,令和5年1月27日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#134,chukyo/chukyo0,,134,第134回【開催日時：令和5年3月8日（水曜日）16時00分～18時00分】,2023-03-08,令和5年3月8日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#135,chukyo/chukyo0,,135,第135回【開催日時：令和5年3月15日（水曜日）13時00分～14時30分】,2023-03-15,令和5年3月15日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
-chukyo/chukyo0#136,chukyo/chukyo0,,136,第136回【開催日時：令和5年5月22日（月曜日）13時00分～15時00分】,2023-05-22,令和5年5月22日,,,,,,3,heading,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#128,chukyo/chukyo0,,128,第128回【開催日時：令和3年3月12日（金曜日）16時00分～18時00分】,2021-03-12,令和3年3月12日,16:00-18:00,,,,,23,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#129,chukyo/chukyo0,,129,第129回【開催日時：令和3年12月10日（金曜日）16時00分～18時00分】,2021-12-10,令和3年12月10日,16:00-18:00,,,,,19,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#130,chukyo/chukyo0,,130,第130回【開催日時：令和4年2月7日（月曜日）16時00分～18時00分】,2022-02-07,令和4年2月7日,16:00-18:00,,,,,17,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#131,chukyo/chukyo0,,131,第131回【開催日時：令和4年10月28日（金曜日）14時30分～16時30分】,2022-10-28,令和4年10月28日,14:30-16:30,,,,,15,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#132,chukyo/chukyo0,,132,第132回【開催日時：令和4年12月19日（月曜日）16時00分～17時00分】,2022-12-19,令和4年12月19日,16:00-17:00,,,,,11,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#133,chukyo/chukyo0,,133,第133回【開催日時：令和5年1月27日（金曜日）15時00分～16時30分】,2023-01-27,令和5年1月27日,15:00-16:30,,,,,16,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#134,chukyo/chukyo0,,134,第134回【開催日時：令和5年3月8日（水曜日）16時00分～18時00分】,2023-03-08,令和5年3月8日,16:00-18:00,,,,,8,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#135,chukyo/chukyo0,,135,第135回【開催日時：令和5年3月15日（水曜日）13時00分～14時30分】,2023-03-15,令和5年3月15日,13:00-14:30,,,,,9,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
+chukyo/chukyo0#136,chukyo/chukyo0,,136,第136回【開催日時：令和5年5月22日（月曜日）13時00分～15時00分】,2023-05-22,令和5年5月22日,13:00-15:00,,,,,15,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
 chukyo/chukyo0#137,chukyo/chukyo0,,137,第137回【開催日時：令和5年9月25日（月曜日）16時00分～18時00分】,2023-09-25,令和5年9月25日,16:00-18:00,,,,,15,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
 chukyo/chukyo0#138,chukyo/chukyo0,,138,第138回【開催日時：令和6年6月25日（火曜日）10時00分～12時00分】,2024-06-25,令和6年6月25日,10:00-12:00,,,,,18,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
 chukyo/chukyo0#139,chukyo/chukyo0,,139,第139回【開催日時：令和6年8月27日（火曜日）15時00分～17時00分】,2024-08-27,令和6年8月27日,15:00-17:00,,,,,10,heading+pdf,/b_menu/shingi/chukyo/chukyo0/giji_list/index.htm
@@ -24,8 +24,8 @@ kokuritu#80,kokuritu,,80,第80回【開催日時：令和8年3月3日（火曜�
 kokuritu#81,kokuritu,,81,第81回【開催日時：令和8年4月24日（金曜日）から30日（木曜日）】,2026-04-24,令和8年4月24日,,委員長選任について（書面による意見聴取）,開催方法：書面による意見聴取,,https://www.mext.go.jp/b_menu/shingi/kokuritu/gijiroku/1411377_00019.htm,5,heading+page,/b_menu/shingi/kokuritu/index.htm /b_menu/shingi/kokuritu/gijiroku/1411377_00019.htm
 kokuritu#82,kokuritu,,82,第82回【開催日時：令和8年9月15日（火曜日）15時00分～17時00分】,2026-09-15,令和8年9月15日,15:00-17:00,国立大学法人等の組織及び業務全般の見直しについて / 国立大学法人等の第5期中期目標・中期計画について / 国立大学法人等の第5期中期目標・中期計画及び評価等に関するワーキンググループの設置について / 「第5期中期目標期間における国立大学法人運営費交付金の在り方に関する中間まとめ」について（報告） / 「国立大学法人等人事給与マネジメント改革に関する参考事例集」について（報告） / その他,文部科学省3階3F1特別会議室※ハイブリッド会議,,https://www.mext.go.jp/b_menu/shingi/kokuritu/kaisai/1422346_00015.htm,34,heading+page+pdf,/b_menu/shingi/kokuritu/index.htm /b_menu/shingi/kokuritu/gijiroku/1411366_00009.html /b_menu/shingi/kokuritu/gijiroku/mext_00011.html /b_menu/shingi/kokuritu/kaisai/1422346_00015.htm
 kokuritu#83,kokuritu,,83,第83回【開催日時：令和8年11月19日（木曜日）から26日（木曜日）】,2026-11-19,令和8年11月19日,,第5期中期目標・中期計画における「機能強化を先導する評価指標」等の指定について（書面による意見聴取）,開催方法：書面による意見聴取,,https://www.mext.go.jp/b_menu/shingi/kokuritu/gijiroku/1411366_00010.html,9,heading+page,/b_menu/shingi/kokuritu/index.htm /b_menu/shingi/kokuritu/gijiroku/1411366_00010.html /b_menu/shingi/kokuritu/gijiroku/1411377_00020.htm
-kokuritu/国立大学法人分科会#40,kokuritu,国立大学法人分科会,40,第40回【開催日時：令和4年3月28日（月曜日）から30日（水曜日）】,2022-03-28,令和4年3月28日,,,,,,2,heading,/b_menu/shingi/kokuritu/002/index.html
-kokuritu/国立大学法人分科会#41,kokuritu,国立大学法人分科会,41,第41回【開催日時：令和5年2月8日（水曜日）16時00分～18時00分】,2023-02-08,令和5年2月8日,,,,,,1,heading,/b_menu/shingi/kokuritu/002/index.html
+kokuritu/国立大学法人分科会#40,kokuritu,国立大学法人分科会,40,第40回【開催日時：令和4年3月28日（月曜日）から30日（水曜日）】,2022-03-28,令和4年3月28日,,,書面による意見聴取 ## 3.議題 分科会長選任について(書面による意見聴取),,,2,heading+pdf,/b_menu/shingi/kokuritu/002/index.html
+kokuritu/国立大学法人分科会#41,kokuritu,国立大学法人分科会,41,第41回【開催日時：令和5年2月8日（水曜日）16時00分～18時00分】,2023-02-08,令和5年2月8日,16:00-18:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/002/index.html
 kokuritu/国立大学法人分科会#42,kokuritu,国立大学法人分科会,42,第42回【開催日時：令和5年9月26日（火曜日）10時00分～11時00分】,2023-09-26,令和5年9月26日,10:00-11:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/002/index.html
 kokuritu/国立大学法人分科会#43,kokuritu,国立大学法人分科会,43,第43回【開催日時：令和5年11月28日（火曜日）13時00分～15時00分】,2023-11-28,令和5年11月28日,13:00-15:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/002/index.html
 kokuritu/国立大学法人分科会#44,kokuritu,国立大学法人分科会,44,第44回【開催日時：令和6年4月24日（水曜日）から26日（金曜日）】,2024-04-24,令和6年4月24日,,,書面による意見聴取 ## 3.議題 分科会長選任について(書面による意見聴取),,,1,heading+pdf,/b_menu/shingi/kokuritu/002/index.html
@@ -33,8 +33,8 @@ kokuritu/国立大学法人等の第5期中期目標・中期計画及び評価�
 kokuritu/国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ#1,kokuritu,国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ,1,第1回【開催日時：令和7年 12 月4日（木曜日）16 時 00 分～18 時 00 分】,2025-12-04,令和7年 12 月4日,16:00-18:00,,,,,2,heading+pdf,/b_menu/shingi/kokuritu/008/index.htm
 kokuritu/国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ#2,kokuritu,国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ,2,第2回【開催日時：令和8年 6 月26日（金曜日）10 時 00 分～12 時 00 分】,2026-06-26,令和8年 6 月26日,10:00-12:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/008/index.htm
 kokuritu/国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ#3,kokuritu,国立大学法人等の組織及び業務全般の見直し等に関するワーキンググループ,3,第3回【開催日時：令和8年 8 月3日（月曜日）16 時 00 分～18 時 00 分】,2026-08-03,令和8年 8 月3日,16:00-18:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/008/index.htm
-kokuritu/大学共同利用機関法人分科会#64,kokuritu,大学共同利用機関法人分科会,64,第64回【開催日時：令和5年1月13日（金曜日）13時00分から15時00分】,2023-01-13,令和5年1月13日,,,,,,2,heading,/b_menu/shingi/kokuritu/003/index.html
-kokuritu/大学共同利用機関法人分科会#65,kokuritu,大学共同利用機関法人分科会,65,第65回【開催日時：令和5年2月8日（水曜日）10時00分から12時00分】,2023-02-08,令和5年2月8日,,,,,,1,heading,/b_menu/shingi/kokuritu/003/index.html
+kokuritu/大学共同利用機関法人分科会#64,kokuritu,大学共同利用機関法人分科会,64,第64回【開催日時：令和5年1月13日（金曜日）13時00分から15時00分】,2023-01-13,令和5年1月13日,13:00-15:00,,,,,2,heading+pdf,/b_menu/shingi/kokuritu/003/index.html
+kokuritu/大学共同利用機関法人分科会#65,kokuritu,大学共同利用機関法人分科会,65,第65回【開催日時：令和5年2月8日（水曜日）10時00分から12時00分】,2023-02-08,令和5年2月8日,10:00-12:00,,,,,1,heading+pdf,/b_menu/shingi/kokuritu/003/index.html
 kokuritu/大学共同利用機関法人分科会#66,kokuritu,大学共同利用機関法人分科会,66,第66回【開催日時：令和5年12月11日（月曜日）から令和5年12月18日（月曜日）】,2023-12-11,令和5年12月11日,,,,,,1,heading,/b_menu/shingi/kokuritu/003/index.html
 kokuritu/大学共同利用機関法人分科会#67,kokuritu,大学共同利用機関法人分科会,67,第67回【開催日時：令和6年5月13日（月曜日）から令和6年5月16日（木曜日）】,2024-05-13,令和6年5月13日,,,,,,1,heading,/b_menu/shingi/kokuritu/003/index.html
 kokuritu/大学共同利用機関法人分科会#68,kokuritu,大学共同利用機関法人分科会,68,第68回【開催日時：令和6年5月28日（火曜日）から令和6年6月4日（火曜日）】,2024-05-28,令和6年5月28日,,,,,,1,heading,/b_menu/shingi/kokuritu/003/index.html
