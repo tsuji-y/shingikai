@@ -1,25 +1,31 @@
 person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meetings,first_date,last_date
 ター,ター,,full_name,zyuizi,zyuizi,,教授,0,,
 三浦亮太朗,三浦亮太朗,,full_name,zyuizi,zyuizi,,酪農学園大学獣医学群獣医学類 准教授,0,,
+三浦秀樹,三浦秀樹,,full_name,2023_gyocen,2023_gyocen,,全国漁業協同組合連合会 常務理事,0,,
 中川博史,中川博史,,full_name,zyuizi,zyuizi,,国立大学法人東京大学大学院　農学生命科学研究科　教,0,,
 中川貴之,中川貴之,,full_name,zyuizi,zyuizi,,木邊　量子 日本獣医生命科学大学獣医学部獣医学科　准教授,0,,
 中村健介,中村健介,,full_name,zyuizi,zyuizi,,国立大学法人北海道大学大学院獣医学研究院 准教授,0,,
 中村雅美,中村雅美,,full_name,sizai,,委員,,1,,
+中野吉庸,中野吉庸,,full_name,suitou_syukakuryo,,専門委員,代理出席,3,2008-08-08,2008-09-26
 中野璋代,中野 璋代,中野,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 久城真代,久城真代,,full_name,sizai,sizai,,国 立 研 究 開 発 法 人 農 業 ・ 食 品 産 業 技 術 総 合 研 究 機 構 食 品 研 究 部 門,0,,
+久賀みず保,久賀みず保,,full_name,2023_gyocen,2023_gyocen,,⿅児島⼤学⽔産学部⽔産学科准教授,0,,
 久野裕,久野裕,,full_name,sizai,sizai,,国 立 大 学 法 人 岡 山 大 学 学 術 研 究 院 先 鋭 研 究 領 域 （ 大 麦 ・ 野 生 ） 教,0,,
 乙丸孝之介,乙丸孝之介,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部附属動物病院,0,,
 五箇公一,五箇 公一,五箇,full_name,sizai,sizai,委員,国 立 研 究 開 発 法 人 国 立 環 境 研 究 所 生 物 多 様 性 領 域 生 態 リ ス ク 評 価,1,2008-11-21,2008-11-21
 井上達,井上 達,井上,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 代田真理子,代田眞理子,,full_name,sizai,,委員,,12,2019-09-06,2023-03-15
 伊藤,伊藤,,full_name,seisaku,,委員,雅,1,2015-10-22,2015-10-22
+伊藤俊彦,伊藤俊彦,,full_name,250609,250609,,株式会社ジェイラップ  代表取締役,0,,
 佐々木典康,佐々木典康,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学 獣医学部獣医学科 准教授,0,,
 佐々木珠美,佐々木珠美,,full_name,sizai,,委員,,1,,
 佐藤光,佐藤光,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 佐藤洋,佐藤 洋,佐藤,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 佐藤礼一郎,佐藤礼一郎,,full_name,zyuizi,zyuizi,,国立大学法人宮崎大学農学部獣医学科 教授,0,,
+内海和彦,内海和彦,,full_name,2023_gyocen,2023_gyocen,,⼀般社団法⼈ ⼤⽇本⽔産会 専務理事,0,,
 前島恒夫,前島恒夫,,full_name,sizai,,委員,,1,2008-12-12,2008-12-12
 前田牧場,前田牧場,,full_name,seisaku/eisei,seisaku/eisei,,代表,0,,
+加藤洋一郎,加藤洋一郎,,full_name,250609,250609,,東京大学大学院  農学生命科学研究科 農学国際専攻 教授,0,,
 加藤百合子,加藤 百合子,加藤,full_name,zinnzai_kakuho/210601,,,株式会社エムスクエア・ラボ代表取締役,1,2021-05-21,2021-05-21
 北宜裕,北宜裕,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 原田恭治,原田恭治,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学獣医学部獣医学科 准教授,0,,
@@ -38,11 +44,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 多田敦子,多田敦子,,full_name,sizai,sizai,,国 立 医 薬 品 食 品 衛 生 研 究 所 食 品 添 加 物 部 第 一 室 長,0,,
 大森啓太郎,大森啓太郎,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学小金井動物救急医療セン,0,,
 大田寛,大田寛,,full_name,zyuizi,zyuizi,,酪農学園大学獣医学群獣医学類　教授,0,,
+大石美奈子,大石美奈子,,full_name,shokuhin-youki,shokuhin-youki,,公益社団法人日本消費生活アドバイザー・コンサルタント協会理事,0,,
 太田稔,太田稔,,full_name,zyuizi,zyuizi,,公益社団法人　日本馬術連盟　上席調査役,0,,
 奥隆善,奥隆善,,full_name,sizai,sizai,,農 業 者 兼 全 国 新 品 種 育 成 者 の 会 監 事,0,,
+安藤勲,安藤勲,,full_name,suitou_syukakuryo,,専門委員,,3,2008-08-08,2008-09-26
 安藤匡子,安藤匡子,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部獣医学科　准教,0,,
 宮原邦之,宮原邦之,,full_name,sizai,,臨時委員,,1,,
 宮沢愛,宮澤愛,,full_name,zyuizi,zyuizi,,北海道農業共済組合十勝統括センター十勝北部支所陸別,0,,
+宮沢洋,宮澤洋,,full_name,2023_gyocen,2023_gyocen,,⼤分県企画振興部統計調査課⻑,0,,
 宮田増男,宮田増男,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 富安博隆,富安博隆,,full_name,zyuizi,zyuizi,,国立大学法人東京大学大学院農学生命科学研究科  准教,0,,
 富沢早苗,富澤早苗,,full_name,sizai,,専門委員,,19,2022-09-21,2026-08-06
@@ -75,17 +84,21 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 松井利康,松井利康,,full_name,zyuizi,zyuizi,,岡山理科大学 獣医学部 獣医学科 教授,0,,
 松藤寛,松藤寛,,full_name,sizai,sizai,,日 本 大 学 生 物 資 源 科 学 部 食 品 開 発 学 科 教 授,0,,
 栁沢成江,栁澤成江,,full_name,zyuizi,zyuizi,,農林水産省動物検疫所北海道・東北 支所長,0,,
+栗原竜也,栗原竜也,,full_name,suitou_syukakuryo,,専門委員,代理出席,3,2008-08-08,2008-09-26
 根岸寛光,根岸寛光,,full_name,sizai,,臨時委員,,1,,
 根本有希,根本有希,,full_name,zyuizi,zyuizi,,麻布大学 獣医学部 准教授,0,,
 桒形麻樹子,桒形麻樹子,,full_name,sizai,sizai,専門委員 / 委員,帝 京 平 成 大 学 健 康 医 療 ス ポ ー ツ 学 部 医 療 ス ポ ー ツ 学 科 教 授,15,2023-05-31,2026-08-06
 桜井裕之,櫻井裕之,,full_name,sizai,sizai,,杏 林 大 学 医 学 部 薬 理 学 教 室 教 授,0,,
 梅田ゆみ,梅田ゆみ,,full_name,sizai,,委員 / 部会長,,21,2019-09-06,2024-12-16
+椿茂雄,椿茂雄,,full_name,250609,250609,,株式会社匝瑳おひさま畑  共同代表取締役,0,,
 水口智江可,水口智江可,,full_name,sizai,sizai,座長 / 部会長 / 委員,国 立 大 学 法 人 名 古 屋 大 学 大 学 院 生 命 農 学 研 究 科 准 教 授,21,2023-05-31,2026-10-09
 永山敏広,永山敏廣,,full_name,sizai,,専門委員,,9,2019-09-06,2022-01-25
 永岡謙太郎,永岡謙太郎,,full_name,zyuizi,zyuizi,,国立大学法人 東京農工大学農学部共同獣医学科 教授,0,,
+泰一郎,泰一郎,,full_name,suitou_syukakuryo,suitou_syukakuryo,,国 立 大 学 法 人 東 京 農 工 大 学 大 学 院 農 学 研 究 院,0,,
 浅倉真吾,浅倉真吾,,full_name,zyuizi,zyuizi,,酪農学園大学獣医学群獣医学類 講師,0,,
 海野年弘,海野年弘,,full_name,zyuizi,zyuizi,,国立大学法人東海国立大学機構岐阜大学 応用生物科,0,,
 渡戸秀行,渡戸秀行,,full_name,sizai,,臨時委員,,1,,
+渡辺次郎,渡邉次郎,,full_name,shokuhin-youki,shokuhin-youki,,・環境委員長,0,,
 熊谷優子,熊谷優子,,full_name,zyuizi,zyuizi,,和洋女子大学 学長,0,,
 猪飼隆,猪飼隆,,full_name,sizai,,委員,,1,,
 田中恵美,田中恵美,,full_name,zyuizi,zyuizi,,静岡県動物愛護センター 所長,0,,
@@ -95,19 +108,24 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 畠山好雄,畠山好雄,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 白石光也,白石光也,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部 教授,0,,
 真柄泰基,真柄 泰基,真柄,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
+真由美,真由美,,full_name,suitou_syukakuryo,suitou_syukakuryo,,農 業 環 境 研 究 部 門  気 候 変 動 適 応 策 研 究 領 域,0,,
 石井綾乃,石井綾乃,,full_name,zyuizi,zyuizi,,ペテモどうぶつ医療センター相模原 行動診療科長,0,,
+石井雅久,石井雅久,,full_name,250609,250609,,国立研究開発法人  農業・食品産業技術総合研究機構  農村工学,0,,
 石原加奈子,石原加奈子,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学農学部 准教授,0,,
 神田美知枝,神田美知枝,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 秋元里奈,秋元 里奈,秋元,full_name,zinnzai_kakuho/210601,,,株式会社ビビッドガーデン代表取締役社長,1,2021-05-21,2021-05-21
 秋山牧場,秋山牧場,,full_name,seisaku/eisei,seisaku/eisei,,代表,0,,
+稲垣照哉,稲垣照哉,,full_name,250609,250609,,一般社団法人全国農業会議所  専務理事,0,,
 竹内妙子,竹内妙子,,full_name,sizai,,臨時委員,,1,,
 笠井久会,笠井久会,,full_name,zyuizi,zyuizi,,国立大学法人北海道大学大学院水産科学研究院 教授,0,,
 笹田陽子,笹田陽子,,full_name,zyuizi,zyuizi,,農林水産省動物検疫所中部空港支所支所次長,0,,
 米谷民雄,米谷民雄,,full_name,sizai,,臨時委員,,1,,
 美谷島克宏,美谷島克宏,,full_name,sizai,sizai,,東 京 農 業 大 学 応 用 生 物 科 学 部 食 品 安 全 健 康 学 科 教 授,0,,
 舟場正幸,舟場正幸,,full_name,sizai,sizai,,国 立 大 学 法 人 京 都 大 学 大 学 院 農 学 研 究 科 応 用 生 物 科 学 専 攻 教 授,0,,
+花井孝之,花井 孝之,花井,full_name,2023_gyocen,2023_gyocen,委員,静岡県経済産業部⽔産・海洋局⽔産振興課⻑ | Web 宮澤 洋 Web 行友 弥水産庁漁政部企画課課長 オブザーバー,1,2022-10-07,2022-10-07
 花井正博,花井 正博,花井,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 花田裕美,花田裕美,,full_name,sizai,sizai,,和 歌 山 県 農 業 試 験 場 栽 培 部 部 長,0,,
+英光,英光,,full_name,suitou_syukakuryo,suitou_syukakuryo,,国 立 研 究 開 発 法 人 農 業 ・ 食 品 産 業 技 術 総 合 研 究 機 構,0,,
 華園究,華園究,,full_name,zyuizi,zyuizi,,ライフメイト動物医療センター,0,,
 落合由嗣,落合由嗣,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学獣医学部 教授,0,,
 藤代瞳,藤代瞳,,full_name,sizai,,専門委員,,8,2025-06-12,2026-10-09
@@ -118,6 +136,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 諸藤貴志,諸藤 貴志,諸藤,full_name,zinnzai_kakuho/210601,,,株式会社アグリメディア代表取締役,1,2021-05-21,2021-05-21
 谷本恵美子,谷本恵美子,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 赤松美紀,赤松美紀,,full_name,sizai,,臨時委員 / 委員 / 部会長,,13,2019-09-06,2023-03-15
+足利谷幸一,足利谷幸一,,full_name,shokuhin-youki,shokuhin-youki,,川崎市環境局生活環境部廃棄物政策担当課長,0,,
 近藤広孝,近藤広孝,,full_name,zyuizi,zyuizi,,日本大学生物資源科学部獣医学科 准教授,0,,
 遠藤なつ美,遠藤なつ美,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学農学部共同獣医学科　准教,0,,
 郷野智砂子,郷野智砂子,,full_name,sizai,sizai,,一 般 社 団 法 人 全 国 消 費 者 団 体 連 絡 会 事 務 局 長,0,,
@@ -130,7 +149,9 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 関田清司,関田清司,,full_name,sizai,,臨時委員,,2,2019-09-06,2020-02-06
 関真美子,関真美子,,full_name,zyuizi,zyuizi,,日本大学生物資源科学部獣医学科 専任講師,0,,
 青木邦夫,青木邦夫,,full_name,sizai,,臨時委員,,1,,
+順子,順子,,full_name,suitou_syukakuryo,suitou_syukakuryo,,元 国 立 大 学 法 人 東 京 大 学 大 学 院  教 授,0,,
 須藤加澄,須藤加澄,,full_name,zyuizi,zyuizi,,農林水産省動物医薬品検査所 専門官,0,,
+馬上丈司,馬上丈司,,full_name,250609,250609,,千葉エコ・エネルギー株式会社  代表取締役,0,,
 高松大輔,髙松大輔,,full_name,zyuizi,zyuizi,,国立研究開発法人農業・食品産業技術総合研究機構　動,0,,
 高橋史昭,髙橋史昭,,full_name,zyuizi,zyuizi,,北里大学獣医学部獣医学科 教授,0,,
 高橋雅,高橋雅,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部　准教授,0,,
@@ -259,6 +280,31 @@ sizai:井上隆信,井上隆信,井上隆信,surname_only,sizai,,委員,,1,2008-
 sizai:根岸寛光,根岸寛光,根岸寛光,surname_only,sizai,,委員,,1,2010-10-05,2010-10-05
 sizai:真柄泰基,眞柄泰基,眞柄泰基,surname_only,sizai,,委員,,1,2012-02-24,2012-02-24
 sizai:花里孝幸,花里孝幸,花里孝幸,surname_only,sizai,,委員,,1,2010-10-05,2010-10-05
+suitou_syuhou:川崎茂,川崎茂,川崎茂,surname_only,suitou_syuhou,,委員,,1,2026-04-24,2026-04-24
+suitou_syuhou:平田勝越,平田勝越,平田勝越,surname_only,suitou_syuhou,,委員,,1,2026-04-24,2026-04-24
+suitou_syuhou:椿広計,椿広計,椿広計,surname_only,suitou_syuhou,,委員,,1,2026-04-24,2026-04-24
+suitou_syuhou:荒幡克己,荒幡克己,荒幡克己,surname_only,suitou_syuhou,,委員,,1,2026-04-24,2026-04-24
+suitou_syukakuryo:中園江,中園江,中園江,surname_only,suitou_syukakuryo,,委員,,10,2010-09-02,2013-09-04
+suitou_syukakuryo:丸山幸夫,丸山幸夫,丸山幸夫,surname_only,suitou_syukakuryo,,委員,,9,2009-03-11,2012-03-16
+suitou_syukakuryo:前田修平,前田修平,前田修平,surname_only,suitou_syukakuryo,,委員,,4,2010-10-04,2011-10-04
+suitou_syukakuryo:山岸順子,山岸順子,山岸順子,surname_only,suitou_syukakuryo,,委員,,13,2009-08-07,2019-08-06
+suitou_syukakuryo:平沢正,平澤正,平澤正,surname_only,suitou_syukakuryo,,委員,,5,2010-10-04,2019-08-06
+suitou_syukakuryo:平沢正委員前田修平,平澤正委員前田修平,平澤正委員前田修平,surname_only,suitou_syukakuryo,,委員,,1,2010-09-02,2010-09-02
+suitou_syukakuryo:染英昭,染英昭,染英昭,surname_only,suitou_syukakuryo,,座長,,14,2009-08-07,2013-09-04
+suitou_syukakuryo:渡辺典昭,渡辺典昭,渡辺典昭,surname_only,suitou_syukakuryo,,委員,,1,2010-03-16,2010-03-16
+suitou_syukakuryo:渡辺典昭委員安藤勲,渡辺典昭委員安藤勲,渡辺典昭委員安藤勲,surname_only,suitou_syukakuryo,,専門委員,,2,2009-08-07,2009-08-28
+suitou_syukakuryo:畑中孝晴,畑中孝晴,畑中孝晴,surname_only,suitou_syukakuryo,,座長,,1,2009-03-11,2009-03-11
+suitou_syukakuryo:秋田重誠,秋田重誠,秋田重誠,surname_only,suitou_syukakuryo,,委員,,5,2009-03-11,2010-03-16
+suitou_syukakuryo:竹川元章,竹川元章,竹川元章,surname_only,suitou_syukakuryo,,委員,,1,2019-08-06,2019-08-06
+suitou_syukakuryo:荒井裕見子,荒井裕見子,荒井裕見子,surname_only,suitou_syukakuryo,,委員,,1,2019-08-06,2019-08-06
+suitou_syukakuryo:藤川典久,藤川典久,藤川典久,surname_only,suitou_syukakuryo,,委員,,5,2012-09-04,2013-09-04
+suitou_syukakuryo:諸岡浩子,諸岡浩子,諸岡浩子,surname_only,suitou_syukakuryo,,委員,,1,2009-03-11,2009-03-11
+suitou_syukakuryo:近藤始彦,近藤始彦,近藤始彦,surname_only,suitou_syukakuryo,,委員,,2,2009-03-11,2009-08-28
+suitou_syukakuryo:長谷川利拡,長谷川利拡,長谷川利拡,surname_only,suitou_syukakuryo,,委員,,5,2009-10-01,2012-03-16
+suitou_syukakuryo:長谷川利拡委員,長谷川利拡委員,長谷川利拡委員,surname_only,suitou_syukakuryo,,委員,,1,2009-08-28,2009-08-28
+suitou_syukakuryo:長谷川利拡委員平沢正,長谷川利拡委員平澤正,長谷川利拡委員平澤正,surname_only,suitou_syukakuryo,,委員,,5,2011-09-05,2013-09-04
+suitou_syukakuryo:雨宮宏司,雨宮宏司,雨宮宏司,surname_only,suitou_syukakuryo,,座長,,1,2019-08-06,2019-08-06
+suitou_syukakuryo:黒田栄喜,黒田栄喜,黒田栄喜,surname_only,suitou_syukakuryo,,委員 / 座長代理,,16,2009-03-11,2019-08-06
 work:|,|,|,surname_only,work,,委員,,2,2018-02-28,2018-03-20
 work:三浦,三浦,三浦,surname_only,work,,委員,,2,2018-02-28,2018-03-20
 work:丸田,丸田,丸田,surname_only,work,,委員,,2,2018-02-28,2018-03-20

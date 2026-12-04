@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T11:35:52+00:00",
+  "generated_at": "2026-12-04T13:41:47+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -44,15 +44,15 @@
   "totals": {
     "councils": 1643,
     "meetings": 19859,
-    "documents": 167603,
-    "pdfs_target": 126759,
-    "pdfs_fetched": 118703,
-    "pdfs_archived": 118703,
-    "subpages_fetched": 27763,
-    "subpages_archived": 27763,
-    "texts": 146461,
-    "texts_archived": 146039,
-    "pdf_coverage_pct": 93.6
+    "documents": 173641,
+    "pdfs_target": 132779,
+    "pdfs_fetched": 121302,
+    "pdfs_archived": 121302,
+    "subpages_fetched": 29147,
+    "subpages_archived": 29147,
+    "texts": 150444,
+    "texts_archived": 150022,
+    "pdf_coverage_pct": 91.4
   },
   "agencies": [
     {
@@ -335,14 +335,14 @@
         "meetings": 1176,
         "documents": 10169,
         "pdfs_target": 8522,
-        "pdfs_fetched": 1883,
-        "pdfs_archived": 1883,
-        "pdf_coverage_pct": 22.1,
+        "pdfs_fetched": 2383,
+        "pdfs_archived": 2383,
+        "pdf_coverage_pct": 28.0,
         "pages": 138,
         "subpages_fetched": 643,
         "subpages_archived": 643,
-        "texts": 2526,
-        "texts_archived": 2526
+        "texts": 3026,
+        "texts_archived": 3026
       },
       "last_fetched_at": "2026-12-04T11:14:28+00:00",
       "files": {
@@ -822,16 +822,16 @@
       "counts": {
         "councils": 329,
         "meetings": 9637,
-        "documents": 82692,
-        "pdfs_target": 59235,
-        "pdfs_fetched": 59100,
-        "pdfs_archived": 59100,
-        "pdf_coverage_pct": 99.8,
+        "documents": 88730,
+        "pdfs_target": 65255,
+        "pdfs_fetched": 61199,
+        "pdfs_archived": 61199,
+        "pdf_coverage_pct": 93.8,
         "pages": 399,
-        "subpages_fetched": 18014,
-        "subpages_archived": 18014,
-        "texts": 77111,
-        "texts_archived": 77111
+        "subpages_fetched": 19398,
+        "subpages_archived": 19398,
+        "texts": 80594,
+        "texts_archived": 80594
       },
       "last_fetched_at": "2026-12-04T11:26:43+00:00",
       "files": {
