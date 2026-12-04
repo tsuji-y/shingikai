@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T00:04:57+00:00",
+  "generated_at": "2026-12-04T01:55:16+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -44,15 +44,15 @@
   "totals": {
     "councils": 1642,
     "meetings": 19810,
-    "documents": 163722,
-    "pdfs_target": 123003,
-    "pdfs_fetched": 114875,
-    "pdfs_archived": 114875,
-    "subpages_fetched": 27257,
-    "subpages_archived": 27257,
-    "texts": 142127,
-    "texts_archived": 141705,
-    "pdf_coverage_pct": 93.4
+    "documents": 167364,
+    "pdfs_target": 126623,
+    "pdfs_fetched": 118527,
+    "pdfs_archived": 118527,
+    "subpages_fetched": 27701,
+    "subpages_archived": 27701,
+    "texts": 146223,
+    "texts_archived": 145801,
+    "pdf_coverage_pct": 93.6
   },
   "agencies": [
     {
@@ -218,18 +218,18 @@
       "counts": {
         "councils": 285,
         "meetings": 2974,
-        "documents": 20277,
-        "pdfs_target": 16880,
-        "pdfs_fetched": 14231,
-        "pdfs_archived": 14231,
-        "pdf_coverage_pct": 84.3,
+        "documents": 20754,
+        "pdfs_target": 17347,
+        "pdfs_fetched": 16217,
+        "pdfs_archived": 16217,
+        "pdf_coverage_pct": 93.5,
         "pages": 414,
-        "subpages_fetched": 1785,
-        "subpages_archived": 1785,
-        "texts": 16015,
-        "texts_archived": 16015
+        "subpages_fetched": 1844,
+        "subpages_archived": 1844,
+        "texts": 18060,
+        "texts_archived": 18060
       },
-      "last_fetched_at": "2026-12-04T00:02:46+00:00",
+      "last_fetched_at": "2026-12-04T01:54:40+00:00",
       "files": {
         "catalog_dir": "data/cas/catalog",
         "catalog_years": [
@@ -333,18 +333,18 @@
       "counts": {
         "councils": 55,
         "meetings": 1176,
-        "documents": 7004,
-        "pdfs_target": 5369,
-        "pdfs_fetched": 333,
-        "pdfs_archived": 333,
-        "pdf_coverage_pct": 6.2,
+        "documents": 10169,
+        "pdfs_target": 8522,
+        "pdfs_fetched": 1833,
+        "pdfs_archived": 1833,
+        "pdf_coverage_pct": 21.5,
         "pages": 138,
-        "subpages_fetched": 258,
-        "subpages_archived": 258,
-        "texts": 591,
-        "texts_archived": 591
+        "subpages_fetched": 643,
+        "subpages_archived": 643,
+        "texts": 2476,
+        "texts_archived": 2476
       },
-      "last_fetched_at": "2026-12-03T21:46:07+00:00",
+      "last_fetched_at": "2026-12-04T01:46:30+00:00",
       "files": {
         "catalog_dir": "data/maff/catalog",
         "catalog_years": [
@@ -660,16 +660,16 @@
         "meetings": 87,
         "documents": 1161,
         "pdfs_target": 909,
-        "pdfs_fetched": 858,
-        "pdfs_archived": 858,
-        "pdf_coverage_pct": 94.4,
+        "pdfs_fetched": 909,
+        "pdfs_archived": 909,
+        "pdf_coverage_pct": 100.0,
         "pages": 185,
         "subpages_fetched": 221,
         "subpages_archived": 221,
-        "texts": 1079,
-        "texts_archived": 1079
+        "texts": 1130,
+        "texts_archived": 1130
       },
-      "last_fetched_at": "2026-12-04T00:02:46+00:00",
+      "last_fetched_at": "2026-12-04T00:08:39+00:00",
       "files": {
         "catalog_dir": "data/mext/catalog",
         "catalog_years": [
@@ -702,16 +702,16 @@
         "meetings": 27,
         "documents": 1855,
         "pdfs_target": 1796,
-        "pdfs_fetched": 1682,
-        "pdfs_archived": 1682,
-        "pdf_coverage_pct": 93.7,
+        "pdfs_fetched": 1797,
+        "pdfs_archived": 1797,
+        "pdf_coverage_pct": 100.1,
         "pages": 305,
         "subpages_fetched": 31,
         "subpages_archived": 31,
-        "texts": 1713,
-        "texts_archived": 1713
+        "texts": 1828,
+        "texts_archived": 1828
       },
-      "last_fetched_at": "2026-12-04T00:02:46+00:00",
+      "last_fetched_at": "2026-12-04T00:11:25+00:00",
       "files": {
         "catalog_dir": "data/mlit/catalog",
         "catalog_years": [
