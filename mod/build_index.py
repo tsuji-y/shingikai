@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""審議会データベースの統一検索索引（省庁別 catalog.csv / catalog.jsonl と横断 data/all/index.json）を生成する。
+"""審議会データベースの統一検索索引（省庁別・年別分割 catalog/YYYY.csv と横断 data/all/index.json）を生成する。
 
 各省庁の councils.csv・meetings.csv・documents.csv・texts.csv・raw/files.csv・raw/subpages.csv を
-1 つの正規化ビューへ結合し、議事録テキスト・配布資料の検索と GitHub Releases 原本取得を 1 ファイルで完結させる。
+1 つの正規化ビューへ結合し、AI・人間が解凍不要で素早く直近動向を探査できるよう
+年別プレーンテキスト CSV（data/<agency>/catalog/YYYY.csv + undated.csv）へ出力する。
 
 使い方:
     python3 mod/build_index.py --agency digital
@@ -12,8 +13,10 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import sys
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -41,8 +44,54 @@ def _read_csv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
+def catalog_year_bucket(row: dict[str, str]) -> str:
+    """カタログ行の開催年バケット（YYYY または undated）を返す。"""
+    md = (row.get("meeting_date") or "").strip()
+    if len(md) >= 4 and md[:4].isdigit() and 1980 <= int(md[:4]) <= 2099:
+        return md[:4]
+    return "undated"
+
+
+def _write_csv_if_changed(path: Path, fields: list[str], rows: list[dict[str, str]]) -> bool:
+    buf = io.StringIO()
+    writer = csv.DictWriter(buf, fieldnames=fields, lineterminator="\n", extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(rows)
+    content = buf.getvalue().encode("utf-8")
+    if path.exists() and path.read_bytes() == content:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(content)
+    tmp.replace(path)
+    return True
+
+
+def _desc_date_key(d: str) -> str:
+    """ISO 日付文字列を降順ソート用のキーへ変換する（空は末尾）。"""
+    if not d:
+        return "~"
+    return "".join(chr(ord("9") - (ord(c) - ord("0"))) if c.isdigit() else c for c in d)
+
+
+def iter_agency_catalog_rows(ag: agencies.AgencyConfig, *, years: set[str] | None = None):
+    """省庁の年別分割カタログ（data/<agency>/catalog/*.csv）を新しい年順に走査する。"""
+    cat_dir = ag.data_dir / "catalog"
+    if not cat_dir.exists():
+        return
+    files = sorted(
+        cat_dir.glob("*.csv"),
+        key=lambda p: (p.stem == "undated", "" if p.stem == "undated" else _desc_date_key(p.stem)),
+    )
+    for fp in files:
+        if years is not None and fp.stem not in years:
+            continue
+        with fp.open(encoding="utf-8", newline="") as f:
+            yield from csv.DictReader(f)
+
+
 def build_agency_catalog(ag: agencies.AgencyConfig, *, write: bool = True) -> list[dict[str, str]]:
-    """1 省庁分の統一索引（catalog.csv / catalog.jsonl）を構築して書き出す。"""
+    """1 省庁分の統一索引（年別分割 data/<agency>/catalog/YYYY.csv + undated.csv）を構築して書き出す。"""
     councils_by_id = {r["council_id"]: r for r in _read_csv(ag.councils_csv)}
     meetings_by_id = {r["meeting_id"]: r for r in _read_csv(ag.data_dir / "meetings.csv")}
     documents = _read_csv(ag.data_dir / "documents.csv")
@@ -137,17 +186,29 @@ def build_agency_catalog(ag: agencies.AgencyConfig, *, write: bool = True) -> li
             "source_page": "",
         })
 
-    rows.sort(key=lambda r: (r["council_id"], r["meeting_date"], r["meeting_id"], r["doc_type"], r["url"]))
+    rows.sort(key=lambda r: (_desc_date_key(r["meeting_date"]), r["council_id"], r["meeting_id"], r["doc_type"], r["url"]))
 
     if write:
-        ag.data_dir.mkdir(parents=True, exist_ok=True)
-        build_db.write_csv(ag.data_dir / "catalog.csv", CATALOG_FIELDS, rows)
-        jsonl_path = ag.data_dir / "catalog.jsonl"
-        tmp = jsonl_path.with_suffix(".tmp")
-        with tmp.open("w", encoding="utf-8", newline="\n") as f:
-            for r in rows:
-                f.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
-        tmp.replace(jsonl_path)
+        cat_dir = ag.data_dir / "catalog"
+        cat_dir.mkdir(parents=True, exist_ok=True)
+        buckets: dict[str, list[dict[str, str]]] = defaultdict(list)
+        for r in rows:
+            buckets[catalog_year_bucket(r)].append(r)
+
+        expected_files: set[str] = set()
+        for yr, yr_rows in buckets.items():
+            fname = f"{yr}.csv"
+            expected_files.add(fname)
+            _write_csv_if_changed(cat_dir / fname, CATALOG_FIELDS, yr_rows)
+
+        # 行が無くなった旧年バケットを削除
+        for old_fp in cat_dir.glob("*.csv"):
+            if old_fp.name not in expected_files:
+                old_fp.unlink(missing_ok=True)
+
+        # 旧単一巨大ファイル（catalog.csv / catalog.jsonl）は削除して年別分割 CSV へ一本化
+        for legacy in ("catalog.csv", "catalog.jsonl"):
+            (ag.data_dir / legacy).unlink(missing_ok=True)
 
     return rows
 
@@ -199,6 +260,12 @@ def build_all_index(repo: Path = REPO, *, rebuild_catalogs: bool = False, write:
             default="",
         )
 
+        cat_dir = ag.data_dir / "catalog"
+        cat_years = sorted(
+            (p.stem for p in cat_dir.glob("*.csv")),
+            key=lambda y: (y == "undated", "" if y == "undated" else _desc_date_key(y)),
+        ) if cat_dir.exists() else []
+
         entry = {
             "agency_id": aid,
             "name": ag.name,
@@ -223,8 +290,8 @@ def build_all_index(repo: Path = REPO, *, rebuild_catalogs: bool = False, write:
             },
             "last_fetched_at": last_fetched,
             "files": {
-                "catalog_csv": f"data/{aid}/catalog.csv",
-                "catalog_jsonl": f"data/{aid}/catalog.jsonl",
+                "catalog_dir": f"data/{aid}/catalog",
+                "catalog_years": cat_years,
                 "councils_csv": f"data/{aid}/councils.csv",
                 "meetings_csv": f"data/{aid}/meetings.csv",
                 "documents_csv": f"data/{aid}/documents.csv",
@@ -250,14 +317,22 @@ def build_all_index(repo: Path = REPO, *, rebuild_catalogs: bool = False, write:
     )
 
     payload = {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "storage_policy": {
-            "indexes_and_structured_tables": "Git repository (data/<agency>/*.csv, catalog.csv, catalog.jsonl, parsed_texts.json, data/all/index.json)",
-            "extracted_texts": "GitHub Releases (<agency>-texts-YYYY-MM / backfill tar.gz shards), linked via text_release_url (mod keeps data/mod/text/ in Git)",
+            "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
+            "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
+            "extracted_texts": "GitHub Releases (<agency>-texts-YYYY-MM / backfill tar.gz shards), linked via text_release_url and retrievable via mod/fetch_text.py (mod keeps data/mod/text/ in Git)",
             "pdf_originals": "GitHub Releases (<agency>-pdfs-YYYY-MM / backfill tar.gz shards), linked via release_url",
             "subpage_html_originals": "GitHub Releases (<agency>-html-YYYY-MM / backfill tar.gz shards), linked via release_url",
             "warp_policy": "Excluded from automated fetching (links preserved in documents.csv / catalog)",
+        },
+        "global_files": {
+            "agencies_csv": "data/all/agencies.csv",
+            "councils_csv": "data/all/councils.csv",
+            "recent_meetings_csv": "data/all/recent_meetings.csv",
+            "persons_cross_csv": "data/all/persons_cross.csv",
+            "recent_events_csv": "data/all/recent_events.csv",
         },
         "catalog_fields": CATALOG_FIELDS,
         "totals": totals,

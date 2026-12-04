@@ -131,22 +131,30 @@ class SubpagesAndCatalogTest(unittest.TestCase):
             self.assertIn("医療データ利活用", txt_content)
             self.assertNotIn("メニュー", txt_content)
 
-            # 統一検索索引（catalog.csv / catalog.jsonl）と横断 index.json が生成されること
-            catalog_csv = ag.data_dir / "catalog.csv"
-            catalog_jsonl = ag.data_dir / "catalog.jsonl"
-            self.assertTrue(catalog_csv.exists())
-            self.assertTrue(catalog_jsonl.exists())
-            cat_rows = [json.loads(line) for line in catalog_jsonl.read_text(encoding="utf-8").splitlines() if line]
+            # 年別分割の統一検索索引（catalog/YYYY.csv）と横断 index.json・recent_meetings.csv・councils.csv が生成されること
+            cat_2026 = ag.data_dir / "catalog" / "2026.csv"
+            cat_2019 = ag.data_dir / "catalog" / "2019.csv"
+            self.assertTrue(cat_2026.exists())
+            self.assertTrue(cat_2019.exists())
+            self.assertFalse((ag.data_dir / "catalog.csv").exists())
+            self.assertFalse((ag.data_dir / "catalog.jsonl").exists())
+            cat_rows = list(build_index.iter_agency_catalog_rows(ag))
             urls = {r["url"]: r for r in cat_rows}
             self.assertIn("https://www.mhlw.go.jp/content/000100.pdf", urls)
             self.assertEqual(urls["https://www.mhlw.go.jp/content/000100.pdf"]["fetched"], "true")
             self.assertEqual(urls["https://www.mhlw.go.jp/stf/newpage_2026.html"]["text_path"], "data/mhlw/text/stf/newpage_2026.txt")
 
-            # 横断集計で data/all/index.json も生成されること
+            # 横断集計で data/all/index.json・councils.csv・recent_meetings.csv も生成されること
             cross_agency.build_cross_tables(repo=repo, write=True)
             idx_json = json.loads((repo / "data" / "all" / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(idx_json["schema_version"], 2)
             self.assertEqual(idx_json["totals"]["pdfs_fetched"], 1)
             self.assertEqual(idx_json["totals"]["subpages_fetched"], 2)
+            self.assertTrue((repo / "data" / "all" / "councils.csv").exists())
+            with (repo / "data" / "all" / "recent_meetings.csv").open(encoding="utf-8", newline="") as f:
+                recent_mtgs = list(csv.DictReader(f))
+            self.assertEqual([m["date"] for m in recent_mtgs], ["2026-05-10"])
+            self.assertEqual(recent_mtgs[0]["catalog_file"], "data/mhlw/catalog/2026.csv")
 
             # 2) 年代フィルタの検証（since_year=2024 は 2026 年分だけ返す）
             recent_targets = fetch_subpages.collect_targets(ag, since_year=2024, include_discovered=False)
@@ -652,6 +660,60 @@ class ShardedArchivingTest(unittest.TestCase):
         self.assertEqual(upload_attempts["n"], 2)
         self.assertEqual(sleeps, [1.0])
         self.assertTrue(any(m == "DELETE" and "/assets/77" in u for m, u in calls))
+
+    def test_fetch_text_reads_release_tarball_and_searches_recent_meetings(self):
+        import io
+        import fetch_text
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            tar_src = root / "sample.tar.gz"
+            with tarfile.open(tar_src, "w:gz") as tf:
+                body = "令和8年 生成AIのガバナンス検討会議 議事録本文\n".encode("utf-8")
+                ti = tarfile.TarInfo("content/ai_minutes.txt")
+                ti.size = len(body)
+                tf.addfile(ti, io.BytesIO(body))
+            tar_bytes = tar_src.read_bytes()
+
+            class FakeResp:
+                def __init__(self, b: bytes):
+                    self._bio = io.BytesIO(b)
+
+                def read(self, n=-1):
+                    return self._bio.read(n)
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+
+            downloads = {"n": 0}
+
+            def fake_opener(req, context=None, timeout=0):
+                downloads["n"] += 1
+                return FakeResp(tar_bytes)
+
+            cache_dir = root / "cache"
+            rel_url = "https://github.com/tsuji-y/shingikai/releases/download/mhlw-texts-2026-backfill/b.tar.gz#content/ai_minutes.txt"
+            txt1 = fetch_text.fetch_text(text_release_url=rel_url, cache_dir=cache_dir, opener=fake_opener)
+            txt2 = fetch_text.fetch_text(text_release_url=rel_url, cache_dir=cache_dir, opener=fake_opener)
+            self.assertIn("生成AIのガバナンス", txt1)
+            self.assertEqual(txt1, txt2)
+            self.assertEqual(downloads["n"], 1)  # 2 回目はキャッシュを再利用
+
+            # search_meetings のテスト
+            all_dir = root / "data" / "all"
+            all_dir.mkdir(parents=True)
+            (all_dir / "recent_meetings.csv").write_text(
+                "date,agency_id,agency_name,council_id,council_name,meeting_id,label,agenda,n_documents,minutes_url,minutes_text_path,minutes_text_release_url,catalog_file\n"
+                "2026-11-20,digital,デジタル庁,ai,AI戦略会議,ai#5,第5回,生成AI規制の最新動向,3,https://ex/m.pdf,,https://gh/b.tar.gz#a.txt,data/digital/catalog/2026.csv\n"
+                "2025-05-01,env,環境省,eco,環境会議,eco#1,第1回,循環型社会について,2,,,,data/env/catalog/2025.csv\n",
+                encoding="utf-8",
+            )
+            hits = fetch_text.search_meetings("生成AI 最新動向", repo=root, since="2026-01-01")
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["meeting_id"], "ai#5")
 
 
 if __name__ == "__main__":

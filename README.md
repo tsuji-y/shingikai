@@ -38,10 +38,12 @@
 |---|---|
 | `agencies.json` | 全 16 省庁の URL・プレフィックス・取得階層・RSS 等の設定定義 |
 | `data/all/agencies.csv` | 全 16 省庁の収録件数・最終取得日時サマリ（PDF カバレッジ・下位 HTML・テキスト数含む） |
-| `data/all/index.json` | 全 16 省庁の統一索引マニフェスト（各省庁の `catalog.csv` / `catalog.jsonl`・Release タグ・カバレッジ集計） |
+| `data/all/councils.csv` | 全 16 省庁の全会議体一覧（最終開催日降順・会議数・所掌概要付き。AI 探査の第 1 入口） |
+| `data/all/recent_meetings.csv` | 全 16 省庁・直近 2 年の会議サマリ（開催日降順・議題・議事録テキスト Release URL・年別カタログ参照先付き） |
+| `data/all/index.json` | 全 16 省庁の統一索引マニフェスト（各省庁の `catalog/` 年一覧・Release タグ・カバレッジ集計） |
 | `data/all/persons_cross.csv` | 省庁横断の委員・有識者名寄せ表（複数省庁の審議会を兼任する有識者を一覧化） |
 | `data/all/recent_events.csv` | 全省庁の直近更新イベント一覧 |
-| `data/<agency>/catalog.csv`、`catalog.jsonl` | 会議体・会議・資料・本文テキスト・Release URL を 1 つに結合した省庁別統一検索索引 |
+| `data/<agency>/catalog/YYYY.csv`、`undated.csv` | 会議体・会議・資料・本文テキスト・Release URL を結合した省庁別・年別分割プレーンテキスト検索索引（開催日降順。重複する単一巨大 `catalog.jsonl` は廃止し 1 ファイル最大 5 MB 未満に維持） |
 | `data/<agency>/councils.csv` | 会議体の一覧 |
 | `data/<agency>/council_profiles.csv` | 会議体の概要（根拠法令・所掌事務・設置趣旨など） |
 | `data/<agency>/members.csv` | 委員名簿（HTML の名簿表および名簿 PDF から抽出） |
@@ -56,8 +58,9 @@
 | `raw/<agency>/files.csv` | 取得した PDF の台帳（SHA-256 と GitHub Releases の `release_url` を記録。PDF 本体は Git 外） |
 | `raw/<agency>/subpages.csv`、`subpage_links.csv` | 取得した下位 HTML の台帳（GitHub Releases の `release_url` 付き）と下位 HTML 内で発見した PDF リンク一覧（生 HTML 本体は Git 外） |
 | `mod/agencies.py` | `agencies.json` の読み込みと汎用会議体一覧抽出 |
-| `mod/cross_agency.py` | 全省庁の表から `data/all/` の横断表および `index.json` を生成する |
-| `mod/build_index.py` | 省庁別の統一索引（`catalog.csv` / `catalog.jsonl`）および `data/all/index.json` を生成する |
+| `mod/cross_agency.py` | 全省庁の表から `data/all/`（`agencies.csv`・`councils.csv`・`recent_meetings.csv`・`persons_cross.csv`・`recent_events.csv`・`index.json`）を生成する |
+| `mod/build_index.py` | 省庁別・年別分割の統一索引（`data/<agency>/catalog/YYYY.csv`）および `data/all/index.json` を生成する |
+| `mod/fetch_text.py` | 横断キーワード検索（`--search`）およびローカル／GitHub Releases `.tar.gz` からの本文テキスト取得 CLI |
 | `mod/check_access.py` | HTML（通常・条件付き）・PDF・RSS の疎通を確認する（`--agency <id>` 対応） |
 | `mod/check_updates.py` | 条件付き取得と `content_sha256` で変更ページ・新規ページ・消失を検知して保存する（`--agency <id>` 対応） |
 | `mod/events.py` | 表の差分から `events.csv` を生成し、名簿履歴退避・回帰検査・RSS 取り込み漏れ検査を行う |
@@ -69,7 +72,7 @@
 | `mod/extract_text.py` | PDF から本文を抽出する（`--agency <id>` 対応） |
 | `mod/pages.py`、`mod/minutes.py`、`mod/persons.py`、`mod/build_db.py` | HTML・PDF 議事要旨・名簿 PDF の構造化と人物名寄せ（`--agency <id>` 対応） |
 | `mod/llm/` | Gemini による補完（画像 PDF 文字起こし・出席者補完・資料要約・変更検討メモ・30 件評価） |
-| `tests/` | `python3 -m unittest discover -s tests`（86 テスト） |
+| `tests/` | `python3 -m unittest discover -s tests`（92 テスト） |
 
 `mod/` ディレクトリ名は最初に構築した防衛省（Ministry of Defense）に由来し、全 16 省庁共通のパイプラインとして動作する（`--agency` 省略時の既定値は `mod`）。基本のコードは Python 標準ライブラリのみで、PDF の本文抽出（`extract_text.py`）に `requirements.txt`（pdfminer.six）、Gemini 処理（`mod/llm/`）に `requirements-llm.txt`（google-genai）を使う。
 
@@ -121,8 +124,10 @@ python3 mod/backfill.py --agency mhlw --since-year 2024 --until-year 2026 --arch
 python3 mod/update.py --agency mod --dry-run                 # 防衛省の変更確認のみ（--agency 省略時は mod）
 python3 mod/update.py --agency digital --fetch-subpages      # デジタル庁の更新チェック→下位HTML→全PDF→回帰検査→索引更新
 python3 mod/update.py --agency mod --check-pdf-updates       # 週次：取得済み PDF の差し替え照合も実施
-python3 mod/build_index.py --agency all                      # 全 16 省庁の catalog.csv / catalog.jsonl と data/all/index.json を再生成
-python3 mod/cross_agency.py                                  # 全 16 省庁の横断表（data/all/）と index.json を更新
+python3 mod/build_index.py --agency all                      # 全 16 省庁の年別 catalog/YYYY.csv と data/all/index.json を再生成
+python3 mod/cross_agency.py                                  # 全 16 省庁の横断表（councils.csv / recent_meetings.csv 等）を更新
+python3 mod/fetch_text.py --search "生成AI" --since 2025-01-01  # 直近 2 年の全省庁会議をキーワード横断検索
+python3 mod/fetch_text.py --agency mhlw --meeting "<id>" --minutes-only  # 該当会議の議事録テキストを Releases から取得
 ```
 
 - 403・429 または `cf-mitigated` が返った場合は即停止し、終了コード 1（未確認）で終了する。リトライしない。

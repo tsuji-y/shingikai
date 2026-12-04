@@ -254,6 +254,9 @@ def resolve_data_conflicts(unmerged: list[str], python_exe: str) -> tuple[bool, 
         elif len(parts) == 3 and parts[0] == "data" and parts[2] in _DERIVED_DATA_FILES:
             _run(["git", "checkout", "--ours", "--", rel], check=False)
             affected_agencies.add(parts[1])
+        elif len(parts) == 4 and parts[0] == "data" and parts[2] == "catalog" and parts[3].endswith(".csv"):
+            _run(["git", "checkout", "--ours", "--", rel], check=False)
+            affected_agencies.add(parts[1])
         else:
             return False, f"non_auto_conflict:{rel}"
 
