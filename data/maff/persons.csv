@@ -1,8 +1,12 @@
 person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meetings,first_date,last_date
+かず子,かず子,,full_name,seisaku/nousin,seisaku/nousin,,ノンフィクションライター・編集者,0,,
 ター,ター,,full_name,zyuizi,zyuizi,,教授,0,,
 一正,一正,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,(株)ソトコト・プラネット 代表取締役・『ソトコト』編集長,0,,
 三浦亮太朗,三浦亮太朗,,full_name,zyuizi,zyuizi,,酪農学園大学獣医学群獣医学類 准教授,0,,
 三浦秀樹,三浦秀樹,,full_name,2023_gyocen,2023_gyocen,,全国漁業協同組合連合会 常務理事,0,,
+三浦綾佳,三浦綾佳,,full_name,work,work,委員,株式会社ドロップ代表取締役（茨城・フルーツトマト）,2,2018-02-28,2018-03-20
+上路雅子,上路雅子,,full_name,sizai/siryou,sizai/siryou,,東京農業大学客員教授,0,,
+上間匡,上間匡,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,学術顧問 野田　衛,0,,
 中井博文,中井博文,,full_name,nikuyoukei_kentoukai,nikuyoukei_kentoukai,,日本ホワイトファーム株式会社 取締役管理本部長,0,,
 中川博史,中川博史,,full_name,zyuizi,zyuizi,,国立大学法人東京大学大学院　農学生命科学研究科　教,0,,
 中川貴之,中川貴之,,full_name,zyuizi,zyuizi,,木邊　量子 日本獣医生命科学大学獣医学部獣医学科　准教授,0,,
@@ -11,7 +15,11 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 中村雅美,中村雅美,,full_name,sizai,,委員,,1,,
 中野吉庸,中野吉庸,,full_name,suitou_syukakuryo,,専門委員,代理出席,3,2008-08-08,2008-09-26
 中野璋代,中野 璋代,中野,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
+丸田洋,丸田洋,,full_name,work,work,委員,有限会社穂海農耕代表取締役（新潟・米）,2,2018-02-28,2018-03-20
+久保佳子,久保佳子,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,岡山県 農林水産部水産課,0,,
 久城真代,久城真代,,full_name,sizai,sizai,,国 立 研 究 開 発 法 人 農 業 ・ 食 品 産 業 技 術 総 合 研 究 機 構 食 品 研 究 部 門,0,,
+久子,久子,,full_name,dai3sya,dai3sya,,元 千 葉 県 環 境 研 究 セ ン タ ー 水 質 地 質 部 水 質 環 境 研 究,0,,
+久留原昌彦氏,久留原昌彦氏,,full_name,seisaku/kazyu,seisaku/kazyu,,（以上）,0,,
 久賀みず保,久賀みず保,,full_name,2023_gyocen,2023_gyocen,,⿅児島⼤学⽔産学部⽔産学科准教授,0,,
 久野裕,久野裕,,full_name,sizai,sizai,,国 立 大 学 法 人 岡 山 大 学 学 術 研 究 院 先 鋭 研 究 領 域 （ 大 麦 ・ 野 生 ） 教,0,,
 乙丸孝之介,乙丸孝之介,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部附属動物病院,0,,
@@ -23,11 +31,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 代田真理子,代田眞理子,,full_name,sizai,,委員,,12,2019-09-06,2023-03-15
 伊藤,伊藤,,full_name,seisaku,,委員,雅,1,2015-10-22,2015-10-22
 伊藤俊彦,伊藤俊彦,,full_name,250609,250609,,株式会社ジェイラップ  代表取締役,0,,
+会津宏樹,会津宏樹,,full_name,work,work,,アルファーム代表（青森・りんご）,0,,
 佐々木典康,佐々木典康,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学 獣医学部獣医学科 准教授,0,,
 佐々木珠美,佐々木珠美,,full_name,sizai,,委員,,1,,
 佐藤光,佐藤光,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
+佐藤恭子,佐藤恭子,,full_name,sizai/siryou,sizai/siryou,,国立医薬品食品衛生研究所食品添加物部第一室長,0,,
 佐藤洋,佐藤 洋,佐藤,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 佐藤礼一郎,佐藤礼一郎,,full_name,zyuizi,zyuizi,,国立大学法人宮崎大学農学部獣医学科 教授,0,,
+佐藤秀一,佐藤秀一,,full_name,sizai/siryou,sizai/siryou,,国立大学法人東京海洋大学教授,0,,
 佐藤陽平,佐藤陽平,,full_name,work_kaizen,work_kaizen,,一般社団法人全国農業会議所 経営対策部長,0,,
 修吾,修吾,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,(一社)INSPIRE 代表理事,0,,
 内海和彦,内海和彦,,full_name,2023_gyocen,2023_gyocen,,⼀般社団法⼈ ⼤⽇本⽔産会 専務理事,0,,
@@ -37,17 +48,20 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 加藤洋一郎,加藤洋一郎,,full_name,250609,250609,,東京大学大学院  農学生命科学研究科 農学国際専攻 教授,0,,
 加藤百合子,加藤 百合子,加藤,full_name,nouti_housei zinnzai_kakuho/210601,nouti_housei,,株式会社エムスクエア・ラボ 代表取締役 | 株式会社エムスクエア・ラボ代表取締役,1,2021-05-21,2021-05-21
 北宜裕,北宜裕,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
+北海道,北海道,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,水産林務部水産局水産経営課,0,,
 千穂,千穂,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,(ＮＰＯ法人)いわて地域づくり支援センター 常務理事,0,,
 原田恭治,原田恭治,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学獣医学部獣医学科 准教授,0,,
 原田純孝,原田純孝,,full_name,nouti_housei,nouti_housei,,東京大学名誉教授・弁護士,0,,
 吉原祥子,吉原祥子,,full_name,nouti_housei,nouti_housei,,公益財団法人東京財団政策研究所 研究員・研究部門主任,0,,
 吉松組子,吉松組子,,full_name,zyuizi,zyuizi,,国立大学法人北海道大学,0,,
+名越涼子,名越涼子,,full_name,work,work,委員,フリーアナウンサー,2,2018-02-28,2018-03-20
 君嶋祐子,君嶋祐子,,full_name,sizai,sizai,,慶 應 義 塾 大 学 法 学 部 教 授 兼 大 学 院 法 学 研 究 科 教 授,0,,
 喜一,喜一,,full_name,seisaku/kanmi,seisaku/kanmi,,全日本糖化工業会 会長,0,,
 国見裕久,国見 裕久,国見,full_name,sizai,,委員,,1,2008-11-21,2008-11-21
 園田紘子,園田紘子,,full_name,zyuizi,zyuizi,,国立大学法人宮崎大学農学部獣医学科 准教授,0,,
 土肥一史,土肥一史,,full_name,sizai,,委員,,1,2008-12-12,2008-12-12
 坂真智子,坂真智子,,full_name,sizai,sizai,臨時委員,星 薬 科 大 学 薬 学 部 毒 性 学 研 究 室 教 授,6,2019-09-06,2021-05-27
+堀口正裕,堀口正裕,,full_name,work,work,委員,株式会社第一プログレス常務取締役,1,2018-02-28,2018-02-28
 堀本泰介,堀本泰介,,full_name,zyuizi,zyuizi,,国立大学法人東京大学大学院農学生命科学研究科 教授,0,,
 塚本篤士,塚本篤士,,full_name,zyuizi,zyuizi,,麻布大学獣医学部獣医学科 准教授,0,,
 増村健一,増村健一,,full_name,sizai,,臨時委員 / 専門委員 / 委員,,26,2020-06-23,2026-10-09
@@ -56,6 +70,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 増野和彦,増野和彦,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 夏目雅裕,夏目雅裕,,full_name,sizai,sizai,,国 立 大 学 法 人 東 京 農 工 大 学 名 誉 教 授,0,,
 多田敦子,多田敦子,,full_name,sizai,sizai,,国 立 医 薬 品 食 品 衛 生 研 究 所 食 品 添 加 物 部 第 一 室 長,0,,
+大分県,大分県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,農林水産部漁業管理課,0,,
 大島誠之助,大島誠之助,,full_name,other/pet_food,other/pet_food,,日本ペット栄養学会理事,0,,
 大木富雄,大木富雄,,full_name,other/pet_food,other/pet_food,,日本ペットフード株式会社常務取締役,0,,
 大森啓太郎,大森啓太郎,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学小金井動物救急医療セン,0,,
@@ -69,6 +84,8 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 安藤勲,安藤勲,,full_name,suitou_syukakuryo,,専門委員,,3,2008-08-08,2008-09-26
 安藤匡子,安藤匡子,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部獣医学科　准教,0,,
 宮原邦之,宮原邦之,,full_name,sizai,,臨時委員,,1,,
+宮城県,宮城県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,水産林政部水産業基盤整備課,0,,
+宮崎茂,宮崎茂,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,部長代行 内田　一成,0,,
 宮沢愛,宮澤愛,,full_name,zyuizi,zyuizi,,北海道農業共済組合十勝統括センター十勝北部支所陸別,0,,
 宮沢洋,宮澤洋,,full_name,2023_gyocen,2023_gyocen,,⼤分県企画振興部統計調査課⻑,0,,
 宮田増男,宮田増男,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
@@ -89,7 +106,10 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山村勝広,山村勝廣,,full_name,women_empowerment,women_empowerment,委員,全国農業会議所農地・組織対策部部長,3,2020-07-29,2020-10-14
 山根洋右,山根洋右,,full_name,sizai,,臨時委員,,1,,
 山田学,山田学,,full_name,zyuizi,zyuizi,,国立大学法人北海道国立大学機構,0,,
+山田敏之,山田敏之,,full_name,work,work,委員,こと京都株式会社代表取締役（京都・九条ねぎ）,2,2018-02-28,2018-03-20
 山野優子,山野優子,,full_name,sizai,,委員,,1,,
+岩手県,岩手県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,農林水産部水産振興課,0,,
+岩本俊樹,岩本俊樹,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,広島県 健康福祉局食品生活衛生課,0,,
 岩田浩幸,岩田浩幸,,full_name,sizai,sizai,,ク ロ ッ プ ラ イ フ ジ ャ パ ン 会 長,0,,
 島田武彦,島田武彦,,full_name,sizai,sizai,,国 立 研 究 開 発 法 人 農 業 ・ 食 品 産 業 技 術 総 合 研 究 機 構 果 樹 茶 業 研 究,0,,
 川口谷仁,川口谷仁,,full_name,work_kaizen,work_kaizen,,株式会社 Kalm 角山 代表取締役,0,,
@@ -97,24 +117,33 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 左近允巌,左近允巌,,full_name,zyuizi,zyuizi,,北里大学獣医学部 獣医学科 教授,0,,
 常盤俊大,常盤俊大,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学獣医学部獣医学科 准教授,0,,
 平沢裕子,平沢裕子,,full_name,sizai,sizai,,株 式 会 社 産 業 経 済 新 聞 社 東 京 本 社 文 化 部 記 者,0,,
+延與雄一郎,延與雄一郎,,full_name,work,work,委員,株式会社ノベルズ代表取締役（北海道・肉牛、酪農）,1,2018-03-20,2018-03-20
 彦坂晶子,彦坂晶子,,full_name,sizai,sizai,,国 立 大 学 法 人 千 葉 大 学 大 学 院 園 芸 学 研 究 院 先 端 園 芸 工 学 講 座 教 授,0,,
 徳永暁,德永暁,,full_name,zyuizi,zyuizi,,JASMINEどうぶつ総合医療センター　外科長,0,,
 徳永順子,徳永順子,,full_name,women_empowerment,women_empowerment,委員,福岡県みやま市農業委員会 会長,3,2020-07-29,2020-10-14
+徳田安伸,德田安伸,,full_name,work,work,委員,東京都立園芸高等学校統括校長,2,2018-02-28,2018-03-20
+悌子,悌子,,full_name,dai3sya,dai3sya,,ＮＰＯ法人水のフォルム理事長,0,,
 斎藤弘佳,齋藤弘佳,,full_name,sizai,sizai,,株 式 会 社 サ カ タ の タ ネ 常 務 執 行 役 員 国 内 営 業 本 部 長 兼 花 統 括 部 長,0,,
 斎藤正一郎,齋藤正一郎,,full_name,zyuizi,zyuizi,,国立大学法人東海国立大学機構岐阜大学,0,,
+新潟県,新潟県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,農林水産部水産課,0,,
 早山陽子,早山陽子,,full_name,zyuizi,zyuizi,,国立研究開発法人 農業・食品産業技術総合研究機構,0,,
 早苗,早苗,,full_name,seisaku/kanmi,seisaku/kanmi,,女子栄養大学短期大学部 教授,0,,
 星野有希,星野有希,,full_name,zyuizi,zyuizi,,国立大学法人岩手大学獣医学部 附属動物病院 准教授,0,,
 暁文,暁文,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,九州大学大学院法学研究院 教授,0,,
 曽田公輔,曽田公輔,,full_name,zyuizi,zyuizi,,鳥取大学農学部共同獣医学科 教授,0,,
 有江力,有江力,,full_name,sizai,sizai,,国 立 大 学 法 人 東 京 農 工 大 学 名 誉 教 授,0,,
+有田芳子,有田芳子,,full_name,sizai/siryou,sizai/siryou,,主婦連合会環境部長,0,,
 有里,有里,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,(一財)地域活性化センター フェロー・人材育成プロデューサー,0,,
+木谷善光氏,木谷善光氏,,full_name,seisaku/kazyu,seisaku/kazyu,,（補足説明）,0,,
+木谷真美氏,木谷真美氏,,full_name,seisaku/kazyu,seisaku/kazyu,,３．株式会社むそう商事 品質管理部,0,,
 本山直樹,本山直樹,,full_name,sizai,,委員,,1,,
 村田恵美,村田恵美,,full_name,sizai,,臨時委員,,1,,
 松井利康,松井利康,,full_name,zyuizi,zyuizi,,岡山理科大学 獣医学部 獣医学科 教授,0,,
 松藤寛,松藤寛,,full_name,sizai,sizai,,日 本 大 学 生 物 資 源 科 学 部 食 品 開 発 学 科 教 授,0,,
 柚木茂夫,柚木茂夫,,full_name,nouti_housei,nouti_housei,,一般社団法人全国農業会議所 相談役,0,,
+柴田詩織,柴田詩織,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,課長補佐 吉田　英治,0,,
 栁沢成江,栁澤成江,,full_name,zyuizi,zyuizi,,農林水産省動物検疫所北海道・東北 支所長,0,,
+栄一,榮一,,full_name,dai3sya,dai3sya,,十 文 字 学 園 女 子 大 学 教 授,0,,
 栗原竜也,栗原竜也,,full_name,suitou_syukakuryo,,専門委員,代理出席,3,2008-08-08,2008-09-26
 根岸寛光,根岸寛光,,full_name,sizai,,臨時委員,,1,,
 根本有希,根本有希,,full_name,zyuizi,zyuizi,,麻布大学 獣医学部 准教授,0,,
@@ -122,6 +151,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 桜井裕之,櫻井裕之,,full_name,sizai,sizai,,杏 林 大 学 医 学 部 薬 理 学 教 室 教 授,0,,
 梅本雅,梅本雅,,full_name,work_kaizen,work_kaizen,,株式会社ファーム・マネージメント・サポート 代表取締役,0,,
 梅田ゆみ,梅田ゆみ,,full_name,sizai,,委員 / 部会長,,21,2019-09-06,2024-12-16
+植松洋子,植松洋子,,full_name,sizai/siryou,sizai/siryou,,東京都健康安全研究センター食品化学部食品添加物研究科長,0,,
 椿茂雄,椿茂雄,,full_name,250609,250609,,株式会社匝瑳おひさま畑  共同代表取締役,0,,
 榊田みどり,榊田みどり,,full_name,women_empowerment,women_empowerment,委員,農業ジャーナリスト・明治大学客員教授,3,2020-07-29,2020-10-14
 橋本信一郎,橋本信一郎,,full_name,nikuyoukei_kentoukai,nikuyoukei_kentoukai,,株式会社ウェルファムフーズ,0,,
@@ -132,11 +162,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 泰一郎,泰一郎,,full_name,suitou_syukakuryo,suitou_syukakuryo,,国 立 大 学 法 人 東 京 農 工 大 学 大 学 院 農 学 研 究 院,0,,
 浅倉真吾,浅倉真吾,,full_name,zyuizi,zyuizi,,酪農学園大学獣医学群獣医学類 講師,0,,
 海野年弘,海野年弘,,full_name,zyuizi,zyuizi,,国立大学法人東海国立大学機構岐阜大学 応用生物科,0,,
+深沼光,深沼光,,full_name,work,work,委員,株式会社日本政策金融公庫総合研究所主席研究員,2,2018-02-28,2018-03-20
 淺木仁志,淺木仁志,,full_name,nikuyoukei_kentoukai,nikuyoukei_kentoukai,,一般社団法人日本食鳥協会 専務理事,0,,
 渡戸秀行,渡戸秀行,,full_name,sizai,,臨時委員,,1,,
 渡辺次郎,渡邉次郎,,full_name,shokuhin-youki,shokuhin-youki,,・環境委員長,0,,
+熊本県,熊本県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,農林水産部水産局水産振興課,0,,
 熊谷優子,熊谷優子,,full_name,zyuizi,zyuizi,,和洋女子大学 学長,0,,
 猪飼隆,猪飼隆,,full_name,sizai,,委員,,1,,
+瓜生裕幸,瓜生裕幸,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,部長代理 貴家　誠,0,,
 田中恵美,田中恵美,,full_name,zyuizi,zyuizi,,静岡県動物愛護センター 所長,0,,
 田中美有,田中美有,,full_name,zyuizi,zyuizi,,公立大学法人大阪　大阪公立大学大学院獣医学研究科,0,,
 田村健一,田村健一,,full_name,sizai,sizai,,国 立 研 究 開 発 法 人 農 業 ・ 食 品 産 業 技 術 総 合 研 究 機 構 畜 産 研 究 部 門,0,,
@@ -151,9 +184,12 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 石井綾乃,石井綾乃,,full_name,zyuizi,zyuizi,,ペテモどうぶつ医療センター相模原 行動診療科長,0,,
 石井雅久,石井雅久,,full_name,250609,250609,,国立研究開発法人  農業・食品産業技術総合研究機構  農村工学,0,,
 石原加奈子,石原加奈子,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学農学部 准教授,0,,
+石川県,石川県,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,農林水産部水産課,0,,
+石本綾子,石本綾子,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,専門員,0,,
 神田美知枝,神田美知枝,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 秋元里奈,秋元 里奈,秋元,full_name,zinnzai_kakuho/210601,,,株式会社ビビッドガーデン代表取締役社長,1,2021-05-21,2021-05-21
 秋山牧場,秋山牧場,,full_name,seisaku/eisei,seisaku/eisei,,代表,0,,
+秋田県美郷町,秋田県美郷町,,full_name,seisaku/nousin,seisaku/nousin,,町長,0,,
 稲垣照哉,稲垣照哉,,full_name,250609,250609,,一般社団法人全国農業会議所  専務理事,0,,
 竹内妙子,竹内妙子,,full_name,sizai,,臨時委員,,1,,
 笠井久会,笠井久会,,full_name,zyuizi,zyuizi,,国立大学法人北海道大学大学院水産科学研究院 教授,0,,
@@ -165,6 +201,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 精糖工業会,精糖工業会,,full_name,seisaku/kanmi,seisaku/kanmi,,会長,0,,
 細井戸大成,細井戸大成,,full_name,other/pet_food,other/pet_food,,社団法人日本獣医師会理事,0,,
 美谷島克宏,美谷島克宏,,full_name,sizai,sizai,,東 京 農 業 大 学 応 用 生 物 科 学 部 食 品 安 全 健 康 学 科 教 授,0,,
+臨時,臨時,,full_name,seisaku/nousin,seisaku/nousin,,委員,0,,
 臼井稔,臼井稔,,full_name,work_kaizen,work_kaizen,,一般社団法人全国農業協同組合中央会,0,,
 舟場正幸,舟場正幸,,full_name,sizai,sizai,,国 立 大 学 法 人 京 都 大 学 大 学 院 農 学 研 究 科 応 用 生 物 科 学 専 攻 教 授,0,,
 花井孝之,花井 孝之,花井,full_name,2023_gyocen,2023_gyocen,委員,静岡県経済産業部⽔産・海洋局⽔産振興課⻑ | Web 宮澤 洋 Web 行友 弥水産庁漁政部企画課課長 オブザーバー,1,2022-10-07,2022-10-07
@@ -183,6 +220,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 西田裕紀,西田 裕紀,西田,full_name,zinnzai_kakuho/210601,,,株式会社LifeLab代表取締役,1,2021-05-21,2021-05-21
 諸藤貴志,諸藤 貴志,諸藤,full_name,zinnzai_kakuho/210601,,,株式会社アグリメディア代表取締役,1,2021-05-21,2021-05-21
 谷晴世,谷晴世,,full_name,seisaku/kanmi,seisaku/kanmi,,松谷化学工業株式会社  代表取締役会長,0,,
+谷本尚史,谷本尚史,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,兵庫県 農政環境部農林水産局水産課,0,,
 谷本恵美子,谷本恵美子,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 赤松美紀,赤松美紀,,full_name,sizai,,臨時委員 / 委員 / 部会長,,13,2019-09-06,2023-03-15
 足利谷幸一,足利谷幸一,,full_name,shokuhin-youki,shokuhin-youki,,川崎市環境局生活環境部廃棄物政策担当課長,0,,
@@ -191,17 +229,22 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 道野英司,道野英司,,full_name,nikuyoukei_kentoukai,nikuyoukei_kentoukai,,公益社団法人日本食品衛生協会 常務理事,0,,
 遠藤なつ美,遠藤なつ美,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学農学部共同獣医学科　准教,0,,
 郷野智砂子,郷野智砂子,,full_name,sizai,sizai,,一 般 社 団 法 人 全 国 消 費 者 団 体 連 絡 会 事 務 局 長,0,,
+鄒碧珍,鄒碧珍,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,課長補佐 金丸　俊介,0,,
+里上綾乃氏,里上綾乃氏,,full_name,seisaku/kazyu,seisaku/kazyu,,４．株式会社イトーヨーカ堂 青果部,0,,
 野中最子,野中最子,,full_name,sizai,sizai,,国 産 飼 料 研 究 領 域 飼 料 作 物 先 端 育 種 グ ル ー プ 長,0,,
 野原宏,野原宏,,full_name,sizai,,委員,,1,2008-12-12,2008-12-12
 野田衛,野田衛,,full_name,nikuyoukei_kentoukai,nikuyoukei_kentoukai,,国立医薬品食品衛生研究所 客員研究員 兼 麻布大学 客員教授,0,,
+金子豊二,金子豊二,,full_name,sizai/siryou,sizai/siryou,,国立大学法人東京大学大学院農学生命科学研究科教授,0,,
 金庭俊之,金庭俊之,,full_name,sizai,,臨時委員,,1,,
 鈴木亮平,鈴木亮平,,full_name,zyuizi,zyuizi,,日本獣医生命科学大学獣医学部獣医学科 講師,0,,
 鈴木康規,鈴木康規,,full_name,zyuizi,zyuizi,,国立大学法人東京農工大学大学院農学研究院 准教授,0,,
-鈴木泰子,鈴木泰子,,full_name,women_empowerment work_kaizen,women_empowerment work_kaizen,委員,社会保険労務士法人リライアンス 代表社員 | 社会保険労務士法人リライアンス代表,3,2020-07-29,2020-10-14
+鈴木泰子,鈴木泰子,,full_name,women_empowerment work work_kaizen,women_empowerment work work_kaizen,委員,社会保険労務士法人リライアンス 代表社員 | 社会保険労務士法人リライアンス代表,5,2018-02-28,2020-10-14
+鋤柄卓夫,鋤柄卓夫,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,課長補佐 岸根　雅宏,0,,
 長野県長和町,長野県長和町,,full_name,nouson_kentokai/farm-village_meetting,nouson_kentokai/farm-village_meetting,,町長,0,,
 関牧場,関牧場,,full_name,seisaku/eisei,seisaku/eisei,,代表,0,,
 関田清司,関田清司,,full_name,sizai,,臨時委員,,2,2019-09-06,2020-02-06
 関真美子,関真美子,,full_name,zyuizi,zyuizi,,日本大学生物資源科学部獣医学科 専任講師,0,,
+雄次,雄次,,full_name,sizai/siryou,sizai/siryou,,独立行政法人農業･食品産業技術総合研究機構,0,,
 青木美紗,青木美紗,,full_name,women_empowerment,women_empowerment,委員,奈良女子大学研究院生活環境科学系講師,1,2020-10-14,2020-10-14
 青木邦夫,青木邦夫,,full_name,sizai,,臨時委員,,1,,
 順子,順子,,full_name,suitou_syukakuryo,suitou_syukakuryo,,元 国 立 大 学 法 人 東 京 大 学 大 学 院  教 授,0,,
@@ -212,9 +255,10 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 高橋史昭,髙橋史昭,,full_name,zyuizi,zyuizi,,北里大学獣医学部獣医学科 教授,0,,
 高橋雅,高橋雅,,full_name,zyuizi,zyuizi,,国立大学法人鹿児島大学共同獣医学部　准教授,0,,
 高野愛,高野愛,,full_name,zyuizi,zyuizi,,国立大学法人山口大学,0,,
-鬼武一夫,鬼武一夫,,full_name,other/pet_food,other/pet_food,,日本生活協同組合連合会安全政策推進室長,0,,
+鬼武一夫,鬼武一夫,,full_name,sizai/siryou other/pet_food,sizai/siryou other/pet_food,,日本生活協同組合連合会安全政策推進室長 | 日本生活協同組合連合会品質保証本部安全政策推進室長,0,,
 鬼頭鈞,鬼頭鈞,,full_name,sizai,,専門委員,,1,2008-12-12,2008-12-12
 鷲谷いづみ,鷲谷いづみ,,full_name,seisaku,seisaku,,東京大学大学院農学生命科学研究科教授,0,,
+黒石陽,黒石陽,,full_name,nov_oysters_survey_committee,nov_oysters_survey_committee,,京都府 農林水産部農林水産技術センター海洋センター,0,,
 kaihatu:三田,三田,三田,surname_only,kaihatu,,専門委員,,1,2026-10-08,2026-10-08
 kaihatu:中嶋,中嶋,中嶋,surname_only,kaihatu,,会長,,1,2026-10-08,2026-10-08
 kaihatu:内藤,内藤,内藤,surname_only,kaihatu,,委員,,1,2026-10-08,2026-10-08
@@ -344,9 +388,10 @@ seisaku:高島,髙島,髙島,surname_only,seisaku,,委員,,2,2019-09-06,2020-03-
 seisaku:高槻,高槻,高槻,surname_only,seisaku,,委員,,4,2022-09-29,2025-03-27
 seisaku:高橋,高橋,高橋,surname_only,seisaku,,委員,,1,2010-03-29,2010-03-29
 seisaku:高野,髙野,髙野,surname_only,seisaku,,委員 / 会長,,3,2019-07-08,2020-03-25
-service_kentou:助川正文,助川正文,助川正文,surname_only,service_kentou,,委員,,12,2008-03-27,2013-01-31
-service_kentou:安倍澄子,安倍澄子,安倍澄子,surname_only,service_kentou,,委員,,11,2008-03-27,2013-01-31
-service_kentou:椿広計,椿広計,椿広計,surname_only,service_kentou,,座長 / 委員,,12,2008-03-27,2013-01-31
+service_kentou:助川正文,助川正文,助川正文,surname_only,service_kentou,,委員,,17,2008-03-27,2016-10-06
+service_kentou:土屋隆裕,土屋隆裕,土屋隆裕,surname_only,service_kentou,,委員,,2,2016-02-02,2016-10-06
+service_kentou:安倍澄子,安倍澄子,安倍澄子,surname_only,service_kentou,,委員 / 座長,,16,2008-03-27,2016-10-06
+service_kentou:椿広計,椿広計,椿広計,surname_only,service_kentou,,座長 / 委員,,15,2008-03-27,2014-11-20
 sizai:井上隆信,井上隆信,井上隆信,surname_only,sizai,,委員,,1,2008-11-21,2008-11-21
 sizai:根岸寛光,根岸寛光,根岸寛光,surname_only,sizai,,委員,,1,2010-10-05,2010-10-05
 sizai:真柄泰基,眞柄泰基,眞柄泰基,surname_only,sizai,,委員,,1,2012-02-24,2012-02-24
@@ -378,12 +423,3 @@ suitou_syukakuryo:雨宮宏司,雨宮宏司,雨宮宏司,surname_only,suitou_syu
 suitou_syukakuryo:黒田栄喜,黒田栄喜,黒田栄喜,surname_only,suitou_syukakuryo,,委員 / 座長代理,,16,2009-03-11,2019-08-06
 women_empowerment:生部,生部,生部,surname_only,women_empowerment,,委員,,3,2020-07-29,2020-10-14
 work:|,|,|,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:三浦,三浦,三浦,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:丸田,丸田,丸田,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:名越,名越,名越,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:堀口,堀口,堀口,surname_only,work,,委員,,1,2018-02-28,2018-02-28
-work:山田,山田,山田,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:延與,延與,延與,surname_only,work,,委員,,1,2018-03-20,2018-03-20
-work:徳田,德田,德田,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:深沼,深沼,深沼,surname_only,work,,委員,,2,2018-02-28,2018-03-20
-work:鈴木,鈴木,鈴木,surname_only,work,,委員,,2,2018-02-28,2018-03-20

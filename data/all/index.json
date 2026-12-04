@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T16:51:29+00:00",
+  "generated_at": "2026-12-04T20:01:52+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -46,13 +46,13 @@
     "meetings": 19859,
     "documents": 173763,
     "pdfs_target": 132901,
-    "pdfs_fetched": 125423,
-    "pdfs_archived": 125423,
+    "pdfs_fetched": 131529,
+    "pdfs_archived": 131529,
     "subpages_fetched": 29183,
     "subpages_archived": 29183,
-    "texts": 154601,
-    "texts_archived": 154179,
-    "pdf_coverage_pct": 94.4
+    "texts": 160707,
+    "texts_archived": 160285,
+    "pdf_coverage_pct": 99.0
   },
   "agencies": [
     {
@@ -335,16 +335,16 @@
         "meetings": 1176,
         "documents": 10169,
         "pdfs_target": 8522,
-        "pdfs_fetched": 4382,
-        "pdfs_archived": 4382,
-        "pdf_coverage_pct": 51.4,
+        "pdfs_fetched": 8517,
+        "pdfs_archived": 8517,
+        "pdf_coverage_pct": 99.9,
         "pages": 138,
         "subpages_fetched": 643,
         "subpages_archived": 643,
-        "texts": 5025,
-        "texts_archived": 5025
+        "texts": 9160,
+        "texts_archived": 9160
       },
-      "last_fetched_at": "2026-12-04T16:32:57+00:00",
+      "last_fetched_at": "2026-12-04T20:01:14+00:00",
       "files": {
         "catalog_dir": "data/maff/catalog",
         "catalog_years": [
@@ -824,16 +824,16 @@
         "meetings": 9637,
         "documents": 88730,
         "pdfs_target": 65255,
-        "pdfs_fetched": 63199,
-        "pdfs_archived": 63199,
-        "pdf_coverage_pct": 96.8,
+        "pdfs_fetched": 65170,
+        "pdfs_archived": 65170,
+        "pdf_coverage_pct": 99.9,
         "pages": 399,
         "subpages_fetched": 19398,
         "subpages_archived": 19398,
-        "texts": 82594,
-        "texts_archived": 82594
+        "texts": 84565,
+        "texts_archived": 84565
       },
-      "last_fetched_at": "2026-12-04T16:50:05+00:00",
+      "last_fetched_at": "2026-12-04T19:24:33+00:00",
       "files": {
         "catalog_dir": "data/mhlw/catalog",
         "catalog_years": [
