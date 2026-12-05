@@ -2,92 +2,92 @@ meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendee
 singi_kinyu/base_tousin#9,singi_kinyu/base_tousin,,9,,2000-12-21,平成12年12月21日,,,,,,6,link,/singi/singi_kinyu/base_tousin.html
 singi_kinyu/base_gijiroku#9,singi_kinyu/base_gijiroku,,9,第9回 平成12年12月21日(木曜),2000-12-21,平成12年12月21日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#10,singi_kinyu/base_gijiroku,,10,第10回 平成13年1月29日(月曜),2001-01-29,平成13年1月29日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#11,singi_kinyu/base_gijiroku,,11,第11回 平成14年7月31日(水曜),2002-07-31,平成14年7月31日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#12,singi_kinyu/base_gijiroku,,12,第12回 平成14年9月5日(木曜),2002-09-05,平成14年9月5日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#13,singi_kinyu/base_gijiroku,,13,第13回 平成14年9月9日(月曜),2002-09-09,平成14年9月9日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#14,singi_kinyu/base_gijiroku,,14,第14回 平成14年9月30日(月曜),2002-09-30,平成14年9月30日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#15,singi_kinyu/base_gijiroku,,15,第15回 平成14年11月18日(月曜),2002-11-18,平成14年11月18日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#16,singi_kinyu/base_gijiroku,,16,第16回 平成14年12月20日(金曜),2002-12-20,平成14年12月20日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#17,singi_kinyu/base_gijiroku,,17,第17回 平成15年1月31日(金曜),2003-01-31,平成15年1月31日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#18,singi_kinyu/base_gijiroku,,18,第18回 平成16年3月17日(水曜),2004-03-17,平成16年3月17日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#19,singi_kinyu/base_gijiroku,,19,第19回平成17年2月2日(水曜),2005-02-02,平成17年2月2日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#20,singi_kinyu/base_gijiroku,,20,第20回平成18年9月6日(水曜),2006-09-06,平成18年9月6日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#21,singi_kinyu/base_gijiroku,,21,第21回平成19年1月30日(火曜),2007-01-30,平成19年1月30日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#22,singi_kinyu/base_gijiroku,,22,第22回平成20年2月8日(火曜),2008-02-08,平成20年2月8日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#23,singi_kinyu/base_gijiroku,,23,第23回 平成21年3月12日(木曜),2009-03-12,平成21年3月12日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#24,singi_kinyu/base_gijiroku,,24,第24回 平成21年7月29日(水曜),2009-07-29,平成21年7月29日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#25,singi_kinyu/base_gijiroku,,25,第25回 平成23年3月7日(月曜),2011-03-07,平成23年3月7日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#26,singi_kinyu/base_gijiroku,,26,第26回 平成24年1月27日(金曜),2012-01-27,平成24年1月27日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#27,singi_kinyu/base_gijiroku,,27,第27回 平成24年4月11日(水曜),2012-04-11,平成24年4月11日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#28,singi_kinyu/base_gijiroku,,28,第28回 平成24年7月4日(水曜),2012-07-04,平成24年7月4日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#29,singi_kinyu/base_gijiroku,,29,第29回 平成25年2月27日(水曜),2013-02-27,平成25年2月27日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#30,singi_kinyu/base_gijiroku,,30,第30回 平成25年6月5日(水曜),2013-06-05,平成25年6月5日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#31,singi_kinyu/base_gijiroku,,31,第31回 平成25年9月9日(月曜),2013-09-09,平成25年9月9日,,,,,,1,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#32,singi_kinyu/base_gijiroku,,32,第32回 平成26年2月24日(月曜),2014-02-24,平成26年2月24日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#33,singi_kinyu/base_gijiroku,,33,第33回 平成26年9月26日(金曜),2014-09-26,平成26年9月26日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#34,singi_kinyu/base_gijiroku,,34,第34回 平成27年3月3日(火曜),2015-03-03,平成27年3月3日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#35,singi_kinyu/base_gijiroku,,35,第35回 平成27年10月23日(金曜),2015-10-23,平成27年10月23日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#36,singi_kinyu/base_gijiroku,,36,第36回 平成28年2月8日(月曜),2016-02-08,平成28年2月8日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#37,singi_kinyu/base_gijiroku,,37,第37回 平成28年4月19日(火曜),2016-04-19,平成28年4月19日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#38,singi_kinyu/base_gijiroku,,38,第38回 平成29年3月3日(金曜),2017-03-03,平成29年3月3日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#39,singi_kinyu/base_gijiroku,,39,第39回 平成29年11月16日(木曜),2017-11-16,平成29年11月16日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#40,singi_kinyu/base_gijiroku,,40,第40回 平成30年10月17日(水曜),2018-10-17,平成30年10月17日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#41,singi_kinyu/base_gijiroku,,41,第41回 平成31年3月4日(月曜),2019-03-04,平成31年3月4日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#42,singi_kinyu/base_gijiroku,,42,第42回 令和元年9月25日(水曜),2019-09-25,令和元年9月25日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#43,singi_kinyu/base_gijiroku,,43,第43回 令和2年2月17日(月曜),2020-02-17,令和2年2月17日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#44,singi_kinyu/base_gijiroku,,44,第44回 令和2年9月11日(金曜),2020-09-11,令和2年9月11日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#45,singi_kinyu/base_gijiroku,,45,第45回 令和3年2月8日(月曜),2021-02-08,令和3年2月8日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#46,singi_kinyu/base_gijiroku,,46,第46回 令和3年6月25日(金曜),2021-06-25,令和3年6月25日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#47,singi_kinyu/base_gijiroku,,47,第47回 令和3年9月13日(月曜),2021-09-13,令和3年9月13日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#48,singi_kinyu/base_gijiroku,,48,第48回 令和3年11月22日(月曜),2021-11-22,令和3年11月22日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#49,singi_kinyu/base_gijiroku,,49,第49回 令和4年1月31日(月曜),2022-01-31,令和4年1月31日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#50,singi_kinyu/base_gijiroku,,50,第50回 令和4年9月30日(金曜),2022-09-30,令和4年9月30日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#51,singi_kinyu/base_gijiroku,,51,第51回 令和5年3月2日(木曜),2023-03-02,令和5年3月2日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#52,singi_kinyu/base_gijiroku,,52,第52回 令和6年2月19日(月曜),2024-02-19,令和6年2月19日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#53,singi_kinyu/base_gijiroku,,53,第53回 令和6年8月26日(月曜),2024-08-26,令和6年8月26日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#54,singi_kinyu/base_gijiroku,,54,第54回 令和7年2月19日(水曜),2025-02-19,令和7年2月19日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#55,singi_kinyu/base_gijiroku,,55,第55回 令和7年6月25日(水曜),2025-06-25,令和7年6月25日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#56,singi_kinyu/base_gijiroku,,56,第56回 令和8年2月3日(火曜),2026-02-03,令和8年2月3日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#57,singi_kinyu/base_gijiroku,,57,第57回 令和8年8月31日(月曜),2026-08-31,令和8年8月31日,,,,,,3,heading,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#11,singi_kinyu/base_gijiroku,,11,第11回 平成14年7月31日(水曜),2002-07-31,平成14年7月31日,16:06-17:55,,中央合同庁舎第四号館(11階)共用第一特別会議室 ○ 貝塚会長 それでは、時間が参りましたので、第11回金融審議会総会を開催させていただきます。,,,5,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#12,singi_kinyu/base_gijiroku,,12,第12回 平成14年9月5日(木曜),2002-09-05,平成14年9月5日,10:00-12:05,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 時間が参りましたので、第12回金融審議会総会・第2回金融分科会合同会合を開催いたします。,,,8,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#13,singi_kinyu/base_gijiroku,,13,第13回 平成14年9月9日(月曜),2002-09-09,平成14年9月9日,15:00-17:10,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 ただいまから、第13回金融審議会総会・第3回金融分科会合同会合を開催させていただきます。,,,13,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#14,singi_kinyu/base_gijiroku,,14,第14回 平成14年9月30日(月曜),2002-09-30,平成14年9月30日,14:00-15:35,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 ただいまから、第14回金融審議会総会を開催させていただきます。,,,6,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#15,singi_kinyu/base_gijiroku,,15,第15回 平成14年11月18日(月曜),2002-11-18,平成14年11月18日,10:34-12:02,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 ただいまから、金融審議会総会を開催させていただきます。皆様、ご多忙中のところご参集くださいましてありがとうございます。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#16,singi_kinyu/base_gijiroku,,16,第16回 平成14年12月20日(金曜),2002-12-20,平成14年12月20日,16:03-17:24,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 ただいまから、金融審議会第16回総会を開催させていただきます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#17,singi_kinyu/base_gijiroku,,17,第17回 平成15年1月31日(金曜),2003-01-31,平成15年1月31日,16:31-17:34,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 大藤企画課長 それでは、定刻になりましたので、ただいまから金融審議会総会・金融分科会合同会合を開催させていただきます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#18,singi_kinyu/base_gijiroku,,18,第18回 平成16年3月17日(水曜),2004-03-17,平成16年3月17日,11:02-12:34,,中央合同庁舎第4号館(9階)金融庁特別会議室 ○ 貝塚会長 それでは、時間がまいりましたので、第18回金融審議会総会及び第6回金融分科会会合の合同会合を開催いたします。,,,8,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#19,singi_kinyu/base_gijiroku,,19,第19回平成17年2月2日(水曜),2005-02-02,平成17年2月2日,10:04-11:18,,中央合同庁舎第4号館(9階)金融庁特別会議室 ○ 寺田調査室長 おはようございます。それでは、ただいまから金融審議会総会を開催させていただきます。,,,11,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#20,singi_kinyu/base_gijiroku,,20,第20回平成18年9月6日(水曜),2006-09-06,平成18年9月6日,14:01-14:51,,中央合同庁舎第4号館9階 金融庁特別会議室 ○貝塚会長 それでは、時間になりましたので、本日の第20回金融審議会総会を開催させて頂きます。,,,15,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#21,singi_kinyu/base_gijiroku,,21,第21回平成19年1月30日(火曜),2007-01-30,平成19年1月30日,12:30-13:08,,中央合同庁舎4号館9階金融庁特別会議室 ○桑原企画課長 それでは、12時半、定刻になりましたので、ただいまから金融審議会総会を開催させていただきます。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#22,singi_kinyu/base_gijiroku,,22,第22回平成20年2月8日(火曜),2008-02-08,平成20年2月8日,12:32-14:33,,中央合同庁舎第7号館13階 共用第一特別会議室 ○堀内会長 それでは、ただいまから第22回金融審議会総会、それから第10回金融分科会の合同会合を開催いたしたいと思います。,,,7,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#23,singi_kinyu/base_gijiroku,,23,第23回 平成21年3月12日(木曜),2009-03-12,平成21年3月12日,15:00-16:53,,中央合同庁舎第7号館13階 共用第一特別会議室 ○大森企画課長 新会長の選任までの間の進行役を務めさせていただきます。,,,5,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#24,singi_kinyu/base_gijiroku,,24,第24回 平成21年7月29日(水曜),2009-07-29,平成21年7月29日,10:01-11:42,,中央合同庁舎第7号館13階 共用第一特別会議室 ○田中会長 それでは、ただいまから第24回の金融審議会総会、そして第12回の金融分科会の合同会合を開催いたします。,,,6,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#25,singi_kinyu/base_gijiroku,,25,第25回 平成23年3月7日(月曜),2011-03-07,平成23年3月7日,17:00-18:55,,中央合同庁舎第7号館13階 共用第一特別会議室 ○小野企画課長 ただいまから第25回金融審議会総会・第13回金融分科会合同会合を開催させて頂きます。,,,8,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#26,singi_kinyu/base_gijiroku,,26,第26回 平成24年1月27日(金曜),2012-01-27,平成24年1月27日,17:30-18:45,,中央合同庁舎第7号館13階 共用第一特別会議室 ○吉野会長 それでは、ほぼ時間になりましたので、ただいまから第26回の金融審議会総会、それから、第14回の金融分科会の合同会合を開催させて頂きたいと思います。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#27,singi_kinyu/base_gijiroku,,27,第27回 平成24年4月11日(水曜),2012-04-11,平成24年4月11日,17:00-17:35,,中央合同庁舎第7号館13階 共用第一特別会議室 ○吉野会長 それでは自見大臣もお見えになりましたので、ただいまから第27回の金融審議会総会、そして第15回目の金融分科会の合同会合を開催させて頂きたいと思います。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#28,singi_kinyu/base_gijiroku,,28,第28回 平成24年7月4日(水曜),2012-07-04,平成24年7月4日,11:00-12:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○吉野会長 それでは、時間になりましたので、ただいまから第28回の金融審議会総会並びに第16回金融分科会合同会合を開催させて頂きたいと思います。,,,13,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#29,singi_kinyu/base_gijiroku,,29,第29回 平成25年2月27日(水曜),2013-02-27,平成25年2月27日,15:30-17:00,,中央合同庁舎第7号館13階 金融庁共用特別第一会議室 ○長谷川企画課長 定刻よりちょっと前ではございますが、委員の皆様全員おそろいでございますので、ただいまから第29回金融審議会総会を開催させて頂きます。,,,13,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#30,singi_kinyu/base_gijiroku,,30,第30回 平成25年6月5日(水曜),2013-06-05,平成25年6月5日,10:00-11:30,,中央合同庁舎第7号館13階 金融庁共用特別第一会議室 ○吉野会長 それでは、麻生大臣もご到着されましたので、ただいまから第30回金融審議会総会、第18回金融分科会合同会合を開催させていただきたいと思います。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#31,singi_kinyu/base_gijiroku,,31,第31回 平成25年9月9日(月曜),2013-09-09,平成25年9月9日,,,,,,4,heading,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#32,singi_kinyu/base_gijiroku,,32,第32回 平成26年2月24日(月曜),2014-02-24,平成26年2月24日,09:30-11:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○吉野会長 それでは、9時半になりましたので、ただいまから第32回金融審議会総会並びに第20回金融分科会合同会合を開催させていただきたいと思います。,,,5,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#33,singi_kinyu/base_gijiroku,,33,第33回 平成26年9月26日(金曜),2014-09-26,平成26年9月26日,10:30-12:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○吉野会長 それでは、麻生大臣もご到着になられましたので、ただいまから第33回金融審議会総会・第21回金融分科会合同会合を開催させていただきたいと思います。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#34,singi_kinyu/base_gijiroku,,34,第34回 平成27年3月3日(火曜),2015-03-03,平成27年3月3日,13:00-14:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○松尾企画課長 それでは、ただいまから、第34回金融審議会総会・第22回金融分科会合同会合を開催させていただきます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#35,singi_kinyu/base_gijiroku,,35,第35回 平成27年10月23日(金曜),2015-10-23,平成27年10月23日,10:30-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 (諮問書手交) (麻生大臣退室),,,11,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#36,singi_kinyu/base_gijiroku,,36,第36回 平成28年2月8日(月曜),2016-02-08,平成28年2月8日,10:30-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 (報告書手交) ○岩原会長,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#37,singi_kinyu/base_gijiroku,,37,第37回 平成28年4月19日(火曜),2016-04-19,平成28年4月19日,10:00-11:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 (諮問文手交) (福岡副大臣退室),,,7,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#38,singi_kinyu/base_gijiroku,,38,第38回 平成29年3月3日(金曜),2017-03-03,平成29年3月3日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○佐藤企画課長 それでは、定刻10時となりましたので、ただいまから、第38回金融審議会総会及び第26回金融分科会合同会合を開催させていただきます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#39,singi_kinyu/base_gijiroku,,39,第39回 平成29年11月16日(木曜),2017-11-16,平成29年11月16日,09:30-11:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 ○岩原会長 おはようございます。ただいまから、第39回金融審議会総会・第27回金融分科会合同会合を開催させていただきます。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#40,singi_kinyu/base_gijiroku,,40,第40回 平成30年10月17日(水曜),2018-10-17,平成30年10月17日,09:30-11:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 〇岩原会長 ただいまから、第40回金融審議会総会・第28回金融分科会合同会合を開催させていただきます。,,,13,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#41,singi_kinyu/base_gijiroku,,41,第41回 平成31年3月4日(月曜),2019-03-04,平成31年3月4日,14:30-16:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 ○長岡総務課長 それでは、お時間も参りましたので、ただいまから、第41回金融審議会総会・第29回金融分科会合同会合を開催させていただきます。本日は、皆様ご多用のところご参集いただきまして、誠にありがとうございます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#42,singi_kinyu/base_gijiroku,,42,第42回 令和元年9月25日(水曜),2019-09-25,令和元年9月25日,09:30-11:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 ○神田会長 それでは、定刻になりましたので、始めさせて頂きます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#43,singi_kinyu/base_gijiroku,,43,第43回 令和2年2月17日(月曜),2020-02-17,令和2年2月17日,13:30-15:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 ○神田会長 それでは、皆様方おそろいでございますので、始めさせて頂きます。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#44,singi_kinyu/base_gijiroku,,44,第44回 令和2年9月11日(金曜),2020-09-11,令和2年9月11日,14:30-16:00,,中央合同庁舎第7号館9階 905B会議室(オンライン会議) ○神田会長 それでは、定刻になりましたので、始めさせて頂きます。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#45,singi_kinyu/base_gijiroku,,45,第45回 令和3年2月8日(月曜),2021-02-08,令和3年2月8日,16:20-17:37,,中央合同庁舎第7号館9階 905B会議室(オンライン会議) ○野崎総務課長 少し遅くなりましたけれども、ただ今から、第45回金融審議会総会・第33回金融分科会合同会合を開催いたします。本日は、皆様御多用のところ、御参集頂きましてありがとうございます。,,,11,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#46,singi_kinyu/base_gijiroku,,46,第46回 令和3年6月25日(金曜),2021-06-25,令和3年6月25日,10:27-11:49,,中央合同庁舎第7号館9階 905B会議室(オンライン会議) 〇神田会長 おはようございます。予定の時間よりは少し早いのですけれども、皆様方おそろいですので、始めさせて頂きます。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#47,singi_kinyu/base_gijiroku,,47,第47回 令和3年9月13日(月曜),2021-09-13,令和3年9月13日,13:02-14:33,,中央合同庁舎第7号館9階 905B会議室(オンライン会議) ○神田会長 それでは、皆様方おそろいでございますので、始めさせて頂きます。ただ今から第47回目の金融審議会総会、そして第35回目の金融分科会との合同会合を開催させて頂きます。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#48,singi_kinyu/base_gijiroku,,48,第48回 令和3年11月22日(月曜),2021-11-22,令和3年11月22日,10:28-11:40,,中央合同庁舎第7号館9階 905B会議室(オンライン会議) ○神田会長 それでは、ただいまから第48回金融審議会総会・第36回金融分科会合同会合を開催いたします。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#49,singi_kinyu/base_gijiroku,,49,第49回 令和4年1月31日(月曜),2022-01-31,令和4年1月31日,13:00-14:15,,,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#50,singi_kinyu/base_gijiroku,,50,第50回 令和4年9月30日(金曜),2022-09-30,令和4年9月30日,13:30-15:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 ○神田会長 それでは、定刻になりましたので、始めさせて頂きたいと思います。ただ今から第50回金融審議会総会と第38回金融分科会の合同会合を開催いたします。,,,12,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#51,singi_kinyu/base_gijiroku,,51,第51回 令和5年3月2日(木曜),2023-03-02,令和5年3月2日,15:00-16:30,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○若原総務課長 それでは、定刻になりましたので、ただいまから、第51回金融審議会総会及び第39回の金融分科会の合同会合を開催いたします。,,,15,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#52,singi_kinyu/base_gijiroku,,52,第52回 令和6年2月19日(月曜),2024-02-19,令和6年2月19日,10:30-12:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神田会長 予定の時間になっておりますので始めさせて頂きます。ただいまから、第52回の金融審議会の総会と第40回の金融分科会との合同会合を開催させて頂きます。皆様方には、いつもお忙しいところを御参加頂きまして、誠にありがとうございます。,,,14,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#53,singi_kinyu/base_gijiroku,,53,第53回 令和6年8月26日(月曜),2024-08-26,令和6年8月26日,13:30-15:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神田会長 それでは、定刻になりましたので始めさせていただきます。ただいまから第53回の金融審議会総会、第41回の金融分科会の合同会合を開催させていただきます。皆様方には、いつも大変お忙しいところを御参加いただきまして、誠にありがとうございます。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#54,singi_kinyu/base_gijiroku,,54,第54回 令和7年2月19日(水曜),2025-02-19,令和7年2月19日,10:30-12:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○繁本総務課長 それでは、定刻になりましたので、ただいまから、第54回金融審議会総会、第42回の金融分科会の合同会合を開催いたします。,,,10,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#55,singi_kinyu/base_gijiroku,,55,第55回 令和7年6月25日(水曜),2025-06-25,令和7年6月25日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神作会長 おはようございます。それでは、定刻になりましたので、ただいまから第55回金融審議会総会・第43回金融分科会合同会合を開催いたします。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#56,singi_kinyu/base_gijiroku,,56,第56回 令和8年2月3日(火曜),2026-02-03,令和8年2月3日,09:30-11:05,(1)開会 / (2)挨拶 / (3)諮問事項にかかる報告 / (4)討議 / (5)閉会,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式,【委員】 / 神作裕之(会長)、岩下直行、翁百合(オンライン)、加藤貴仁、川口恭弘(オンライン)、河村芳彦、北尾早霧(オンライン)、河野康子(オンライン)、小林いずみ、小原成朗(オンライン)、佐古和恵、野澤康隆、星岳雄、松井智予、山本眞弓 / 【日本銀行】 / 服部企画局審議役 / 【金融庁】 / 伊藤長官、三好金融国際審議官、堀本総合政策局長、今野総合政策局総合政策課長、井上企画市場局長、新発田審議官、八幡審議官、山下参事官、繁本企画市場局総務課長、横山企画市場局信用制度参事官、齊藤企画市場局市場課長、小長谷企画市場局企業開示課長、西沖企画市場局総務課企画調査室長兼保険企画室長、石田監督局長、田部参事官、齋藤証券取引等監視委員会事務局長、野崎公認会計士・監査審査会事務局長 / 【財務省】 / 髙橋大臣官房信用機構課長,,14,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#57,singi_kinyu/base_gijiroku,,57,第57回 令和8年8月31日(月曜),2026-08-31,令和8年8月31日,13:00-15:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神作会長 それでは、定刻になりましたので、ただいまから、第57回金融審議会総会・第45回金融分科会の合同会合を開催いたします。,,,7,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_zidousya/zid_base#12,singi_zidousya/zid_base,,12,第12回 平成13年11月8日,2001-11-08,平成13年11月8日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
 singi_zidousya/zid_base#116,singi_zidousya/zid_base,,116,第116回 平成13年3月16日,2001-03-16,平成13年3月16日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
 singi_zidousya/zid_base#117,singi_zidousya/zid_base,,117,第117回 平成14年1月17日,2002-01-17,平成14年1月17日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#118,singi_zidousya/zid_base,,118,第118回 平成15年2月25日,2003-02-25,平成15年2月25日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#119,singi_zidousya/zid_base,,119,第119回 平成16年2月27日,2004-02-27,平成16年2月27日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#120,singi_zidousya/zid_base,,120,第120回 平成17年1月20日,2005-01-20,平成17年1月20日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#121,singi_zidousya/zid_base,,121,第121回 平成17年1月21日,2005-01-21,平成17年1月21日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#122,singi_zidousya/zid_base,,122,第122回 平成18年1月13日,2006-01-13,平成18年1月13日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#123,singi_zidousya/zid_base,,123,第123回 平成19年1月17日,2007-01-17,平成19年1月17日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#124,singi_zidousya/zid_base,,124,第124回 平成20年1月10日,2008-01-10,平成20年1月10日,,,,,,3,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#125,singi_zidousya/zid_base,,125,第125回 平成20年1月18日,2008-01-18,平成20年1月18日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#126,singi_zidousya/zid_base,,126,第126回 平成21年1月23日,2009-01-23,平成21年1月23日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#127,singi_zidousya/zid_base,,127,第127回 平成22年1月19日,2010-01-19,平成22年1月19日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#128,singi_zidousya/zid_base,,128,第128回 平成23年1月14日,2011-01-14,平成23年1月14日,,,,,,3,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#129,singi_zidousya/zid_base,,129,第129回 平成23年1月20日,2011-01-20,平成23年1月20日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#130,singi_zidousya/zid_base,,130,第130回 平成24年1月31日,2012-01-31,平成24年1月31日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#131,singi_zidousya/zid_base,,131,第131回 平成25年1月9日,2013-01-09,平成25年1月9日,,,,,,3,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#132,singi_zidousya/zid_base,,132,第132回 平成25年1月17日,2013-01-17,平成25年1月17日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#133,singi_zidousya/zid_base,,133,第133回 平成26年1月29日,2014-01-29,平成26年1月29日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#134,singi_zidousya/zid_base,,134,第134回 平成27年1月28日,2015-01-28,平成27年1月28日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#135,singi_zidousya/zid_base,,135,第135回 平成28年1月21日,2016-01-21,平成28年1月21日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#136,singi_zidousya/zid_base,,136,第136回 平成29年1月12日,2017-01-12,平成29年1月12日,,,,,,3,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#137,singi_zidousya/zid_base,,137,第137回 平成29年1月19日,2017-01-19,平成29年1月19日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#138,singi_zidousya/zid_base,,138,第138回 平成30年1月24日,2018-01-24,平成30年1月24日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#139,singi_zidousya/zid_base,,139,第139回 平成31年1月16日,2019-01-16,平成31年1月16日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#140,singi_zidousya/zid_base,,140,第140回 令和2年1月16日,2020-01-16,令和2年1月16日,,,,,,3,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#141,singi_zidousya/zid_base,,141,第141回 令和2年1月22日,2020-01-22,令和2年1月22日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#142,singi_zidousya/zid_base,,142,第142回 令和3年1月13日,2021-01-13,令和3年1月13日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#143,singi_zidousya/zid_base,,143,第143回 令和3年1月18日,2021-01-18,令和3年1月18日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#144,singi_zidousya/zid_base,,144,第144回 令和4年1月24日,2022-01-24,令和4年1月24日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#145,singi_zidousya/zid_base,,145,第145回 令和5年1月13日,2023-01-13,令和5年1月13日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#146,singi_zidousya/zid_base,,146,第146回 令和5年1月20日,2023-01-20,令和5年1月20日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#147,singi_zidousya/zid_base,,147,第147回 令和6年1月15日,2024-01-15,令和6年1月15日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#148,singi_zidousya/zid_base,,148,第148回 令和6年1月19日,2024-01-19,令和6年1月19日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#149,singi_zidousya/zid_base,,149,第149回 令和6年6月4日,2024-06-04,令和6年6月4日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#150,singi_zidousya/zid_base,,150,第150回 令和7年1月10日,2025-01-10,令和7年1月10日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#151,singi_zidousya/zid_base,,151,第151回 令和7年1月17日,2025-01-17,令和7年1月17日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#152,singi_zidousya/zid_base,,152,第152回 令和8年4月17日,2026-04-17,令和8年4月17日,,,,,,6,link+heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#153,singi_zidousya/zid_base,,153,第153回 令和8年4月30日,2026-04-30,令和8年4月30日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#118,singi_zidousya/zid_base,,118,第118回 平成15年2月25日,2003-02-25,平成15年2月25日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#119,singi_zidousya/zid_base,,119,第119回 平成16年2月27日,2004-02-27,平成16年2月27日,,,,,,8,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#120,singi_zidousya/zid_base,,120,第120回 平成17年1月20日,2005-01-20,平成17年1月20日,,,,,,12,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#121,singi_zidousya/zid_base,,121,第121回 平成17年1月21日,2005-01-21,平成17年1月21日,,,,,,6,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#122,singi_zidousya/zid_base,,122,第122回 平成18年1月13日,2006-01-13,平成18年1月13日,14:00-16:20,,中央合同庁舎第4号館 共用第二特別会議室 【倉澤会長】 私の時計で定刻1分半前でございますけれども、ご出席の予定の委員の先生方には皆様お集まりいただきましたので、ただいまから第122回自動車損害賠償責任保険審議会を開催いたします。,,,14,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#123,singi_zidousya/zid_base,,123,第123回 平成19年1月17日,2007-01-17,平成19年1月17日,10:00-12:23,,中央合同庁舎第四号館 共用第二特別会議室 【倉澤会長】 それでは、定刻がまいりましたので、ただいまより第123回自動車損害賠償責任保険審議会を開催いたします。,,,16,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#124,singi_zidousya/zid_base,,124,第124回 平成20年1月10日,2008-01-10,平成20年1月10日,14:00-16:00,,中央合同庁舎第7号館西館13階 共用第一特別会議室 【保井保険課長】 私、金融庁監督局保険課長の保井でございます。本日はご参集いただきまして、まことにありがとうございます。御礼申し上げます。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#125,singi_zidousya/zid_base,,125,第125回 平成20年1月18日,2008-01-18,平成20年1月18日,10:00-11:30,,中央合同庁舎第7号館西館13階 共用第一特別会議室 【保井保険課長】 おはようございます。時間となりましたが、委員各位におかれましては、本日冒頭、報道機関によるカメラ撮りがあることについてご了承いただければと存じます。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#126,singi_zidousya/zid_base,,126,第126回 平成21年1月23日,2009-01-23,平成21年1月23日,14:00-16:00,,中央合同庁舎第7号館西館13階 共用第一特別会議室 【山下会長】 それでは、定刻でございますので、ただいまより第126回自動車損害賠償責任保険審議会を開催したいと思います。本日はご多用のところお集まりいただきまして、改めて御礼申し上げます。,,,13,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#127,singi_zidousya/zid_base,,127,第127回 平成22年1月19日,2010-01-19,平成22年1月19日,10:00-12:00,,中央合同庁舎第7号館西館12階 共用第2特別会議室 【山下会長】 それでは、時間がまいりましたので、ただいまより第127回自動車損害賠償責任保険審議会を開催いたします。本日はご多忙のところお集まりいただきまして、ありがとうございます。,,,15,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#128,singi_zidousya/zid_base,,128,第128回 平成23年1月14日,2011-01-14,平成23年1月14日,10:00-12:00,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【山下会長】 それでは、時間がまいりましたので、ただいまより第128回自動車損害賠償責任保険審議会を開催いたします。本日はご多用のところお集まりいただきまして、まことにありがとうございます。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#129,singi_zidousya/zid_base,,129,第129回 平成23年1月20日,2011-01-20,平成23年1月20日,10:00-11:00,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【山下会長】 それでは、若干早いのですがおそろいでございますので、ただいまより第129回自動車損害賠償責任保険審議会を開催いたします。,,,12,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#130,singi_zidousya/zid_base,,130,第130回 平成24年1月31日,2012-01-31,平成24年1月31日,16:30-18:30,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【小原課長】 それでは時間がまいりましたので、ただいまより第130回自動車損害賠償責任保険審議会を開催いたします。本日は、ご多忙のところご参集いただきまして、改めて御礼を申し上げます。,,,12,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#131,singi_zidousya/zid_base,,131,第131回 平成25年1月9日,2013-01-09,平成25年1月9日,09:30-11:30,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、時間が参りましたので、ただいまより、第131回自動車損害賠償責任保険審議会を開催したいと思います。本日は、ご多忙のところご参集いただきまして、誠にありがとうございます。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#132,singi_zidousya/zid_base,,132,第132回 平成25年1月17日,2013-01-17,平成25年1月17日,10:00-11:00,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、時間となりましたので、ただいまより、第132回自動車損害賠償責任保険審議会を開催いたします。本日は、ご多忙のところご出席いただきまして、誠にありがとうございます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#133,singi_zidousya/zid_base,,133,第133回 平成26年1月29日,2014-01-29,平成26年1月29日,10:00-12:00,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、おそろいのようなので始めたいと思いますが。133回の自動車損害賠償責任保険審議会となりますが、本日はご多用のところご出席いただきまして、ありがとうございます。,,,12,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#134,singi_zidousya/zid_base,,134,第134回 平成27年1月28日,2015-01-28,平成27年1月28日,10:00-11:30,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、時間がまいりましたので、134回になりますけれども、自動車損害賠償責任保険審議会を開催いたします。本日はご多忙のところご参集いただきまして、ありがとうございます。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#135,singi_zidousya/zid_base,,135,第135回 平成28年1月21日,2016-01-21,平成28年1月21日,09:00-11:00,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、時間が参りましたので、ただいまから第135回自動車損害賠償責任保険審議会を開催いたします。,,,12,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#136,singi_zidousya/zid_base,,136,第136回 平成29年1月12日,2017-01-12,平成29年1月12日,10:00-11:15,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、定刻になりましたので、136回になりますけれども、自動車損害賠償責任保険審議会を開催いたしたいと思います。本日は、非常に多忙の中ご出席いただきましてありがとうございます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#137,singi_zidousya/zid_base,,137,第137回 平成29年1月19日,2017-01-19,平成29年1月19日,10:00-10:45,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【落合会長】 それでは、定刻になりましたので、137回の自動車損害賠償責任保険審議会を開催いたしたいと思います。本日は、大変ご多忙の中ご出席いただきまして、まことにありがとうございます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#138,singi_zidousya/zid_base,,138,第138回 平成30年1月24日,2018-01-24,平成30年1月24日,10:00-11:20,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【岡田課長】 おはようございます。それでは、時間が参りましたので、ただいまより第138回自動車損害賠償責任保険審議会を開催いたします。本日は、ご多忙のところご参集いただきまして、改めて御礼申し上げます。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#139,singi_zidousya/zid_base,,139,第139回 平成31年1月16日,2019-01-16,平成31年1月16日,10:00-11:30,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【藤田会長】 それでは、時間が参りましたので、ただいまより第139回自動車損害賠償責任保険審議会を開催いたします。本日は、ご多忙のところご参集いただきまして、改めて御礼申し上げます。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#140,singi_zidousya/zid_base,,140,第140回 令和2年1月16日,2020-01-16,令和2年1月16日,10:00-11:30,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【藤田会長】 まだ若干時間に余裕があるのですが、全ての委員がお揃いになっていたので、ただいまより第140回自動車損害賠償責任保険審議会を開催いたします。本日はご多忙のところご参集いただきまして、改めて御礼申し上げます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#141,singi_zidousya/zid_base,,141,第141回 令和2年1月22日,2020-01-22,令和2年1月22日,10:00-10:50,,中央合同庁舎第7号館西館13階 共用第1特別会議室 【藤田会長】 それでは、若干定刻より早いですけれども、全ての委員がそろわれましたので、ただいまより第141回自動車損害賠償責任保険審議会を開催いたします。本日は、ご多忙のところご参集いただきまして、改めて御礼申し上げます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#142,singi_zidousya/zid_base,,142,第142回 令和3年1月13日,2021-01-13,令和3年1月13日,10:00-11:30,,中央合同庁舎第7号館西館9階905B共用会議室 【藤田会長】 それでは、時間が参りましたので、ただいまから第142回自動車損害賠償責任保険審議会を開催いたします。本日は御多忙のところ御参集いただきまして、改めて御礼申し上げます。 既に当審議会の公開ルールについての資料をメールでお送りしておりますが、新型コロナウイルス感染症対策の観点から、オンラインでの開催とし、一般傍聴はなしとさせていただいております。また、メディアの関係者の方々は、金融庁内の別室にて傍聴いただいております。議事録は通常どおり作成の上、金融庁ホームページで公開させていただく予定ですので、よろしくお願いいたします。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#143,singi_zidousya/zid_base,,143,第143回 令和3年1月18日,2021-01-18,令和3年1月18日,16:00-18:00,,中央合同庁舎第7号館西館9階 905B共用会議室 【藤田会長】 それでは、定刻となりましたので、ただいまより第143回自動車損害賠償責任保険審議会を開催いたします。本日は御多忙のところ御参集いただきまして、改めて御礼申し上げます。 お手元に当審議会のルールについての資料をメールで送付させていただいておりますが、新型コロナウイルス感染症対策の観点から、オンラインでの開催とし、一般傍聴はなしとさせていただいております。また、メディアの関係者の方々は金融庁内の別室にて傍聴いただいております。 議事録は通常どおり作成の上、金融庁ホームページで公開させていただく予定ですので、よろしくお願いいたします。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#144,singi_zidousya/zid_base,,144,第144回 令和4年1月24日,2022-01-24,令和4年1月24日,16:00-18:30,,オンライン開催 【藤田会長】 それでは、時間が参りましたので、ただいまより第144回自動車損害賠償責任保険審議会を開催いたします。本日は御多忙のところ御参集いただきまして、改めて御礼申し上げます。 既に当審議会の公開ルールについての資料をメールでお送りしておりますが、新型コロナウイルス感染症対策の観点から、オンラインでの開催として、一般傍聴はなしとさせていただいております。また、メディアの関係者の方々は金融庁内の別室にて傍聴いただいております。 議事録は、通常どおり作成の上、金融庁ホームページで公開させていただく予定ですので、よろしくお願いいたします。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#145,singi_zidousya/zid_base,,145,第145回 令和5年1月13日,2023-01-13,令和5年1月13日,15:00-17:00,,オンライン開催 【藤田会長】 それでは、時間が参りましたので、ただいまから第145回自動車損害賠償責任保険審議会を開催いたします。,,,10,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#146,singi_zidousya/zid_base,,146,第146回 令和5年1月20日,2023-01-20,令和5年1月20日,15:00-15:40,,オンライン開催 【藤田会長】 それでは、定刻となりましたので、ただいまより第146回自動車損害賠償責任保険審議会を開催いたします。本日は御多忙のところ御参集いただきまして、改めて御礼申し上げます。,,,8,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#147,singi_zidousya/zid_base,,147,第147回 令和6年1月15日,2024-01-15,令和6年1月15日,10:00-12:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第147回自動車損害賠償責任保険審議会を開催いたします。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#148,singi_zidousya/zid_base,,148,第148回 令和6年1月19日,2024-01-19,令和6年1月19日,10:00-10:40,,中央合同庁舎第7号館 13階 共用第1特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第148回自動車損害賠償責任保険審議会を開催いたします。,,,9,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#149,singi_zidousya/zid_base,,149,第149回 令和6年6月4日,2024-06-04,令和6年6月4日,12:00-13:00,自賠責保険における経費の計算方法等について【藤田会長】それでは、時間が参りましたので、ただいまより第149回自動車損害賠償責任保険審議会を開催いたします。委員の皆様におかれましては、御多忙のところ御参集いただきまして、御礼申し上げます。皆様には御案内のとおり、自賠責保険は、交通事故被害者の保護を目的として、自動車ユーザー等に加入が義務づけられる公共性の高い強制保険でございます。そのため、契約者が負担する自賠責保険料は、自動車損害賠償保障法において、「適正な原価を償う範囲内でできる限り低いものでなければならない」と規定されており、これはいわゆる「ノーロス・ノープロフィットの原則」と呼ばれているものです。「ノーロス・ノープロフィットの原則」は、保険金支払いに充てられる保険料である純保険料はもとより、保険会社の経費に充てられる保険料である社費や代理店の経費に充てられる保険料である代理店手数料にも適用されます。社費や代理店保険料を含めて、本審議会で自賠責保険料の改定の審議を行っておりますが、この元となる保険会社の経費の計算方法等については、2012年以降見直しが行われておりません。その一方で、この間にデジタル化の進展等による環境の変化も認められるところです。自動車ユーザー等が支払う自賠責保険料の水準に影響する経費の計算方法は、可能な限り実態に合ったものであることが極めて重要であるところ、本日は委員の皆様に、現在の計算方法を見直す必要があるか、見直すのであれば、どのように進めるのがよいかといった点などについて御議論いただきたく、定例のタイミングとは異なりますが、自賠責審議会を開催させていただきました。本件の詳細につきましては、事務局及び日本損害保険協会から御説明いたしますが、委員の皆様には忌憚のない御意見を頂戴したいと考えておりますので、どうかよろしくお願いいたします。さて、本日は、なるべく多くの委員が参加いただけるよう、オンライン会議での開催とさせていただきました。会議の模様はウェブ上でライブ中継をさせていただいておりますので、どうぞよろしくお願いいたします。議事録は通常どおり作成の上、金融庁ホームページで後日公開させていただく予定です。本日、長島委員、寺田委員、細川昭子委員、細川秀一委員におきましては、所用のため、御欠席となります。波多江委員におかれましては、所用により13時にて退出されることとなっております。また、長島委員におかれましては、代理として全国共済農業協同組合連合会常務理事の深井様にお越しいただいております。一言御挨拶をお願いいたします。【長島委員代理(深井)】深井です。今日はよろしくお願いいたします。【藤田会長】どうかよろしくお願いいたします。ここで、カメラ撮りの方は御退出いただきますようお願いいたします。(プレス退室)【藤田会長】それでは、事務局及び日本損害保険協会より御説明いただき、委員の皆様から御意見、御質疑をいただきたいと思います。まず、事務局の三浦保険課長、よろしくお願いいたします。,オンライン開催,,,7,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#150,singi_zidousya/zid_base,,150,第150回 令和7年1月10日,2025-01-10,令和7年1月10日,14:00-15:20,,中央合同庁舎第7号館 12階 共用第2特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第150回自動車損害賠償責任保険審議会を開始いたします。,,,6,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#151,singi_zidousya/zid_base,,151,第151回 令和7年1月17日,2025-01-17,令和7年1月17日,15:00-16:20,,中央合同庁舎第7号館 12階 共用第2特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第151回自動車損害賠償責任保険審議会を開催いたします。,,,11,heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#152,singi_zidousya/zid_base,,152,第152回 令和8年4月17日,2026-04-17,令和8年4月17日,16:00-18:05,,中央合同庁舎第7号館 12階 共用第2特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第152回自動車損害賠償責任保険審議会を開催いたします。委員の皆様におかれましては、御多忙のところ御参集いただきまして、御礼申し上げます。,,,10,link+heading+pdf,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#153,singi_zidousya/zid_base,,153,第153回 令和8年4月30日,2026-04-30,令和8年4月30日,14:00-16:00,,中央合同庁舎第7号館 12階 共用第2特別会議室 ※オンライン併用 【藤田会長】 それでは、時間が参りましたので、ただいまより第153回自動車損害賠償責任保険審議会を開催いたします。委員の皆様におかれましては、御多忙のところ御参集いただきまして、御礼申し上げます。本日もどうかよろしくお願いいたします。,,,14,heading+pdf,/singi/singi_zidousya/zid_base.html
 soff#1,soff,,1,第1回 平成16年8月6日開催分,2004-08-06,平成16年8月6日,,,,,,3,heading,/singi/soff/index.html
 soff#2,soff,,2,第2回 平成18年9月12日開催分,2006-09-12,平成18年9月12日,,,,,,5,heading,/singi/soff/index.html
 soff#3,soff,,3,第3回 平成18年10月17日開催分,2006-10-17,平成18年10月17日,,,,,,4,heading,/singi/soff/index.html
@@ -122,28 +122,28 @@ soff#31,soff,,31,第31回 令和5年8月30日開催分,2023-08-30,令和5年8月
 soff#32,soff,,32,第32回 令和6年9月2日開催分,2024-09-02,令和6年9月2日,,,,,,1,heading,/singi/soff/index.html
 soff#33,soff,,33,第33回 令和7年9月4日開催分,2025-09-04,令和7年9月4日,,,,,,1,heading,/singi/soff/index.html
 soff#34,soff,,34,第34回 令和8年9月2日開催分,2026-09-02,令和8年9月2日,,,,,,1,heading,/singi/soff/index.html
-kinyukiki#1,kinyukiki,,1,第1回 平成15年5月17日開催分,2003-05-17,平成15年5月17日,,,,,,3,heading,/singi/kinyukiki/index.html
-kinyukiki#2,kinyukiki,,2,第2回 平成15年11月29日開催分,2003-11-29,平成15年11月29日,,,,,,3,heading,/singi/kinyukiki/index.html
+kinyukiki#1,kinyukiki,,1,第1回 平成15年5月17日開催分,2003-05-17,平成15年5月17日,18:30-19:00,| : | 議題1 金融危機対応会議の法令上の位置づけについて(説明事項) 議題2 金融危機対応会議会議規定(決定事項) 議題3 預金保険法102条第1項に基づき、りそな銀行について同項1号に定める措置を講ずる必要がある旨の認定を行うことについて(諮問事項),| : | 官邸大会議室 3. 出席議員 | : | 議長 小泉 純一郎 内閣総理大臣 議員 福田 康夫 内閣官房長官 同 平沼 赳夫 財務大臣臨時代理 同 竹中 平蔵 金融担当大臣 同 福井 俊彦 日本銀行総裁 同 高木 祥吉 金融庁長官,,,13,heading+pdf,/singi/kinyukiki/index.html
+kinyukiki#2,kinyukiki,,2,第2回 平成15年11月29日開催分,2003-11-29,平成15年11月29日,21:00-21:20,| : | 議題「 預金保険法(昭和46年法律第34号)第102条第1項に基づき、株式会社足利銀行について同項第3号に定める措置を講ずる必要がある旨の認定を行うことについて」(諮問事項),| : | 官邸大会議室 3. 出席議員 | : | 議長 小泉 純一郎 内閣総理大臣 議員 福田 康夫 内閣官房長官 同 竹中 平蔵 金融担当大臣 同 谷垣 禎一 財務大臣 同 福井 俊彦 日本銀行総裁 同 高木 祥吉 金融庁長官,,,11,heading+pdf,/singi/kinyukiki/index.html
 ai_2026#1,ai_2026,,1,第1回 令和8年11月24日開催,2026-11-24,令和8年11月24日,10:30-12:30,,中央合同庁舎第7号館 12階 共用第2特別会議室(オンライン併用),,https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html,51,heading+page,/singi/ai_2026/index.html /singi/ai_2026/shiryou/20261124.html
-kabushikishijoukouzou#1,kabushikishijoukouzou,,1,第1回 令和8年11月13日開催,2026-11-13,令和8年11月13日,,,,,,1,heading,/singi/kabushikishijoukouzou/index.html
+kabushikishijoukouzou#1,kabushikishijoukouzou,,1,第1回 令和8年11月13日開催,2026-11-13,令和8年11月13日,,,,,,4,heading,/singi/kabushikishijoukouzou/index.html
 digital_2026#1,digital_2026,,1,第1回 令和8年10月20日開催,2026-10-20,令和8年10月20日,15:00-17:00,,中央合同庁舎第7号館 12階 共用第2特別会議室(オンライン併用),,https://www.fsa.go.jp/singi/digital_2026/shiryo/20261020.html,55,heading+page,/singi/digital_2026/index.html /singi/digital_2026/gizi/261020.html /singi/digital_2026/shiryo/20261020.html
 digital_2026#2,digital_2026,,2,第2回 令和8年11月2日開催,2026-11-02,令和8年11月2日,10:00-12:00,,中央合同庁舎第7号館 12階 共用第2特別会議室(オンライン併用),,https://www.fsa.go.jp/singi/digital_2026/shiryo/20261102.html,53,heading+page,/singi/digital_2026/index.html /singi/digital_2026/shiryo/20261102.html
 digital_2026#3,digital_2026,,3,第3回 令和8年11月26日開催,2026-11-26,令和8年11月26日,15:00-17:00,,中央合同庁舎第7号館 12階 共用第2特別会議室(オンライン併用),,https://www.fsa.go.jp/singi/digital_2026/shiryo/20261126.html,53,heading+page,/singi/digital_2026/index.html /singi/digital_2026/shiryo/20261126.html
-tajusaimukondankai#1,tajusaimukondankai,,1,第1回 令和8年10月28日開催,2026-10-28,令和8年10月28日,,,,,,3,heading,/singi/tajusaimukondankai/index.html
-ai_onchain#1,ai_onchain,,1,第1回 令和8年9月30日開催,2026-09-30,令和8年9月30日,,,,,,4,heading,/singi/ai_onchain/index.html
-riskmanagement#1,riskmanagement,,1,第1回 令和7年12月10日開催,2025-12-10,令和7年12月10日,,,,,,2,heading,/singi/riskmanagement/index.html
-riskmanagement#2,riskmanagement,,2,第2回 令和8年2月10日開催,2026-02-10,令和8年2月10日,,,,,,2,heading,/singi/riskmanagement/index.html
+tajusaimukondankai#1,tajusaimukondankai,,1,第1回 令和8年10月28日開催,2026-10-28,令和8年10月28日,,,,,,16,heading,/singi/tajusaimukondankai/index.html
+ai_onchain#1,ai_onchain,,1,第1回 令和8年9月30日開催,2026-09-30,令和8年9月30日,14:00-15:00,(1)開会 / (2)関係省庁等報告 / (3)討議 / (4)閉会,中央合同庁舎第7号館 13階 共用第1特別会議室,【メンバー等(金融庁除く)】 / 片山内閣府特命担当大臣(金融)(座長)、谷川内閣府副大臣、根本内閣府大臣政務官、宇井理人、大槻奈那、神田秀樹、鈴木智佳子、根本直子、野崎浩成、森下哲朗、蓮井統括官(デジタル庁)、阿久澤局長(財務省)、緒方局長(財務省)、神山理事(日本銀行)、黒澤企画委員長(全国銀行協会) / 【金融庁】 / 堀本資産運用・保険監督局長、井上企画市場局長、島崎審議官、飯塚審議官、中川総務課長、安富暗号資産・ステーブルコイン課長、齊藤市場課長、横山信用課長,,6,heading+pdf,/singi/ai_onchain/index.html
+riskmanagement#1,riskmanagement,,1,第1回 令和7年12月10日開催,2025-12-10,令和7年12月10日,,,,,,7,heading,/singi/riskmanagement/index.html
+riskmanagement#2,riskmanagement,,2,第2回 令和8年2月10日開催,2026-02-10,令和8年2月10日,,,,,,7,heading,/singi/riskmanagement/index.html
 riskmanagement#3,riskmanagement,,3,第3回 令和8年3月24日開催,2026-03-24,令和8年3月24日,,,,,,2,heading,/singi/riskmanagement/index.html
-revision_corporategovernance#1,revision_corporategovernance,,1,第1回 令和7年10月21日開催,2025-10-21,令和7年10月21日,,,,,,3,heading,/singi/revision_corporategovernance/index.html
-revision_corporategovernance#2,revision_corporategovernance,,2,第2回 令和8年2月26日開催,2026-02-26,令和8年2月26日,,,,,,3,heading,/singi/revision_corporategovernance/index.html
-revision_corporategovernance#3,revision_corporategovernance,,3,第3回 令和8年4月3日開催,2026-04-03,令和8年4月3日,,,,,,3,heading,/singi/revision_corporategovernance/index.html
-ai_forum#1,ai_forum,,1,第1回 令和7年6月18日開催,2025-06-18,令和7年6月18日,,,,,,4,heading,/singi/ai_forum/index.html
+revision_corporategovernance#1,revision_corporategovernance,,1,第1回 令和7年10月21日開催,2025-10-21,令和7年10月21日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【翁座長】 それでは、ただいまより、コーポレートガバナンス・コードの改訂に関する有識者会議第1回会合を開催いたします。皆様、御多用のところ御参加いただきまして、誠にありがとうございます。,,,12,heading+pdf,/singi/revision_corporategovernance/index.html
+revision_corporategovernance#2,revision_corporategovernance,,2,第2回 令和8年2月26日開催,2026-02-26,令和8年2月26日,09:30-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【翁座長】 少し定刻よりは早いですけれども、ただいまより「コーポレートガバナンス・コードの改訂に関する有識者会議」第2回会合を開催いたします。皆様御多用のところ、御参加いただきまして、誠にありがとうございます。,,,11,heading+pdf,/singi/revision_corporategovernance/index.html
+revision_corporategovernance#3,revision_corporategovernance,,3,第3回 令和8年4月3日開催,2026-04-03,令和8年4月3日,15:00-17:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【翁座長】 少し早いですけれども、皆様おそろいになりましたので、ただいまからコーポレートガバナンス・コードの改訂に関する有識者会議第3回会合を開催いたします。皆様御多用のところ、御参加いただきまして、誠にありがとうございます。,,,7,heading+pdf,/singi/revision_corporategovernance/index.html
+ai_forum#1,ai_forum,,1,第1回 令和7年6月18日開催,2025-06-18,令和7年6月18日,14:00-16:30,,オンライン,「金融庁 AI官民フォーラム」(第1回)参加者一覧 / ## 事務局説明,,8,heading+pdf,/singi/ai_forum/index.html
 ai_forum#2,ai_forum,,2,第2回 令和7年9月18日開催,2025-09-18,令和7年9月18日,16:15-18:15,,オンライン,,https://www.fsa.go.jp/singi/ai_forum/siryou/20250912.html,611,heading+page,/singi/ai_forum/index.html /singi/ai_forum/gijiyoshi/20251024.html /singi/ai_forum/siryou/20250912.html
 ai_forum#3,ai_forum,,3,第3回 令和7年11月5日開催,2025-11-05,令和7年11月5日,10:00-12:00,,オンライン,,https://www.fsa.go.jp/singi/ai_forum/siryou/20251028.html,54,heading+page,/singi/ai_forum/index.html /singi/ai_forum/gijiyoshi/20251112.html /singi/ai_forum/siryou/20251028.html
 ai_forum#4,ai_forum,,4,第4回 令和7年12月23日開催,2025-12-23,令和7年12月23日,15:00-17:00,,オンライン,,https://www.fsa.go.jp/singi/ai_forum/siryou/20251218.html,54,heading+page,/singi/ai_forum/index.html /singi/ai_forum/gijiyoshi/20260122.html /singi/ai_forum/siryou/20251218.html
-nisa_kaigi#1,nisa_kaigi,,1,第1回 令和7年4月3日開催,2025-04-03,令和7年4月3日,,,,,,3,heading,/singi/nisa_kaigi/index.html
-nisa_kaigi#2,nisa_kaigi,,2,第2回 令和7年4月22日開催,2025-04-22,令和7年4月22日,,,,,,3,heading,/singi/nisa_kaigi/index.html
-nisa_kaigi#3,nisa_kaigi,,3,第3回 令和7年7月10日開催,2025-07-10,令和7年7月10日,,,,,,3,heading,/singi/nisa_kaigi/index.html
+nisa_kaigi#1,nisa_kaigi,,1,第1回 令和7年4月3日開催,2025-04-03,令和7年4月3日,16:00-17:00,,中央合同庁舎第7号館 14階 1414会議室,,,6,heading+pdf,/singi/nisa_kaigi/index.html
+nisa_kaigi#2,nisa_kaigi,,2,第2回 令和7年4月22日開催,2025-04-22,令和7年4月22日,13:00-14:30,,中央合同庁舎第7号館 13階 1320会議室,,,7,heading+pdf,/singi/nisa_kaigi/index.html
+nisa_kaigi#3,nisa_kaigi,,3,第3回 令和7年7月10日開催,2025-07-10,令和7年7月10日,11:00-12:00,,中央合同庁舎第7号館 14階 1414会議室,,,6,heading+pdf,/singi/nisa_kaigi/index.html
 startup#1,startup,,1,第1回 令和7年1月30日開催,2025-01-30,令和7年1月30日,,,,,,0,heading,/singi/startup/index.html
 startup#2,startup,,2,第2回 令和7年3月18日開催,2025-03-18,令和7年3月18日,,,,,,0,heading,/singi/startup/index.html
 startup#3,startup,,3,第3回 令和7年4月18日開催,2025-04-18,令和7年4月18日,,,,,,0,heading,/singi/startup/index.html
@@ -152,39 +152,39 @@ startup#5,startup,,5,第5回 令和7年6月6日開催,2025-06-06,令和7年6月6
 startup#6,startup,,6,第6回 令和7年6月23日開催,2025-06-23,令和7年6月23日,,,,,,0,heading,/singi/startup/index.html
 startup#7,startup,,7,第7回 令和7年7月31日開催,2025-07-31,令和7年7月31日,,,,,,0,heading,/singi/startup/index.html
 startup#8,startup,,8,第8回 令和8年6月25日開催,2026-06-25,令和8年6月25日,,,,,,0,heading,/singi/startup/index.html
-naibukansa#1,naibukansa,,1,第1回 令和7年1月23日開催,2025-01-23,令和7年1月23日,,,,,,1,heading,/singi/naibukansa/index.html
-naibukansa#2,naibukansa,,2,第2回 令和7年2月19日開催,2025-02-19,令和7年2月19日,,,,,,1,heading,/singi/naibukansa/index.html
+naibukansa#1,naibukansa,,1,第1回 令和7年1月23日開催,2025-01-23,令和7年1月23日,,,,,,8,heading,/singi/naibukansa/index.html
+naibukansa#2,naibukansa,,2,第2回 令和7年2月19日開催,2025-02-19,令和7年2月19日,,,,,,11,heading,/singi/naibukansa/index.html
 naibukansa#3,naibukansa,,3,第3回 令和7年3月19日開催,2025-03-19,令和7年3月19日,,,,,,1,heading,/singi/naibukansa/index.html
-naibukansa#4,naibukansa,,4,第4回 令和7年4月10日開催,2025-04-10,令和7年4月10日,,,,,,1,heading,/singi/naibukansa/index.html
-naibukansa#5,naibukansa,,5,第5回 令和7年5月21日開催,2025-05-21,令和7年5月21日,,,,,,1,heading,/singi/naibukansa/index.html
-sokaimaekaiji#1,sokaimaekaiji,,1,第1回 令和6年12月20日開催,2024-12-20,令和6年12月20日,,,,,,3,heading,/singi/sokaimaekaiji/index.html
-sokaimaekaiji#2,sokaimaekaiji,,2,第2回 令和7年3月18日開催,2025-03-18,令和7年3月18日,,,,,,3,heading,/singi/sokaimaekaiji/index.html
-sokaimaekaiji#3,sokaimaekaiji,,3,第3回 令和7年6月11日開催,2025-06-11,令和7年6月11日,,,,,,3,heading,/singi/sokaimaekaiji/index.html
+naibukansa#4,naibukansa,,4,第4回 令和7年4月10日開催,2025-04-10,令和7年4月10日,,,,,,5,heading,/singi/naibukansa/index.html
+naibukansa#5,naibukansa,,5,第5回 令和7年5月21日開催,2025-05-21,令和7年5月21日,,,,,,3,heading,/singi/naibukansa/index.html
+sokaimaekaiji#1,sokaimaekaiji,,1,第1回 令和6年12月20日開催,2024-12-20,令和6年12月20日,11:00-13:00,,中央合同庁舎第7号館 会議室,,,4,heading+pdf,/singi/sokaimaekaiji/index.html
+sokaimaekaiji#2,sokaimaekaiji,,2,第2回 令和7年3月18日開催,2025-03-18,令和7年3月18日,16:30-17:45,,中央合同庁舎第7号館 12階 共用第2特別会議室,,,4,heading+pdf,/singi/sokaimaekaiji/index.html
+sokaimaekaiji#3,sokaimaekaiji,,3,第3回 令和7年6月11日開催,2025-06-11,令和7年6月11日,15:30-16:50,,中央合同庁舎第7号館 13階 共用第1特別会議室,,,4,heading+pdf,/singi/sokaimaekaiji/index.html
 stewardship#1@2013-08-06,stewardship,,1,第1回 平成25年8月6日開催,2013-08-06,平成25年8月6日,16:00-17:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○油布企業開示課長 それでは、お時間になりました。皆さんおそろいでございます。,,,2,heading+link+pdf,/singi/stewardship/index.html
-stewardship#1@2017-01-31,stewardship,,1,第1回 平成29年1月31日開催,2017-01-31,平成29年1月31日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#1@2019-10-02,stewardship,,1,第1回 令和元年10月2日開催,2019-10-02,令和元年10月2日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#1,stewardship,,1,第1回 令和6年10月18日開催,2024-10-18,令和6年10月18日,,,,,,8,heading,/singi/stewardship/index.html
+stewardship#1@2017-01-31,stewardship,,1,第1回 平成29年1月31日開催,2017-01-31,平成29年1月31日,15:30-17:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【田原企業開示課長】 それでは、時間になりましたので始めさせていただきたいと思います。,,,9,heading+pdf,/singi/stewardship/index.html
+stewardship#1@2019-10-02,stewardship,,1,第1回 令和元年10月2日開催,2019-10-02,令和元年10月2日,16:00-18:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 ただいまより、スチュワードシップ・コードに関する有識者検討会を開催いたします。皆様、ご多用のところご参集いただきまして、まことにありがとうございます。このたび、検討会の座長を務めることとなりました東京大学の神作でございます。どうぞよろしくお願いいたします。,,,13,heading+pdf,/singi/stewardship/index.html
+stewardship#1,stewardship,,1,第1回 令和6年10月18日開催,2024-10-18,令和6年10月18日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 おはようございます。ただいまより、スチュワードシップ・コードに関する有識者会議を開催いたします。皆様、御多忙のところ御参集いただきまして、誠にありがとうございます。,,,18,heading+pdf,/singi/stewardship/index.html
 stewardship#2@2013-09-18,stewardship,,2,第2回 平成25年9月18日開催,2013-09-18,平成25年9月18日,15:00-17:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第2回)会合を開催いたします。皆様、ご多忙のところご参集いただきましてまことにありがとうございます。,,,2,heading+link+pdf,/singi/stewardship/index.html
-stewardship#2@2017-02-17,stewardship,,2,第2回 平成29年2月17日開催,2017-02-17,平成29年2月17日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#2@2019-11-08,stewardship,,2,第2回 令和元年11月8日開催,2019-11-08,令和元年11月8日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#2,stewardship,,2,第2回 令和6年11月18日開催,2024-11-18,令和6年11月18日,,,,,,9,heading,/singi/stewardship/index.html
+stewardship#2@2017-02-17,stewardship,,2,第2回 平成29年2月17日開催,2017-02-17,平成29年2月17日,09:00-11:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 おはようございます。ただいまより、スチュワードシップ・コードに関する有識者検討会を開催いたします。,,,7,heading+pdf,/singi/stewardship/index.html
+stewardship#2@2019-11-08,stewardship,,2,第2回 令和元年11月8日開催,2019-11-08,令和元年11月8日,16:30-18:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 ただいまより、第2回スチュワードシップ・コードに関する有識者検討会を開催いたします。皆様、ご多忙のところご参集いただきまして、まことにありがとうございます。本日も前回に引き続き、スチュワードシップ・コードの改訂に向けたご議論をいただきたいと思います。,,,15,heading+pdf,/singi/stewardship/index.html
+stewardship#2,stewardship,,2,第2回 令和6年11月18日開催,2024-11-18,令和6年11月18日,14:00-16:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 ただいまよりスチュワードシップ・コードに関する有識者会議第2回を開催いたします。皆様御多忙のところ、御参集いただきまして、誠にありがとうございます。,,,14,heading+pdf,/singi/stewardship/index.html
 stewardship#3@2013-10-18,stewardship,,3,第3回 平成25年10月18日開催,2013-10-18,平成25年10月18日,15:00-17:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 それでは、定刻となりましたので、ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第3回)会合を開催いたします。皆様、ご多忙のところご参集いただきましてまことにありがとうございます。,,,2,heading+link+pdf,/singi/stewardship/index.html
-stewardship#3@2017-03-22,stewardship,,3,第3回 平成29年3月22日開催,2017-03-22,平成29年3月22日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#3@2019-12-11,stewardship,,3,第3回 令和元年12月11日開催,2019-12-11,令和元年12月11日,,,,,,3,heading,/singi/stewardship/index.html
-stewardship#3,stewardship,,3,第3回 令和7年2月26日開催,2025-02-26,令和7年2月26日,,,,,,7,heading,/singi/stewardship/index.html
+stewardship#3@2017-03-22,stewardship,,3,第3回 平成29年3月22日開催,2017-03-22,平成29年3月22日,13:00-15:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 定刻になりましたので、ただいまより第3回スチュワードシップ・コードに関する有識者検討会を開催いたします。皆様、ご多忙のところをご参集いただきまして、まことにありがとうございます。,,,5,heading+pdf,/singi/stewardship/index.html
+stewardship#3@2019-12-11,stewardship,,3,第3回 令和元年12月11日開催,2019-12-11,令和元年12月11日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 おはようございます。ただいまより、スチュワードシップ・コードに関する有識者検討会第3回を開催いたします。皆様、ご多忙のところご参集いただきまして、まことにありがとうございます。,,,7,heading+pdf,/singi/stewardship/index.html
+stewardship#3,stewardship,,3,第3回 令和7年2月26日開催,2025-02-26,令和7年2月26日,16:00-18:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【神作座長】 ただいまより第3回スチュワードシップ・コードに関する有識者会議を開催いたします。皆様御多忙のところ、御参集いただきまして、誠にありがとうございます。,,,11,heading+pdf,/singi/stewardship/index.html
 stewardship#4,stewardship,,4,第4回 平成25年11月27日開催,2013-11-27,平成25年11月27日,09:00-11:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 おはようございます。ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第4回)会合を開催いたします。皆様、ご多忙のところご参集いただきましてまことにありがとうございます。,,,11,heading+link+pdf,/singi/stewardship/index.html
 stewardship#5,stewardship,,5,第5回 平成25年12月26日開催,2013-12-26,平成25年12月26日,14:00-14:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 それでは、定刻となりましたので、ただいまより日本版スチュワードシップ・コードに関する有識者検討会(第5回)会合を開催いたします。年末のお忙しいところ、皆様におかれましては、ご参集いただきまして、まことにありがとうございます。,,,3,heading+link+pdf,/singi/stewardship/index.html
 stewardship#6,stewardship,,6,第6回 平成26年2月26日開催,2014-02-26,平成26年2月26日,16:30-17:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○神作座長 ただいまより、日本版スチュワードシップ・コードに関する有識者検討会(第6回)会合を開催いたします。皆様、ご多忙のところご参集いただきまして、まことにありがとうございます。,,,8,heading+link+pdf,/singi/stewardship/index.html
-pqc#1,pqc,,1,第1回 令和6年7月18日開催,2024-07-18,令和6年7月18日,,,,,,4,heading,/singi/pqc/index.html
-pqc#2,pqc,,2,第2回 令和6年9月20日開催,2024-09-20,令和6年9月20日,,,,,,3,heading,/singi/pqc/index.html
-pqc#3,pqc,,3,第3回 令和6年10月18日開催,2024-10-18,令和6年10月18日,,,,,,3,heading,/singi/pqc/index.html
-carbon_credit#1,carbon_credit,,1,第1回 令和6年6月10日開催,2024-06-10,令和6年6月10日,,,,,,4,heading,/singi/carbon_credit/index.html
-carbon_credit#2,carbon_credit,,2,第2回 令和6年9月10日開催,2024-09-10,令和6年9月10日,,,,,,3,heading,/singi/carbon_credit/index.html
-carbon_credit#3,carbon_credit,,3,第3回 令和6年11月19日開催,2024-11-19,令和6年11月19日,,,,,,3,heading,/singi/carbon_credit/index.html
-carbon_credit#4,carbon_credit,,4,第4回 令和7年1月28日開催,2025-01-28,令和7年1月28日,,,,,,3,heading,/singi/carbon_credit/index.html
-carbon_credit#5,carbon_credit,,5,第5回 令和7年2月25日開催,2025-02-25,令和7年2月25日,,,,,,3,heading,/singi/carbon_credit/index.html
-carbon_credit#6,carbon_credit,,6,第6回 令和7年4月11日開催,2025-04-11,令和7年4月11日,,,,,,3,heading,/singi/carbon_credit/index.html
-carbon_credit#7,carbon_credit,,7,第7回 令和7年5月29日開催,2025-05-29,令和7年5月29日,,,,,,3,heading,/singi/carbon_credit/index.html
+pqc#1,pqc,,1,第1回 令和6年7月18日開催,2024-07-18,令和6年7月18日,13:30-15:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 3.出席メンバー:寺井座長(株式会社みずほフィナンシャルグループ)、安藤メンバー(株式会社名古屋銀行)、岩崎メンバー(株式会社静岡銀行)、宇根メンバー(日本銀行)、大城メンバー(株式会社しんきん情報システムセンター)、菅野メンバー(労働金庫連合会)、白井メンバー(株式会社三井住友フィナンシャルグループ)、高瀬メンバー(農林中央金庫)、松本メンバー(特定非営利活動法人日本ネットワークセキュリティ協会)、峰メンバー(株式会社三菱UFJフィナンシャル・グループ)、村山メンバー(信組情報サービス株式会社) (注)上記のほか、オブザーバーとして、一般社団法人金融 ISAC、CRYPTREC 事務局、公益財団法人金融情報システムセンター、日本銀行 金融機構局、内閣サイバーセキュリティセンターが参加。,,,6,heading+pdf,/singi/pqc/index.html
+pqc#2,pqc,,2,第2回 令和6年9月20日開催,2024-09-20,令和6年9月20日,16:30-18:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 3.出席メンバー:寺井座長(株式会社みずほフィナンシャルグループ)、安藤メンバー(株式会社名古屋銀行)、岩崎メンバー(株式会社静岡銀行)、宇根メンバー(日本銀行)、大城メンバー(株式会社しんきん情報システムセンター)、菅野メンバー(労働金庫連合会)、白井メンバー(株式会社三井住友フィナンシャルグループ)、高瀬メンバー(農林中央金庫)、松本メンバー(特定非営利活動法人日本ネットワークセキュリティ協会)、峰メンバー(株式会社三菱UFJフィナンシャル・グループ)、村山メンバー(信組情報サービス株式会社) (注)上記のほか、オブザーバーとして、一般社団法人金融 ISAC、CRYPTREC 事務局、公益財団法人金融情報システムセンター、日本銀行 金融機構局、内閣サイバーセキュリティセンター(NISC)が参加。,,,6,heading+pdf,/singi/pqc/index.html
+pqc#3,pqc,,3,第3回 令和6年10月18日開催,2024-10-18,令和6年10月18日,15:00-16:30,,中央合同庁舎第7号館 13階 共用第1特別会議室 3.出席メンバー:寺井座長(株式会社みずほフィナンシャルグループ)、岩崎メンバー(株式会社静岡銀行)、宇根メンバー(日本銀行)、大城メンバー(株式会社しんきん情報システムセンター)、菅野メンバー(労働金庫連合会)、白井メンバー(株式会社三井住友フィナンシャルグループ)、高瀬メンバー(農林中央金庫)、松本メンバー(特定非営利活動法人日本ネットワークセキュリティ協会)、峰メンバー(株式会社三菱UFJフィナンシャル・グループ)、村山メンバー(信組情報サービス株式会社) (注)上記のほか、オブザーバーとして、一般社団法人金融 ISAC、CRYPTREC 事務局、公益財団法人金融情報システムセンター、日本銀行 金融機構局、内閣サイバーセキュリティセンターが参加。,,,4,heading+pdf,/singi/pqc/index.html
+carbon_credit#1,carbon_credit,,1,第1回 令和6年6月10日開催,2024-06-10,令和6年6月10日,10:00-12:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【根本座長】 それでは、ただいまよりカーボン・クレジット取引に関する金融インフラのあり方等に係る検討会、初回の会合を開催します。,,,38,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#2,carbon_credit,,2,第2回 令和6年9月10日開催,2024-09-10,令和6年9月10日,14:00-16:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【高岡サステナブルファイナンス推進室長】 それでは、定刻となりましたので、議事を開始させていただきたいと思います。オンライン参加のメンバーの皆様は、画面をオンにしていただけましたら幸いでございます。,,,9,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#3,carbon_credit,,3,第3回 令和6年11月19日開催,2024-11-19,令和6年11月19日,16:00-18:00,,オンライン開催 【根本座長】 それでは、定刻となりましたので、議事を開始させていただきます。カーボン・クレジット取引に関する金融インフラの在り方等に関わる検討会(第3回)となります。,,,7,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#4,carbon_credit,,4,第4回 令和7年1月28日開催,2025-01-28,令和7年1月28日,13:00-15:00,,オンライン開催 【根本座長】 それでは、定刻となりましたので、議事を開始させていただきます。カーボン・クレジット取引に関する金融インフラのあり方等に関わる検討会(第4回)となります。,,,7,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#5,carbon_credit,,5,第5回 令和7年2月25日開催,2025-02-25,令和7年2月25日,15:00-17:00,,オンライン開催 (ゲストスピーカーによる英語での発言はご本人または所属組織に確認したものではなく、通訳の発言を事務局で修正したものになります。) 【根本座長】,,,8,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#6,carbon_credit,,6,第6回 令和7年4月11日開催,2025-04-11,令和7年4月11日,10:00-12:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【根本座長】 それでは、定刻となりましたので、議事を開始させていただきます。カーボン・クレジット取引に関する金融インフラのあり方等に係る検討会(第6回)となります。,,,4,heading+pdf,/singi/carbon_credit/index.html
+carbon_credit#7,carbon_credit,,7,第7回 令和7年5月29日開催,2025-05-29,令和7年5月29日,13:00-14:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【根本座長】 それでは、定刻となりましたので、議事を開始させていただきます。カーボン・クレジット取引に関する金融インフラのあり方等に係る検討会(第7回)となります。,,,5,heading+pdf,/singi/carbon_credit/index.html
 vc#1,vc,,1,第1回 令和6年4月30日開催,2024-04-30,令和6年4月30日,10:00-12:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 ※オンライン併用,,https://www.fsa.go.jp/singi/vc/siryou/20240430.html,64,heading+page,/singi/vc/index.html /singi/vc/gijiroku/20240430.html /singi/vc/siryou/20240430.html
 vc#2,vc,,2,第2回 令和6年5月28日開催,2024-05-28,令和6年5月28日,15:00-17:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 ※オンライン併用,,https://www.fsa.go.jp/singi/vc/siryou/20240528.html,56,heading+page,/singi/vc/index.html /singi/vc/gijiroku/20240528.html /singi/vc/siryou/20240528.html
 vc#3,vc,,3,第3回 令和6年6月26日開催,2024-06-26,令和6年6月26日,13:00-15:00,,中央合同庁舎第7号館 9階 905B会議室 ※オンライン併用,,https://www.fsa.go.jp/singi/vc/siryou/20240626.html,58,heading+page,/singi/vc/index.html /singi/vc/gijiroku/20240626.html /singi/vc/siryou/20240626.html
@@ -217,81 +217,81 @@ transition_finance#12,transition_finance,,12,第12回 令和7年7月28日開催,
 transition_finance#13,transition_finance,,13,第13回 令和8年2月27日開催,2026-02-27,令和8年2月27日,10:30-12:30,,経済産業省別館11階1120各省庁共用会議室及びWeb会議,,https://www.fsa.go.jp/singi/transition_finance/siryou/20260216.html,55,heading+page,/singi/transition_finance/index.html /singi/transition_finance/gijiyousi/20260227.html /singi/transition_finance/siryou/20260216.html
 transition_finance#14,transition_finance,,14,第14回 令和8年8月21日開催,2026-08-21,令和8年8月21日,10:00-12:00,,経済産業省別館11階1120各省庁共用会議室及びWeb会議,,https://www.fsa.go.jp/singi/transition_finance/siryou/20260821.html,54,heading+page,/singi/transition_finance/index.html /singi/transition_finance/gijiyousi/20260821.html /singi/transition_finance/siryou/20260821.html
 transition_finance#15,transition_finance,,15,第15回 令和8年12月2日開催,2026-12-02,令和8年12月2日,,,,,,1,heading,/singi/transition_finance/index.html
-sustainable_finance#1,sustainable_finance,,1,第1回 令和3年1月21日開催,2021-01-21,令和3年1月21日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#2,sustainable_finance,,2,第2回 令和3年2月10日開催,2021-02-10,令和3年2月10日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#3,sustainable_finance,,3,第3回 令和3年2月18日開催,2021-02-18,令和3年2月18日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#4,sustainable_finance,,4,第4回 令和3年3月2日開催,2021-03-02,令和3年3月2日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#5,sustainable_finance,,5,第5回 令和3年3月25日開催,2021-03-25,令和3年3月25日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#6,sustainable_finance,,6,第6回 令和3年4月22日開催,2021-04-22,令和3年4月22日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#7,sustainable_finance,,7,第7回 令和3年5月28日開催,2021-05-28,令和3年5月28日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#8,sustainable_finance,,8,第8回 令和3年6月11日開催,2021-06-11,令和3年6月11日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#9,sustainable_finance,,9,第9回 令和3年9月22日開催,2021-09-22,令和3年9月22日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#10,sustainable_finance,,10,第10回 令和4年1月28日開催,2022-01-28,令和4年1月28日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#11,sustainable_finance,,11,第11回 令和4年4月25日開催,2022-04-25,令和4年4月25日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#12,sustainable_finance,,12,第12回 令和4年6月10日開催,2022-06-10,令和4年6月10日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#13,sustainable_finance,,13,第13回 令和4年6月27日開催,2022-06-27,令和4年6月27日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#14,sustainable_finance,,14,第14回 令和4年9月20日開催,2022-09-20,令和4年9月20日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#15,sustainable_finance,,15,第15回 令和4年12月15日開催,2022-12-15,令和4年12月15日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#16,sustainable_finance,,16,第16回 令和5年6月6日開催,2023-06-06,令和5年6月6日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#17,sustainable_finance,,17,第17回 令和5年6月22日開催,2023-06-22,令和5年6月22日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#18,sustainable_finance,,18,第18回 令和5年9月22日開催,2023-09-22,令和5年9月22日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#19,sustainable_finance,,19,第19回 令和5年11月2日開催,2023-11-02,令和5年11月2日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#20,sustainable_finance,,20,第20回 令和5年12月21日開催,2023-12-21,令和5年12月21日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#21,sustainable_finance,,21,第21回 令和6年3月1日開催,2024-03-01,令和6年3月1日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#22,sustainable_finance,,22,第22回 令和6年3月28日開催,2024-03-28,令和6年3月28日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#23,sustainable_finance,,23,第23回 令和6年5月28日開催,2024-05-28,令和6年5月28日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#24,sustainable_finance,,24,第24回 令和6年6月17日開催,2024-06-17,令和6年6月17日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#25,sustainable_finance,,25,第25回 令和6年10月18日開催,2024-10-18,令和6年10月18日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#26,sustainable_finance,,26,第26回 令和6年12月12日開催,2024-12-12,令和6年12月12日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#27,sustainable_finance,,27,第27回 令和7年3月31日開催,2025-03-31,令和7年3月31日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#28,sustainable_finance,,28,第28回 令和7年5月27日開催,2025-05-27,令和7年5月27日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#29,sustainable_finance,,29,第29回 令和7年6月20日開催,2025-06-20,令和7年6月20日,,,,,,3,heading,/singi/sustainable_finance/index.html
-sustainable_finance#30,sustainable_finance,,30,第30回 令和8年6月23日開催,2026-06-23,令和8年6月23日,,,,,,6,link+heading,/singi/sustainable_finance/index.html
-chuukinken#1,chuukinken,,1,第1回 平成30年10月5日開催,2018-10-05,平成30年10月5日,,,,,,2,heading,/singi/chuukinken/index.html
-chuukinken#2,chuukinken,,2,第2回 平成31年1月24日開催,2019-01-24,平成31年1月24日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#3,chuukinken,,3,第3回 令和元年6月18日開催,2019-06-18,令和元年6月18日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#4,chuukinken,,4,第4回 令和元年12月3日開催,2019-12-03,令和元年12月3日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#5,chuukinken,,5,第5回 令和2年10月23日開催,2020-10-23,令和2年10月23日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#6,chuukinken,,6,第6回 令和3年6月11日開催,2021-06-11,令和3年6月11日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#7,chuukinken,,7,第7回 令和3年12月8日開催,2021-12-08,令和3年12月8日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#8,chuukinken,,8,第8回 令和4年6月6日開催,2022-06-06,令和4年6月6日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#9,chuukinken,,9,第9回 令和4年12月14日開催,2022-12-14,令和4年12月14日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#10,chuukinken,,10,第10回 令和5年6月7日開催,2023-06-07,令和5年6月7日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#11,chuukinken,,11,第11回 令和5年12月13日開催,2023-12-13,令和5年12月13日,,,,,,1,heading,/singi/chuukinken/index.html
+sustainable_finance#1,sustainable_finance,,1,第1回 令和3年1月21日開催,2021-01-21,令和3年1月21日,13:00-15:00,,オンライン開催 【水口座長】 皆様、こんにちは。それでは、定刻となりましたので、ただいまよりサステナブルファイナンス有識者会議の第1回を開催いたします。,,,8,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#2,sustainable_finance,,2,第2回 令和3年2月10日開催,2021-02-10,令和3年2月10日,10:00-12:00,,オンライン開催 【水口座長】 皆様、おはようございます。ただいまより、サステナブルファイナンス有識者会議の第2回会合を開催いたします。本日も、お忙しいところ御参加いただきまして誠にありがとうございます。よろしくお願いいたします。 初めに、会議の運営の仕方について若干の変更があります。前回の冒頭には、議事の公開については、一般の傍聴はなしとした上で、メディア関係者の皆様には金融庁内の別の会議室において傍聴いただくというふうにお伝えいたしましたが、コロナ対策をより実効的にする観点から、今回から、メディア関係者の皆様には金融庁内の会議室ではなく、オンラインで中継を御覧いただくということにしています。,,,9,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#3,sustainable_finance,,3,第3回 令和3年2月18日開催,2021-02-18,令和3年2月18日,16:00-18:00,,オンライン開催 【水口座長】 それでは、ただいまよりサステナブルファイナンス有識者会議(第3回)を開催いたします。先週に引き続いてということになりますが、本日も御参加いただきまして、ありがとうございます。また、前回は大変活発に御議論いただきまして、ありがとうございました。今回もよろしくお願いいたします。 初めに、前回同様の注意事項ですが、御発言をされない間はミュート設定にしていただければと思います。発言される際にミュートを解除し、御発言が終わられましたら、再びミュート設定に戻していただくようにお願いいたします。,,,10,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#4,sustainable_finance,,4,第4回 令和3年3月2日開催,2021-03-02,令和3年3月2日,10:00-12:00,,,,,9,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#5,sustainable_finance,,5,第5回 令和3年3月25日開催,2021-03-25,令和3年3月25日,16:00-18:00,,,,,8,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#6,sustainable_finance,,6,第6回 令和3年4月22日開催,2021-04-22,令和3年4月22日,10:00-12:00,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#7,sustainable_finance,,7,第7回 令和3年5月28日開催,2021-05-28,令和3年5月28日,14:30-16:30,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#8,sustainable_finance,,8,第8回 令和3年6月11日開催,2021-06-11,令和3年6月11日,10:00-12:00,,,,,6,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#9,sustainable_finance,,9,第9回 令和3年9月22日開催,2021-09-22,令和3年9月22日,16:00-18:00,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#10,sustainable_finance,,10,第10回 令和4年1月28日開催,2022-01-28,令和4年1月28日,10:00-12:00,,,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#11,sustainable_finance,,11,第11回 令和4年4月25日開催,2022-04-25,令和4年4月25日,16:00-18:00,,,,,13,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#12,sustainable_finance,,12,第12回 令和4年6月10日開催,2022-06-10,令和4年6月10日,10:00-12:00,,,,,6,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#13,sustainable_finance,,13,第13回 令和4年6月27日開催,2022-06-27,令和4年6月27日,09:30-12:00,,,,,8,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#14,sustainable_finance,,14,第14回 令和4年9月20日開催,2022-09-20,令和4年9月20日,10:00-12:00,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#15,sustainable_finance,,15,第15回 令和4年12月15日開催,2022-12-15,令和4年12月15日,13:00-15:00,,,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#16,sustainable_finance,,16,第16回 令和5年6月6日開催,2023-06-06,令和5年6月6日,10:00-12:00,,,,,6,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#17,sustainable_finance,,17,第17回 令和5年6月22日開催,2023-06-22,令和5年6月22日,10:00-12:00,,,,,9,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#18,sustainable_finance,,18,第18回 令和5年9月22日開催,2023-09-22,令和5年9月22日,13:00-15:00,,,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#19,sustainable_finance,,19,第19回 令和5年11月2日開催,2023-11-02,令和5年11月2日,10:00-12:00,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#20,sustainable_finance,,20,第20回 令和5年12月21日開催,2023-12-21,令和5年12月21日,10:00-12:00,,,,,4,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#21,sustainable_finance,,21,第21回 令和6年3月1日開催,2024-03-01,令和6年3月1日,16:00-18:00,,,,,7,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#22,sustainable_finance,,22,第22回 令和6年3月28日開催,2024-03-28,令和6年3月28日,14:00-16:00,,,,,6,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#23,sustainable_finance,,23,第23回 令和6年5月28日開催,2024-05-28,令和6年5月28日,10:00-11:30,,,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#24,sustainable_finance,,24,第24回 令和6年6月17日開催,2024-06-17,令和6年6月17日,15:00-17:00,,,,,3,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#25,sustainable_finance,,25,第25回 令和6年10月18日開催,2024-10-18,令和6年10月18日,15:00-17:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【水口座長】 それでは、定刻となりましたので、ただいまから、サステナブルファイナンス有識者会議(第25回)の会合を開催します。本日も御多忙の中、御参集いただきまして、誠にありがとうございます。,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#26,sustainable_finance,,26,第26回 令和6年12月12日開催,2024-12-12,令和6年12月12日,10:00-12:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【水口座長】 それでは、定刻となりましたので、ただいまから、サステナブルファイナンス有識者会議(第26回)を開催したいと思います。御多用のところ御参集いただき、ありがとうございます。,,,8,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#27,sustainable_finance,,27,第27回 令和7年3月31日開催,2025-03-31,令和7年3月31日,13:00-15:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【水口座長】 ただいまより、サステナブルファイナンス有識者会議の第27回を開催いたします。本日も御多忙のところ御参集いただきまして誠にありがとうございます。本日は最初に事務局からこれまでの振り返りと、今日議論していただきたいことについて、簡単にお話をいただいた後に、3つのプレゼンを予定しています。,,,7,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#28,sustainable_finance,,28,第28回 令和7年5月27日開催,2025-05-27,令和7年5月27日,14:00-16:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【水口座長】 それでは、定刻となりましたので、ただいまより、サステナブルファイナンス有識者会議の第28回を開催します。御多用のところ御参集いただきまして、誠にありがとうございます。,,,5,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#29,sustainable_finance,,29,第29回 令和7年6月20日開催,2025-06-20,令和7年6月20日,16:00-18:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン 【水口座長】 それでは、定刻となりましたので、ただいまよりサステナブルファイナンス有識者会議(第29回)を開催いたします。本日も御多用のところ御参集いただきまして、誠にありがとうございます。,,,6,heading+pdf,/singi/sustainable_finance/index.html
+sustainable_finance#30,sustainable_finance,,30,第30回 令和8年6月23日開催,2026-06-23,令和8年6月23日,13:00-15:00,,中央合同庁舎7号館 12階 共用第2特別会議室 【水口座長】 それでは、定刻となりましたので、ただいまよりサステナブルファイナンス有識者会議(第30回)を開催いたします。皆様、御多忙のところ御参集いただきまして、誠にありがとうございます。議論に入る前に、まずメンバーの一部変更がございましたので、御紹介させていただきます。,,,7,link+heading+pdf,/singi/sustainable_finance/index.html
+chuukinken#1,chuukinken,,1,第1回 平成30年10月5日開催,2018-10-05,平成30年10月5日,15:00-16:30,,中央合同庁舎第7号館 13階 共用第1特別会議室,,,9,heading+pdf,/singi/chuukinken/index.html
+chuukinken#2,chuukinken,,2,第2回 平成31年1月24日開催,2019-01-24,平成31年1月24日,,,,,,4,heading,/singi/chuukinken/index.html
+chuukinken#3,chuukinken,,3,第3回 令和元年6月18日開催,2019-06-18,令和元年6月18日,,,,,,8,heading,/singi/chuukinken/index.html
+chuukinken#4,chuukinken,,4,第4回 令和元年12月3日開催,2019-12-03,令和元年12月3日,,,,,,10,heading,/singi/chuukinken/index.html
+chuukinken#5,chuukinken,,5,第5回 令和2年10月23日開催,2020-10-23,令和2年10月23日,,,,,,5,heading,/singi/chuukinken/index.html
+chuukinken#6,chuukinken,,6,第6回 令和3年6月11日開催,2021-06-11,令和3年6月11日,,,,,,7,heading,/singi/chuukinken/index.html
+chuukinken#7,chuukinken,,7,第7回 令和3年12月8日開催,2021-12-08,令和3年12月8日,,,,,,6,heading,/singi/chuukinken/index.html
+chuukinken#8,chuukinken,,8,第8回 令和4年6月6日開催,2022-06-06,令和4年6月6日,,,,,,3,heading,/singi/chuukinken/index.html
+chuukinken#9,chuukinken,,9,第9回 令和4年12月14日開催,2022-12-14,令和4年12月14日,,,,,,2,heading,/singi/chuukinken/index.html
+chuukinken#10,chuukinken,,10,第10回 令和5年6月7日開催,2023-06-07,令和5年6月7日,,,,,,2,heading,/singi/chuukinken/index.html
+chuukinken#11,chuukinken,,11,第11回 令和5年12月13日開催,2023-12-13,令和5年12月13日,,,,,,2,heading,/singi/chuukinken/index.html
 chuukinken#12,chuukinken,,12,第12回 令和7年11月13日開催,2025-11-13,令和7年11月13日,,,,,,1,heading,/singi/chuukinken/index.html
-chuukinken#13,chuukinken,,13,第13回 令和8年3月4日開催,2026-03-04,令和8年3月4日,,,,,,1,heading,/singi/chuukinken/index.html
+chuukinken#13,chuukinken,,13,第13回 令和8年3月4日開催,2026-03-04,令和8年3月4日,,,,,,2,heading,/singi/chuukinken/index.html
 chuukinken#14,chuukinken,,14,第14回 令和8年6月11日開催,2026-06-11,令和8年6月11日,,,,,,1,heading,/singi/chuukinken/index.html
 chuukinken#15,chuukinken,,15,第15回 令和8年11月13日開催,2026-11-13,令和8年11月13日,,,,,,1,heading,/singi/chuukinken/index.html
-follow-up#1,follow-up,,1,第1回 平成27年9月24日開催,2015-09-24,平成27年9月24日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#2,follow-up,,2,第2回 平成27年10月20日開催,2015-10-20,平成27年10月20日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#3,follow-up,,3,第3回 平成27年11月24日開催,2015-11-24,平成27年11月24日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#4,follow-up,,4,第4回 平成27年12月22日開催,2015-12-22,平成27年12月22日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#5,follow-up,,5,第5回 平成28年1月20日開催,2016-01-20,平成28年1月20日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#6,follow-up,,6,第6回 平成28年2月18日開催,2016-02-18,平成28年2月18日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#7,follow-up,,7,第7回 平成28年4月26日開催,2016-04-26,平成28年4月26日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#8,follow-up,,8,第8回 平成28年6月1日開催,2016-06-01,平成28年6月1日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#9,follow-up,,9,第9回 平成28年9月23日開催,2016-09-23,平成28年9月23日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#10,follow-up,,10,第10回 平成28年11月8日開催,2016-11-08,平成28年11月8日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#11,follow-up,,11,第11回 平成29年10月18日開催,2017-10-18,平成29年10月18日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#12,follow-up,,12,第12回 平成29年11月15日開催,2017-11-15,平成29年11月15日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#13,follow-up,,13,第13回 平成29年12月21日開催,2017-12-21,平成29年12月21日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#14,follow-up,,14,第14回 平成30年2月15日開催,2018-02-15,平成30年2月15日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#15,follow-up,,15,第15回 平成30年3月13日開催,2018-03-13,平成30年3月13日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#16,follow-up,,16,第16回 平成30年11月27日開催,2018-11-27,平成30年11月27日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#17,follow-up,,17,第17回 平成31年1月28日開催,2019-01-28,平成31年1月28日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#18,follow-up,,18,第18回 平成31年3月5日開催,2019-03-05,平成31年3月5日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#19,follow-up,,19,第19回 平成31年4月10日開催,2019-04-10,平成31年4月10日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#20,follow-up,,20,第20回 令和2年10月20日開催,2020-10-20,令和2年10月20日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#21,follow-up,,21,第21回 令和2年11月18日開催,2020-11-18,令和2年11月18日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#22,follow-up,,22,第22回 令和2年12月8日開催,2020-12-08,令和2年12月8日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#23,follow-up,,23,第23回 令和3年1月26日開催,2021-01-26,令和3年1月26日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#24,follow-up,,24,第24回 令和3年2月15日開催,2021-02-15,令和3年2月15日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#25,follow-up,,25,第25回 令和3年3月9日開催,2021-03-09,令和3年3月9日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#26,follow-up,,26,第26回 令和3年3月31日開催,2021-03-31,令和3年3月31日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#27,follow-up,,27,第27回 令和4年5月16日開催,2022-05-16,令和4年5月16日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#28,follow-up,,28,第28回 令和5年4月19日開催,2023-04-19,令和5年4月19日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#29,follow-up,,29,第29回 令和6年4月18日開催,2024-04-18,令和6年4月18日,,,,,,3,heading,/singi/follow-up/index.html
-follow-up#30,follow-up,,30,第30回 令和7年6月2日開催,2025-06-02,令和7年6月2日,,,,,,3,heading,/singi/follow-up/index.html
+follow-up#1,follow-up,,1,第1回 平成27年9月24日開催,2015-09-24,平成27年9月24日,09:30-11:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【田原企業開示課長】 おはようございます。本日、ごらんいただいていますように、冒頭のみカメラ撮りをしておりますので、ご了承ください。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#2,follow-up,,2,第2回 平成27年10月20日開催,2015-10-20,平成27年10月20日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 定刻より少し前ですが、ご出席予定の方々、全員おそろいになりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第2回会合を開催いたしたいと思います。皆様には、ご多忙中のところ、ご参集いただきまして、まことにありがとうございます。,,,6,heading+pdf,/singi/follow-up/index.html
+follow-up#3,follow-up,,3,第3回 平成27年11月24日開催,2015-11-24,平成27年11月24日,15:00-17:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、江良メンバーはまだお見えではありませんが、すぐ来られると思いますので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第3回会合を開催いたしたいと思います。皆様には、ご多忙中のところ、ご参集いただきまして、まことにありがとうございます。,,,10,heading+pdf,/singi/follow-up/index.html
+follow-up#4,follow-up,,4,第4回 平成27年12月22日開催,2015-12-22,平成27年12月22日,09:30-11:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻まであと一、二分あるかと思いますが、ご出席予定の方は全員もうおそろいになりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第4回会合を開催いたしたいと思います。皆様には、ご多忙中のところご参集いただきまして、まことにありがとうございます。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#5,follow-up,,5,第5回 平成28年1月20日開催,2016-01-20,平成28年1月20日,15:00-17:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 定刻過ぎましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第5回会合を開催させていただきたいと思います。,,,9,heading+pdf,/singi/follow-up/index.html
+follow-up#6,follow-up,,6,第6回 平成28年2月18日開催,2016-02-18,平成28年2月18日,09:00-11:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 おはようございます。冨山メンバーはまだ見えられていませんが、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第6回会合を開催いたしたいと思います。,,,6,heading+pdf,/singi/follow-up/index.html
+follow-up#7,follow-up,,7,第7回 平成28年4月26日開催,2016-04-26,平成28年4月26日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第7回会合を開催いたしたいと思います。,,,9,heading+pdf,/singi/follow-up/index.html
+follow-up#8,follow-up,,8,第8回 平成28年6月1日開催,2016-06-01,平成28年6月1日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻を過ぎましたので、ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第8回になりますが、第8回会合を開催いたしたいと思います。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#9,follow-up,,9,第9回 平成28年9月23日開催,2016-09-23,平成28年9月23日,09:00-11:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 定刻になりましたので、ただいまより、スチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第9回会合を開催いたします。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#10,follow-up,,10,第10回 平成28年11月8日開催,2016-11-08,平成28年11月8日,16:00-18:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻よりまだ一、二分早いかもしれませんが、出席予定の委員の方は全員おそろいになりましたので、ただいまから、スチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第10回の会合を開催いたしたいと思います。,,,6,heading+pdf,/singi/follow-up/index.html
+follow-up#11,follow-up,,11,第11回 平成29年10月18日開催,2017-10-18,平成29年10月18日,09:30-11:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第11回会合を開催いたしたいと思います。,,,7,heading+pdf,/singi/follow-up/index.html
+follow-up#12,follow-up,,12,第12回 平成29年11月15日開催,2017-11-15,平成29年11月15日,09:30-11:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻を過ぎましたので、ちょっと遅れられているメンバーの方おられますが、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第12回の会合を開催いたしたいと思います。,,,9,heading+pdf,/singi/follow-up/index.html
+follow-up#13,follow-up,,13,第13回 平成29年12月21日開催,2017-12-21,平成29年12月21日,09:30-11:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第13回会合を開催いたしたいと思います。皆様にはご多用中のところ、ご参集いただきまして、まことにありがとうございます。,,,7,heading+pdf,/singi/follow-up/index.html
+follow-up#14,follow-up,,14,第14回 平成30年2月15日開催,2018-02-15,平成30年2月15日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第14回会合を開催いたしたいと思います。皆様にはご多用中のところ、ご参集いただきまして、まことにありがとうございます。,,,7,heading+pdf,/singi/follow-up/index.html
+follow-up#15,follow-up,,15,第15回 平成30年3月13日開催,2018-03-13,平成30年3月13日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第15回会合を開催いたしたいと思います。皆様にはご多用中のところ、ご参集いただきまして、まことにありがとうございます。,,,11,heading+pdf,/singi/follow-up/index.html
+follow-up#16,follow-up,,16,第16回 平成30年11月27日開催,2018-11-27,平成30年11月27日,15:00-17:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、ほぼ定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第16回会合を開催いたしたいと思います。,,,10,heading+pdf,/singi/follow-up/index.html
+follow-up#17,follow-up,,17,第17回 平成31年1月28日開催,2019-01-28,平成31年1月28日,14:00-16:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、第17回会合を開催いたします。,,,11,heading+pdf,/singi/follow-up/index.html
+follow-up#18,follow-up,,18,第18回 平成31年3月5日開催,2019-03-05,平成31年3月5日,16:00-18:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻よりも少し前ですが、出席予定の方、全員おそろいになりましたので、ただいまよりスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議第18回の会合を開催いたします。皆様、ご多用中のところ、ご参集いただきまして、まことにありがとうございます。,,,14,heading+pdf,/singi/follow-up/index.html
+follow-up#19,follow-up,,19,第19回 平成31年4月10日開催,2019-04-10,平成31年4月10日,13:00-15:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【池尾座長】 それでは、定刻になりましたので、ちょっと遅れられているメンバーもおられるようですが、ただいまから、スチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議(第19回)の会合を開催いたします。皆様には、ご多忙のところ、また足元の悪い中、ご参集いただきまして、まことにありがとうございます。,,,7,heading+pdf,/singi/follow-up/index.html
+follow-up#20,follow-up,,20,第20回 令和2年10月20日開催,2020-10-20,令和2年10月20日,10:00-12:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 おはようございます。それでは、時間になりましたので、ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議を始めさせていただきます。今日は、その第20回目の会合となります。皆様方には大変お忙しいところを御参加いただきまして誠にありがとうございます。,,,15,heading+pdf,/singi/follow-up/index.html
+follow-up#21,follow-up,,21,第21回 令和2年11月18日開催,2020-11-18,令和2年11月18日,16:00-18:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 それでは、予定の時間になりましたので、始めさせていただきます。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議――本日はその第21回目の会合となります――を開催させていただきます。皆様方にはいつも御多忙のところをオンライン会議という形での本日の会議に御参加いただきまして、誠にありがとうございます。,,,12,heading+pdf,/singi/follow-up/index.html
+follow-up#22,follow-up,,22,第22回 令和2年12月8日開催,2020-12-08,令和2年12月8日,09:30-12:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 皆さん、おはようございます。予定の時間となりましたので、始めさせていただきます。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第22回目の会合を開催させていただきます。皆様方にはいつも御多忙のところを御参加いただきまして、誠にありがとうございます。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#23,follow-up,,23,第23回 令和3年1月26日開催,2021-01-26,令和3年1月26日,09:30-12:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 皆様、おはようございます。予定の時間より1分弱ぐらい早いかもしれませんけれども、おそろいですので、始めさせていただきたいと思います。,,,11,heading+pdf,/singi/follow-up/index.html
+follow-up#24,follow-up,,24,第24回 令和3年2月15日開催,2021-02-15,令和3年2月15日,15:30-18:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 それでは、定刻になりましたので、始めさせていただきます。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第24回目の会合を開催させていただきます。皆様方には、いつも大変お忙しいところをお集まりいただき、また、御参加いただき、誠にありがとうございます。,,,10,heading+pdf,/singi/follow-up/index.html
+follow-up#25,follow-up,,25,第25回 令和3年3月9日開催,2021-03-09,令和3年3月9日,15:30-18:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 それでは、始めさせていただきます。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第25回目の会合を開催させていただきます。,,,8,heading+pdf,/singi/follow-up/index.html
+follow-up#26,follow-up,,26,第26回 令和3年3月31日開催,2021-03-31,令和3年3月31日,14:30-17:00,,中央合同庁舎第7号館9階 共用会議室3 【神田座長】 すみません、予定の時刻をちょっと過ぎてしまいましたけれども、ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第26回目の会合を開催させていただきます。,,,9,heading+pdf,/singi/follow-up/index.html
+follow-up#27,follow-up,,27,第27回 令和4年5月16日開催,2022-05-16,令和4年5月16日,09:00-11:30,,オンライン開催 ※一部、中央合同庁舎第7号館 13階 共用第1特別会議室 【神田座長】 おはようございます。皆様、お待たせして申し訳ございません。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第27回目の会合を開催させていただきます。皆様方とは久しぶりにお会いすることになりますけれども、大変お忙しいところを御参加いただきまして、誠にありがとうございます。,,,11,heading+pdf,/singi/follow-up/index.html
+follow-up#28,follow-up,,28,第28回 令和5年4月19日開催,2023-04-19,令和5年4月19日,09:30-12:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 及び オンライン形式 【神田座長】 おはようございます。予定のお時間になったと思いますので、始めさせていただきます。 ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第28回目の会合を開催させていただきます。皆様方には、いつも大変お忙しいところ御参加いただきまして、誠にありがとうございます。,,,12,heading+pdf,/singi/follow-up/index.html
+follow-up#29,follow-up,,29,第29回 令和6年4月18日開催,2024-04-18,令和6年4月18日,15:30-18:00,,中央合同庁舎第7号館 13階 共用第1特別会議室 【神田座長】 ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議の第29回目の会合を開催させていただきます。皆様方には、大変お忙しいところを御参加いただきまして、誠にありがとうございます。,,,12,heading+pdf,/singi/follow-up/index.html
+follow-up#30,follow-up,,30,第30回 令和7年6月2日開催,2025-06-02,令和7年6月2日,15:00-17:30,,中央合同庁舎第7号館 13階 共用第1特別会議室 【神田座長】 それでは、皆様方、時間になりましたので、始めさせていただきます。ただいまからスチュワードシップ・コード及びコーポレートガバナンス・コードのフォローアップ会議、本日は第30回目の会合になりますが、を開催させていただきます。皆様方には、いつも大変お忙しいところを御参加いただきまして、誠にありがとうございます。,,,15,heading+pdf,/singi/follow-up/index.html
 singi_trouble#1,singi_trouble,,1,第1回 平成12年9月7日開催分,2000-09-07,平成12年9月7日,,,,,,1,heading,/singi/singi_trouble/index.html
 singi_trouble#2,singi_trouble,,2,第2回 平成12年11月8日開催分,2000-11-08,平成12年11月8日,,,,,,1,heading,/singi/singi_trouble/index.html
 singi_trouble#3,singi_trouble,,3,第3回 平成13年1月16日開催分,2001-01-16,平成13年1月16日,,,,,,4,heading,/singi/singi_trouble/index.html
@@ -304,99 +304,99 @@ singi_trouble#9,singi_trouble,,9,第9回 平成14年1月15日開催分,2002-01-1
 singi_trouble#10,singi_trouble,,10,第10回 平成14年2月18日開催分,2002-02-18,平成14年2月18日,,,,,,2,heading,/singi/singi_trouble/index.html
 singi_trouble#11,singi_trouble,,11,第11回 平成14年3月27日開催分,2002-03-27,平成14年3月27日,,,,,,2,heading,/singi/singi_trouble/index.html
 singi_trouble#12,singi_trouble,,12,第12回 平成14年4月25日開催分,2002-04-25,平成14年4月25日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#13,singi_trouble,,13,第13回 平成14年5月23日開催分,2002-05-23,平成14年5月23日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#14,singi_trouble,,14,第14回 平成14年6月17日開催分,2002-06-17,平成14年6月17日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#15,singi_trouble,,15,第15回 平成14年7月22日開催分,2002-07-22,平成14年7月22日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#16,singi_trouble,,16,第16回 平成14年10月11日開催分,2002-10-11,平成14年10月11日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#17,singi_trouble,,17,第17回 平成14年11月5日開催分,2002-11-05,平成14年11月5日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#18,singi_trouble,,18,第18回 平成14年12月12日開催分,2002-12-12,平成14年12月12日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#19,singi_trouble,,19,第19回 平成15年2月5日開催分,2003-02-05,平成15年2月5日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#20,singi_trouble,,20,第20回 平成15年4月21日開催分,2003-04-21,平成15年4月21日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#21,singi_trouble,,21,第21回 平成15年6月24日開催分,2003-06-24,平成15年6月24日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#22,singi_trouble,,22,第22回 平成15年9月9日開催分,2003-09-09,平成15年9月9日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#23,singi_trouble,,23,第23回 平成15年11月25日開催分,2003-11-25,平成15年11月25日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#24,singi_trouble,,24,第24回 平成16年3月24日開催分,2004-03-24,平成16年3月24日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#25,singi_trouble,,25,第25回 平成16年5月28日開催分,2004-05-28,平成16年5月28日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#26,singi_trouble,,26,第26回 平成16年6月24日開催分,2004-06-24,平成16年6月24日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#27,singi_trouble,,27,第27回 平成16年9月10日開催分,2004-09-10,平成16年9月10日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#28,singi_trouble,,28,第28回 平成17年1月31日開催分,2005-01-31,平成17年1月31日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#29,singi_trouble,,29,第29回 平成17年6月3日開催分,2005-06-03,平成17年6月3日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#30,singi_trouble,,30,第30回 平成17年10月27日開催分,2005-10-27,平成17年10月27日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#31,singi_trouble,,31,第31回 平成18年6月23日開催分,2006-06-23,平成18年6月23日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#32,singi_trouble,,32,第32回 平成18年12月6日開催分,2006-12-06,平成18年12月6日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#33,singi_trouble,,33,第33回 平成19年6月12日開催分,2007-06-12,平成19年6月12日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#34,singi_trouble,,34,第34回 平成19年12月7日開催分,2007-12-07,平成19年12月7日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#35,singi_trouble,,35,第35回 平成20年3月31日開催分,2008-03-31,平成20年3月31日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#36,singi_trouble,,36,第36回 平成20年5月14日開催分,2008-05-14,平成20年5月14日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#37,singi_trouble,,37,第37回 平成20年6月17日開催分,2008-06-17,平成20年6月17日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#38,singi_trouble,,38,第38回 平成20年6月24日開催分,2008-06-24,平成20年6月24日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#39,singi_trouble,,39,第39回 平成20年12月24日開催分,2008-12-24,平成20年12月24日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#40,singi_trouble,,40,第40回 平成21年6月19日開催分,2009-06-19,平成21年6月19日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#41,singi_trouble,,41,第41回 平成23年2月14日開催分,2011-02-14,平成23年2月14日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#42,singi_trouble,,42,第42回 平成23年12月1日開催分,2011-12-01,平成23年12月1日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#43,singi_trouble,,43,第43回 平成24年6月7日開催分,2012-06-07,平成24年6月7日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#44,singi_trouble,,44,第44回 平成24年11月22日開催分,2012-11-22,平成24年11月22日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#45,singi_trouble,,45,第45回 平成25年6月3日開催分,2013-06-03,平成25年6月3日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#46,singi_trouble,,46,第46回 平成25年12月6日開催分,2013-12-06,平成25年12月6日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#47,singi_trouble,,47,第47回 平成26年5月29日開催分,2014-05-29,平成26年5月29日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#48,singi_trouble,,48,第48回 平成26年12月4日開催分,2014-12-04,平成26年12月4日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#49,singi_trouble,,49,第49回 平成27年6月15日開催分,2015-06-15,平成27年6月15日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#50,singi_trouble,,50,第50回 平成27年12月4日開催分,2015-12-04,平成27年12月4日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#51,singi_trouble,,51,第51回 平成28年6月9日開催分,2016-06-09,平成28年6月9日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#52,singi_trouble,,52,第52回 平成29年2月22日開催分,2017-02-22,平成29年2月22日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#53,singi_trouble,,53,第53回 平成29年6月19日開催分,2017-06-19,平成29年6月19日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#54,singi_trouble,,54,第54回 平成30年1月11日開催分,2018-01-11,平成30年1月11日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#55,singi_trouble,,55,第55回 平成30年6月27日開催分,2018-06-27,平成30年6月27日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#56,singi_trouble,,56,第56回 平成31年2月8日開催分,2019-02-08,平成31年2月8日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#57,singi_trouble,,57,第57回 令和元年6月26日開催分,2019-06-26,令和元年6月26日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#58,singi_trouble,,58,第58回 令和2年1月15日開催分,2020-01-15,令和2年1月15日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#59,singi_trouble,,59,第59回 令和3年1月7日開催分,2021-01-07,令和3年1月7日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#60,singi_trouble,,60,第60回 令和3年6月11日開催分,2021-06-11,令和3年6月11日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#61,singi_trouble,,61,第61回 令和4年1月14日開催分,2022-01-14,令和4年1月14日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#62,singi_trouble,,62,第62回 令和4年6月13日開催分,2022-06-13,令和4年6月13日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#63,singi_trouble,,63,第63回 令和5年1月6日開催分,2023-01-06,令和5年1月6日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#64,singi_trouble,,64,第64回 令和5年6月23日開催分,2023-06-23,令和5年6月23日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#65,singi_trouble,,65,第65回 令和6年2月2日開催分,2024-02-02,令和6年2月2日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#66,singi_trouble,,66,第66回 令和6年6月27日開催分,2024-06-27,令和6年6月27日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#67,singi_trouble,,67,第67回 令和7年2月12日開催分,2025-02-12,令和7年2月12日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#68,singi_trouble,,68,第68回 令和7年6月23日開催分,2025-06-23,令和7年6月23日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#69,singi_trouble,,69,第69回 令和8年2月26日開催分,2026-02-26,令和8年2月26日,,,,,,3,heading,/singi/singi_trouble/index.html
-singi_trouble#70,singi_trouble,,70,第70回 令和8年6月19日開催分,2026-06-19,令和8年6月19日,,,,,,3,heading,/singi/singi_trouble/index.html
-sonpo#1,sonpo,,1,第1回 令和6年3月26日開催,2024-03-26,令和6年3月26日,,,,,,3,heading,/singi/sonpo/index.html
-sonpo#2,sonpo,,2,第2回 令和6年4月25日開催,2024-04-25,令和6年4月25日,,,,,,3,heading,/singi/sonpo/index.html
-sonpo#3,sonpo,,3,第3回 令和6年5月24日開催,2024-05-24,令和6年5月24日,,,,,,3,heading,/singi/sonpo/index.html
-sonpo#4,sonpo,,4,第4回 令和6年6月7日開催,2024-06-07,令和6年6月7日,,,,,,3,heading,/singi/sonpo/index.html
-dialogue#1,dialogue,,1,第1回 令和5年12月13日開催,2023-12-13,令和5年12月13日,,,,,,2,heading,/singi/dialogue/index.html
-dialogue#2,dialogue,,2,第2回 令和6年2月26日開催,2024-02-26,令和6年2月26日,,,,,,2,heading,/singi/dialogue/index.html
-dialogue#3,dialogue,,3,第3回 令和6年4月15日開催,2024-04-15,令和6年4月15日,,,,,,2,heading,/singi/dialogue/index.html
-dialogue#4,dialogue,,4,第4回 令和6年6月3日開催,2024-06-03,令和6年6月3日,,,,,,2,heading,/singi/dialogue/index.html
-scenario_data#1,scenario_data,,1,第1回 令和4年12月22日開催,2022-12-22,令和4年12月22日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#2,scenario_data,,2,第2回 令和5年2月3日開催,2023-02-03,令和5年2月3日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#3,scenario_data,,3,第3回 令和5年3月9日開催,2023-03-09,令和5年3月9日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#4,scenario_data,,4,第4回 令和5年4月5日開催,2023-04-05,令和5年4月5日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#5,scenario_data,,5,第5回 令和5年5月17日開催,2023-05-17,令和5年5月17日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#6,scenario_data,,6,第6回 令和5年6月14日開催,2023-06-14,令和5年6月14日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#7,scenario_data,,7,第7回 令和5年10月10日開催,2023-10-10,令和5年10月10日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#8,scenario_data,,8,第8回 令和5年11月16日開催,2023-11-16,令和5年11月16日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#9,scenario_data,,9,第9回 令和6年2月7日開催,2024-02-07,令和6年2月7日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#10,scenario_data,,10,第10回 令和6年3月19日開催,2024-03-19,令和6年3月19日,,,,,,3,heading,/singi/scenario_data/index.html
-scenario_data#11,scenario_data,,11,第11回 令和6年6月10日開催,2024-06-10,令和6年6月10日,,,,,,3,heading,/singi/scenario_data/index.html
-impact#1,impact,,1,第1回 令和4年10月28日開催,2022-10-28,令和4年10月28日,,,,,,4,heading,/singi/impact/index.html
-impact#2,impact,,2,第2回 令和4年11月11日開催,2022-11-11,令和4年11月11日,,,,,,3,heading,/singi/impact/index.html
-impact#3,impact,,3,第3回 令和4年11月25日開催,2022-11-25,令和4年11月25日,,,,,,3,heading,/singi/impact/index.html
-impact#4,impact,,4,第4回 令和5年1月30日開催,2023-01-30,令和5年1月30日,,,,,,3,heading,/singi/impact/index.html
-impact#5,impact,,5,第5回 令和5年2月22日開催,2023-02-22,令和5年2月22日,,,,,,3,heading,/singi/impact/index.html
-impact#6,impact,,6,第6回 令和5年3月22日開催,2023-03-22,令和5年3月22日,,,,,,3,heading,/singi/impact/index.html
-impact#7,impact,,7,第7回 令和5年4月24日開催,2023-04-24,令和5年4月24日,,,,,,3,heading,/singi/impact/index.html
-impact#8,impact,,8,第8回 令和5年5月29日開催,2023-05-29,令和5年5月29日,,,,,,3,heading,/singi/impact/index.html
-impact#9,impact,,9,第9回 令和6年2月20日開催,2024-02-20,令和6年2月20日,,,,,,3,heading,/singi/impact/index.html
-decarbonization#1,decarbonization,,1,第1回 令和4年10月13日開催,2022-10-13,令和4年10月13日,,,,,,4,heading,/singi/decarbonization/index.html
-decarbonization#2,decarbonization,,2,第2回 令和4年11月30日開催,2022-11-30,令和4年11月30日,,,,,,3,heading,/singi/decarbonization/index.html
-decarbonization#3,decarbonization,,3,第3回 令和5年1月19日開催,2023-01-19,令和5年1月19日,,,,,,3,heading,/singi/decarbonization/index.html
-decarbonization#4,decarbonization,,4,第4回 令和5年2月7日開催,2023-02-07,令和5年2月7日,,,,,,3,heading,/singi/decarbonization/index.html
-decarbonization#5,decarbonization,,5,第5回 令和5年2月28日開催,2023-02-28,令和5年2月28日,,,,,,3,heading,/singi/decarbonization/index.html
-decarbonization#6,decarbonization,,6,第6回 令和5年4月14日開催,2023-04-14,令和5年4月14日,,,,,,3,heading,/singi/decarbonization/index.html
-decarbonization#7,decarbonization,,7,第7回 令和5年5月24日開催,2023-05-24,令和5年5月24日,,,,,,3,heading,/singi/decarbonization/index.html
+singi_trouble#13,singi_trouble,,13,第13回 平成14年5月23日開催分,2002-05-23,平成14年5月23日,,,,,,4,heading,/singi/singi_trouble/index.html
+singi_trouble#14,singi_trouble,,14,第14回 平成14年6月17日開催分,2002-06-17,平成14年6月17日,,,,,,8,heading,/singi/singi_trouble/index.html
+singi_trouble#15,singi_trouble,,15,第15回 平成14年7月22日開催分,2002-07-22,平成14年7月22日,,,,,,3,heading,/singi/singi_trouble/index.html
+singi_trouble#16,singi_trouble,,16,第16回 平成14年10月11日開催分,2002-10-11,平成14年10月11日,,,,,,30,heading,/singi/singi_trouble/index.html
+singi_trouble#17,singi_trouble,,17,第17回 平成14年11月5日開催分,2002-11-05,平成14年11月5日,,,,,,28,heading,/singi/singi_trouble/index.html
+singi_trouble#18,singi_trouble,,18,第18回 平成14年12月12日開催分,2002-12-12,平成14年12月12日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#19,singi_trouble,,19,第19回 平成15年2月5日開催分,2003-02-05,平成15年2月5日,,,,,,8,heading,/singi/singi_trouble/index.html
+singi_trouble#20,singi_trouble,,20,第20回 平成15年4月21日開催分,2003-04-21,平成15年4月21日,,,,,,26,heading,/singi/singi_trouble/index.html
+singi_trouble#21,singi_trouble,,21,第21回 平成15年6月24日開催分,2003-06-24,平成15年6月24日,,,,,,23,heading,/singi/singi_trouble/index.html
+singi_trouble#22,singi_trouble,,22,第22回 平成15年9月9日開催分,2003-09-09,平成15年9月9日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#23,singi_trouble,,23,第23回 平成15年11月25日開催分,2003-11-25,平成15年11月25日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#24,singi_trouble,,24,第24回 平成16年3月24日開催分,2004-03-24,平成16年3月24日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#25,singi_trouble,,25,第25回 平成16年5月28日開催分,2004-05-28,平成16年5月28日,,,,,,6,heading,/singi/singi_trouble/index.html
+singi_trouble#26,singi_trouble,,26,第26回 平成16年6月24日開催分,2004-06-24,平成16年6月24日,,,,,,13,heading,/singi/singi_trouble/index.html
+singi_trouble#27,singi_trouble,,27,第27回 平成16年9月10日開催分,2004-09-10,平成16年9月10日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#28,singi_trouble,,28,第28回 平成17年1月31日開催分,2005-01-31,平成17年1月31日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#29,singi_trouble,,29,第29回 平成17年6月3日開催分,2005-06-03,平成17年6月3日,,,,,,8,heading,/singi/singi_trouble/index.html
+singi_trouble#30,singi_trouble,,30,第30回 平成17年10月27日開催分,2005-10-27,平成17年10月27日,,,,,,10,heading,/singi/singi_trouble/index.html
+singi_trouble#31,singi_trouble,,31,第31回 平成18年6月23日開催分,2006-06-23,平成18年6月23日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#32,singi_trouble,,32,第32回 平成18年12月6日開催分,2006-12-06,平成18年12月6日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#33,singi_trouble,,33,第33回 平成19年6月12日開催分,2007-06-12,平成19年6月12日,,,,,,16,heading,/singi/singi_trouble/index.html
+singi_trouble#34,singi_trouble,,34,第34回 平成19年12月7日開催分,2007-12-07,平成19年12月7日,,,,,,10,heading,/singi/singi_trouble/index.html
+singi_trouble#35,singi_trouble,,35,第35回 平成20年3月31日開催分,2008-03-31,平成20年3月31日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#36,singi_trouble,,36,第36回 平成20年5月14日開催分,2008-05-14,平成20年5月14日,,,,,,8,heading,/singi/singi_trouble/index.html
+singi_trouble#37,singi_trouble,,37,第37回 平成20年6月17日開催分,2008-06-17,平成20年6月17日,,,,,,7,heading,/singi/singi_trouble/index.html
+singi_trouble#38,singi_trouble,,38,第38回 平成20年6月24日開催分,2008-06-24,平成20年6月24日,,,,,,5,heading,/singi/singi_trouble/index.html
+singi_trouble#39,singi_trouble,,39,第39回 平成20年12月24日開催分,2008-12-24,平成20年12月24日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#40,singi_trouble,,40,第40回 平成21年6月19日開催分,2009-06-19,平成21年6月19日,,,,,,13,heading,/singi/singi_trouble/index.html
+singi_trouble#41,singi_trouble,,41,第41回 平成23年2月14日開催分,2011-02-14,平成23年2月14日,,,,,,12,heading,/singi/singi_trouble/index.html
+singi_trouble#42,singi_trouble,,42,第42回 平成23年12月1日開催分,2011-12-01,平成23年12月1日,,,,,,12,heading,/singi/singi_trouble/index.html
+singi_trouble#43,singi_trouble,,43,第43回 平成24年6月7日開催分,2012-06-07,平成24年6月7日,,,,,,16,heading,/singi/singi_trouble/index.html
+singi_trouble#44,singi_trouble,,44,第44回 平成24年11月22日開催分,2012-11-22,平成24年11月22日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#45,singi_trouble,,45,第45回 平成25年6月3日開催分,2013-06-03,平成25年6月3日,,,,,,10,heading,/singi/singi_trouble/index.html
+singi_trouble#46,singi_trouble,,46,第46回 平成25年12月6日開催分,2013-12-06,平成25年12月6日,,,,,,12,heading,/singi/singi_trouble/index.html
+singi_trouble#47,singi_trouble,,47,第47回 平成26年5月29日開催分,2014-05-29,平成26年5月29日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#48,singi_trouble,,48,第48回 平成26年12月4日開催分,2014-12-04,平成26年12月4日,,,,,,13,heading,/singi/singi_trouble/index.html
+singi_trouble#49,singi_trouble,,49,第49回 平成27年6月15日開催分,2015-06-15,平成27年6月15日,,,,,,15,heading,/singi/singi_trouble/index.html
+singi_trouble#50,singi_trouble,,50,第50回 平成27年12月4日開催分,2015-12-04,平成27年12月4日,,,,,,17,heading,/singi/singi_trouble/index.html
+singi_trouble#51,singi_trouble,,51,第51回 平成28年6月9日開催分,2016-06-09,平成28年6月9日,,,,,,17,heading,/singi/singi_trouble/index.html
+singi_trouble#52,singi_trouble,,52,第52回 平成29年2月22日開催分,2017-02-22,平成29年2月22日,,,,,,16,heading,/singi/singi_trouble/index.html
+singi_trouble#53,singi_trouble,,53,第53回 平成29年6月19日開催分,2017-06-19,平成29年6月19日,,,,,,15,heading,/singi/singi_trouble/index.html
+singi_trouble#54,singi_trouble,,54,第54回 平成30年1月11日開催分,2018-01-11,平成30年1月11日,,,,,,17,heading,/singi/singi_trouble/index.html
+singi_trouble#55,singi_trouble,,55,第55回 平成30年6月27日開催分,2018-06-27,平成30年6月27日,,,,,,14,heading,/singi/singi_trouble/index.html
+singi_trouble#56,singi_trouble,,56,第56回 平成31年2月8日開催分,2019-02-08,平成31年2月8日,,,,,,17,heading,/singi/singi_trouble/index.html
+singi_trouble#57,singi_trouble,,57,第57回 令和元年6月26日開催分,2019-06-26,令和元年6月26日,,,,,,15,heading,/singi/singi_trouble/index.html
+singi_trouble#58,singi_trouble,,58,第58回 令和2年1月15日開催分,2020-01-15,令和2年1月15日,,,,,,17,heading,/singi/singi_trouble/index.html
+singi_trouble#59,singi_trouble,,59,第59回 令和3年1月7日開催分,2021-01-07,令和3年1月7日,,,,,,14,heading,/singi/singi_trouble/index.html
+singi_trouble#60,singi_trouble,,60,第60回 令和3年6月11日開催分,2021-06-11,令和3年6月11日,,,,,,12,heading,/singi/singi_trouble/index.html
+singi_trouble#61,singi_trouble,,61,第61回 令和4年1月14日開催分,2022-01-14,令和4年1月14日,,,,,,14,heading,/singi/singi_trouble/index.html
+singi_trouble#62,singi_trouble,,62,第62回 令和4年6月13日開催分,2022-06-13,令和4年6月13日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#63,singi_trouble,,63,第63回 令和5年1月6日開催分,2023-01-06,令和5年1月6日,,,,,,14,heading,/singi/singi_trouble/index.html
+singi_trouble#64,singi_trouble,,64,第64回 令和5年6月23日開催分,2023-06-23,令和5年6月23日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#65,singi_trouble,,65,第65回 令和6年2月2日開催分,2024-02-02,令和6年2月2日,,,,,,13,heading,/singi/singi_trouble/index.html
+singi_trouble#66,singi_trouble,,66,第66回 令和6年6月27日開催分,2024-06-27,令和6年6月27日,,,,,,12,heading,/singi/singi_trouble/index.html
+singi_trouble#67,singi_trouble,,67,第67回 令和7年2月12日開催分,2025-02-12,令和7年2月12日,,,,,,14,heading,/singi/singi_trouble/index.html
+singi_trouble#68,singi_trouble,,68,第68回 令和7年6月23日開催分,2025-06-23,令和7年6月23日,,,,,,11,heading,/singi/singi_trouble/index.html
+singi_trouble#69,singi_trouble,,69,第69回 令和8年2月26日開催分,2026-02-26,令和8年2月26日,,,,,,13,heading,/singi/singi_trouble/index.html
+singi_trouble#70,singi_trouble,,70,第70回 令和8年6月19日開催分,2026-06-19,令和8年6月19日,,,,,,11,heading,/singi/singi_trouble/index.html
+sonpo#1,sonpo,,1,第1回 令和6年3月26日開催,2024-03-26,令和6年3月26日,16:00-18:15,,,,,6,heading+pdf,/singi/sonpo/index.html
+sonpo#2,sonpo,,2,第2回 令和6年4月25日開催,2024-04-25,令和6年4月25日,09:30-11:35,,,,,4,heading+pdf,/singi/sonpo/index.html
+sonpo#3,sonpo,,3,第3回 令和6年5月24日開催,2024-05-24,令和6年5月24日,10:00-12:00,,,,,6,heading+pdf,/singi/sonpo/index.html
+sonpo#4,sonpo,,4,第4回 令和6年6月7日開催,2024-06-07,令和6年6月7日,16:00-17:40,,,,,5,heading+pdf,/singi/sonpo/index.html
+dialogue#1,dialogue,,1,第1回 令和5年12月13日開催,2023-12-13,令和5年12月13日,,,,,,6,heading,/singi/dialogue/index.html
+dialogue#2,dialogue,,2,第2回 令和6年2月26日開催,2024-02-26,令和6年2月26日,,,,,,7,heading,/singi/dialogue/index.html
+dialogue#3,dialogue,,3,第3回 令和6年4月15日開催,2024-04-15,令和6年4月15日,,,,,,6,heading,/singi/dialogue/index.html
+dialogue#4,dialogue,,4,第4回 令和6年6月3日開催,2024-06-03,令和6年6月3日,,,,,,5,heading,/singi/dialogue/index.html
+scenario_data#1,scenario_data,,1,第1回 令和4年12月22日開催,2022-12-22,令和4年12月22日,15:00-17:00,,中央合同庁舎7号館11階1114会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 谷 賢治 株式会社三菱UFJ銀行 融資企画部 調査役 / (代理:村松 美名子 経営企画部会長行室) / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 深谷 哲也 株式会社栃木銀行 リスク統括部 副調査役 / 藤本 泰介 株式会社横浜銀行 リスク管理部 ビジネスリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門 ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,11,heading+pdf,/singi/scenario_data/index.html
+scenario_data#2,scenario_data,,2,第2回 令和5年2月3日開催,2023-02-03,令和5年2月3日,13:00-15:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン,民間企業(敬称略・五十音順) / 天沼 弘光 明治ホールディングス株式会社 サステナビリティ推進部 サプライチェーングループ グループ長 / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 谷 賢治 株式会社三菱UFJ銀行 融資企画部 調査役 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 深谷 哲也 株式会社栃木銀行 リスク統括部 副調査役 / 藤本 泰介 株式会社横浜銀行 リスク管理部 ビジネスリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門 ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,7,heading+pdf,/singi/scenario_data/index.html
+scenario_data#3,scenario_data,,3,第3回 令和5年3月9日開催,2023-03-09,令和5年3月9日,10:00-12:00,,中央合同庁舎7号館 9階 905B会議室 及び オンライン,民間企業(敬称略・五十音順) / 天沼 弘光 明治ホールディングス株式会社 サステナビリティ推進部 サプライチェーングループ グループ長 / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 谷 賢治 株式会社三菱UFJ銀行 融資企画部 調査役 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 深谷 哲也 株式会社栃木銀行 リスク統括部 副調査役 / 藤本 泰介 株式会社横浜銀行 リスク管理部 ビジネスリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門 ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 国立環境研究所 / 日本銀行,,6,heading+pdf,/singi/scenario_data/index.html
+scenario_data#4,scenario_data,,4,第4回 令和5年4月5日開催,2023-04-05,令和5年4月5日,13:00-15:00,,中央合同庁舎2号館 1階 共用会議室2A 及び オンライン,民間企業(敬称略・五十音順) / 天沼 弘光 明治ホールディングス株式会社 サステナビリティ推進部 サプライチェーングループ グループ長 / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 谷 賢治 株式会社三菱UFJ銀行 融資企画部 上席調査役 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 深谷 哲也 株式会社栃木銀行 リスク統括部 副調査役 / 藤本 泰介 株式会社横浜銀行 リスク管理部 ビジネスリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門 ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 国立環境研究所 / 日本銀行,,7,heading+pdf,/singi/scenario_data/index.html
+scenario_data#5,scenario_data,,5,第5回 令和5年5月17日開催,2023-05-17,令和5年5月17日,13:00-15:00,,中央合同庁舎5号館専用第12会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 深谷 哲也 株式会社栃木銀行 リスク統括部 副調査役 / 藤本 泰介 株式会社横浜銀行 リスク管理部 ビジネスリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門 ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 国立環境研究所 / 日本銀行,,3,heading+pdf,/singi/scenario_data/index.html
+scenario_data#6,scenario_data,,6,第6回 令和5年6月14日開催,2023-06-14,令和5年6月14日,10:00-12:00,,文部科学省18階局1会議室 及び オンライン,民間企業(敬称略・五十音順) / 天沼 弘光 明治ホールディングス株式会社 / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 木部 翔平 日本生命保険相互会社 リスク管理統括部 運用リスク管理室 担当課長 / 藤本 泰介 株式会社横浜銀行 リスク統括部 ビジネスリーダー / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 関係省庁等 / 金融庁 / 文部科学省 / 経済産業省 / 国土交通省 / 環境省 / 国立環境研究所 / 日本銀行,,3,heading+pdf,/singi/scenario_data/index.html
+scenario_data#7,scenario_data,,7,第7回 令和5年10月10日開催,2023-10-10,令和5年10月10日,13:00-15:00,,中央合同庁舎7号館9階905B会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 小川 明子 第一生命保険株式会社 責任投資推進部 スチュワードシップ推進室 マネージャー / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 七星 正史 株式会社京葉銀行 リスク管理部 リスク管理グループリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 三村 玲緒 株式会社常陽銀行 リスク統括部 信用リスク管理室 調査役(代理:沼田 祐治 リスク統括部 リスク管理統括グループ 調査役) / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 関係省庁等 / 金融庁 / 文部科学省 / 農林水産省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,9,heading+pdf,/singi/scenario_data/index.html
+scenario_data#8,scenario_data,,8,第8回 令和5年11月16日開催,2023-11-16,令和5年11月16日,13:00-15:00,,中央合同庁舎5号館22階第1会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 小川 明子 第一生命保険株式会社 責任投資推進部 スチュワードシップ推進室 マネージャー / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 斉藤 圭 日清食品ホールディングス株式会社 経営企画部 次長 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 七星 正史 株式会社京葉銀行 リスク管理部 リスク管理グループリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 三村 玲緒 株式会社常陽銀行 リスク統括部 信用リスク管理室 調査役(代理:沼田 祐治 リスク統括部 リスク管理統括グループ 調査役) / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 関係省庁等 / 金融庁 / 文部科学省 / 農林水産省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,6,heading+pdf,/singi/scenario_data/index.html
+scenario_data#9,scenario_data,,9,第9回 令和6年2月7日開催,2024-02-07,令和6年2月7日,15:00-17:00,,文部科学省5F4会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 小川 明子 第一生命保険株式会社 責任投資推進部 スチュワードシップ推進室 マネージャー / 松本 恵 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 部長 / 斉藤 圭 日清食品ホールディングス株式会社 経営企画部 次長 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 七星 正史 株式会社京葉銀行 リスク管理部 リスク管理グループリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 三村 玲緒 株式会社常陽銀行 リスク統括部 信用リスク管理室 調査役 / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 関係省庁等 / 金融庁 / 文部科学省 / 農林水産省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,10,heading+pdf,/singi/scenario_data/index.html
+scenario_data#10,scenario_data,,10,第10回 令和6年3月19日開催,2024-03-19,令和6年3月19日,10:00-12:00,,中央合同庁舎3号館2階国土交通省水管理・国土保全局A会議室 及び オンライン,民間企業(敬称略・五十音順) / 大金 義明 東京海上ホールディングス株式会社 リスク管理部 グローバルリスク管理グループ マネージャー / 小川 明子 第一生命保険株式会社 責任投資推進部 スチュワードシップ推進室 マネージャー / 古賀 喜郎 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 企画推進室 室長 / 斉藤 圭 日清食品ホールディングス株式会社 経営企画部 次長 / 中井 義雄 農林中央金庫 統合リスク管理部 部長代理 / 七星 正史 株式会社京葉銀行 リスク管理部 リスク管理グループリーダー / 三木 誠 株式会社日本取引所グループ サステナビリティ推進本部 事務局長 / 三村 玲緒 株式会社常陽銀行 リスク統括部 信用リスク管理室 調査役 / 宮下 裕美 株式会社みずほフィナンシャルグループ リスク統括部 サステナビリティリスク管理室 室長補佐 / 矢野 順一 東日本旅客鉄道株式会社 グループ経営戦略本部 経営企画部門ESG・政策調査ユニット マネージャー / 関係省庁等 / 金融庁 / 文部科学省 / 農林水産省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,8,heading+pdf,/singi/scenario_data/index.html
+scenario_data#11,scenario_data,,11,第11回 令和6年6月10日開催,2024-06-10,令和6年6月10日,14:00-15:00,,オンライン,民間企業(敬称略・五十音順) / 圓花 弘樹 三井住友銀行 投融資企画部環境社会リスク管理室 室長代理 / 斉藤 圭 日清食品ホールディングス株式会社 経営企画部 次長 / 高橋 亮太 農林中央金庫 リスク統括部 部長代理 / 七星 正史 株式会社京葉銀行 リスク管理部 リーダー / 松本 恵 東急不動産ホールディングス株式会社 グループサステナビリティ推進部 部長 / 三村 玲緒 株式会社常陽銀行 リスク統括部 信用リスク管理室 調査役 / 関係省庁等 / 金融庁 / 文部科学省 / 農林水産省 / 経済産業省 / 国土交通省 / 環境省 / 土木研究所 / 国立環境研究所 / 日本銀行,,5,heading+pdf,/singi/scenario_data/index.html
+impact#1,impact,,1,第1回 令和4年10月28日開催,2022-10-28,令和4年10月28日,14:30-16:30,,,,,6,heading+pdf,/singi/impact/index.html
+impact#2,impact,,2,第2回 令和4年11月11日開催,2022-11-11,令和4年11月11日,14:00-16:00,,,,,6,heading+pdf,/singi/impact/index.html
+impact#3,impact,,3,第3回 令和4年11月25日開催,2022-11-25,令和4年11月25日,14:00-16:00,,,,,6,heading+pdf,/singi/impact/index.html
+impact#4,impact,,4,第4回 令和5年1月30日開催,2023-01-30,令和5年1月30日,15:00-17:00,,,,,4,heading+pdf,/singi/impact/index.html
+impact#5,impact,,5,第5回 令和5年2月22日開催,2023-02-22,令和5年2月22日,15:00-17:00,,,,,4,heading+pdf,/singi/impact/index.html
+impact#6,impact,,6,第6回 令和5年3月22日開催,2023-03-22,令和5年3月22日,,,,,,6,heading,/singi/impact/index.html
+impact#7,impact,,7,第7回 令和5年4月24日開催,2023-04-24,令和5年4月24日,16:00-18:00,,,,,5,heading+pdf,/singi/impact/index.html
+impact#8,impact,,8,第8回 令和5年5月29日開催,2023-05-29,令和5年5月29日,14:00-16:00,,,,,5,heading+pdf,/singi/impact/index.html
+impact#9,impact,,9,第9回 令和6年2月20日開催,2024-02-20,令和6年2月20日,16:00-18:00,,,,,4,heading+pdf,/singi/impact/index.html
+decarbonization#1,decarbonization,,1,第1回 令和4年10月13日開催,2022-10-13,令和4年10月13日,13:00-15:00,,,,,9,heading+pdf,/singi/decarbonization/index.html
+decarbonization#2,decarbonization,,2,第2回 令和4年11月30日開催,2022-11-30,令和4年11月30日,15:00-17:00,,,,,5,heading+pdf,/singi/decarbonization/index.html
+decarbonization#3,decarbonization,,3,第3回 令和5年1月19日開催,2023-01-19,令和5年1月19日,14:00-16:00,,,,,8,heading+pdf,/singi/decarbonization/index.html
+decarbonization#4,decarbonization,,4,第4回 令和5年2月7日開催,2023-02-07,令和5年2月7日,,,,,,5,heading,/singi/decarbonization/index.html
+decarbonization#5,decarbonization,,5,第5回 令和5年2月28日開催,2023-02-28,令和5年2月28日,16:00-18:00,,,,,5,heading+pdf,/singi/decarbonization/index.html
+decarbonization#6,decarbonization,,6,第6回 令和5年4月14日開催,2023-04-14,令和5年4月14日,10:00-12:00,,,,,5,heading+pdf,/singi/decarbonization/index.html
+decarbonization#7,decarbonization,,7,第7回 令和5年5月24日開催,2023-05-24,令和5年5月24日,10:00-12:00,,,,,6,heading+pdf,/singi/decarbonization/index.html
 coronakansakyougikai#1,coronakansakyougikai,,1,第1回 令和2年4月3日,2020-04-03,令和2年4月3日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
 coronakansakyougikai#2,coronakansakyougikai,,2,第2回 令和2年4月10日,2020-04-10,令和2年4月10日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
 coronakansakyougikai#3,coronakansakyougikai,,3,第3回 令和2年4月15日,2020-04-15,令和2年4月15日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
@@ -409,148 +409,148 @@ coronakansakyougikai#9,coronakansakyougikai,,9,第9回 令和2年7月2日,2020-0
 coronakansakyougikai#10,coronakansakyougikai,,10,第10回 令和3年2月24日,2021-02-24,令和3年2月24日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
 coronakansakyougikai#11,coronakansakyougikai,,11,第11回 令和3年4月1日,2021-04-01,令和3年4月1日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
 coronakansakyougikai#12,coronakansakyougikai,,12,第12回 令和3年4月28日,2021-04-28,令和3年4月28日,,,,,,0,heading,/singi/coronakansakyougikai/index.html
-esg_hyouka#1,esg_hyouka,,1,第1回 令和4年2月7日開催,2022-02-07,令和4年2月7日,,,,,,4,heading,/singi/esg_hyouka/index.html
-esg_hyouka#2,esg_hyouka,,2,第2回 令和4年3月3日開催,2022-03-03,令和4年3月3日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#3,esg_hyouka,,3,第3回 令和4年3月18日開催,2022-03-18,令和4年3月18日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#4,esg_hyouka,,4,第4回 令和4年3月24日開催,2022-03-24,令和4年3月24日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#5,esg_hyouka,,5,第5回 令和4年4月11日開催,2022-04-11,令和4年4月11日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#6,esg_hyouka,,6,第6回 令和4年5月19日開催,2022-05-19,令和4年5月19日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#7,esg_hyouka,,7,第7回 令和4年6月20日開催,2022-06-20,令和4年6月20日,,,,,,3,heading,/singi/esg_hyouka/index.html
-esg_hyouka#8,esg_hyouka,,8,第8回 令和4年11月10日開催,2022-11-10,令和4年11月10日,,,,,,3,heading,/singi/esg_hyouka/index.html
-social_impact#1,social_impact,,1,第1回 令和3年12月21日(火曜)開催,2021-12-21,令和3年12月21日,,,,,,3,heading,/singi/social_impact/index.html
-social_impact#2,social_impact,,2,第2回 令和4年4月12日(火曜)開催,2022-04-12,令和4年4月12日,,,,,,3,heading,/singi/social_impact/index.html
-arikataken#1,arikataken,,1,第1回 令和2年11月4日開催,2020-11-04,令和2年11月4日,,,,,,3,heading,/singi/arikataken/index.html
-arikataken#2,arikataken,,2,第2回 令和2年11月25日開催,2020-11-25,令和2年11月25日,,,,,,3,heading,/singi/arikataken/index.html
-arikataken#3,arikataken,,3,第3回 令和2年12月16日開催,2020-12-16,令和2年12月16日,,,,,,3,heading,/singi/arikataken/index.html
-arikataken#4,arikataken,,4,第4回 令和3年10月25日開催,2021-10-25,令和3年10月25日,,,,,,3,heading,/singi/arikataken/index.html
-kaikeikansanoarikata#1@2015-10-06,kaikeikansanoarikata,,1,第1回 平成27年10月6日開催,2015-10-06,平成27年10月6日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
-kaikeikansanoarikata#1,kaikeikansanoarikata,,1,第1回 令和3年9月15日開催,2021-09-15,令和3年9月15日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
+esg_hyouka#1,esg_hyouka,,1,第1回 令和4年2月7日開催,2022-02-07,令和4年2月7日,14:00-16:00,,オンライン開催 <金融庁資料説明(資料1 事務局資料)> ・サステナブルファイナンス有識者会議として、昨年6月18日に取りまとめを頂き、具体的な施策として、企業開示の充実、市場機能の発揮、金融機関の投融資先支援とリスク管理が挙げられている。市場機能の発揮の中で、「ESG評価・データ提供機関について期待される行動規範の在り方について議論を進めることを期待する」ということで提言を頂いている。,,,8,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#2,esg_hyouka,,2,第2回 令和4年3月3日開催,2022-03-03,令和4年3月3日,12:30-15:00,,オンライン開催 <事務局> ・前回第1回の議事を終えた後に、事務局から評価機関の方に本検討会議の趣旨や意義などを説明させていただいた。その上で、現在どのようなサービスを提供しておられるか、また、サービス提供の在り方、具体的には、評価手法の透明性の確保の取組、リソースの確保を含むデータや評価の品質確保の取組、潜在的な利益相反の管理の在り方、評価企業とのコミュニケーション、また、本検討会において行動規範等について議論を行うに当たってどのような点が重要となるかということについての御意見、こうした点についてプレゼンテーションまたは書面で情報をいただけないかということで伺ったところ、多数ご協力いただける旨の回答をいただいた。お礼申し上げたい。本日は評価機関の方からお話を頂くことになっており、感謝申し上げたい。,,,10,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#3,esg_hyouka,,3,第3回 令和4年3月18日開催,2022-03-18,令和4年3月18日,15:00-18:00,,オンライン開催 <事務局> ・本日はESG評価・データ提供機関の方から提出していただいた資料を事務局より紹介いただくとともに、投資家や企業の皆様にお話をいただく予定にしている。また、次回第4回は、前回同様に、評価機関の方からお話、御意見をいただく予定である。,,,10,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#4,esg_hyouka,,4,第4回 令和4年3月24日開催,2022-03-24,令和4年3月24日,16:30-18:30,,オンライン開催 <事務局> ・本日は、投資家およびESG評価・データ提供機関の方からプレゼンテーションいただく予定にしている。,,,8,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#5,esg_hyouka,,5,第5回 令和4年4月11日開催,2022-04-11,令和4年4月11日,15:00-17:00,,オンライン開催 <事務局> ・前回までは、評価機関や企業・投資家の方々から御発表をいただく形で進めてきたが、今回から、報告書作成に向けた議論を進めていく。まずは、事務局において、これまでに提示された論点と、これに対する意見、国際的な原則を参考にし、考えられる方向性などを取りまとめているので、資料について説明する。,,,7,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#6,esg_hyouka,,6,第6回 令和4年5月19日開催,2022-05-19,令和4年5月19日,15:00-17:00,,オンライン開催 <事務局> ・前回は事務局説明資料という形で論点整理案を提示し、皆様から御意見をいただいたが、今回はそれを踏まえて事務局で作成した報告書の案について御意見をいただきたいと思う。これを基に前回までの議論を踏まえ、事務局にて報告書の修正を継続していく。,,,6,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#7,esg_hyouka,,7,第7回 令和4年6月20日開催,2022-06-20,令和4年6月20日,15:00-17:00,,オンライン開催 <事務局> 今回は、前回いただいた御意見、御指摘を踏まえ、事務局のほうで報告書案をさらに修正している。取りまとめに向けて追加の御意見等あれば、ご議論いただきたい。,,,4,heading+pdf,/singi/esg_hyouka/index.html
+esg_hyouka#8,esg_hyouka,,8,第8回 令和4年11月10日開催,2022-11-10,令和4年11月10日,16:00-18:00,,中央合同庁舎7号館9階905B会議室 及び オンライン 事務局から、パブリックコメントの概要、回答、これを踏まえた行動規範の修正について説明の後、行動規範や今後の方向性等について議論。 <主なディスカッション内容>,,,3,heading+pdf,/singi/esg_hyouka/index.html
+social_impact#1,social_impact,,1,第1回 令和3年12月21日(火曜)開催,2021-12-21,令和3年12月21日,10:30-12:00,,オンライン開催 ※一部中央合同庁舎第7号館9階905B会議室,,,11,heading+pdf,/singi/social_impact/index.html
+social_impact#2,social_impact,,2,第2回 令和4年4月12日(火曜)開催,2022-04-12,令和4年4月12日,10:00-10:20,,オンライン開催 ※一部中央合同庁舎第7号館9階905B会議室,,,5,heading+pdf,/singi/social_impact/index.html
+arikataken#1,arikataken,,1,第1回 令和2年11月4日開催,2020-11-04,令和2年11月4日,09:00-12:00,,オンライン開催 〇尾﨑総務課長 本日は、お忙しいところ、お時間を取っていただきまして、ありがとうございます。事務局を務めさせていただきます監督局の尾﨑でございます。,,,8,heading+pdf,/singi/arikataken/index.html
+arikataken#2,arikataken,,2,第2回 令和2年11月25日開催,2020-11-25,令和2年11月25日,09:00-12:00,,オンライン開催 〇神田座長 おはようございます。今日は朝早くからお集まりいただきまして、大変ありがとうございます。ただいまから事業者を支える融資・再生実務のあり方に関する研究会の第2回目の会合を開催させていただきます。皆様方におかれましては、本日も朝早くからお集まりいただき、また、ウェブ参加という形で開催させていただくことになりますけれども、これに御参加いただき、大変ありがとうございます。,,,7,heading+pdf,/singi/arikataken/index.html
+arikataken#3,arikataken,,3,第3回 令和2年12月16日開催,2020-12-16,令和2年12月16日,09:00-12:00,,オンライン開催 〇神田座長 皆様、おはようございます。予定より30秒ぐらい早いかもしれませんけれども、おそろいでございますので、始めさせていただきたいと思います。,,,6,heading+pdf,/singi/arikataken/index.html
+arikataken#4,arikataken,,4,第4回 令和3年10月25日開催,2021-10-25,令和3年10月25日,16:00-19:00,,オンライン開催 〇神田座長 神田です。それでは、予定の時間になったと思いますので、始めさせていただきます。,,,9,heading+pdf,/singi/arikataken/index.html
+kaikeikansanoarikata#1@2015-10-06,kaikeikansanoarikata,,1,第1回 平成27年10月6日開催,2015-10-06,平成27年10月6日,,,,,,4,heading,/singi/kaikeikansanoarikata/index.html
+kaikeikansanoarikata#1,kaikeikansanoarikata,,1,第1回 令和3年9月15日開催,2021-09-15,令和3年9月15日,,,,,,7,heading,/singi/kaikeikansanoarikata/index.html
 kaikeikansanoarikata#2@2015-11-20,kaikeikansanoarikata,,2,第2回 平成27年11月20日開催,2015-11-20,平成27年11月20日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
-kaikeikansanoarikata#2,kaikeikansanoarikata,,2,第2回 令和3年10月11日開催,2021-10-11,令和3年10月11日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
+kaikeikansanoarikata#2,kaikeikansanoarikata,,2,第2回 令和3年10月11日開催,2021-10-11,令和3年10月11日,,,,,,4,heading,/singi/kaikeikansanoarikata/index.html
 kaikeikansanoarikata#3@2016-01-27,kaikeikansanoarikata,,3,第3回 平成28年1月27日開催,2016-01-27,平成28年1月27日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
-kaikeikansanoarikata#3,kaikeikansanoarikata,,3,第3回 令和3年11月4日開催,2021-11-04,令和3年11月4日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
+kaikeikansanoarikata#3,kaikeikansanoarikata,,3,第3回 令和3年11月4日開催,2021-11-04,令和3年11月4日,,,,,,5,heading,/singi/kaikeikansanoarikata/index.html
 kaikeikansanoarikata#4,kaikeikansanoarikata,,4,第4回 平成28年3月8日開催,2016-03-08,平成28年3月8日,,,,,,3,heading,/singi/kaikeikansanoarikata/index.html
-suisai#1,suisai,,1,第1回 令和3年6月25日開催,2021-06-25,令和3年6月25日,,,,,,2,heading,/singi/suisai/index.html
-suisai#2,suisai,,2,第2回 令和3年10月5日開催,2021-10-05,令和3年10月5日,,,,,,2,heading,/singi/suisai/index.html
-suisai#3,suisai,,3,第3回 令和3年12月6日開催,2021-12-06,令和3年12月6日,,,,,,2,heading,/singi/suisai/index.html
-suisai#4,suisai,,4,第4回 令和4年2月7日開催,2022-02-07,令和4年2月7日,,,,,,2,heading,/singi/suisai/index.html
-suisai#5,suisai,,5,第5回 令和4年3月8日開催,2022-03-08,令和4年3月8日,,,,,,2,heading,/singi/suisai/index.html
-shotokukazei_ittaika#1,shotokukazei_ittaika,,1,第1回 令和3年5月10日開催,2021-05-10,令和3年5月10日,,,,,,3,heading,/singi/shotokukazei_ittaika/index.html
-shotokukazei_ittaika#2,shotokukazei_ittaika,,2,第2回 令和3年5月25日開催,2021-05-25,令和3年5月25日,,,,,,3,heading,/singi/shotokukazei_ittaika/index.html
-shotokukazei_ittaika#3,shotokukazei_ittaika,,3,第3回 令和3年7月2日開催,2021-07-02,令和3年7月2日,,,,,,3,heading,/singi/shotokukazei_ittaika/index.html
-social_bond#1,social_bond,,1,第1回 令和3年3月10日開催,2021-03-10,令和3年3月10日,,,,,,4,heading,/singi/social_bond/index.html
-social_bond#2,social_bond,,2,第2回 令和3年4月13日開催,2021-04-13,令和3年4月13日,,,,,,3,heading,/singi/social_bond/index.html
-social_bond#3,social_bond,,3,第3回 令和3年6月3日開催,2021-06-03,令和3年6月3日,,,,,,3,heading,/singi/social_bond/index.html
-social_bond#4,social_bond,,4,第4回 令和3年6月30日開催,2021-06-30,令和3年6月30日,,,,,,3,heading,/singi/social_bond/index.html
-social_bond#5,social_bond,,5,第5回 令和4年5月23日開催,2022-05-23,令和4年5月23日,,,,,,3,heading,/singi/social_bond/index.html
-shomen_oin#1@2020-06-09,shomen_oin,,1,第1回 令和2年6月9日開催,2020-06-09,令和2年6月9日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#1,shomen_oin,,1,第1回 令和3年12月20日開催,2021-12-20,令和3年12月20日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#2@2020-06-22,shomen_oin,,2,第2回 令和2年6月22日開催,2020-06-22,令和2年6月22日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#2,shomen_oin,,2,第2回 令和4年1月31日開催,2022-01-31,令和4年1月31日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#3@2020-07-15,shomen_oin,,3,第3回 令和2年7月15日開催,2020-07-15,令和2年7月15日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#3,shomen_oin,,3,第3回 令和4年3月4日開催,2022-03-04,令和4年3月4日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#4@2020-07-31,shomen_oin,,4,第4回 令和2年7月31日開催,2020-07-31,令和2年7月31日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#4,shomen_oin,,4,第4回 令和4年4月7日開催,2022-04-07,令和4年4月7日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#5@2020-08-19,shomen_oin,,5,第5回 令和2年8月19日開催,2020-08-19,令和2年8月19日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#5,shomen_oin,,5,第5回 令和4年6月24日開催,2022-06-24,令和4年6月24日,,,,,,1,heading,/singi/shomen_oin/index.html
-shomen_oin#6,shomen_oin,,6,第6回 令和2年9月29日開催,2020-09-29,令和2年9月29日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#7,shomen_oin,,7,第7回 令和2年10月14日開催,2020-10-14,令和2年10月14日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#8,shomen_oin,,8,第8回 令和2年10月21日開催,2020-10-21,令和2年10月21日,,,,,,2,heading,/singi/shomen_oin/index.html
-shomen_oin#9,shomen_oin,,9,第9回 令和2年12月25日開催,2020-12-25,令和2年12月25日,,,,,,1,heading,/singi/shomen_oin/index.html
-kansaninkyougikai#1,kansaninkyougikai,,1,第1回 令和元年12月17日開催,2019-12-17,令和元年12月17日,,,,,,2,heading,/singi/kansaninkyougikai/index.html
+suisai#1,suisai,,1,第1回 令和3年6月25日開催,2021-06-25,令和3年6月25日,,,,,,6,heading,/singi/suisai/index.html
+suisai#2,suisai,,2,第2回 令和3年10月5日開催,2021-10-05,令和3年10月5日,,,,,,5,heading,/singi/suisai/index.html
+suisai#3,suisai,,3,第3回 令和3年12月6日開催,2021-12-06,令和3年12月6日,,,,,,4,heading,/singi/suisai/index.html
+suisai#4,suisai,,4,第4回 令和4年2月7日開催,2022-02-07,令和4年2月7日,,,,,,3,heading,/singi/suisai/index.html
+suisai#5,suisai,,5,第5回 令和4年3月8日開催,2022-03-08,令和4年3月8日,,,,,,4,heading,/singi/suisai/index.html
+shotokukazei_ittaika#1,shotokukazei_ittaika,,1,第1回 令和3年5月10日開催,2021-05-10,令和3年5月10日,14:00-15:00,,オンライン開催,,,6,heading+pdf,/singi/shotokukazei_ittaika/index.html
+shotokukazei_ittaika#2,shotokukazei_ittaika,,2,第2回 令和3年5月25日開催,2021-05-25,令和3年5月25日,13:00-14:00,,オンライン開催,,,6,heading+pdf,/singi/shotokukazei_ittaika/index.html
+shotokukazei_ittaika#3,shotokukazei_ittaika,,3,第3回 令和3年7月2日開催,2021-07-02,令和3年7月2日,11:00-12:00,,オンライン開催,,,5,heading+pdf,/singi/shotokukazei_ittaika/index.html
+social_bond#1,social_bond,,1,第1回 令和3年3月10日開催,2021-03-10,令和3年3月10日,10:00-12:00,,中央合同庁舎第7号館9階 905B会議室 ソーシャルボンド検討会議(第1回) 令和3年3月10日,,,9,heading+pdf,/singi/social_bond/index.html
+social_bond#2,social_bond,,2,第2回 令和3年4月13日開催,2021-04-13,令和3年4月13日,16:00-18:00,,中央合同庁舎第7号館9階 905B会議室 ソーシャルボンド検討会議(第2回) 令和3年4月13日,,,10,heading+pdf,/singi/social_bond/index.html
+social_bond#3,social_bond,,3,第3回 令和3年6月3日開催,2021-06-03,令和3年6月3日,10:00-11:10,,中央合同庁舎第7号館9階 905B会議室 ソーシャルボンド検討会議(第3回) 令和3年6月3日,,,6,heading+pdf,/singi/social_bond/index.html
+social_bond#4,social_bond,,4,第4回 令和3年6月30日開催,2021-06-30,令和3年6月30日,15:00-16:10,,中央合同庁舎第7号館9階 905B会議室 ソーシャルボンド検討会議(第4回) 令和3年6月30日,,,7,heading+pdf,/singi/social_bond/index.html
+social_bond#5,social_bond,,5,第5回 令和4年5月23日開催,2022-05-23,令和4年5月23日,16:00-17:00,,中央合同庁舎第7号館9階 905B会議室 ソーシャルボンド検討会議(第5回) 令和4年5月23日,,,7,heading+pdf,/singi/social_bond/index.html
+shomen_oin#1@2020-06-09,shomen_oin,,1,第1回 令和2年6月9日開催,2020-06-09,令和2年6月9日,,,,,,8,heading,/singi/shomen_oin/index.html
+shomen_oin#1,shomen_oin,,1,第1回 令和3年12月20日開催,2021-12-20,令和3年12月20日,,,,,,6,heading,/singi/shomen_oin/index.html
+shomen_oin#2@2020-06-22,shomen_oin,,2,第2回 令和2年6月22日開催,2020-06-22,令和2年6月22日,,,,,,5,heading,/singi/shomen_oin/index.html
+shomen_oin#2,shomen_oin,,2,第2回 令和4年1月31日開催,2022-01-31,令和4年1月31日,,,,,,5,heading,/singi/shomen_oin/index.html
+shomen_oin#3@2020-07-15,shomen_oin,,3,第3回 令和2年7月15日開催,2020-07-15,令和2年7月15日,,,,,,6,heading,/singi/shomen_oin/index.html
+shomen_oin#3,shomen_oin,,3,第3回 令和4年3月4日開催,2022-03-04,令和4年3月4日,,,,,,4,heading,/singi/shomen_oin/index.html
+shomen_oin#4@2020-07-31,shomen_oin,,4,第4回 令和2年7月31日開催,2020-07-31,令和2年7月31日,,,,,,3,heading,/singi/shomen_oin/index.html
+shomen_oin#4,shomen_oin,,4,第4回 令和4年4月7日開催,2022-04-07,令和4年4月7日,,,,,,5,heading,/singi/shomen_oin/index.html
+shomen_oin#5@2020-08-19,shomen_oin,,5,第5回 令和2年8月19日開催,2020-08-19,令和2年8月19日,,,,,,3,heading,/singi/shomen_oin/index.html
+shomen_oin#5,shomen_oin,,5,第5回 令和4年6月24日開催,2022-06-24,令和4年6月24日,,,,,,2,heading,/singi/shomen_oin/index.html
+shomen_oin#6,shomen_oin,,6,第6回 令和2年9月29日開催,2020-09-29,令和2年9月29日,,,,,,6,heading,/singi/shomen_oin/index.html
+shomen_oin#7,shomen_oin,,7,第7回 令和2年10月14日開催,2020-10-14,令和2年10月14日,,,,,,6,heading,/singi/shomen_oin/index.html
+shomen_oin#8,shomen_oin,,8,第8回 令和2年10月21日開催,2020-10-21,令和2年10月21日,,,,,,4,heading,/singi/shomen_oin/index.html
+shomen_oin#9,shomen_oin,,9,第9回 令和2年12月25日開催,2020-12-25,令和2年12月25日,,,,,,3,heading,/singi/shomen_oin/index.html
+kansaninkyougikai#1,kansaninkyougikai,,1,第1回 令和元年12月17日開催,2019-12-17,令和元年12月17日,,,,,,6,heading,/singi/kansaninkyougikai/index.html
 kansaninkyougikai#2,kansaninkyougikai,,2,第2回 令和2年2月14日開催,2020-02-14,令和2年2月14日,,,,,,2,heading,/singi/kansaninkyougikai/index.html
 kansaninkyougikai#3,kansaninkyougikai,,3,第3回 令和2年3月24日開催,2020-03-24,令和2年3月24日,,,,,,2,heading,/singi/kansaninkyougikai/index.html
-keizaikachi#1,keizaikachi,,1,第1回 令和元年6月26日開催,2019-06-26,令和元年6月26日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#2,keizaikachi,,2,第2回 令和元年8月28日開催,2019-08-28,令和元年8月28日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#3,keizaikachi,,3,第3回 令和元年9月20日開催,2019-09-20,令和元年9月20日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#4,keizaikachi,,4,第4回 令和元年10月21日開催,2019-10-21,令和元年10月21日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#5,keizaikachi,,5,第5回 令和元年11月18日開催,2019-11-18,令和元年11月18日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#6,keizaikachi,,6,第6回 令和元年12月20日開催,2019-12-20,令和元年12月20日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#7,keizaikachi,,7,第7回 令和2年1月20日開催,2020-01-20,令和2年1月20日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#8,keizaikachi,,8,第8回 令和2年2月13日開催,2020-02-13,令和2年2月13日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#9,keizaikachi,,9,第9回 令和2年3月6日開催,2020-03-06,令和2年3月6日,,,,,,2,heading,/singi/keizaikachi/index.html
-keizaikachi#10,keizaikachi,,10,第10回 令和2年5月20日開催,2020-05-20,令和2年5月20日,,,,,,1,heading,/singi/keizaikachi/index.html
-jyouhouteikyou#1,jyouhouteikyou,,1,第1回 平成30年11月2日開催,2018-11-02,平成30年11月2日,,,,,,3,heading,/singi/jyouhouteikyou/index.html
-jyouhouteikyou#2,jyouhouteikyou,,2,第2回 平成30年12月4日開催,2018-12-04,平成30年12月4日,,,,,,3,heading,/singi/jyouhouteikyou/index.html
-jyouhouteikyou#3,jyouhouteikyou,,3,第3回 平成30年12月20日開催,2018-12-20,平成30年12月20日,,,,,,3,heading,/singi/jyouhouteikyou/index.html
-yuusiken#1,yuusiken,,1,第1回 平成30年7月4日開催,2018-07-04,平成30年7月4日,,,,,,3,heading,/singi/yuusiken/index.html
-yuusiken#2,yuusiken,,2,第2回 平成30年9月10日開催,2018-09-10,平成30年9月10日,,,,,,3,heading,/singi/yuusiken/index.html
-yuusiken#3,yuusiken,,3,第3回 平成30年10月2日開催,2018-10-02,平成30年10月2日,,,,,,3,heading,/singi/yuusiken/index.html
-yuusiken#4,yuusiken,,4,第4回 平成30年10月29日開催,2018-10-29,平成30年10月29日,,,,,,3,heading,/singi/yuusiken/index.html
-otcfx2018/otcfx2018#1,otcfx2018/otcfx2018,,1,第1回 平成30年2月13日開催,2018-02-13,平成30年2月13日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-otcfx2018/otcfx2018#2,otcfx2018/otcfx2018,,2,第2回 平成30年3月12日開催,2018-03-12,平成30年3月12日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-otcfx2018/otcfx2018#3,otcfx2018/otcfx2018,,3,第3回 平成30年3月29日開催,2018-03-29,平成30年3月29日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-otcfx2018/otcfx2018#4,otcfx2018/otcfx2018,,4,第4回 平成30年4月13日開催,2018-04-13,平成30年4月13日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-otcfx2018/otcfx2018#5,otcfx2018/otcfx2018,,5,第5回 平成30年5月30日開催,2018-05-30,平成30年5月30日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-otcfx2018/otcfx2018#6,otcfx2018/otcfx2018,,6,第6回 平成30年6月12日開催,2018-06-12,平成30年6月12日,,,,,,3,heading,/singi/otcfx2018/otcfx2018.html
-kakei/議事録・資料等#1,kakei,議事録・資料等,1,第1回 平成29年2月3日開催,2017-02-03,平成29年2月3日,,,,,,3,heading,/singi/kakei/index.html
-kakei/議事録・資料等#2,kakei,議事録・資料等,2,第2回 平成29年3月30日開催,2017-03-30,平成29年3月30日,,,,,,3,heading,/singi/kakei/index.html
-kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#1,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,1,第1回 平成29年2月24日開催,2017-02-24,平成29年2月24日,,,,,,2,heading,/singi/kakei/index.html
-kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#2,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,2,第2回 平成29年3月2日開催,2017-03-02,平成29年3月2日,,,,,,2,heading,/singi/kakei/index.html
-kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#3,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,3,第3回 平成29年3月15日開催,2017-03-15,平成29年3月15日,,,,,,2,heading,/singi/kakei/index.html
+keizaikachi#1,keizaikachi,,1,第1回 令和元年6月26日開催,2019-06-26,令和元年6月26日,,,,,,7,heading,/singi/keizaikachi/index.html
+keizaikachi#2,keizaikachi,,2,第2回 令和元年8月28日開催,2019-08-28,令和元年8月28日,,,,,,5,heading,/singi/keizaikachi/index.html
+keizaikachi#3,keizaikachi,,3,第3回 令和元年9月20日開催,2019-09-20,令和元年9月20日,,,,,,5,heading,/singi/keizaikachi/index.html
+keizaikachi#4,keizaikachi,,4,第4回 令和元年10月21日開催,2019-10-21,令和元年10月21日,,,,,,4,heading,/singi/keizaikachi/index.html
+keizaikachi#5,keizaikachi,,5,第5回 令和元年11月18日開催,2019-11-18,令和元年11月18日,,,,,,3,heading,/singi/keizaikachi/index.html
+keizaikachi#6,keizaikachi,,6,第6回 令和元年12月20日開催,2019-12-20,令和元年12月20日,,,,,,4,heading,/singi/keizaikachi/index.html
+keizaikachi#7,keizaikachi,,7,第7回 令和2年1月20日開催,2020-01-20,令和2年1月20日,,,,,,5,heading,/singi/keizaikachi/index.html
+keizaikachi#8,keizaikachi,,8,第8回 令和2年2月13日開催,2020-02-13,令和2年2月13日,,,,,,4,heading,/singi/keizaikachi/index.html
+keizaikachi#9,keizaikachi,,9,第9回 令和2年3月6日開催,2020-03-06,令和2年3月6日,,,,,,4,heading,/singi/keizaikachi/index.html
+keizaikachi#10,keizaikachi,,10,第10回 令和2年5月20日開催,2020-05-20,令和2年5月20日,,,,,,2,heading,/singi/keizaikachi/index.html
+jyouhouteikyou#1,jyouhouteikyou,,1,第1回 平成30年11月2日開催,2018-11-02,平成30年11月2日,13:00-15:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【八田座長】 定刻より少々早いですけれども、皆様おそろいですので、ただいまより第1回会計監査についての情報提供の充実に関する懇談会を開催いたします。皆様、ご多忙のところ、ご参集いただきまして、まことにありがとうございます。,,,5,heading+pdf,/singi/jyouhouteikyou/index.html
+jyouhouteikyou#2,jyouhouteikyou,,2,第2回 平成30年12月4日開催,2018-12-04,平成30年12月4日,13:00-15:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【八田座長】 それでは、ただいまより第2回会計監査についての情報提供の充実に関する懇談会を開催いたします。皆様ご多忙のところご参集いただきまして、まことにありがとうございます。,,,5,heading+pdf,/singi/jyouhouteikyou/index.html
+jyouhouteikyou#3,jyouhouteikyou,,3,第3回 平成30年12月20日開催,2018-12-20,平成30年12月20日,16:00-18:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【八田座長】 それでは、ただいまより第3回会計監査についての情報提供の充実に関する懇談会を開催いたします。皆様ご多忙のところご参集いただきまして、まことにありがとうございます。,,,4,heading+pdf,/singi/jyouhouteikyou/index.html
+yuusiken#1,yuusiken,,1,第1回 平成30年7月4日開催,2018-07-04,平成30年7月4日,14:00-16:00,,中央合同庁舎第7号館 12階共用第二特別会議室 ○渡辺検査局企画審査課長‌ それでは、時間となりましたので、ただいまから融資に関する検査・監督実務についての研究会の第1回会合を開催いたします。本日は、皆様、ご多用なところご参集いただきまして、誠にありがとうございます。また、研究会メンバーへのご就任をお引き受けいただきましたことに対してお礼を申し上げます。,,,9,heading+pdf,/singi/yuusiken/index.html
+yuusiken#2,yuusiken,,2,第2回 平成30年9月10日開催,2018-09-10,平成30年9月10日,10:00-12:00,,中央合同庁舎第7号館 12階共用第二特別会議室 融資に関する検査・監督実務についての研究会(第2回) 平成30年9月10日,,,8,heading+pdf,/singi/yuusiken/index.html
+yuusiken#3,yuusiken,,3,第3回 平成30年10月2日開催,2018-10-02,平成30年10月2日,10:00-12:00,,中央合同庁舎第7号館 12階共用第二特別会議室 融資に関する検査・監督実務についての研究会(第3回) 平成30年10月2日,,,7,heading+pdf,/singi/yuusiken/index.html
+yuusiken#4,yuusiken,,4,第4回 平成30年10月29日開催,2018-10-29,平成30年10月29日,16:00-18:00,,中央合同庁舎第7号館 12階共用第二特別会議室 融資に関する検査・監督実務についての研究会(第4回) 平成30年10月29日,,,7,heading+pdf,/singi/yuusiken/index.html
+otcfx2018/otcfx2018#1,otcfx2018/otcfx2018,,1,第1回 平成30年2月13日開催,2018-02-13,平成30年2月13日,,,,,,6,heading,/singi/otcfx2018/otcfx2018.html
+otcfx2018/otcfx2018#2,otcfx2018/otcfx2018,,2,第2回 平成30年3月12日開催,2018-03-12,平成30年3月12日,,,,,,9,heading,/singi/otcfx2018/otcfx2018.html
+otcfx2018/otcfx2018#3,otcfx2018/otcfx2018,,3,第3回 平成30年3月29日開催,2018-03-29,平成30年3月29日,,,,,,9,heading,/singi/otcfx2018/otcfx2018.html
+otcfx2018/otcfx2018#4,otcfx2018/otcfx2018,,4,第4回 平成30年4月13日開催,2018-04-13,平成30年4月13日,,,,,,8,heading,/singi/otcfx2018/otcfx2018.html
+otcfx2018/otcfx2018#5,otcfx2018/otcfx2018,,5,第5回 平成30年5月30日開催,2018-05-30,平成30年5月30日,,,,,,5,heading,/singi/otcfx2018/otcfx2018.html
+otcfx2018/otcfx2018#6,otcfx2018/otcfx2018,,6,第6回 平成30年6月12日開催,2018-06-12,平成30年6月12日,,,,,,4,heading,/singi/otcfx2018/otcfx2018.html
+kakei/議事録・資料等#1,kakei,議事録・資料等,1,第1回 平成29年2月3日開催,2017-02-03,平成29年2月3日,10:00-11:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【武田政策監理官】 おはようございます。本日事務局を務めさせていただきます金融庁政策監理官の武田と申します。よろしくお願いいたします。,,,6,heading+pdf,/singi/kakei/index.html
+kakei/議事録・資料等#2,kakei,議事録・資料等,2,第2回 平成29年3月30日開催,2017-03-30,平成29年3月30日,15:00-16:00,,中央合同庁舎第7号館12階 金融庁共用第二特別会議室 【神田座長】 定刻より若干、1分半ぐらい早いですけれども、予定の皆様方おそろいでございますので、始めさせていただきたいと思います。「家計の安定的な資産形成に関する有識者会議」の第2回目の会合を開催させていただきます。,,,6,heading+pdf,/singi/kakei/index.html
+kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#1,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,1,第1回 平成29年2月24日開催,2017-02-24,平成29年2月24日,,,,,,4,heading,/singi/kakei/index.html
+kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#2,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,2,第2回 平成29年3月2日開催,2017-03-02,平成29年3月2日,,,,,,3,heading,/singi/kakei/index.html
+kakei/長期・積立・分散投資に資する投資信託に関するワーキング・グループ#3,kakei,長期・積立・分散投資に資する投資信託に関するワーキング・グループ,3,第3回 平成29年3月15日開催,2017-03-15,平成29年3月15日,,,,,,3,heading,/singi/kakei/index.html
 roundtable#1,roundtable,,1,第1回 平成28年12月16日,2016-12-16,平成28年12月16日,,,,,,1,heading,/singi/roundtable/index.html
 roundtable#2,roundtable,,2,第2回 平成29年3月15日,2017-03-15,平成29年3月15日,,,,,,1,heading,/singi/roundtable/index.html
 roundtable#3,roundtable,,3,第3回 平成29年6月29日,2017-06-29,平成29年6月29日,,,,,,1,heading,/singi/roundtable/index.html
 roundtable#4,roundtable,,4,第4回 平成30年6月21日,2018-06-21,平成30年6月21日,,,,,,1,heading,/singi/roundtable/index.html
-kabushiki#1,kabushiki,,1,第1回 平成28年12月15日開催,2016-12-15,平成28年12月15日,,,,,,2,heading,/singi/kabushiki/index.html
-kabushiki#2,kabushiki,,2,第2回 平成29年3月10日開催,2017-03-10,平成29年3月10日,,,,,,2,heading,/singi/kabushiki/index.html
-kabushiki#3,kabushiki,,3,第3回 平成29年3月30日開催,2017-03-30,平成29年3月30日,,,,,,2,heading,/singi/kabushiki/index.html
-monitoring#1,monitoring,,1,第1回 平成28年8月24日開催,2016-08-24,平成28年8月24日,,,,,,3,heading,/singi/monitoring/index.html
-monitoring#2,monitoring,,2,第2回 平成28年9月30日開催,2016-09-30,平成28年9月30日,,,,,,3,heading,/singi/monitoring/index.html
-monitoring#3,monitoring,,3,第3回 平成28年10月24日開催,2016-10-24,平成28年10月24日,,,,,,3,heading,/singi/monitoring/index.html
-monitoring#4,monitoring,,4,第4回 平成28年11月22日開催,2016-11-22,平成28年11月22日,,,,,,3,heading,/singi/monitoring/index.html
-monitoring#5,monitoring,,5,第5回 平成28年12月12日開催,2016-12-12,平成28年12月12日,,,,,,3,heading,/singi/monitoring/index.html
-monitoring#6,monitoring,,6,第6回 平成29年2月24日開催,2017-02-24,平成29年2月24日,,,,,,3,heading,/singi/monitoring/index.html
-governance_code#1,governance_code,,1,第1回 平成28年7月15日開催,2016-07-15,平成28年7月15日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#2,governance_code,,2,第2回 平成28年9月12日開催,2016-09-12,平成28年9月12日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#3,governance_code,,3,第3回 平成28年9月30日開催,2016-09-30,平成28年9月30日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#4,governance_code,,4,第4回 平成28年11月24日開催,2016-11-24,平成28年11月24日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#5,governance_code,,5,第5回 平成28年12月5日開催,2016-12-05,平成28年12月5日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#6,governance_code,,6,第6回 令和4年10月24日開催,2022-10-24,令和4年10月24日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#7,governance_code,,7,第7回 令和4年11月14日開催,2022-11-14,令和4年11月14日,,,,,,3,heading,/singi/governance_code/index.html
-governance_code#8,governance_code,,8,第8回 令和4年12月13日開催,2022-12-13,令和4年12月13日,,,,,,3,heading,/singi/governance_code/index.html
-kessai_kanmin#1,kessai_kanmin,,1,第1回 平成28年6月8日開催,2016-06-08,平成28年6月8日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#2,kessai_kanmin,,2,第2回 平成29年1月11日開催,2017-01-11,平成29年1月11日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#3,kessai_kanmin,,3,第3回 平成29年6月21日開催,2017-06-21,平成29年6月21日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#4,kessai_kanmin,,4,第4回 平成29年12月20日開催,2017-12-20,平成29年12月20日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#5,kessai_kanmin,,5,第5回 平成30年6月11日開催,2018-06-11,平成30年6月11日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#6,kessai_kanmin,,6,第6回 平成31年1月29日開催,2019-01-29,平成31年1月29日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#7,kessai_kanmin,,7,第7回 令和元年6月24日開催,2019-06-24,令和元年6月24日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#8,kessai_kanmin,,8,第8回 令和元年12月23日開催,2019-12-23,令和元年12月23日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-kessai_kanmin#9,kessai_kanmin,,9,第9回 令和3年2月16日開催,2021-02-16,令和3年2月16日,,,,,,3,heading,/singi/kessai_kanmin/index.html
-fintech_venture#1,fintech_venture,,1,第1回 平成28年5月16日開催,2016-05-16,平成28年5月16日,,,,,,3,heading,/singi/fintech_venture/index.html
-fintech_venture#2,fintech_venture,,2,第2回 平成28年6月14日開催,2016-06-14,平成28年6月14日,,,,,,3,heading,/singi/fintech_venture/index.html
-fintech_venture#3,fintech_venture,,3,第3回 平成28年10月5日開催,2016-10-05,平成28年10月5日,,,,,,3,heading,/singi/fintech_venture/index.html
-kinyuchukai#1,kinyuchukai,,1,第1回 平成27年12月21日開催,2015-12-21,平成27年12月21日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#2,kinyuchukai,,2,第2回 平成28年2月22日開催,2016-02-22,平成28年2月22日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#3,kinyuchukai,,3,第3回 平成28年4月4日開催,2016-04-04,平成28年4月4日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#4,kinyuchukai,,4,第4回 平成28年5月23日開催,2016-05-23,平成28年5月23日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#5,kinyuchukai,,5,第5回 平成28年6月27日開催,2016-06-27,平成28年6月27日,,,,,,2,heading,/singi/kinyuchukai/index.html
+kabushiki#1,kabushiki,,1,第1回 平成28年12月15日開催,2016-12-15,平成28年12月15日,,,,,,5,heading,/singi/kabushiki/index.html
+kabushiki#2,kabushiki,,2,第2回 平成29年3月10日開催,2017-03-10,平成29年3月10日,,,,,,5,heading,/singi/kabushiki/index.html
+kabushiki#3,kabushiki,,3,第3回 平成29年3月30日開催,2017-03-30,平成29年3月30日,,,,,,3,heading,/singi/kabushiki/index.html
+monitoring#1,monitoring,,1,第1回 平成28年8月24日開催,2016-08-24,平成28年8月24日,15:00-16:30,,中央合同庁舎第7号館9階 共用会議室3,,,6,heading+pdf,/singi/monitoring/index.html
+monitoring#2,monitoring,,2,第2回 平成28年9月30日開催,2016-09-30,平成28年9月30日,10:00-12:00,,中央合同庁舎第7号館9階 共用会議室3,,,7,heading+pdf,/singi/monitoring/index.html
+monitoring#3,monitoring,,3,第3回 平成28年10月24日開催,2016-10-24,平成28年10月24日,15:00-17:00,,中央合同庁舎第7号館9階 共用会議室3,,,5,heading+pdf,/singi/monitoring/index.html
+monitoring#4,monitoring,,4,第4回 平成28年11月22日開催,2016-11-22,平成28年11月22日,15:30-17:00,,中央合同庁舎第7号館9階 共用会議室3,,,5,heading+pdf,/singi/monitoring/index.html
+monitoring#5,monitoring,,5,第5回 平成28年12月12日開催,2016-12-12,平成28年12月12日,14:00-16:00,,中央合同庁舎第7号館9階 共用会議室3,,,5,heading+pdf,/singi/monitoring/index.html
+monitoring#6,monitoring,,6,第6回 平成29年2月24日開催,2017-02-24,平成29年2月24日,14:00-15:00,,中央合同庁舎第7号館9階 共用会議室3,,,3,heading+pdf,/singi/monitoring/index.html
+governance_code#1,governance_code,,1,第1回 平成28年7月15日開催,2016-07-15,平成28年7月15日,15:00-17:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【原田開示業務室長】 少し時間前ですけれども、遅れて来られる國廣メンバー以外はおそろいになったようでございますので、始めさせていただきます。,,,8,heading+pdf,/singi/governance_code/index.html
+governance_code#2,governance_code,,2,第2回 平成28年9月12日開催,2016-09-12,平成28年9月12日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【関座長】 それでは、皆さんおそろいですので、ただ今より監査法人のガバナンス・コードに関する有識者検討会の第2回目の会合を開催いたします。皆さん、大変ご多忙のところご参集いただきましてまことにありがとうございます。,,,7,heading+pdf,/singi/governance_code/index.html
+governance_code#3,governance_code,,3,第3回 平成28年9月30日開催,2016-09-30,平成28年9月30日,13:30-15:30,,中央合同庁舎第7号館13階 共用第1特別会議室 【関座長】 ただいまから監査法人のガバナンス・コードに関する有識者検討会、今日第3回目になりますけれども、開催いたしたいと思います。大変お忙しいところお集まりいただきまして、本当にありがとうございます。,,,7,heading+pdf,/singi/governance_code/index.html
+governance_code#4,governance_code,,4,第4回 平成28年11月24日開催,2016-11-24,平成28年11月24日,10:00-12:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【関座長】 それでは、ただいまから監査法人のガバナンス・コードに関する有識者検討会、第4回になりますが、開催したいと思います。,,,4,heading+pdf,/singi/governance_code/index.html
+governance_code#5,governance_code,,5,第5回 平成28年12月5日開催,2016-12-05,平成28年12月5日,13:30-15:00,,中央合同庁舎第7号館13階 共用第1特別会議室 【関座長】 それでは、ただいまから監査法人のガバナンス・コードに関する有識者検討会、今日は第5回になりますけれども、開催したいと思います。,,,4,heading+pdf,/singi/governance_code/index.html
+governance_code#6,governance_code,,6,第6回 令和4年10月24日開催,2022-10-24,令和4年10月24日,13:00-15:00,,中央合同庁舎7号館 13階 共用第1特別会議室(オンライン開催) 【八田座長】 定刻になりましたので、これより監査法人のガバナンス・コードに関する有識者検討会第6回会合を開催いたします。皆様、御多忙のところ、御参集いただきまして、誠にありがとうございます。,,,8,heading+pdf,/singi/governance_code/index.html
+governance_code#7,governance_code,,7,第7回 令和4年11月14日開催,2022-11-14,令和4年11月14日,15:00-17:00,,中央合同庁舎7号館 13階 共用第1特別会議室(オンライン開催) 【八田座長】 定刻になりましたので、監査法人のガバナンス・コードに関する有識者検討会第7回会合を開催いたします。皆様、ご多忙のところ、ご参集いただきまして、誠にありがとうございます。,,,5,heading+pdf,/singi/governance_code/index.html
+governance_code#8,governance_code,,8,第8回 令和4年12月13日開催,2022-12-13,令和4年12月13日,13:00-15:00,,中央合同庁舎7号館 13階 共用第1特別会議室(オンライン開催) 【八田座長】 定刻になりましたので、これより監査法人のガバナンス・コードに関する有識者検討会第8回会合を開催いたします。皆様、御多忙のところ、御参集いただきまして、誠にありがとうございます。,,,5,heading+pdf,/singi/governance_code/index.html
+kessai_kanmin#1,kessai_kanmin,,1,第1回 平成28年6月8日開催,2016-06-08,平成28年6月8日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第1回会合を開催いたします。皆様ご多忙のところご参集頂きまして、まことにありがとうございます。,,,7,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#2,kessai_kanmin,,2,第2回 平成29年1月11日開催,2017-01-11,平成29年1月11日,09:15-11:15,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第2回会合を開催いたします。皆様ご多忙のところご参集頂きまして、まことにありがとうございます。,,,6,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#3,kessai_kanmin,,3,第3回 平成29年6月21日開催,2017-06-21,平成29年6月21日,09:00-11:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第3回会合を開催いたします。皆様ご多忙のところご参集頂きまして、まことにありがとうございます。,,,12,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#4,kessai_kanmin,,4,第4回 平成29年12月20日開催,2017-12-20,平成29年12月20日,09:00-11:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第4回会合を開催いたします。皆様ご多忙のところご参集頂きまして、まことにありがとうございます。,,,7,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#5,kessai_kanmin,,5,第5回 平成30年6月11日開催,2018-06-11,平成30年6月11日,16:00-18:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第5回会合を開催いたします。皆様ご多忙のところご参集頂きまして、まことにありがとうございます。,,,9,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#6,kessai_kanmin,,6,第6回 平成31年1月29日開催,2019-01-29,平成31年1月29日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第6回会合を開催いたします。皆様、ご多忙のところご参集頂きまして、まことにありがとうございます。,,,12,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#7,kessai_kanmin,,7,第7回 令和元年6月24日開催,2019-06-24,令和元年6月24日,16:00-18:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、定刻になりましたので、ただいまより決済高度化官民推進会議第7回会合を開催いたします。皆様、ご多忙のところ、また、足元の悪い中、ご参集頂きまして、まことにありがとうございます。,,,18,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#8,kessai_kanmin,,8,第8回 令和元年12月23日開催,2019-12-23,令和元年12月23日,16:00-17:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【森下座長】 それでは、ただいまより決済高度化官民推進会議の第8回会合を開催いたします。皆様、ご多忙のところをお集まりいただきまして、ありがとうございます。,,,9,heading+pdf,/singi/kessai_kanmin/index.html
+kessai_kanmin#9,kessai_kanmin,,9,第9回 令和3年2月16日開催,2021-02-16,令和3年2月16日,17:00-18:30,,中央合同庁舎第7号 PDF(278KB) 【森下座長】,,,6,heading+pdf,/singi/kessai_kanmin/index.html
+fintech_venture#1,fintech_venture,,1,第1回 平成28年5月16日開催,2016-05-16,平成28年5月16日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【福田座長】 それでは、時間になりましたので、ただいまより「フィンテック・ベンチャーに関する有識者会議」第1回会合を開催したいと思います。,,,7,heading+pdf,/singi/fintech_venture/index.html
+fintech_venture#2,fintech_venture,,2,第2回 平成28年6月14日開催,2016-06-14,平成28年6月14日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【福田座長】 それでは、時間になりましたので、ただいまよりフィンテック・ベンチャーに関する有識者会議第2回会合を開催いたします。,,,5,heading+pdf,/singi/fintech_venture/index.html
+fintech_venture#3,fintech_venture,,3,第3回 平成28年10月5日開催,2016-10-05,平成28年10月5日,09:30-11:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 【福田座長】 それでは、少し時間が早いですけれども、皆さんおそろいのようですので、ただいまよりフィンテック・ベンチャーに関する有識者会議第3回会合を開催いたします。,,,5,heading+pdf,/singi/fintech_venture/index.html
+kinyuchukai#1,kinyuchukai,,1,第1回 平成27年12月21日開催,2015-12-21,平成27年12月21日,,,,,,5,heading,/singi/kinyuchukai/index.html
+kinyuchukai#2,kinyuchukai,,2,第2回 平成28年2月22日開催,2016-02-22,平成28年2月22日,,,,,,6,heading,/singi/kinyuchukai/index.html
+kinyuchukai#3,kinyuchukai,,3,第3回 平成28年4月4日開催,2016-04-04,平成28年4月4日,,,,,,5,heading,/singi/kinyuchukai/index.html
+kinyuchukai#4,kinyuchukai,,4,第4回 平成28年5月23日開催,2016-05-23,平成28年5月23日,,,,,,4,heading,/singi/kinyuchukai/index.html
+kinyuchukai#5,kinyuchukai,,5,第5回 平成28年6月27日開催,2016-06-27,平成28年6月27日,,,,,,3,heading,/singi/kinyuchukai/index.html
 kinyuchukai#6,kinyuchukai,,6,第6回 平成28年11月18日開催,2016-11-18,平成28年11月18日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#7,kinyuchukai,,7,第7回 平成29年2月8日開催,2017-02-08,平成29年2月8日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#8,kinyuchukai,,8,第8回 平成29年4月24日開催,2017-04-24,平成29年4月24日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#9,kinyuchukai,,9,第9回 平成29年5月31日開催,2017-05-31,平成29年5月31日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#10,kinyuchukai,,10,第10回 平成29年12月11日開催,2017-12-11,平成29年12月11日,,,,,,2,heading,/singi/kinyuchukai/index.html
+kinyuchukai#10,kinyuchukai,,10,第10回 平成29年12月11日開催,2017-12-11,平成29年12月11日,,,,,,3,heading,/singi/kinyuchukai/index.html
 kinyuchukai#11,kinyuchukai,,11,第11回 平成30年1月26日開催,2018-01-26,平成30年1月26日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#12,kinyuchukai,,12,第12回 平成30年3月14日開催,2018-03-14,平成30年3月14日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#13,kinyuchukai,,13,第13回 平成30年3月30日開催,2018-03-30,平成30年3月30日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#14,kinyuchukai,,14,第14回 平成30年6月22日開催,2018-06-22,平成30年6月22日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#15,kinyuchukai,,15,第15回 平成30年11月13日開催,2018-11-13,平成30年11月13日,,,,,,2,heading,/singi/kinyuchukai/index.html
+kinyuchukai#14,kinyuchukai,,14,第14回 平成30年6月22日開催,2018-06-22,平成30年6月22日,,,,,,3,heading,/singi/kinyuchukai/index.html
+kinyuchukai#15,kinyuchukai,,15,第15回 平成30年11月13日開催,2018-11-13,平成30年11月13日,,,,,,3,heading,/singi/kinyuchukai/index.html
 kinyuchukai#16,kinyuchukai,,16,第16回 平成31年1月21日開催,2019-01-21,平成31年1月21日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#17,kinyuchukai,,17,第17回 平成31年2月26日開催,2019-02-26,平成31年2月26日,,,,,,2,heading,/singi/kinyuchukai/index.html
+kinyuchukai#17,kinyuchukai,,17,第17回 平成31年2月26日開催,2019-02-26,平成31年2月26日,,,,,,4,heading,/singi/kinyuchukai/index.html
 kinyuchukai#18,kinyuchukai,,18,第18回 令和元年5月31日開催,2019-05-31,令和元年5月31日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#19,kinyuchukai,,19,第19回 令和元年7月2日開催,2019-07-02,令和元年7月2日,,,,,,2,heading,/singi/kinyuchukai/index.html
 kinyuchukai#20,kinyuchukai,,20,第20回 令和元年10月24日開催,2019-10-24,令和元年10月24日,,,,,,2,heading,/singi/kinyuchukai/index.html
-kinyuchukai#21,kinyuchukai,,21,第21回 令和2年2月18日開催,2020-02-18,令和2年2月18日,,,,,,2,heading,/singi/kinyuchukai/index.html
-corporategovernance#1,corporategovernance,,1,第1回 平成26年8月7日開催,2014-08-07,平成26年8月7日,,,,,,4,heading,/singi/corporategovernance/index.html
-corporategovernance#2,corporategovernance,,2,第2回 平成26年9月4日開催,2014-09-04,平成26年9月4日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#3,corporategovernance,,3,第3回 平成26年9月30日開催,2014-09-30,平成26年9月30日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#4,corporategovernance,,4,第4回 平成26年10月20日開催,2014-10-20,平成26年10月20日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#5,corporategovernance,,5,第5回 平成26年10月31日開催,2014-10-31,平成26年10月31日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#6,corporategovernance,,6,第6回 平成26年11月12日開催,2014-11-12,平成26年11月12日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#7,corporategovernance,,7,第7回 平成26年11月25日開催,2014-11-25,平成26年11月25日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#8,corporategovernance,,8,第8回 平成26年12月12日開催,2014-12-12,平成26年12月12日,,,,,,3,heading,/singi/corporategovernance/index.html
-corporategovernance#9,corporategovernance,,9,第9回 平成27年3月5日開催,2015-03-05,平成27年3月5日,,,,,,3,heading,/singi/corporategovernance/index.html
+kinyuchukai#21,kinyuchukai,,21,第21回 令和2年2月18日開催,2020-02-18,令和2年2月18日,,,,,,4,heading,/singi/kinyuchukai/index.html
+corporategovernance#1,corporategovernance,,1,第1回 平成26年8月7日開催,2014-08-07,平成26年8月7日,09:30-11:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○油布企業開示課長 本日は、冒頭のみカメラ撮影が入ります。ご挨拶の部分が終わりましたら、カメラマンの方はご退席をお願いします。,,,17,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#2,corporategovernance,,2,第2回 平成26年9月4日開催,2014-09-04,平成26年9月4日,16:00-18:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○油布企業開示課長 本日は、神田委員からは少しおくれるかもしれないというご連絡をいただいております。ほかの委員の方はおそろいのようでございます。,,,17,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#3,corporategovernance,,3,第3回 平成26年9月30日開催,2014-09-30,平成26年9月30日,15:30-17:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 それでは、定刻になりましたし、ご出席予定のメンバーの方は全員ご参集いただいておりますので、ただいまよりコーポレートガバナンス・コードの策定に関する有識者会議第3回会合を開催いたします。皆様にはご多忙中のところご参集いただきまして、まことにありがとうございます。,,,18,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#4,corporategovernance,,4,第4回 平成26年10月20日開催,2014-10-20,平成26年10月20日,16:30-18:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 定刻になりましたので、ただいまよりコーポレートガバナンス・コードの策定に関する有識者会議の第4回会合を開催いたしたいと思います。,,,17,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#5,corporategovernance,,5,第5回 平成26年10月31日開催,2014-10-31,平成26年10月31日,14:00-16:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 それでは、定刻になりました。出席予定のメンバーの方が全員そろわれましたので、ただいまから、コーポレートガバナンス・コードの策定に関する有識者会議の第5回会合を開催いたしたいと思います。皆様には、ご多忙中のところご参集いただきまして、まことにありがとうございます。,,,10,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#6,corporategovernance,,6,第6回 平成26年11月12日開催,2014-11-12,平成26年11月12日,10:00-12:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 それでは、定刻になりましたので、出席予定のメンバーの中で冨山さんがちょっとまだ来られていませんが、すぐ到着されると思いますので、ただいまよりコーポレートガバナンス・コードの策定に関する有識者会議の第6回会合を開催いたしたいと思います。皆様には、ご多忙中のところご参集いただきまして、まことにありがとうございます。,,,6,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#7,corporategovernance,,7,第7回 平成26年11月25日開催,2014-11-25,平成26年11月25日,16:30-18:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 定刻まであと一、二分あるかとは思いますが、出席予定のメンバーの方、全員おそろいになりましたので、ただいまよりコーポレートガバナンス・コードの策定に関する有識者会議の第7回会合を開催いたしたいと思います。,,,6,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#8,corporategovernance,,8,第8回 平成26年12月12日開催,2014-12-12,平成26年12月12日,16:30-18:00,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 それでは、定刻になりましたし、出席予定のメンバーの方は全員おそろいですので、ただいまから「コーポレートガバナンス・コードの策定に関する有識者会議」の第8回会合を開催させていただきます。皆様にはご多用中のところご参集いただきまして、まことにありがとうございます。,,,9,heading+pdf,/singi/corporategovernance/index.html
+corporategovernance#9,corporategovernance,,9,第9回 平成27年3月5日開催,2015-03-05,平成27年3月5日,10:00-11:30,,中央合同庁舎第7号館13階 共用第一特別会議室 ○池尾座長 それでは、定刻になりましたし、ご出席予定のメンバーの方は全員おそろいになりましたので、ただいまより「コーポレートガバナンス・コードの策定に関する有識者会議」第9回会合を開催いたしたいと思います。皆様におかれましては、ご多忙のところご参集いただきまして、まことにありがとうございます。,,,8,heading+pdf,/singi/corporategovernance/index.html
 shihyo#1,shihyo,,1,第1回 平成25年11月28日開催,2013-11-28,平成25年11月28日,,,,,,1,heading,/singi/shihyo/index.html
 shihyo#2,shihyo,,2,第2回 平成25年12月12日開催,2013-12-12,平成25年12月12日,,,,,,1,heading,/singi/shihyo/index.html
 shihyo#3,shihyo,,3,第3回 平成25年12月25日開催,2013-12-25,平成25年12月25日,,,,,,1,heading,/singi/shihyo/index.html
@@ -569,60 +569,60 @@ chushoukigyou#5,chushoukigyou,,5,第5回 平成25年3月14日開催,2013-03-14,�
 chushoukigyou#6,chushoukigyou,,6,第6回 平成25年4月24日開催,2013-04-24,平成25年4月24日,,,,,,2,heading,/singi/chushoukigyou/index.html
 kan-min#2,kan-min,,2,,2013-05-13,平成25年5月13日,,,,,,5,link,/singi/kan-min/index.html
 kan-min#3,kan-min,,3,,2014-03-27,平成26年3月27日,,,,,,4,link,/singi/kan-min/index.html
-kaikeisi#1,kaikeisi,,1,第1回 平成21年12月10日開催,2009-12-10,平成21年12月10日,,,,,,2,heading,/singi/kaikeisi/index.html
-kaikeisi#2,kaikeisi,,2,第2回 平成22年1月20日開催,2010-01-20,平成22年1月20日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#3,kaikeisi,,3,第3回 平成22年2月19日開催,2010-02-19,平成22年2月19日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#4,kaikeisi,,4,第4回 平成22年3月24日開催,2010-03-24,平成22年3月24日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#5,kaikeisi,,5,第5回平成22年4月13日開催,2010-04-13,平成22年4月13日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#6,kaikeisi,,6,第6回平成22年5月17日開催,2010-05-17,平成22年5月17日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#7,kaikeisi,,7,第7回平成22年6月7日開催,2010-06-07,平成22年6月7日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#8,kaikeisi,,8,第8回平成22年6月25日開催,2010-06-25,平成22年6月25日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#9,kaikeisi,,9,第9回平成22年7月30日開催,2010-07-30,平成22年7月30日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaikeisi#10,kaikeisi,,10,第10回平成23年1月21日開催,2011-01-21,平成23年1月21日,,,,,,3,heading,/singi/kaikeisi/index.html
-kaijiseidowg#1,kaijiseidowg,,1,第1回 平成22年11月2日開催,2010-11-02,平成22年11月2日,,,,,,3,heading,/singi/kaijiseidowg/index.html
-kaijiseidowg#2,kaijiseidowg,,2,第2回 平成22年12月8日開催,2010-12-08,平成22年12月8日,,,,,,3,heading,/singi/kaijiseidowg/index.html
-kaijiseidowg#3,kaijiseidowg,,3,第3回 平成22年12月17日開催,2010-12-17,平成22年12月17日,,,,,,3,heading,/singi/kaijiseidowg/index.html
-kaijiseidowg#4,kaijiseidowg,,4,第4回 平成23年1月19日開催,2011-01-19,平成23年1月19日,,,,,,3,heading,/singi/kaijiseidowg/index.html
+kaikeisi#1,kaikeisi,,1,第1回 平成21年12月10日開催,2009-12-10,平成21年12月10日,09:30-11:09,,中央合同庁舎第7号館12階 金融庁共用第二特別会議室 ○岳野審議官 おはようございます。定刻になりましたので、ただいまから第1回公認会計士制度に関する懇談会を開催させて頂きます。,,,11,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#2,kaikeisi,,2,第2回 平成22年1月20日開催,2010-01-20,平成22年1月20日,17:00-19:05,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○土本参事官 それでは、定刻になりましたので、第2回公認会計士制度に関する懇談会を開催させて頂きます。,,,10,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#3,kaikeisi,,3,第3回 平成22年2月19日開催,2010-02-19,平成22年2月19日,18:30-20:33,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野審議官 それでは、定刻になりましたので、第3回公認会計士制度に関する懇談会を開催させて頂きます。,,,12,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#4,kaikeisi,,4,第4回 平成22年3月24日開催,2010-03-24,平成22年3月24日,18:30-20:32,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野審議官 それでは、定刻になりましたので、第4回公認会計士制度に関する懇談会を始めさせて頂きます。,,,12,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#5,kaikeisi,,5,第5回平成22年4月13日開催,2010-04-13,平成22年4月13日,18:30-20:25,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野審議官 それでは、定刻になりましたので、第5回公認会計士制度に関する懇談会を開催させて頂きます。,,,8,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#6,kaikeisi,,6,第6回平成22年5月17日開催,2010-05-17,平成22年5月17日,18:30-20:37,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野審議官 それでは、定刻になりましたので、第6回公認会計士制度に関する懇談会を開催させて頂きます。副大臣、政務官におかれましては所用がございまして、ちょっと遅れて入室させて頂きますことをご了解頂ければと存じます。,,,13,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#7,kaikeisi,,7,第7回平成22年6月7日開催,2010-06-07,平成22年6月7日,18:30-20:36,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野審議官 それでは、定刻を過ぎましたので、ただいまから第7回公認会計士制度に関する懇談会を開催させて頂きます。,,,10,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#8,kaikeisi,,8,第8回平成22年6月25日開催,2010-06-25,平成22年6月25日,15:30-17:30,,中央合同庁舎第7号館12階 金融庁共用第二特別会議室 ○岳野審議官 それでは、ただいまから、第8回公認会計士制度に関する懇談会を開催させて頂きます。,,,8,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#9,kaikeisi,,9,第9回平成22年7月30日開催,2010-07-30,平成22年7月30日,,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○岳野前審議官 それでは、定刻になりましたので、第9回公認会計士制度に関する懇談会を開催させていただきます。,,,7,heading+pdf,/singi/kaikeisi/index.html
+kaikeisi#10,kaikeisi,,10,第10回平成23年1月21日開催,2011-01-21,平成23年1月21日,10:00-11:30,,中央合同庁舎第7号館13階 金融庁共用第一特別会議室 ○池田参事官 それでは、第10回公認会計士制度に関する懇談会を開催させていただきます。,,,11,heading+pdf,/singi/kaikeisi/index.html
+kaijiseidowg#1,kaijiseidowg,,1,第1回 平成22年11月2日開催,2010-11-02,平成22年11月2日,,,,,,10,heading,/singi/kaijiseidowg/index.html
+kaijiseidowg#2,kaijiseidowg,,2,第2回 平成22年12月8日開催,2010-12-08,平成22年12月8日,,,,,,11,heading,/singi/kaijiseidowg/index.html
+kaijiseidowg#3,kaijiseidowg,,3,第3回 平成22年12月17日開催,2010-12-17,平成22年12月17日,,,,,,8,heading,/singi/kaijiseidowg/index.html
+kaijiseidowg#4,kaijiseidowg,,4,第4回 平成23年1月19日開催,2011-01-19,平成23年1月19日,,,,,,5,heading,/singi/kaijiseidowg/index.html
 torihikijo#2,torihikijo,,2,第2回 平成22年11月9日開催,2010-11-09,平成22年11月9日,,,,,,1,heading,/singi/torihikijo/index.html
 torihikijo#3,torihikijo,,3,第3回 平成22年11月19日開催,2010-11-19,平成22年11月19日,,,,,,1,heading,/singi/torihikijo/index.html
-torihikijo#8,torihikijo,,8,第8回 平成23年3月3日開催,2011-03-03,平成23年3月3日,,,,,,2,heading,/singi/torihikijo/index.html
-torihikijo#9,torihikijo,,9,第9回 平成23年3月10日開催,2011-03-10,平成23年3月10日,,,,,,2,heading,/singi/torihikijo/index.html
-torihikijo#10,torihikijo,,10,第10回 平成23年7月28日開催,2011-07-28,平成23年7月28日,,,,,,2,heading,/singi/torihikijo/index.html
-zeiseichousa#1,zeiseichousa,,1,第1回 平成22年7月30日(金)開催,2010-07-30,平成22年7月30日,,,,,,2,heading,/singi/zeiseichousa/index.html
-zeiseichousa#2,zeiseichousa,,2,第2回 平成22年8月4日(水)開催,2010-08-04,平成22年8月4日,,,,,,2,heading,/singi/zeiseichousa/index.html
-zeiseichousa#3,zeiseichousa,,3,第3回 平成22年8月10日(火)開催,2010-08-10,平成22年8月10日,,,,,,2,heading,/singi/zeiseichousa/index.html
-zeiseikenkyu#1,zeiseikenkyu,,1,第1回 平成22年5月31日(月)開催,2010-05-31,平成22年5月31日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-zeiseikenkyu#2,zeiseikenkyu,,2,第2回 平成22年6月11日(金)開催,2010-06-11,平成22年6月11日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-zeiseikenkyu#3,zeiseikenkyu,,3,第3回 平成22年6月18日(金)開催,2010-06-18,平成22年6月18日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-zeiseikenkyu#4,zeiseikenkyu,,4,第4回 平成22年6月21日(月)開催,2010-06-21,平成22年6月21日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-zeiseikenkyu#5,zeiseikenkyu,,5,第5回 平成22年7月1日(木)開催,2010-07-01,平成22年7月1日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-zeiseikenkyu#6,zeiseikenkyu,,6,第6回 平成22年7月13日(火)開催,2010-07-13,平成22年7月13日,,,,,,2,heading,/singi/zeiseikenkyu/index.html
-tajusaimu#1,tajusaimu,,1,第1回 平成19年1月29日開催分,2007-01-29,平成19年1月29日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#2,tajusaimu,,2,第2回 平成19年2月7日開催分,2007-02-07,平成19年2月7日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#3,tajusaimu,,3,第3回 平成19年2月22日開催分,2007-02-22,平成19年2月22日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#4,tajusaimu,,4,第4回 平成19年3月2日開催分,2007-03-02,平成19年3月2日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#5,tajusaimu,,5,第5回 平成19年3月26日開催分,2007-03-26,平成19年3月26日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#6,tajusaimu,,6,第6回 平成19年4月6日開催分,2007-04-06,平成19年4月6日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#7,tajusaimu,,7,第7回 平成20年5月13日開催分,2008-05-13,平成20年5月13日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#8,tajusaimu,,8,第8回 平成20年7月18日開催分,2008-07-18,平成20年7月18日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#9,tajusaimu,,9,第9回 平成20年9月1日開催分,2008-09-01,平成20年9月1日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#10,tajusaimu,,10,第10回 平成20年12月2日開催分,2008-12-02,平成20年12月2日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#11,tajusaimu,,11,第11回 平成21年2月3日開催分,2009-02-03,平成21年2月3日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#12,tajusaimu,,12,第12回 平成21年4月17日開催分,2009-04-17,平成21年4月17日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#13,tajusaimu,,13,第13回 平成21年5月19日開催分,2009-05-19,平成21年5月19日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#14,tajusaimu,,14,第14回 平成21年6月17日開催分,2009-06-17,平成21年6月17日,,,,,,2,heading,/singi/tajusaimu/index.html
-tajusaimu#15,tajusaimu,,15,第15回 平成22年3月26日開催分,2010-03-26,平成22年3月26日,,,,,,2,heading,/singi/tajusaimu/index.html
-solvency#1,solvency,,1,第1回 平成18年11月20日開催分,2006-11-20,平成18年11月20日,,,,,,2,heading,/singi/solvency/index.html
-solvency#2,solvency,,2,第2回 平成18年12月4日開催分,2006-12-04,平成18年12月4日,,,,,,2,heading,/singi/solvency/index.html
-solvency#3,solvency,,3,第3回 平成18年12月19日開催分,2006-12-19,平成18年12月19日,,,,,,2,heading,/singi/solvency/index.html
-solvency#4,solvency,,4,第4回 平成19年1月15日開催分,2007-01-15,平成19年1月15日,,,,,,2,heading,/singi/solvency/index.html
-solvency#5,solvency,,5,第5回 平成19年1月29日開催分,2007-01-29,平成19年1月29日,,,,,,2,heading,/singi/solvency/index.html
-solvency#6,solvency,,6,第6回 平成19年2月9日開催分,2007-02-09,平成19年2月9日,,,,,,2,heading,/singi/solvency/index.html
-solvency#7,solvency,,7,第7回 平成19年2月22日開催分,2007-02-22,平成19年2月22日,,,,,,2,heading,/singi/solvency/index.html
-solvency#8,solvency,,8,第8回 平成19年3月8日開催分,2007-03-08,平成19年3月8日,,,,,,2,heading,/singi/solvency/index.html
-solvency#9,solvency,,9,第9回 平成19年3月19日開催分,2007-03-19,平成19年3月19日,,,,,,2,heading,/singi/solvency/index.html
-solvency#10,solvency,,10,第10回 平成19年3月26日開催分,2007-03-26,平成19年3月26日,,,,,,2,heading,/singi/solvency/index.html
-solvency#11,solvency,,11,第11回 平成19年3月29日開催分,2007-03-29,平成19年3月29日,,,,,,2,heading,/singi/solvency/index.html
+torihikijo#8,torihikijo,,8,第8回 平成23年3月3日開催,2011-03-03,平成23年3月3日,,,,,,7,heading,/singi/torihikijo/index.html
+torihikijo#9,torihikijo,,9,第9回 平成23年3月10日開催,2011-03-10,平成23年3月10日,,,,,,7,heading,/singi/torihikijo/index.html
+torihikijo#10,torihikijo,,10,第10回 平成23年7月28日開催,2011-07-28,平成23年7月28日,,,,,,7,heading,/singi/torihikijo/index.html
+zeiseichousa#1,zeiseichousa,,1,第1回 平成22年7月30日(金)開催,2010-07-30,平成22年7月30日,,,,,,7,heading,/singi/zeiseichousa/index.html
+zeiseichousa#2,zeiseichousa,,2,第2回 平成22年8月4日(水)開催,2010-08-04,平成22年8月4日,,,,,,8,heading,/singi/zeiseichousa/index.html
+zeiseichousa#3,zeiseichousa,,3,第3回 平成22年8月10日(火)開催,2010-08-10,平成22年8月10日,,,,,,3,heading,/singi/zeiseichousa/index.html
+zeiseikenkyu#1,zeiseikenkyu,,1,第1回 平成22年5月31日(月)開催,2010-05-31,平成22年5月31日,,,,,,6,heading,/singi/zeiseikenkyu/index.html
+zeiseikenkyu#2,zeiseikenkyu,,2,第2回 平成22年6月11日(金)開催,2010-06-11,平成22年6月11日,,,,,,9,heading,/singi/zeiseikenkyu/index.html
+zeiseikenkyu#3,zeiseikenkyu,,3,第3回 平成22年6月18日(金)開催,2010-06-18,平成22年6月18日,,,,,,8,heading,/singi/zeiseikenkyu/index.html
+zeiseikenkyu#4,zeiseikenkyu,,4,第4回 平成22年6月21日(月)開催,2010-06-21,平成22年6月21日,,,,,,6,heading,/singi/zeiseikenkyu/index.html
+zeiseikenkyu#5,zeiseikenkyu,,5,第5回 平成22年7月1日(木)開催,2010-07-01,平成22年7月1日,,,,,,3,heading,/singi/zeiseikenkyu/index.html
+zeiseikenkyu#6,zeiseikenkyu,,6,第6回 平成22年7月13日(火)開催,2010-07-13,平成22年7月13日,,,,,,3,heading,/singi/zeiseikenkyu/index.html
+tajusaimu#1,tajusaimu,,1,第1回 平成19年1月29日開催分,2007-01-29,平成19年1月29日,,,,,,7,heading,/singi/tajusaimu/index.html
+tajusaimu#2,tajusaimu,,2,第2回 平成19年2月7日開催分,2007-02-07,平成19年2月7日,,,,,,9,heading,/singi/tajusaimu/index.html
+tajusaimu#3,tajusaimu,,3,第3回 平成19年2月22日開催分,2007-02-22,平成19年2月22日,,,,,,8,heading,/singi/tajusaimu/index.html
+tajusaimu#4,tajusaimu,,4,第4回 平成19年3月2日開催分,2007-03-02,平成19年3月2日,,,,,,5,heading,/singi/tajusaimu/index.html
+tajusaimu#5,tajusaimu,,5,第5回 平成19年3月26日開催分,2007-03-26,平成19年3月26日,,,,,,11,heading,/singi/tajusaimu/index.html
+tajusaimu#6,tajusaimu,,6,第6回 平成19年4月6日開催分,2007-04-06,平成19年4月6日,,,,,,5,heading,/singi/tajusaimu/index.html
+tajusaimu#7,tajusaimu,,7,第7回 平成20年5月13日開催分,2008-05-13,平成20年5月13日,,,,,,14,heading,/singi/tajusaimu/index.html
+tajusaimu#8,tajusaimu,,8,第8回 平成20年7月18日開催分,2008-07-18,平成20年7月18日,,,,,,7,heading,/singi/tajusaimu/index.html
+tajusaimu#9,tajusaimu,,9,第9回 平成20年9月1日開催分,2008-09-01,平成20年9月1日,,,,,,11,heading,/singi/tajusaimu/index.html
+tajusaimu#10,tajusaimu,,10,第10回 平成20年12月2日開催分,2008-12-02,平成20年12月2日,,,,,,8,heading,/singi/tajusaimu/index.html
+tajusaimu#11,tajusaimu,,11,第11回 平成21年2月3日開催分,2009-02-03,平成21年2月3日,,,,,,12,heading,/singi/tajusaimu/index.html
+tajusaimu#12,tajusaimu,,12,第12回 平成21年4月17日開催分,2009-04-17,平成21年4月17日,,,,,,9,heading,/singi/tajusaimu/index.html
+tajusaimu#13,tajusaimu,,13,第13回 平成21年5月19日開催分,2009-05-19,平成21年5月19日,,,,,,7,heading,/singi/tajusaimu/index.html
+tajusaimu#14,tajusaimu,,14,第14回 平成21年6月17日開催分,2009-06-17,平成21年6月17日,,,,,,6,heading,/singi/tajusaimu/index.html
+tajusaimu#15,tajusaimu,,15,第15回 平成22年3月26日開催分,2010-03-26,平成22年3月26日,,,,,,5,heading,/singi/tajusaimu/index.html
+solvency#1,solvency,,1,第1回 平成18年11月20日開催分,2006-11-20,平成18年11月20日,,,,,,9,heading,/singi/solvency/index.html
+solvency#2,solvency,,2,第2回 平成18年12月4日開催分,2006-12-04,平成18年12月4日,,,,,,8,heading,/singi/solvency/index.html
+solvency#3,solvency,,3,第3回 平成18年12月19日開催分,2006-12-19,平成18年12月19日,,,,,,10,heading,/singi/solvency/index.html
+solvency#4,solvency,,4,第4回 平成19年1月15日開催分,2007-01-15,平成19年1月15日,,,,,,4,heading,/singi/solvency/index.html
+solvency#5,solvency,,5,第5回 平成19年1月29日開催分,2007-01-29,平成19年1月29日,,,,,,10,heading,/singi/solvency/index.html
+solvency#6,solvency,,6,第6回 平成19年2月9日開催分,2007-02-09,平成19年2月9日,,,,,,7,heading,/singi/solvency/index.html
+solvency#7,solvency,,7,第7回 平成19年2月22日開催分,2007-02-22,平成19年2月22日,,,,,,10,heading,/singi/solvency/index.html
+solvency#8,solvency,,8,第8回 平成19年3月8日開催分,2007-03-08,平成19年3月8日,,,,,,5,heading,/singi/solvency/index.html
+solvency#9,solvency,,9,第9回 平成19年3月19日開催分,2007-03-19,平成19年3月19日,,,,,,4,heading,/singi/solvency/index.html
+solvency#10,solvency,,10,第10回 平成19年3月26日開催分,2007-03-26,平成19年3月26日,,,,,,3,heading,/singi/solvency/index.html
+solvency#11,solvency,,11,第11回 平成19年3月29日開催分,2007-03-29,平成19年3月29日,,,,,,3,heading,/singi/solvency/index.html
 inspection_m#1,inspection_m,,1,第1回 平成18年10月30日開催分,2006-10-30,平成18年10月30日,,,,,,1,heading,/singi/inspection_m/index.html
 inspection_m#2,inspection_m,,2,第2回 平成18年11月6日開催分,2006-11-06,平成18年11月6日,,,,,,1,heading,/singi/inspection_m/index.html
 inspection_m#3,inspection_m,,3,第3回 平成18年11月8日開催分,2006-11-08,平成18年11月8日,,,,,,1,heading,/singi/inspection_m/index.html
@@ -631,117 +631,117 @@ inspection_m#5,inspection_m,,5,第5回 平成18年11月27日開催分,2006-11-27
 inspection_m#6,inspection_m,,6,第6回 平成18年12月6日開催分,2006-12-06,平成18年12月6日,,,,,,1,heading,/singi/inspection_m/index.html
 inspection_m#7,inspection_m,,7,第7回 平成18年12月13日開催分,2006-12-13,平成18年12月13日,,,,,,1,heading,/singi/inspection_m/index.html
 inspection_m#8,inspection_m,,8,第8回 平成18年12月20日開催分,2006-12-20,平成18年12月20日,,,,,,1,heading,/singi/inspection_m/index.html
-edinet#1,edinet,,1,第1回 平成18年10月26日開催分,2006-10-26,平成18年10月26日,,,,,,2,heading,/singi/edinet/index.html
-edinet#2,edinet,,2,第2回 平成18年11月16日開催分,2006-11-16,平成18年11月16日,,,,,,2,heading,/singi/edinet/index.html
-edinet#3,edinet,,3,第3回 平成18年12月14日開催分,2006-12-14,平成18年12月14日,,,,,,2,heading,/singi/edinet/index.html
-edinet#4,edinet,,4,第4回 平成19年2月15日開催分,2007-02-15,平成19年2月15日,,,,,,2,heading,/singi/edinet/index.html
-edinet#5,edinet,,5,第5回 平成23年3月17日開催分,2011-03-17,平成23年3月17日,,,,,,2,heading,/singi/edinet/index.html
-edinet#6,edinet,,6,第6回 平成23年9月2日開催分,2011-09-02,平成23年9月2日,,,,,,2,heading,/singi/edinet/index.html
-ashigin_ukezara#1,ashigin_ukezara,,1,第1回 平成18年9月5日開催分,2006-09-05,平成18年9月5日,,,,,,2,heading,/singi/ashigin_ukezara/index.html
-ashigin_ukezara#2,ashigin_ukezara,,2,第2回 平成18年9月19日開催分,2006-09-19,平成18年9月19日,,,,,,2,heading,/singi/ashigin_ukezara/index.html
-ashigin_ukezara#3,ashigin_ukezara,,3,第3回 平成18年10月19日開催分,2006-10-19,平成18年10月19日,,,,,,2,heading,/singi/ashigin_ukezara/index.html
-ashigin_ukezara#4,ashigin_ukezara,,4,第4回 平成19年1月24日開催分,2007-01-24,平成19年1月24日,,,,,,2,heading,/singi/ashigin_ukezara/index.html
-ashigin_ukezara#5,ashigin_ukezara,,5,第5回 平成19年2月8日開催分,2007-02-08,平成19年2月8日,,,,,,2,heading,/singi/ashigin_ukezara/index.html
-tm_ken#1,tm_ken,,1,第1回 平成18年4月5日開催分,2006-04-05,平成18年4月5日,,,,,,1,heading,/singi/tm_ken/index.html
-tm_ken#2,tm_ken,,2,第2回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,,,,,,1,heading,/singi/tm_ken/index.html
-tm_ken#3,tm_ken,,3,第3回 平成18年4月19日開催分,2006-04-19,平成18年4月19日,,,,,,1,heading,/singi/tm_ken/index.html
-tm_ken#4,tm_ken,,4,第4回 平成18年4月26日開催分,2006-04-26,平成18年4月26日,,,,,,1,heading,/singi/tm_ken/index.html
-tm_ken#5,tm_ken,,5,第5回 平成18年5月10日開催分,2006-05-10,平成18年5月10日,,,,,,1,heading,/singi/tm_ken/index.html
-mdth_kon#1,mdth_kon,,1,第1回 平成18年3月16日開催分,2006-03-16,平成18年3月16日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#2,mdth_kon,,2,第2回 平成18年3月27日開催分,2006-03-27,平成18年3月27日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#3,mdth_kon,,3,第3回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#4,mdth_kon,,4,第4回 平成18年4月25日開催分,2006-04-25,平成18年4月25日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#5,mdth_kon,,5,第5回 平成18年5月17日開催分,2006-05-17,平成18年5月17日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#6,mdth_kon,,6,第6回 平成18年6月1日開催分,2006-06-01,平成18年6月1日,,,,,,2,heading,/singi/mdth_kon/index.html
-mdth_kon#7,mdth_kon,,7,第7回 平成18年6月15日開催分,2006-06-15,平成18年6月15日,,,,,,1,heading,/singi/mdth_kon/index.html
-mdth_kon#8,mdth_kon,,8,第8回 平成18年6月30日開催分,2006-06-30,平成18年6月30日,,,,,,1,heading,/singi/mdth_kon/index.html
-infosec_ken#1,infosec_ken,,1,第1回 平成18年3月9日開催分,2006-03-09,平成18年3月9日,,,,,,1,heading,/singi/infosec_ken/index.html
-infosec_ken#2,infosec_ken,,2,第2回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,,,,,,1,heading,/singi/infosec_ken/index.html
-infosec_ken#3,infosec_ken,,3,第3回 平成18年6月1日開催分,2006-06-01,平成18年6月1日,,,,,,1,heading,/singi/infosec_ken/index.html
-se-kon#1,se-kon,,1,第1回 平成18年2月6日開催分,2006-02-06,平成18年2月6日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#2,se-kon,,2,第2回 平成18年2月17日開催分,2006-02-17,平成18年2月17日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#3,se-kon,,3,第3回 平成18年3月24日開催分,2006-03-24,平成18年3月24日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#4,se-kon,,4,第4回 平成18年4月21日開催分,2006-04-21,平成18年4月21日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#5,se-kon,,5,第5回 平成18年6月13日開催分,2006-06-13,平成18年6月13日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#6,se-kon,,6,第6回 平成18年6月30日開催分,2006-06-30,平成18年6月30日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#7,se-kon,,7,第7回 平成18年7月20日開催分,2006-07-20,平成18年7月20日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#8,se-kon,,8,第8回 平成18年8月29日開催分,2006-08-29,平成18年8月29日,,,,,,2,heading,/singi/se-kon/index.html
-se-kon#9,se-kon,,9,第9回 平成18年9月13日開催分,2006-09-13,平成18年9月13日,,,,,,2,heading,/singi/se-kon/index.html
-singi_ins_p#1,singi_ins_p,,1,第1回 平成17年4月1日開催分,2005-04-01,平成17年4月1日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#2,singi_ins_p,,2,第2回 平成17年4月13日開催分,2005-04-13,平成17年4月13日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#3,singi_ins_p,,3,第3回 平成17年4月27日開催分,2005-04-27,平成17年4月27日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#4,singi_ins_p,,4,第4回 平成17年5月11日開催分,2005-05-11,平成17年5月11日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#5,singi_ins_p,,5,第5回 平成17年5月26日開催分,2005-05-26,平成17年5月26日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#6,singi_ins_p,,6,第6回 平成17年6月8日開催分,2005-06-08,平成17年6月8日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#7,singi_ins_p,,7,第7回 平成17年6月23日開催分,2005-06-23,平成17年6月23日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#8,singi_ins_p,,8,第8回 平成17年6月30日開催分,2005-06-30,平成17年6月30日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#9,singi_ins_p,,9,第9回 平成17年9月7日開催分,2005-09-07,平成17年9月7日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#10,singi_ins_p,,10,第10回 平成17年9月16日開催分,2005-09-16,平成17年9月16日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#11,singi_ins_p,,11,第11回 平成17年9月27日開催分,2005-09-27,平成17年9月27日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#12,singi_ins_p,,12,第12回 平成17年10月18日開催分,2005-10-18,平成17年10月18日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#13,singi_ins_p,,13,第13回 平成17年10月25日開催分,2005-10-25,平成17年10月25日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#14,singi_ins_p,,14,第14回 平成17年11月8日開催分,2005-11-08,平成17年11月8日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#15,singi_ins_p,,15,第15回 平成17年11月24日開催分,2005-11-24,平成17年11月24日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#16,singi_ins_p,,16,第16回 平成17年12月8日開催分,2005-12-08,平成17年12月8日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#17,singi_ins_p,,17,第17回 平成18年1月12日開催分,2006-01-12,平成18年1月12日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#18,singi_ins_p,,18,第18回 平成18年1月26日開催分,2006-01-26,平成18年1月26日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#19,singi_ins_p,,19,第19回 平成18年2月13日開催分,2006-02-13,平成18年2月13日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#20,singi_ins_p,,20,第20回 平成18年3月14日開催分,2006-03-14,平成18年3月14日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#21,singi_ins_p,,21,第21回 平成18年3月28日開催分,2006-03-28,平成18年3月28日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#22,singi_ins_p,,22,第22回 平成18年4月13日開催分,2006-04-13,平成18年4月13日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#23,singi_ins_p,,23,第23回 平成18年4月18日開催分,2006-04-18,平成18年4月18日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#24,singi_ins_p,,24,第24回 平成18年4月27日開催分,2006-04-27,平成18年4月27日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#25,singi_ins_p,,25,第25回 平成18年5月11日開催分,2006-05-11,平成18年5月11日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#26,singi_ins_p,,26,第26回 平成18年5月25日開催分,2006-05-25,平成18年5月25日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#27,singi_ins_p,,27,第27回 平成18年6月6日開催分,2006-06-06,平成18年6月6日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_ins_p#28,singi_ins_p,,28,第28回 平成18年6月15日開催分,2006-06-15,平成18年6月15日,,,,,,1,heading,/singi/singi_ins_p/index.html
-singi_kasikin/singi_kasikin#1,singi_kasikin/singi_kasikin,,1,第1回 平成17年3月30日開催分,2005-03-30,平成17年3月30日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#2,singi_kasikin/singi_kasikin,,2,第2回 平成17年4月27日開催分,2005-04-27,平成17年4月27日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#3,singi_kasikin/singi_kasikin,,3,第3回 平成17年5月27日開催分,2005-05-27,平成17年5月27日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#4,singi_kasikin/singi_kasikin,,4,第4回 平成17年6月15日開催分,2005-06-15,平成17年6月15日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#5,singi_kasikin/singi_kasikin,,5,第5回 平成17年6月29日開催分,2005-06-29,平成17年6月29日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#6,singi_kasikin/singi_kasikin,,6,第6回 平成17年7月29日開催分,2005-07-29,平成17年7月29日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#7,singi_kasikin/singi_kasikin,,7,第7回 平成17年9月7日開催分,2005-09-07,平成17年9月7日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#8,singi_kasikin/singi_kasikin,,8,第8回 平成17年12月8日開催分,2005-12-08,平成17年12月8日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#9,singi_kasikin/singi_kasikin,,9,第9回 平成18年1月27日開催分,2006-01-27,平成18年1月27日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#10,singi_kasikin/singi_kasikin,,10,第10回 平成18年2月15日開催分,2006-02-15,平成18年2月15日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#11,singi_kasikin/singi_kasikin,,11,第11回 平成18年2月28日開催分,2006-02-28,平成18年2月28日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#12,singi_kasikin/singi_kasikin,,12,第12回 平成18年3月10日開催分,2006-03-10,平成18年3月10日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#13,singi_kasikin/singi_kasikin,,13,第13回 平成18年3月22日開催分,2006-03-22,平成18年3月22日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#14,singi_kasikin/singi_kasikin,,14,第14回 平成18年3月31日開催分,2006-03-31,平成18年3月31日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#15,singi_kasikin/singi_kasikin,,15,第15回 平成18年4月7日開催分,2006-04-07,平成18年4月7日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#16,singi_kasikin/singi_kasikin,,16,第16回 平成18年4月18日開催分,2006-04-18,平成18年4月18日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#17,singi_kasikin/singi_kasikin,,17,第17回 平成18年4月21日開催分,2006-04-21,平成18年4月21日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#18,singi_kasikin/singi_kasikin,,18,第18回 平成18年7月27日開催分,2006-07-27,平成18年7月27日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_kasikin/singi_kasikin#19,singi_kasikin/singi_kasikin,,19,第19回 平成18年8月24日開催分,2006-08-24,平成18年8月24日,,,,,,2,heading,/singi/singi_kasikin/singi_kasikin.html
-singi_keizai_kyouiku/keizai_kyouiku#1,singi_keizai_kyouiku/keizai_kyouiku,,1,第1回 平成17年3月3日開催分,2005-03-03,平成17年3月3日,,,,,,5,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_keizai_kyouiku/keizai_kyouiku#2,singi_keizai_kyouiku/keizai_kyouiku,,2,第2回 平成17年3月28日開催分,2005-03-28,平成17年3月28日,,,,,,5,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_keizai_kyouiku/keizai_kyouiku#3,singi_keizai_kyouiku/keizai_kyouiku,,3,第3回 平成17年4月25日開催分,2005-04-25,平成17年4月25日,,,,,,7,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_keizai_kyouiku/keizai_kyouiku#4,singi_keizai_kyouiku/keizai_kyouiku,,4,第4回 平成17年5月24日開催分,2005-05-24,平成17年5月24日,,,,,,7,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_keizai_kyouiku/keizai_kyouiku#5,singi_keizai_kyouiku/keizai_kyouiku,,5,第5回 平成17年6月13日開催分,2005-06-13,平成17年6月13日,,,,,,3,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+edinet#1,edinet,,1,第1回 平成18年10月26日開催分,2006-10-26,平成18年10月26日,13:30-15:30,再構築後のEDINETの概要検討事項及び今後の日程(案)XBRLデータの表示方式と開示様式,中央合同庁舎第4号館11階 共用第一特別会議室,,,6,heading+pdf,/singi/edinet/index.html
+edinet#2,edinet,,2,第2回 平成18年11月16日開催分,2006-11-16,平成18年11月16日,,,,,,4,heading,/singi/edinet/index.html
+edinet#3,edinet,,3,第3回 平成18年12月14日開催分,2006-12-14,平成18年12月14日,,,,,,5,heading,/singi/edinet/index.html
+edinet#4,edinet,,4,第4回 平成19年2月15日開催分,2007-02-15,平成19年2月15日,,,,,,5,heading,/singi/edinet/index.html
+edinet#5,edinet,,5,第5回 平成23年3月17日開催分,2011-03-17,平成23年3月17日,,,,,,3,heading,/singi/edinet/index.html
+edinet#6,edinet,,6,第6回 平成23年9月2日開催分,2011-09-02,平成23年9月2日,,,,,,5,heading,/singi/edinet/index.html
+ashigin_ukezara#1,ashigin_ukezara,,1,第1回 平成18年9月5日開催分,2006-09-05,平成18年9月5日,16:30-17:30,事務局説明(足利銀行の現状等),中央合同庁舎第4号館4階 共用第4特別会議室,,,7,heading+pdf,/singi/ashigin_ukezara/index.html
+ashigin_ukezara#2,ashigin_ukezara,,2,第2回 平成18年9月19日開催分,2006-09-19,平成18年9月19日,11:00-12:00,足利銀行の受皿に関する地域の意見について,中央合同庁舎第4号館11階 共用第1特別会議室,,,3,heading+pdf,/singi/ashigin_ukezara/index.html
+ashigin_ukezara#3,ashigin_ukezara,,3,第3回 平成18年10月19日開催分,2006-10-19,平成18年10月19日,17:00-18:40,公募に当たって受皿に求める基本的な条件について(自由討議),中央合同庁舎第4号館2階 共用第3特別会議室,,,2,heading+pdf,/singi/ashigin_ukezara/index.html
+ashigin_ukezara#4,ashigin_ukezara,,4,第4回 平成19年1月24日開催分,2007-01-24,平成19年1月24日,16:00-17:50,第一次審査の状況、及び、事業計画書に盛り込むべき項目について(自由討議),中央合同庁舎第4号館4階 共用第2特別会議室,,,2,heading+pdf,/singi/ashigin_ukezara/index.html
+ashigin_ukezara#5,ashigin_ukezara,,5,第5回 平成19年2月8日開催分,2007-02-08,平成19年2月8日,18:00-19:20,足利銀行の受皿に関する地域の意見について,中央合同庁舎第4号館4階 共用第2特別会議室,,,4,heading+pdf,/singi/ashigin_ukezara/index.html
+tm_ken#1,tm_ken,,1,第1回 平成18年4月5日開催分,2006-04-05,平成18年4月5日,10:00-12:00,信託業法改正について信託兼営金融機関の信託業務について信託業務管理態勢について,中央合同庁舎第4号館2階 共用第3特別会議室,,,1,heading+pdf,/singi/tm_ken/index.html
+tm_ken#2,tm_ken,,2,第2回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,13:30-15:30,流動化取引における信託の役割について信託引受管理態勢について信託引受審査態勢について,中央合同庁舎第4号館2階 共用第3特別会議室,,,1,heading+pdf,/singi/tm_ken/index.html
+tm_ken#3,tm_ken,,3,第3回 平成18年4月19日開催分,2006-04-19,平成18年4月19日,10:00-12:00,年金運用における信託銀行の役割について資産管理専門信託銀行の業務について信託財産管理に係る管理態勢(有価証券関連)について信託財産運用管理態勢(有価証券関連)について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/tm_ken/index.html
+tm_ken#4,tm_ken,,4,第4回 平成18年4月26日開催分,2006-04-26,平成18年4月26日,10:00-12:00,信託銀行の不動産関連業務について信託銀行の相続関連業務について信託財産管理に係る管理態勢(不動産関連他)について信託財産運用管理態勢(不動産関連他)について併営業務関連リスク等管理態勢について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/tm_ken/index.html
+tm_ken#5,tm_ken,,5,第5回 平成18年5月10日開催分,2006-05-10,平成18年5月10日,10:00-12:00,信託検査マニュアル(案)について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/tm_ken/index.html
+mdth_kon#1,mdth_kon,,1,第1回 平成18年3月16日開催分,2006-03-16,平成18年3月16日,18:00-20:00,市場仲介者としてのオペレーションの信頼性向上について,中央合同庁舎4号館4階共用第2特別会議室,,,22,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#2,mdth_kon,,2,第2回 平成18年3月27日開催分,2006-03-27,平成18年3月27日,18:00-20:00,第1回懇談会の論点整理及び追加的な意見交換発行体に対する証券会社のチェック機能の発揮について,中央合同庁舎第4号館4階 共用第四特別会議室,,,9,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#3,mdth_kon,,3,第3回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,18:00-19:55,第2回懇談会の論点整理及び追加的な意見交換投資家に対する証券会社のチェック機能の発揮について,中央合同庁舎第4号館4階 共用第四特別会議室,,,11,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#4,mdth_kon,,4,第4回 平成18年4月25日開催分,2006-04-25,平成18年4月25日,14:00-15:45,発行体に対する証券会社のチェック機能の発揮について投資家に対する証券会社のチェック機能の発揮について,中央合同庁舎第4号館2階共用第三特別会議室,,,14,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#5,mdth_kon,,5,第5回 平成18年5月17日開催分,2006-05-17,平成18年5月17日,14:00-15:25,投資家に対する証券会社のチェック機能の発揮について市場プレイヤーとしての証券会社の自己規律の維持について,中央合同庁舎第4号館4階 共用第二特別会議室,,,10,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#6,mdth_kon,,6,第6回 平成18年6月1日開催分,2006-06-01,平成18年6月1日,13:00-14:20,市場プレイヤーとしての証券会社の自己規律の維持について市場仲介者としてのオペレーションの信頼性の向上に係る残された課題について(証券市場全体のBCPの整備について),中央合同庁舎第4号館11階 共用第一特別会議室,,,10,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#7,mdth_kon,,7,第7回 平成18年6月15日開催分,2006-06-15,平成18年6月15日,14:30-16:00,証券会社の市場仲介機能等に関する懇談会 論点整理(案)について,中央合同庁舎第4号館2階 共用第三特別会議室,,,1,heading+pdf,/singi/mdth_kon/index.html
+mdth_kon#8,mdth_kon,,8,第8回 平成18年6月30日開催分,2006-06-30,平成18年6月30日,14:00-15:20,証券会社の市場仲介機能等に関する懇談会 論点整理(案)について,中央合同庁舎第4号館11階 共用第一特別会議室,,,1,heading+pdf,/singi/mdth_kon/index.html
+infosec_ken#1,infosec_ken,,1,第1回 平成18年3月9日開催分,2006-03-09,平成18年3月9日,16:30-18:30,キャッシュカード利用時におけるATMセキュリティについて,中央合同庁舎第4号館11階 共用第一特別会議室,,,1,heading+pdf,/singi/infosec_ken/index.html
+infosec_ken#2,infosec_ken,,2,第2回 平成18年4月10日開催分,2006-04-10,平成18年4月10日,10:00-12:00,ATMシステムに関する金融機関内の情報管理態勢・被害発生時の対応,中央合同庁舎第4号館11階 共用第一特別会議室,,,1,heading+pdf,/singi/infosec_ken/index.html
+infosec_ken#3,infosec_ken,,3,第3回 平成18年6月1日開催分,2006-06-01,平成18年6月1日,16:00-18:00,「インターネットバンキングに係るセキュリティ」「他の金融機関との取引・ネットワーク利用に係るセキュリティ」,中央合同庁舎第4号館11階 共用第一特別会議室,,,1,heading+pdf,/singi/infosec_ken/index.html
+se-kon#1,se-kon,,1,第1回 平成18年2月6日開催分,2006-02-06,平成18年2月6日,19:00-20:15,○ 証券取引所のシステム整備等について / ○ 自由討議,中央合同庁舎第4号館4階 共用第2特別会議室,,,4,heading+pdf,/singi/se-kon/index.html
+se-kon#2,se-kon,,2,第2回 平成18年2月17日開催分,2006-02-17,平成18年2月17日,18:00-20:10,前回のご議論の論点整理自由討議,中央合同庁舎4号館11階 共用第1特別会議室,,,5,heading+pdf,/singi/se-kon/index.html
+se-kon#3,se-kon,,3,第3回 平成18年3月24日開催分,2006-03-24,平成18年3月24日,18:00-19:40,ヒアリング・報告システム整備に関する取組み(案)について次回(第4回)以後について ほか,中央合同庁舎第4号館4階 共用第四特別会議室,,,11,heading+pdf,/singi/se-kon/index.html
+se-kon#4,se-kon,,4,第4回 平成18年4月21日開催分,2006-04-21,平成18年4月21日,17:50-19:20,次世代売買システムにおけるコアファクター上場制度の改善に向けたディスカッション次回(第5回)以後について ほか,中央合同庁舎第4号館9階 特別会議室,,,5,heading+pdf,/singi/se-kon/index.html
+se-kon#5,se-kon,,5,第5回 平成18年6月13日開催分,2006-06-13,平成18年6月13日,19:00-20:30,上場制度の整備について次回(第6回)以降について ほか,中央合同庁舎第4号館2階 特別会議室,,,4,heading+pdf,/singi/se-kon/index.html
+se-kon#6,se-kon,,6,第6回 平成18年6月30日開催分,2006-06-30,平成18年6月30日,18:00-19:30,「証券会社の市場仲介機能等に関する懇談会 論点整理」について証券取引所のガバナンス、組織体制のあり方等について次回(第7回)以降について ほか,中央合同庁舎第4号館9階 金融庁特別会議室,,,5,heading+pdf,/singi/se-kon/index.html
+se-kon#7,se-kon,,7,第7回 平成18年7月20日開催分,2006-07-20,平成18年7月20日,15:00-16:30,証券取引所のあり方等について次世代システム構築に向けた取引参加者ミーティングの中間整理について証券会社と証券取引所間のシステムの共通基盤の整備に向けた取組について次回(第8回)以降について ほか,中央合同庁舎第4号館4階 特別会議室,,,5,heading+pdf,/singi/se-kon/index.html
+se-kon#8,se-kon,,8,第8回 平成18年8月29日開催分,2006-08-29,平成18年8月29日,15:00-16:30,証券取引所のあり方等について次回(第9回)以降について ほか,中央合同庁舎第4号館9階 特別会議室,,,4,heading+pdf,/singi/se-kon/index.html
+se-kon#9,se-kon,,9,第9回 平成18年9月13日開催分,2006-09-13,平成18年9月13日,17:00-18:00,証券取引所のあり方等について,中央合同庁舎第4号館2階 特別会議室,,,2,heading+pdf,/singi/se-kon/index.html
+singi_ins_p#1,singi_ins_p,,1,第1回 平成17年4月1日開催分,2005-04-01,平成17年4月1日,14:00-15:40,○メンバーの紹介 / ○検討チームの今後の進め方及び検討すべき論点について,中央合同庁舎第4号館7階 共用743会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#2,singi_ins_p,,2,第2回 平成17年4月13日開催分,2005-04-13,平成17年4月13日,16:30-18:30,募集時における説明等のあり方について,中央合同庁舎第4号館 金融庁特別C会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#3,singi_ins_p,,3,第3回 平成17年4月27日開催分,2005-04-27,平成17年4月27日,17:30-19:30,募集時における説明等のあり方について,中央合同庁舎第4号館 金融庁特別C会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#4,singi_ins_p,,4,第4回 平成17年5月11日開催分,2005-05-11,平成17年5月11日,16:30-18:30,募集時における説明等のあり方について,中央合同庁舎第4号館 金融庁特別C会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#5,singi_ins_p,,5,第5回 平成17年5月26日開催分,2005-05-26,平成17年5月26日,18:00-20:00,募集時における説明等のあり方について,中央合同庁舎第4号館 金融庁特別C会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#6,singi_ins_p,,6,第6回 平成17年6月8日開催分,2005-06-08,平成17年6月8日,17:30-19:30,募集時における説明等のあり方について,中央合同庁舎第4号館 共用643会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#7,singi_ins_p,,7,第7回 平成17年6月23日開催分,2005-06-23,平成17年6月23日,18:00-20:00,募集時における説明等のあり方について,中央合同庁舎第4号館 共用第3特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#8,singi_ins_p,,8,第8回 平成17年6月30日開催分,2005-06-30,平成17年6月30日,18:00-19:30,募集時における説明等のあり方について,中央合同庁舎第4号館 共用第3特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#9,singi_ins_p,,9,第9回 平成17年9月7日開催分,2005-09-07,平成17年9月7日,15:00-17:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#10,singi_ins_p,,10,第10回 平成17年9月16日開催分,2005-09-16,平成17年9月16日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#11,singi_ins_p,,11,第11回 平成17年9月27日開催分,2005-09-27,平成17年9月27日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#12,singi_ins_p,,12,第12回 平成17年10月18日開催分,2005-10-18,平成17年10月18日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館2階 共用第3特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#13,singi_ins_p,,13,第13回 平成17年10月25日開催分,2005-10-25,平成17年10月25日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#14,singi_ins_p,,14,第14回 平成17年11月8日開催分,2005-11-08,平成17年11月8日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#15,singi_ins_p,,15,第15回 平成17年11月24日開催分,2005-11-24,平成17年11月24日,19:00-21:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#16,singi_ins_p,,16,第16回 平成17年12月8日開催分,2005-12-08,平成17年12月8日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館4階 共用特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#17,singi_ins_p,,17,第17回 平成18年1月12日開催分,2006-01-12,平成18年1月12日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館4階 共用特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#18,singi_ins_p,,18,第18回 平成18年1月26日開催分,2006-01-26,平成18年1月26日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館2階 共用第3特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#19,singi_ins_p,,19,第19回 平成18年2月13日開催分,2006-02-13,平成18年2月13日,18:00-20:00,保険契約における適合性原則の遵守について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#20,singi_ins_p,,20,第20回 平成18年3月14日開催分,2006-03-14,平成18年3月14日,14:00-16:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#21,singi_ins_p,,21,第21回 平成18年3月28日開催分,2006-03-28,平成18年3月28日,10:00-12:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第四号館9階 金融庁特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#22,singi_ins_p,,22,第22回 平成18年4月13日開催分,2006-04-13,平成18年4月13日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#23,singi_ins_p,,23,第23回 平成18年4月18日開催分,2006-04-18,平成18年4月18日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#24,singi_ins_p,,24,第24回 平成18年4月27日開催分,2006-04-27,平成18年4月27日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#25,singi_ins_p,,25,第25回 平成18年5月11日開催分,2006-05-11,平成18年5月11日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館4階 共用第2特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#26,singi_ins_p,,26,第26回 平成18年5月25日開催分,2006-05-25,平成18年5月25日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館2階 共用第3特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#27,singi_ins_p,,27,第27回 平成18年6月6日開催分,2006-06-06,平成18年6月6日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_ins_p#28,singi_ins_p,,28,第28回 平成18年6月15日開催分,2006-06-15,平成18年6月15日,18:00-20:00,ニーズに合致した商品選択に資する比較情報のあり方について,中央合同庁舎第4号館11階 共用第1特別会議室,,,1,heading+pdf,/singi/singi_ins_p/index.html
+singi_kasikin/singi_kasikin#1,singi_kasikin/singi_kasikin,,1,第1回 平成17年3月30日開催分,2005-03-30,平成17年3月30日,,,,,,4,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#2,singi_kasikin/singi_kasikin,,2,第2回 平成17年4月27日開催分,2005-04-27,平成17年4月27日,,,,,,12,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#3,singi_kasikin/singi_kasikin,,3,第3回 平成17年5月27日開催分,2005-05-27,平成17年5月27日,,,,,,13,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#4,singi_kasikin/singi_kasikin,,4,第4回 平成17年6月15日開催分,2005-06-15,平成17年6月15日,,,,,,48,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#5,singi_kasikin/singi_kasikin,,5,第5回 平成17年6月29日開催分,2005-06-29,平成17年6月29日,,,,,,14,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#6,singi_kasikin/singi_kasikin,,6,第6回 平成17年7月29日開催分,2005-07-29,平成17年7月29日,,,,,,17,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#7,singi_kasikin/singi_kasikin,,7,第7回 平成17年9月7日開催分,2005-09-07,平成17年9月7日,,,,,,11,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#8,singi_kasikin/singi_kasikin,,8,第8回 平成17年12月8日開催分,2005-12-08,平成17年12月8日,,,,,,11,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#9,singi_kasikin/singi_kasikin,,9,第9回 平成18年1月27日開催分,2006-01-27,平成18年1月27日,,,,,,13,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#10,singi_kasikin/singi_kasikin,,10,第10回 平成18年2月15日開催分,2006-02-15,平成18年2月15日,,,,,,13,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#11,singi_kasikin/singi_kasikin,,11,第11回 平成18年2月28日開催分,2006-02-28,平成18年2月28日,,,,,,8,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#12,singi_kasikin/singi_kasikin,,12,第12回 平成18年3月10日開催分,2006-03-10,平成18年3月10日,,,,,,3,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#13,singi_kasikin/singi_kasikin,,13,第13回 平成18年3月22日開催分,2006-03-22,平成18年3月22日,,,,,,11,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#14,singi_kasikin/singi_kasikin,,14,第14回 平成18年3月31日開催分,2006-03-31,平成18年3月31日,,,,,,11,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#15,singi_kasikin/singi_kasikin,,15,第15回 平成18年4月7日開催分,2006-04-07,平成18年4月7日,,,,,,7,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#16,singi_kasikin/singi_kasikin,,16,第16回 平成18年4月18日開催分,2006-04-18,平成18年4月18日,,,,,,9,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#17,singi_kasikin/singi_kasikin,,17,第17回 平成18年4月21日開催分,2006-04-21,平成18年4月21日,,,,,,5,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#18,singi_kasikin/singi_kasikin,,18,第18回 平成18年7月27日開催分,2006-07-27,平成18年7月27日,,,,,,26,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_kasikin/singi_kasikin#19,singi_kasikin/singi_kasikin,,19,第19回 平成18年8月24日開催分,2006-08-24,平成18年8月24日,,,,,,10,heading,/singi/singi_kasikin/singi_kasikin.html
+singi_keizai_kyouiku/keizai_kyouiku#1,singi_keizai_kyouiku/keizai_kyouiku,,1,第1回 平成17年3月3日開催分,2005-03-03,平成17年3月3日,16:30-18:30,,中央合同庁舎第4号館9階 金融庁特別会議室,,,7,heading+pdf,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+singi_keizai_kyouiku/keizai_kyouiku#2,singi_keizai_kyouiku/keizai_kyouiku,,2,第2回 平成17年3月28日開催分,2005-03-28,平成17年3月28日,18:00-20:00,,中央合同庁舎第4号館9階 金融庁特別会議室,,,5,heading+pdf,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+singi_keizai_kyouiku/keizai_kyouiku#3,singi_keizai_kyouiku/keizai_kyouiku,,3,第3回 平成17年4月25日開催分,2005-04-25,平成17年4月25日,18:00-20:00,,中央合同庁舎第4号館9階 金融庁 庁議室,,,7,heading+pdf,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+singi_keizai_kyouiku/keizai_kyouiku#4,singi_keizai_kyouiku/keizai_kyouiku,,4,第4回 平成17年5月24日開催分,2005-05-24,平成17年5月24日,18:00-20:00,,中央合同庁舎第4号館9階 金融庁特別会議室,,,7,heading+pdf,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+singi_keizai_kyouiku/keizai_kyouiku#5,singi_keizai_kyouiku/keizai_kyouiku,,5,第5回 平成17年6月13日開催分,2005-06-13,平成17年6月13日,18:00-20:00,,中央合同庁舎第4号館9階 金融庁特別会議室,,,3,heading+pdf,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
 singi_keizai_kyouiku/keizai_kyouiku#6,singi_keizai_kyouiku/keizai_kyouiku,,6,第6回 平成17年6月21日開催分,2005-06-21,平成17年6月21日,,,,,,1,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
 singi_keizai_kyouiku/keizai_kyouiku#7,singi_keizai_kyouiku/keizai_kyouiku,,7,第7回 平成17年6月30日開催分,2005-06-30,平成17年6月30日,,,,,,5,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_keizai_kyouiku/keizai_kyouiku#8,singi_keizai_kyouiku/keizai_kyouiku,,8,第8回 平成18年5月15日開催分,2006-05-15,平成18年5月15日,,,,,,14,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
-singi_fccsg/singi_fccsg#1,singi_fccsg/singi_fccsg,,1,第1回 平成17年2月22日開催分,2005-02-22,平成17年2月22日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#2,singi_fccsg/singi_fccsg,,2,第2回 平成17年2月25日開催分,2005-02-25,平成17年2月25日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#3,singi_fccsg/singi_fccsg,,3,第3回 平成17年3月4日開催分,2005-03-04,平成17年3月4日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#4,singi_fccsg/singi_fccsg,,4,第4回 平成17年3月11日開催分,2005-03-11,平成17年3月11日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#5,singi_fccsg/singi_fccsg,,5,第5回 平成17年3月18日開催分,2005-03-18,平成17年3月18日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_keizai_kyouiku/keizai_kyouiku#8,singi_keizai_kyouiku/keizai_kyouiku,,8,第8回 平成18年5月15日開催分,2006-05-15,平成18年5月15日,,,,,,15,heading,/singi/singi_keizai_kyouiku/keizai_kyouiku.html
+singi_fccsg/singi_fccsg#1,singi_fccsg/singi_fccsg,,1,第1回 平成17年2月22日開催分,2005-02-22,平成17年2月22日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#2,singi_fccsg/singi_fccsg,,2,第2回 平成17年2月25日開催分,2005-02-25,平成17年2月25日,,,,,,3,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#3,singi_fccsg/singi_fccsg,,3,第3回 平成17年3月4日開催分,2005-03-04,平成17年3月4日,,,,,,4,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#4,singi_fccsg/singi_fccsg,,4,第4回 平成17年3月11日開催分,2005-03-11,平成17年3月11日,,,,,,4,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#5,singi_fccsg/singi_fccsg,,5,第5回 平成17年3月18日開催分,2005-03-18,平成17年3月18日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
 singi_fccsg/singi_fccsg#6,singi_fccsg/singi_fccsg,,6,第6回 平成17年3月25日開催分,2005-03-25,平成17年3月25日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#7,singi_fccsg/singi_fccsg,,7,第7回 平成17年4月1日開催分,2005-04-01,平成17年4月1日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#8,singi_fccsg/singi_fccsg,,8,第8回 平成17年4月8日開催分,2005-04-08,平成17年4月8日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#9,singi_fccsg/singi_fccsg,,9,第9回 平成17年4月15日開催分,2005-04-15,平成17年4月15日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#10,singi_fccsg/singi_fccsg,,10,第10回 平成17年4月22日開催分,2005-04-22,平成17年4月22日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#11,singi_fccsg/singi_fccsg,,11,第11回 平成17年4月26日開催分,2005-04-26,平成17年4月26日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#12,singi_fccsg/singi_fccsg,,12,第12回 平成17年4月28日開催分,2005-04-28,平成17年4月28日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#7,singi_fccsg/singi_fccsg,,7,第7回 平成17年4月1日開催分,2005-04-01,平成17年4月1日,,,,,,8,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#8,singi_fccsg/singi_fccsg,,8,第8回 平成17年4月8日開催分,2005-04-08,平成17年4月8日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#9,singi_fccsg/singi_fccsg,,9,第9回 平成17年4月15日開催分,2005-04-15,平成17年4月15日,,,,,,4,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#10,singi_fccsg/singi_fccsg,,10,第10回 平成17年4月22日開催分,2005-04-22,平成17年4月22日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#11,singi_fccsg/singi_fccsg,,11,第11回 平成17年4月26日開催分,2005-04-26,平成17年4月26日,,,,,,5,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#12,singi_fccsg/singi_fccsg,,12,第12回 平成17年4月28日開催分,2005-04-28,平成17年4月28日,,,,,,3,heading,/singi/singi_fccsg/singi_fccsg.html
 singi_fccsg/singi_fccsg#13,singi_fccsg/singi_fccsg,,13,第13回 平成17年5月10日開催分,2005-05-10,平成17年5月10日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
 singi_fccsg/singi_fccsg#14,singi_fccsg/singi_fccsg,,14,第14回 平成17年5月11日開催分,2005-05-11,平成17年5月11日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#15,singi_fccsg/singi_fccsg,,15,第15回 平成17年5月19日開催分,2005-05-19,平成17年5月19日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#16,singi_fccsg/singi_fccsg,,16,第16回 平成17年5月26日開催分,2005-05-26,平成17年5月26日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#17,singi_fccsg/singi_fccsg,,17,第17回 平成17年6月1日開催分,2005-06-01,平成17年6月1日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#18,singi_fccsg/singi_fccsg,,18,第18回 平成17年6月10日開催分,2005-06-10,平成17年6月10日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_fccsg/singi_fccsg#19,singi_fccsg/singi_fccsg,,19,第19回 平成17年6月16日開催分,2005-06-16,平成17年6月16日,,,,,,1,heading,/singi/singi_fccsg/singi_fccsg.html
-singi_hyoutei/singi_hyoutei#1,singi_hyoutei/singi_hyoutei,,1,第1回 平成17年1月26日開催分,2005-01-26,平成17年1月26日,,,,,,2,heading,/singi/singi_hyoutei/singi_hyoutei.html
+singi_fccsg/singi_fccsg#15,singi_fccsg/singi_fccsg,,15,第15回 平成17年5月19日開催分,2005-05-19,平成17年5月19日,,,,,,3,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#16,singi_fccsg/singi_fccsg,,16,第16回 平成17年5月26日開催分,2005-05-26,平成17年5月26日,,,,,,3,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#17,singi_fccsg/singi_fccsg,,17,第17回 平成17年6月1日開催分,2005-06-01,平成17年6月1日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#18,singi_fccsg/singi_fccsg,,18,第18回 平成17年6月10日開催分,2005-06-10,平成17年6月10日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_fccsg/singi_fccsg#19,singi_fccsg/singi_fccsg,,19,第19回 平成17年6月16日開催分,2005-06-16,平成17年6月16日,,,,,,2,heading,/singi/singi_fccsg/singi_fccsg.html
+singi_hyoutei/singi_hyoutei#1,singi_hyoutei/singi_hyoutei,,1,第1回 平成17年1月26日開催分,2005-01-26,平成17年1月26日,,,,,,5,heading,/singi/singi_hyoutei/singi_hyoutei.html
 singi_hyoutei/singi_hyoutei#2,singi_hyoutei/singi_hyoutei,,2,第2回 平成17年2月9日開催分,2005-02-09,平成17年2月9日,,,,,,5,heading,/singi/singi_hyoutei/singi_hyoutei.html
 singi_hyoutei/singi_hyoutei#3,singi_hyoutei/singi_hyoutei,,3,第3回 平成17年2月17日開催分,2005-02-17,平成17年2月17日,,,,,,4,heading,/singi/singi_hyoutei/singi_hyoutei.html
 singi_hyoutei/singi_hyoutei#4,singi_hyoutei/singi_hyoutei,,4,第4回 平成17年2月23日開催分,2005-02-23,平成17年2月23日,,,,,,5,heading,/singi/singi_hyoutei/singi_hyoutei.html
@@ -766,6 +766,6 @@ singi_nihon/si_nihon#4,singi_nihon/si_nihon,,4,第4回 平成13年12月14日開�
 singi_nihon/si_nihon#5,singi_nihon/si_nihon,,5,第5回 平成14年2月4日開催分,2002-02-04,平成14年2月4日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
 singi_nihon/si_nihon#6,singi_nihon/si_nihon,,6,第6回 平成14年3月4日開催分,2002-03-04,平成14年3月4日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
 singi_nihon/si_nihon#7,singi_nihon/si_nihon,,7,第7回 平成14年4月3日開催分,2002-04-03,平成14年4月3日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#8,singi_nihon/si_nihon,,8,第8回 平成14年5月20日開催分,2002-05-20,平成14年5月20日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#9,singi_nihon/si_nihon,,9,第9回 平成14年6月20日開催分,2002-06-20,平成14年6月20日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#10,singi_nihon/si_nihon,,10,第10回 平成14年7月3日開催分,2002-07-03,平成14年7月3日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#8,singi_nihon/si_nihon,,8,第8回 平成14年5月20日開催分,2002-05-20,平成14年5月20日,16:00-18:05,,金融庁9F特別会議室 ○事務局より、証券市場改革の推移について説明した後、柳澤大臣より、証券市場の現状等についての所感・問題意識について発言。 (柳澤大臣発言の概要は以下のとおり。),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#9,singi_nihon/si_nihon,,9,第9回 平成14年6月20日開催分,2002-06-20,平成14年6月20日,18:00-20:05,,金融庁9F特別会議室 ○事務局より将来ビジョンのたたき台についての説明があり、その後自由討議。 (各委員から出された主な意見は以下のとおり),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#10,singi_nihon/si_nihon,,10,第10回 平成14年7月3日開催分,2002-07-03,平成14年7月3日,17:00-19:15,,金融庁9F特別会議室 ○事務局より将来ビジョンのたたき台についての説明があり、その後自由討議。今回の会合で全体の構成や基本的な考え方などについては合意が得られたため、今後の調整については座長に一任された。 (各委員から出された主な意見は以下のとおり),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html

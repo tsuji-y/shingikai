@@ -1,32 +1,410 @@
 person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meetings,first_date,last_date
+上田真一,上田真一,,full_name,s204_akiyataisaku,s204_akiyataisaku,,NPO 法人空家・空地管理センター代表理事,0,,
+中井検裕,中井検裕,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,東京工業大学環境・社会理工学院長・教授 ★☆,0,,
+中城康彦,中城康彦,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,明海大学不動産学部教授,0,,
+中埜良昭,中埜良昭,,full_name,s202_jutakutakuchi01 s204_kizonjutakuryutsu s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,s202_jutakutakuchi01 s204_kizonjutakuryutsu s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,座長,東京大学生産技術研究所教授 | 東京大学生産技術研究所教授 ★☆,0,,
+中山英彦,中山英彦,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,（一社）住宅生産団体連合会住宅性能向上委員会委員長,0,,
+中川由賀,中川由賀,,full_name,s304_gijutsuanzen04wg s201_jidouunntenn01,s304_gijutsuanzen04wg s201_jidouunntenn01,,中京大学 法学部 教授 | 中川法律経営事務所  弁護士、中京大学法学部教授,0,,
+中川雅之,中川雅之,,full_name,s202_jutakutakuchi01 s204_kizonjutakuryutsu s204_akiyataisaku,s202_jutakutakuchi01 s204_kizonjutakuryutsu s204_akiyataisaku,委員長,日本大学経済学部教授 | 日本大学経済学部教授 ★,0,,
+中村美紀子,中村美紀子,,full_name,s202_kenchiku01 s203_kenntikukannkyou s204_handan01,s202_kenchiku01 s203_kenntikukannkyou s204_handan01,委員,株式会社 住環境計画研究所 主席研究員 | (株)住環境計画研究所主席研究員,2,2023-05-24,2024-10-29
+中野公彦,中野公彦,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,,東京大学 生産技術研究所次世代モビリティ研究センター 教授 | 東京大学生産技術研究所教授、ハーモニック・モビリテ,0,,
+丹沢俊夫,丹澤 俊夫,丹澤,full_name,s302_kouwan01,,委員,,3,2025-11-05,2026-06-23
+久保田浩二,久保田浩二,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,東京都住宅政策本部技監 ★,0,,
+久米秀俊,久米 秀俊,久米,full_name,s302_kouwan01,,,,4,2025-11-05,2026-11-05
+二村真理子,二村真理子,,full_name,s304_goudou01 s304_goudou02 s302_kaiji01,s304_goudou01 s304_goudou02 s302_kaiji01,,東京女子大学現代教養学部 教授 | 東京女子大学現代教養学部国際社会学科 教授,0,,
+五十嵐智嘉子,五十嵐智嘉子,,full_name,s103_hokkaido_keikakusuishin01,s103_hokkaido_keikakusuishin01,,一般社団法人北海道総合研究調査会理事長,0,,
+五十田博,五十田博,,full_name,s202_kenchiku01 s203_kentikukijyun,s202_kenchiku01 s203_kentikukijyun,,京都大学生存圏研究所教授,0,,
+井上由起子,井上由起子,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,日本社会事業大学専門職大学院教授,0,,
+今西珠美,今西 珠美,今西,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+仲綾子,仲綾子,,full_name,s202_kenchiku01,s202_kenchiku01,,東洋大学福祉社会デザイン学部教授,0,,
+伊藤健,伊藤 健,伊藤,full_name,s303_gijyutuanzen01,,委員,,2,2025-10-02,2026-03-18
+伊藤恵理,伊藤 恵理,伊藤,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
+伊藤聡子,伊藤 聡子,伊藤,full_name,s202_jutakutakuchi01 s302_kouwan01,s202_jutakutakuchi01,委員,キャスター、事業創造大学院大学客員教授,3,2025-11-05,2026-06-23
+伊集院幼,伊集院幼,,full_name,s503_amamiyakuwariwg,s503_amamiyakuwariwg,,大島郡町村会会長,0,,
+伊香賀俊治,伊香賀俊治,,full_name,s202_jutakutakuchi01 s202_kenchiku01 s203_kenntikukannkyou,s202_jutakutakuchi01 s202_kenchiku01 s203_kenntikukannkyou,,慶應義塾大学名誉教授、（一財）住宅・建築 SDGs 推進センター理事長,0,,
+住野敏彦,住野 敏彦,住野,full_name,s302_kanko01 s302_kouku01,s302_kanko01,委員,全日本交通運輸産業労働組合協議会 議長,2,2020-02-21,2024-01-24
+佐藤典仁,佐藤典仁,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,森・濱田松本法律事務所 パートナー弁護士,0,,
+佐藤幸喜,佐藤 幸喜,佐藤,full_name,s303_gijyutuanzen01,,委員,,4,2024-10-11,2026-03-18
+佐藤泰弘,佐藤 泰弘,佐藤,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
+八代英輝,八代英輝,,full_name,s303_kihonseisaku,,委員,,1,2023-06-15,2023-06-15
+八木貴弘,八木貴弘,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,船員政策課長,0,,
+内山正人,内山正人,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,海技課長,0,,
+内海麻利,内海麻利,,full_name,s203_kentikukijyun,s203_kentikukijyun,,駒澤大学法学部教授,0,,
+内閣府,内閣府,,full_name,s204_akiyataisaku,s204_akiyataisaku,,地方創生推進事務局,0,,
+加藤一誠,加藤 一誠,加藤,full_name,s302_kanko01 s302_kaiji01 s302_kouku01 s303_kihonseisaku,s302_kanko01 s302_kaiji01 s302_kouku01,座長 / 委員,慶應義塾大学商学部 教授 | 慶應義塾大学商学部教授,7,2021-06-10,2026-01-14
+加藤浩徳,加藤 浩徳,加藤,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+加藤雅徳,加藤 雅徳,加藤,full_name,s302_kouwan01,,委員,,2,2025-11-05,2026-11-05
+北村喜宣,北村喜宣,,full_name,s204_akiyataisaku,s204_akiyataisaku,,上智大学法学部教授,0,,
+北間美穂,北間美穂,,full_name,s303_kokusaikaijouyusou,s303_kokusaikaijouyusou,,総務課企画室長,0,,
+千振和雄,千振和雄,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,（公社）全国宅地建物取引業協会連合会副会長 ★,0,,
+南健吾,南健吾,,full_name,s302_kaiji01,s302_kaiji01,,慶應義塾大学法学部  教授,0,,
+南健悟,南 健悟,南,full_name,s302_kouwan01,,委員,,3,2025-11-05,2026-06-23
 卯月盛夫,卯月盛夫,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,早稲田大学社会科学総合学術院教授,0,,
+原田文代,原田 文代,原田,full_name,s302_kouku01 s303_kihonseisaku,s302_kouku01,委員,（株）日本政策投資銀行常務執行役員,4,2023-06-15,2026-03-03
 原田昇,原田昇,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京大学大学院工学系研究科教授,0,,
+原田茂,原田 茂,原田,full_name,s303_gijyutuanzen01,,委員,,2,2025-10-02,2026-03-18
+原田静織,原田静織,,full_name,s302_kanko01,s302_kanko01,,TOUCH GROUP(株) 代表取締役,0,,
+古賀純子,古賀純子,,full_name,s203_asubesuto01,s203_asubesuto01,,国土交通省国土技術政策総合研究所 建築研究部,0,,
+吉永隆博,吉永隆博,,full_name,s303_kokusaikaijouyusou,s303_kokusaikaijouyusou,,総務課長,0,,
+吉田保夫,吉田 保夫,吉田,full_name,s303_gijyutuanzen01,,委員,,2,2023-10-20,2025-03-27
+吉田可保里,吉田可保里,,full_name,s202_kenchiku01 s203_kentikukijyun,s202_kenchiku01 s203_kentikukijyun,,T&T パートナーズ法律事務所弁護士,0,,
+吉田晃朗,吉田 晃朗,吉田,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+吉田淳一,吉田淳一,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（一社）不動産協会理事長,0,,
+吉田範行,吉田範行,,full_name,s204_handan01,s204_handan01,,一般社団法人 日本ガス協会 普及部長,0,,
+名取雄司,名取雄司,,full_name,s202_kenchiku01 s203_asubesuto01,s202_kenchiku01 s203_asubesuto01,,中皮腫・じん肺・アスベストセンター所長 | 中皮腫・じん肺・アスベストセンター理事長,0,,
+員大橋洋一,員大橋洋一,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,学習院大学法科大学院教授,0,,
+員青木義男,員青木義男,,full_name,s202_kenchiku01,s202_kenchiku01,,日本大学理工学部精密機械工学科特任教授,0,,
+土屋恵嗣,土屋恵嗣,,full_name,s302_kaiji01,s302_kaiji01,,一般社団法人 日本船主協会 副会長,0,,
+土屋武司,土屋 武司,土屋,full_name,s303_gijyutuanzen01,,委員,,3,2025-03-27,2026-03-18
+坂井文,坂井文,,full_name,s202_jutakutakuchi01 s204_mannsyon01 s203_kenntikukannkyou,s202_jutakutakuchi01 s204_mannsyon01 s203_kenntikukannkyou,,東京都市大学都市生活学部教授,0,,
+坪田郁子,坪田郁子,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,,公益社団法人 全国消費生活相談員協会 専務理事 | （公社）全国消費生活相談員協会理事長,0,,
+城福健陽,城福健陽,,full_name,s303_kokusaikaijouyusou,s303_kokusaikaijouyusou,,次  長,0,,
+堀江敦子,堀江敦子,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,スリール（株）代表取締役,0,,
+堀真之助,堀真之助,,full_name,s303_kokusaikaijouyusou,s303_kokusaikaijouyusou,,海技課長,0,,
+堤義晴,堤義晴,,full_name,s303_senin01,s303_senin01,,（一社）日本外航客船協会 安全対策委員会委員,0,,
+塩見紀昭,塩見紀昭,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（公財）日本賃貸住宅管理協会会長,0,,
+塩路昌宏,塩路昌宏,,full_name,s304_goudou01 s303_jidousha01 s201_jidouunntenn01 s304_goudou02,s304_goudou01 s303_jidousha01 s201_jidouunntenn01 s304_goudou02,座長,京都大学名誉教授 | 京都大学 名誉教授,0,,
+増山昌章,増山昌章,,full_name,s204_akiyataisaku,s204_akiyataisaku,,栃木県栃木市副市長,0,,
+多々納裕一,多々納 裕一,多々納,full_name,s302_kouwan01,,委員,,3,2025-11-05,2026-06-23
+多門勝良,多門勝良,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,次  長,0,,
+大下克己,大下克己,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,（一社）不動産流通経営協会住宅流通政策検討委員会委,0,,
+大串葉子,大串 葉子,大串,full_name,s304_goudou01 s304_goudou02 s302_kaiji01 s302_kouwan01,s304_goudou01 s304_goudou02 s302_kaiji01,委員,同志社大学大学院 教授 | 同志社大学大学院ビジネス研究科 教授,4,2025-11-05,2026-11-05
+大久保恭子,大久保恭子,,full_name,s202_jutakutakuchi01 s204_akiyataisaku,s202_jutakutakuchi01 s204_akiyataisaku,,(株)風  代表取締役 | （株）風代表取締役,0,,
+大井尚司,大井尚司,,full_name,s303_jidousha01 s302_kaiji01,s303_jidousha01 s302_kaiji01,,大分大学経済学部門教授 | 大分大学経済学部門 教授,0,,
+大坪新一郎,大坪新一郎,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,局  長,0,,
+大宮喜文,大宮喜文,,full_name,s203_kentikukijyun,s203_kentikukijyun,,東京理科大学創域理工学部建築学科教授,0,,
+大島弘明,大島弘明,,full_name,s304_goudou01 s304_goudou02,s304_goudou01 s304_goudou02,,流通経済大学流通情報学部  教授,0,,
+大川澄人,大川澄人,,full_name,s503_amamiyakuwariwg,s503_amamiyakuwariwg,,ANA ホールディングス株式会社常勤監査役,0,,
 大川陸治,大川陸治,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京急行電鉄株式会社都市生活創造本部顧問,0,,
-大橋弘,大橋弘,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京大学大学院経済学研究科准教授,0,,
+大月敏雄,大月敏雄,,full_name,s202_jutakutakuchi01 s204_akiyataisaku s202_kenchiku01,s202_jutakutakuchi01 s204_akiyataisaku s202_kenchiku01,,東京大学大学院工学系研究科教授,0,,
+大橋弘,大橋弘,,full_name,s103_kokudoseisaku s303_kihonseisaku,s103_kokudoseisaku,委員,東京大学大学院経済学研究科准教授,2,2022-03-03,2022-06-21
+大橋洋一,大橋洋一,,full_name,s202_jutakutakuchi01 s202_kenchiku01,s202_jutakutakuchi01 s202_kenchiku01,,学習院大学法科大学院教授,0,,
+奥山千鶴子,奥山千鶴子,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,NPO 法人子育てひろば全国連絡協議会理事長,0,,
+奥田知志,奥田知志,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,NPO 法人抱樸理事長,0,,
 奥野信宏,奥野信宏,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,座長,中京大学総合政策学部教授,0,,
+安藤和代,安藤和代,,full_name,s302_kanko01,s302_kanko01,,千葉商科大学サービス創造学部 教授,0,,
+定行まり子,定行まり子,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（公社）日本建築士会連合会建築技術等部会委員,0,,
+宮島香澄,宮島 香澄,宮島,full_name,s302_kanko01 s302_kouku01 s303_kihonseisaku,s302_kanko01 s302_kouku01,委員,日本テレビ放送網（株） 報道局解説委員 | 日本テレビ放送網（株）社長室,3,2023-06-15,2026-01-14
+宮川暁世,宮川暁世,,full_name,s302_kanko01,s302_kanko01,,(株)日本政策投資銀行 地域調査部長,0,,
 宮脇淳,宮脇淳,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,北海道大学公共政策大学院教授,0,,
-家田仁,家田仁,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京大学大学院工学系研究科教授,0,,
+宮野純,宮野純,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（公社）不動産保証協会常務理事,0,,
+家田仁,家田 仁,家田,full_name,s103_kokudoseisaku s204_koutuuseisaku01 s304_koutuuseisaku01 s302_kouku01,s103_kokudoseisaku,委員長 / 委員,東京大学大学院工学系研究科教授,10,2020-01-22,2021-12-20
+富永晃一,富永晃一,,full_name,s302_kaiji01 s303_senin01,s302_kaiji01 s303_senin01,,上智大学法学部 教授 | 上智大学法学部地球環境法学科 教授,0,,
+寺田一薫,寺田一薫,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,福島学院大学 マネジメント学部地域マネジメント学科 教授,0,,
+専門,専門,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,委 員 川島 範久 （公社）日本建築家協会環境会議委員,0,,
+小倉範之,小倉範之,,full_name,s202_jutakutakuchi01 s204_kizonjutakuryutsu,s202_jutakutakuchi01 s204_kizonjutakuryutsu,,全国建設労働組合総連合書記長 | 全国建設労働組合総連合書記次長 ★,0,,
+小出譲治,小出譲治,,full_name,s202_jutakutakuchi01 s204_akiyataisaku,s202_jutakutakuchi01 s204_akiyataisaku,,千葉県市原市長,0,,
+小林潔司,小林 潔司,小林,full_name,s203_keikaku01 s303_keikaku01,,部会長,,9,2025-02-12,2025-11-28
+小林秀樹,小林秀樹,,full_name,s204_mannsyon01,s204_mannsyon01,,千葉大学大学院工学研究院教授,0,,
+小林篤子,小林篤子,,full_name,s303_kihonseisaku,,委員,,1,2021-06-10,2021-06-10
 小田切徳美,小田切徳美,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,明治大学農学部教授,0,,
+小笠原朗,小笠原朗,,full_name,s302_kaiji01,s302_kaiji01,,一般社団法人 日本旅客船協会 理事,0,,
+小西康之,小西康之,,full_name,s302_kaiji01,s302_kaiji01,,明治大学法学部 教授,0,,
+屋井鉄雄,屋井 鉄雄,屋井,full_name,s302_kouku01 s303_kihonseisaku,s302_kouku01,委員,東京科学大学特任教授、（一財）運輸総合研究所所長,8,2020-02-21,2026-03-03
+山下ゆかり,山下ゆかり,,full_name,s204_handan01,s204_handan01,委員,一般財団法人 日本エネルギー経済研究所 常務理事,2,2023-05-24,2024-06-03
+山内弘隆,山内 弘隆,山内,full_name,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kouku01 s303_kihonseisaku,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kouku01,座長 / 委員,一橋大学名誉教授 | 一橋大学  名誉教授,4,2020-02-21,2026-03-03
+山田忠史,山田 忠史,山田,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+山田正,山田正,,full_name,s103_hokkaido_keikakusuishin01,s103_hokkaido_keikakusuishin01,,構想専攻教授,0,,
+山田達也,山田達也,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,（公社）全日本不動産協会常務理事 ★,0,,
+岡村修,岡村修,,full_name,s204_handan01,s204_handan01,,電気事業連合会 理事・事務局長代理,0,,
+岡村光浩,岡村光浩,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（一社）不動産流通経営協会流通政策検討委員会委員長,0,,
+岡田哲治,岡田哲治,,full_name,s204_handan01,s204_handan01,,一般社団法人 日本冷凍空調工業会 専務理事,0,,
+岡田孝,岡田孝,,full_name,s304_goudou01 s304_goudou02,s304_goudou01 s304_goudou02,,社会システムデザイン株式会社  取締役主席研究員,0,,
 岩崎美紀子,岩崎美紀子,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,筑波大学大学院人文社会科学研究科教授,0,,
+岩貞るみこ,岩貞るみこ,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,,モータージャーナリスト,0,,
+峰本健正,峰本健正,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,安全政策課長,0,,
 川勝平太,川勝平太,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,静岡県知事,0,,
+川口正人,川口正人,,full_name,s203_asubesuto01,s203_asubesuto01,,清水建設株式会社 技術研究所 企画部企画グループ長,0,,
+市川晃,市川晃,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（一社）住宅生産団体連合会副会長,0,,
+布井洋二,布井洋二,,full_name,s204_handan01,s204_handan01,,一般社団法人 日本建材・住宅設備産業協会,0,,
+平岡英彦,平岡英彦,,full_name,s303_senin01,s303_senin01,,全日本海員組合 国内局長,0,,
+平田輝満,平田輝満,,full_name,s303_kihonseisaku,,委員,,3,2021-06-10,2022-11-08
+広瀬敏也,廣瀬敏也,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg s201_jidouunntenn01,s304_gijutsuanzen03wg s304_gijutsuanzen04wg s201_jidouunntenn01,,芝浦工業大学 工学部 機械機能工学科 教授 | 芝浦工業大学 工学部機械機能工学科 准教授 | 芝浦工業大学工学部機械機能工学科教授,0,,
+後藤美香,後藤美香,,full_name,s202_kenchiku01 s203_kenntikukannkyou,s202_kenchiku01 s203_kenntikukannkyou,,東京科学大学環境・社会理工学院教授,0,,
+忍海辺智子,忍海邊智子,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,総務課企画室長,0,,
+恒川和久,恒川和久,,full_name,s202_kenchiku01,s202_kenchiku01,,名古屋大学大学院工学研究科教授,0,,
+戎正晴,戎正晴,,full_name,s204_mannsyon01,s204_mannsyon01,,弁護士・明治学院大学法学部客員教授,0,,
 戸田敏行,戸田敏行,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,社団法人東三河地域研究センター常務理事,0,,
+所千夏,所千夏,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（公社）日本建築家協会業務委員会委員,0,,
+斉藤広子,齊藤広子,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,横浜市立大学国際教養学部教授 ★,0,,
+斉藤由里恵,齊藤 由里恵,齊藤,full_name,s302_kouwan01,,委員,,1,2026-06-23,2026-06-23
+斎藤英明,斎藤英明,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,大臣官房技術審議官（海事）,0,,
+新里茂教,新里茂教,,full_name,s203_asubesuto01,s203_asubesuto01,,兵庫県尼崎市経済環境局環境保全課長,0,,
+早坂学,早坂学,,full_name,s304_gijutsuanzen03wg,s304_gijutsuanzen03wg,,読売新聞東京本社 論説委員,0,,
+早野木の美,早野木の美,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（公社）日本消費生活ｱﾄﾞﾊﾞｲｻﾞｰ・ｺﾝｻﾙﾀﾝﾄ・相談員協会会員,0,,
+星野佳路,星野佳路,,full_name,s302_kanko01,s302_kanko01,,星野リゾート 代表,0,,
+春日伸予,春日伸予,,full_name,s304_gijutsuanzen03wg,s304_gijutsuanzen03wg,,芝浦工業大学 工学部電気工学科 教授,0,,
+有田智一,有田智一,,full_name,s202_kenchiku01,s202_kenchiku01,,筑波大学システム情報系社会工学域教授,0,,
 望月久美子,望月久美子,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,株式会社東急住生活研究所代表取締役所長,0,,
+望月悦子,望月悦子,,full_name,s204_handan01,s204_handan01,委員,千葉工業大学 創造工学部建築学科 教授,2,2023-05-24,2024-10-29
+朝日ちさと,朝日 ちさと,朝日,full_name,s303_gijyutuanzen01,,委員,,2,2023-10-20,2024-10-11
+木上正士,木上正士,,full_name,s302_kaiji01,s302_kaiji01,,一般社団法人 大日本水産会 参与,0,,
 木下斉,木下斉,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,一般社団法人エリア・イノベーション・アライアンス代表理事,0,,
-村木美貴,村木美貴,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,千葉大学大学院工学研究科准教授,0,,
+本巣芽美,本巣 芽美,本巣,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+本橋健司,本橋健司,,full_name,s204_kizonjutakuryutsu s202_kenchiku01,s204_kizonjutakuryutsu s202_kenchiku01,,芝浦工業大学名誉教授 ☆ | 芝浦工業大学名誉教授,0,,
+杉本由美子,杉本由美子,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,（一社）東京都建築士事務所協会副会長,0,,
+李家賢一,李家 賢一,李家,full_name,s302_kouku01 s303_kihonseisaku s303_gijyutuanzen01,,委員,,8,2021-06-10,2024-10-11
+村井正美,村井正美,,full_name,s303_kihonseisaku,,委員,,2,2022-03-03,2022-06-21
+村木美貴,村木美貴,,full_name,s103_kokudoseisaku s303_jidousha01,s103_kokudoseisaku s303_jidousha01,,千葉大学大学院工学研究院教授 | 千葉大学大学院工学研究科准教授,0,,
+村田良太,村田良太,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（一社）日本建築士事務所協会連合会副会長,0,,
 松下正幸,松下正幸,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,パナソニック株式会社代表取締役副会長、社団法人関西経済連合会副会長,0,,
+松尾亜紀子,松尾 亜紀子,松尾,full_name,s302_kouku01 s303_gijyutuanzen01,s302_kouku01,委員,慶應義塾大学理工学部教授,6,2023-10-20,2026-03-18
+松本克久,松本克久,,full_name,s302_kaiji01,s302_kaiji01,,一般社団法人 日本船主協会内航委員会 委員,0,,
+松本冬樹,松本冬樹,,full_name,s303_senin01,s303_senin01,,（一社）大日本水産会 事業部調査役,0,,
+松本真由美,松本真由美,,full_name,s302_kaiji01,s302_kaiji01,,東京大学教養学部環境エネルギー科学特別部門 客員准教授,0,,
+松村秀一,松村秀一,,full_name,s204_kizonjutakuryutsu s202_kenchiku01 s203_kentikukijyun,s204_kizonjutakuryutsu s202_kenchiku01 s203_kentikukijyun,,東京大学大学院工学系研究科特任教授 ★ | 神戸芸術工科大学学長,0,,
+松浦満晴,松浦満晴,,full_name,s302_kaiji01,s302_kaiji01,,全日本海員組合 組合長,0,,
+松田雄二,松田雄二,,full_name,s203_kentikukijyun,s203_kentikukijyun,,東京大学大学院工学系研究科准教授,0,,
 林泰義,林泰義,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,ＮＰＯ法人シーズ・市民活動を支える制度をつくる会代表理事,0,,
+林真実,林真実,,full_name,s303_jidousha01,s303_jidousha01,,（公社）日本消費生活アドバイザー・コンサル,0,,
+林美樹,林美樹,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,（公社）日本建築士会連合会環境部会委員,0,,
 柴田いづみ,柴田いづみ,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,滋賀県立大学環境科学部教授,0,,
+根本敏則,根本敏則,,full_name,s304_goudou01 s304_goudou02,s304_goudou01 s304_goudou02,,敬愛大学  特任教授,0,,
 根本祐二,根本祐二,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東洋大学大学院経済学研究科公民連携専攻教授,0,,
+桑原弘光,桑原弘光,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,(公社)全国宅地建物取引業協会連合会副会長,0,,
+桝田洋子,桝田洋子,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（株）桃李舎代表取締役,0,,
+森角義宗,森角義宗,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（一社）住宅生産団体連合会建築規制合理化委員会委員長,0,,
+楠浩一,楠浩一,,full_name,s203_kentikukijyun,s203_kentikukijyun,,東京大学地震研究所教授,0,,
+榊原純,榊原純,,full_name,s203_asubesuto01,s203_asubesuto01,,横浜市建築局企画部建築防災課長,0,,
+槇徹雄,槇徹雄,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,,東京都市大学 理工学部機械工学科 教授 | 東京都市大学名誉教授,0,,
+橋本朋子,橋本 朋子,橋本,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
 橋田紘一,橋田紘一,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,株式会社九電工代表取締役社長,0,,
+武内紀子,武内紀子,,full_name,s302_kanko01 s303_jidousha01,s302_kanko01 s303_jidousha01,,(株)コングレ 代表取締役社長 | （株）コングレ代表取締役社長,0,,
+水野幸治,水野幸治,,full_name,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,s304_gijutsuanzen03wg s304_gijutsuanzen04wg,,名古屋大学大学院 工学研究科 教授 | 名古屋大学大学院工学研究科機械システム工学専攻教授,0,,
 永沢映,永沢映,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,ＮＰＯ法人コミュニティビジネスサポートセンター代表理事,0,,
+汐見明男,汐見明男,,full_name,s204_akiyataisaku,s204_akiyataisaku,,京都府井手町長,0,,
+江守芙実,江守芙実,,full_name,s204_mannsyon01,s204_mannsyon01,,江守設計一級建築士事務所代表,0,,
+池之谷潤,池之谷 潤,池之谷,full_name,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kouku01 s303_gijyutuanzen01,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kouku01,委員,全日本交通運輸産業労働組合協議会議長 | 全日本交通運輸産業労働組合協議会 議長,5,2025-03-27,2026-03-18
+池光崇,池光崇,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,大臣官房審議官（海事）（兼任）,0,,
+池本洋一,池本洋一,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,（株）リクルート SUUMO 編集長 兼 SUUMO リサーチセンター長,0,,
+池谷義之,池谷義之,,full_name,s303_senin01,s303_senin01,,全日本海員組合 国際局長,0,,
+沢地孝男,澤地孝男,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,（国研）建築研究所客員研究員,0,,
+河合優子,河合優子,,full_name,s303_kihonseisaku,,委員,,1,2023-06-15,2023-06-15
+河合英直,河合英直,,full_name,s304_gijutsuanzen04wg,s304_gijutsuanzen04wg,,（独）交通安全環境研究所自動車安全研究部部長,0,,
+河端瑞貴,河端 瑞貴,河端,full_name,s302_kouwan01,,委員,,3,2025-11-05,2026-11-05
+河野守,河野守,,full_name,s202_kenchiku01 s203_kentikukijyun,s202_kenchiku01 s203_kentikukijyun,,東京理科大学名誉教授,0,,
+河野真理子,河野真理子,,full_name,s302_kaiji01,s302_kaiji01,,早稲田大学法学学術院 教授,0,,
+河野順,河野順,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,船舶産業課長,0,,
+沼尾波子,沼尾波子,,full_name,s202_jutakutakuchi01 s204_akiyataisaku,s202_jutakutakuchi01 s204_akiyataisaku,,東洋大学国際学部教授,0,,
+波多野邦道,波多野邦道,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,一般社団法人 日本自動車工業会 安全技術・政策委員会,0,,
 浅見泰司,浅見泰司,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京大学空間情報科学研究センターセンター長,0,,
+浦松香津子,浦松 香津子,浦松,full_name,s303_gijyutuanzen01,,委員,,4,2023-10-20,2025-10-02
+深尾精一,深尾精一,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,座長,首都大学東京名誉教授 ★☆,0,,
+淳一郎,淳一郎,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,一般社団法人国際フレイトフォワーダーズ協会会長,0,,
 清原慶子,清原慶子,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,三鷹市長,0,,
-菰田正信,菰田正信,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,三井不動産株式会社専務取締役,0,,
+清家剛,清家剛,,full_name,s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,,東京大学大学院新領域創成科学研究科教授,0,,
+清水希容子,清水希容子,,full_name,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kaiji01,s304_goudou01 s303_jidousha01 s304_goudou02 s302_kaiji01,,島根大学材料エネルギー学部教授 | 島根大学材料エネルギー学部 教授,0,,
+渡辺重哉,渡辺 重哉,渡辺,full_name,s303_gijyutuanzen01,,委員,,2,2024-10-11,2025-03-27
+田中俊弘,田中俊弘,,full_name,s303_senin01,s303_senin01,,（一社）日本船主協会 常務理事,0,,
+田中康浩,田中 康浩,田中,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
+田中里沙,田中 里沙,田中,full_name,s302_kouku01 s303_kihonseisaku,,委員,,6,2020-02-21,2023-06-15
+田村顕洋,田村顕洋,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,海洋・環境政策課長,0,,
+田辺新一,田辺新一,,full_name,s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou s204_handan01,s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou s204_handan01,座長 / 委員長,早稲田大学 理工学術院創造理工学部 教授 | 早稲田大学創造理工学部建築学科教授,3,2022-07-11,2023-05-24
+矢ケ崎紀子,矢ケ崎 紀子,矢ケ崎,full_name,s103_hokkaido_keikakusuishin01 s302_kouku01 s303_kihonseisaku,s103_hokkaido_keikakusuishin01 s302_kouku01,委員,東京女子大学現代教養学部国際社会学科教授 | 日本大学特任教授,4,2020-02-21,2022-11-08
+矢座正昭,矢座正昭,,full_name,s204_handan01,s204_handan01,,一般社団法人 日本電機工業会 常務理事,0,,
+石井素,石井素,,full_name,s304_gijutsuanzen03wg,s304_gijutsuanzen03wg,,独立行政法人 自動車技術総合機構 交通安全環境研究所 理事,0,,
+石原典雄,石原典雄,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,検査測度課長,0,,
+石崎由希子,石﨑由希子,,full_name,s302_kaiji01 s303_senin01,s302_kaiji01 s303_senin01,,横浜国立大学大学院国際社会科学研究院 准教授 | 横浜国立大学大学院国際社会科学研究院 教授,0,,
+石黒一彦,石黒 一彦,石黒,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+神崎哲,神崎哲,,full_name,s203_kentikukijyun,s203_kentikukijyun,,神崎法律事務所弁護士,0,,
+秋池玲子,秋池玲子,,full_name,s302_kanko01,s302_kanko01,,ボストン・コンサルティング・グループ 日本共同代表,0,,
+秋田典子,秋田典子,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,千葉大学大学院園芸学研究院教授,0,,
+秋田未樹,秋田未樹,,full_name,s303_kaijiinnovation01 s303_kokusaikaijouyusou,s303_kaijiinnovation01 s303_kokusaikaijouyusou,,内航課長,0,,
+秋田正紀,秋田正紀,,full_name,s302_kanko01,s302_kanko01,,(株)松屋 取締役会長兼取締役会議長,0,,
+立川博行,立川博行,,full_name,s303_senin01,s303_senin01,,全日本海員組合 政策局長,0,,
+竹中宣雄,竹中宣雄,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,（一社）住宅生産団体連合会副会長 ★,0,,
+竹内健蔵,竹内 健蔵,竹内,full_name,s203_keikaku01 s303_keikaku01 s302_kouku01,s302_kouku01,部会長 / 委員,東京女子大学現代教養学部教授,11,2025-02-12,2026-03-03
+竹岡圭,竹岡圭,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,日本自動車ジャーナリスト協会 副会長,0,,
+笹倉宏紀,笹倉宏紀,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,慶應義塾大学 大学院法務研究科 教授,0,,
+篠原文也,篠原 文也,篠原,full_name,s302_kanko01 s302_kaiji01 s302_kouwan01 s302_kouku01 s303_kihonseisaku,s302_kanko01 s302_kaiji01 s302_kouku01,委員,政治解説者 | 政治解説者、ジャーナリスト,13,2020-02-21,2026-11-05
+羽藤英二,羽藤 英二,羽藤,full_name,s302_kouku01,s302_kouku01,委員,東京大学大学院工学系研究科社会基盤学専攻教授,3,2024-01-24,2026-03-03
+脇坂章博,脇坂章博,,full_name,s203_asubesuto01,s203_asubesuto01,,（株）建通新聞社首都圏本部報道部副主幹,0,,
+臨時,臨時,,full_name,s202_jutakutakuchi01 s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,s202_jutakutakuchi01 s202_kenchiku01 s203_kentikukijyun s203_kenntikukannkyou,,委 員 | 委 員 秋元 孝之 芝浦工業大学建築学部教授 | 委 員 有田 智一 筑波大学システム情報系社会工学域教授,0,,
+花岡伸也,花岡 伸也,花岡,full_name,s302_kouku01,s302_kouku01,委員,東京科学大学環境・社会理工学院 融合理工学系教授,2,2026-01-14,2026-03-03
+若林亜理砂,若林亜理砂,,full_name,s304_goudou01 s304_goudou02,s304_goudou01 s304_goudou02,,駒澤大学法科大学院 教授,0,,
+菅谷朋子,菅谷朋子,,full_name,s202_kenchiku01 s203_kentikukijyun,s202_kenchiku01 s203_kentikukijyun,,聖橋法律事務所弁護士,0,,
+菊間千乃,菊間 千乃,菊間,full_name,s302_kanko01 s201_jidouunntenn01 s302_kouku01,s302_kanko01 s201_jidouunntenn01 s302_kouku01,委員,弁護士 | 松尾綜合法律事務所 弁護士,1,2026-01-14,2026-01-14
+菰田正信,菰田正信,,full_name,s103_kokudoseisaku s204_kizonjutakuryutsu,s103_kokudoseisaku s204_kizonjutakuryutsu,,（一社）不動産協会理事長 ★ | 三井不動産株式会社専務取締役,0,,
+萬年良子,萬年良子,,full_name,s302_kanko01,s302_kanko01,,(株)エイチ 取締役,0,,
+蔵本由紀夫,藏本由紀夫,,full_name,s302_kaiji01,s302_kaiji01,,日本内航海運組合総連合会 副会長,0,,
+藤岡宗一,藤岡宗一,,full_name,s303_senin01,s303_senin01,,日本内航海運組合総連合会 審議役,0,,
+藤田友敬,藤田友敬,,full_name,s302_kaiji01,s302_kaiji01,,東京大学大学院法学政治学研究科 教授,0,,
+西みやび,西みやび,,full_name,s503_amamiyakuwariwg,s503_amamiyakuwariwg,,西みやび事務所代表,0,,
+西崎ちひろ,西崎ちひろ,,full_name,s302_kaiji01,s302_kaiji01,,東京海洋大学 学術研究院 海事システム工学部門 准教授,0,,
 西村幸夫,西村幸夫,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京大学先端科学技術研究センター教授,0,,
+西海重和,西海重和,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,総務課長,0,,
+西藤真一,西藤真一,,full_name,s303_kihonseisaku,,委員,,1,2023-06-15,2023-06-15
+諏訪雄三,諏訪雄三,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,共同通信社編集委員,0,,
+谷口守,谷口守,,full_name,s202_jutakutakuchi01 s202_kenchiku01,s202_jutakutakuchi01 s202_kenchiku01,,筑波大学システム情報系社会工学域教授,0,,
+貴田晶子,貴田晶子,,full_name,s203_asubesuto01,s203_asubesuto01,,元国立環境研究所 室長,0,,
+賀持剛一,賀持剛一,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（一社）日本建設業連合会建築設計委員会委員長,0,,
+轟朝幸,轟 朝幸,轟,full_name,s303_gijyutuanzen01,,委員,,1,2023-10-20,2023-10-20
 辻琢也,辻琢也,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,一橋大学大学院法学研究科教授,0,,
 進士五十八,進士五十八,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京農業大学名誉教授,0,,
+重川希志依,重川希志依,,full_name,s202_jutakutakuchi01 s202_kenchiku01 s203_kentikukijyun,s202_jutakutakuchi01 s202_kenchiku01 s203_kentikukijyun,,常葉大学名誉教授,0,,
+野口貴公美,野口貴公美,,full_name,s202_jutakutakuchi01 s204_mannsyon01 s202_kenchiku01 s203_kentikukijyun,s202_jutakutakuchi01 s204_mannsyon01 s202_kenchiku01 s203_kentikukijyun,,一橋大学副学長、一橋大学大学院法学研究科教授 | 一橋大学大学院法学研究科教授,0,,
+野川忍,野川忍,,full_name,s302_kaiji01 s303_senin01,s302_kaiji01 s303_senin01,座長,明治大学法科大学院法務研究科 教授 | 明治大学専門職大学院法務研究科  教授,0,,
+野沢千絵,野澤千絵,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,明治大学政治経済学部教授,0,,
+野田由美子,野田 由美子,野田,full_name,s302_kouku01 s303_kihonseisaku,,委員,,3,2020-02-21,2022-03-03
+鈴木,鈴木,,full_name,s204_handan01,,,大 委員鈴木 康 オブザーバー,1,2022-07-11,2022-07-11
+鈴木大隆,鈴木大隆,,full_name,s203_kenntikukannkyou s204_handan01,s203_kenntikukannkyou s204_handan01,,地方独立行政法人 北海道立総合研究機構 理事 | （地独）北海道立総合研究機構理事,0,,
+鈴木康史,鈴木康史,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,(一社)不動産協会環境委員会委員長,0,,
+鈴木真二,鈴木 真二,鈴木,full_name,s302_kouku01,,委員,,1,2020-02-21,2020-02-21
+鈴木誠司,鈴木誠司,,full_name,s202_jutakutakuchi01,s202_jutakutakuchi01,,東京都住宅政策本部住宅企画部長,0,,
+鎌田崇義,鎌田崇義,,full_name,s202_kenchiku01,s202_kenchiku01,,東京農工大学大学院工学研究院教授,0,,
+鎌田裕美,鎌田 裕美,鎌田,full_name,s302_kanko01 s302_kouku01 s303_kihonseisaku,s302_kanko01 s302_kouku01,委員,一橋大学大学院経営管理研究科 教授,7,2021-06-10,2026-03-03
+鎌野邦樹,鎌野邦樹,,full_name,s204_mannsyon01,s204_mannsyon01,,早稲田大学法学学術院法務研究科教授,0,,
+長井総和,長井総和,,full_name,s303_kokusaikaijouyusou,s303_kokusaikaijouyusou,,外航課長,0,,
+長沢夏子,長澤夏子,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,お茶の水女子大学基幹研究院自然科学系 教授,0,,
 関根千佳,関根千佳,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,株式会社ユーディット代表取締役社長,0,,
+難波隆,難波隆,,full_name,s204_handan01,s204_handan01,,石油連盟 調査・流通業務部 石油システム推進室,0,,
+青山佳世,青山佳世,,full_name,s304_goudou01 s303_jidousha01 s304_goudou02,s304_goudou01 s303_jidousha01 s304_goudou02,,フリーアナウンサー,0,,
+青木哲也,青木哲也,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（一社）JBN・全国工務店協会理事,0,,
+須田義大,須田義大,,full_name,s304_goudou01 s303_jidousha01 s304_gijutsuanzen03wg s304_gijutsuanzen04wg s201_jidouunntenn01 s304_goudou02,s304_goudou01 s303_jidousha01 s304_gijutsuanzen03wg s304_gijutsuanzen04wg s201_jidouunntenn01 s304_goudou02,,東京大学生産技術研究所次世代モビリティ | 東京大学 生産技術研究所次世代モビリティ研究センター教授 | 東京工科大学片柳研究所 教授 | 東京大学 生産技術研究所次世代モビリティ研究センター 教授 | 東京工科大学片柳研究所教授,0,,
+飴野仁子,飴野 仁子,飴野,full_name,s302_kouwan01,,委員,,4,2025-11-05,2026-11-05
+首藤若菜,首藤若菜,,full_name,s302_kaiji01,s302_kaiji01,,立教大学経済学部 教授,0,,
+馬場研治,馬場研治,,full_name,s202_jutakutakuchi01 s204_kizonjutakuryutsu,s202_jutakutakuchi01 s204_kizonjutakuryutsu,,（一社）全国住宅産業協会代表理事 | （一社）全国住宅産業協会会長 ★,0,,
+高井啓明,髙井啓明,,full_name,s203_kenntikukannkyou,s203_kenntikukannkyou,,（一社）日本建設業連合会 カーボンニュートラル設計専門部会主査,0,,
+高木佳子,髙木佳子,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,弁護士 ☆,0,,
 高木敦,髙木敦,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,モルガン・スタンレーＭＵＦＧ証券株式会社マネージング・ディレクター,0,,
+高木正人,髙木正人,,full_name,s303_kaijiinnovation01,s303_kaijiinnovation01,,外航課長,0,,
+高村ゆかり,高村ゆかり,,full_name,s202_kenchiku01 s203_kenntikukannkyou,s202_kenchiku01 s203_kenntikukannkyou,,東京大学未来ビジョン研究センター教授,0,,
+高橋健二,髙橋健二,,full_name,s203_kentikukijyun s203_kenntikukannkyou s303_senin01,s203_kentikukijyun s203_kenntikukannkyou s303_senin01,,全国建設労働組合総連合住宅対策部長 | 全日本海員組合 水産局長,0,,
+高田和幸,髙田 和幸,髙田,full_name,s303_gijyutuanzen01,,委員,,3,2025-03-27,2026-03-18
+鬼沢良子,鬼沢良子,,full_name,s202_jutakutakuchi01 s202_kenchiku01 s203_kenntikukannkyou,s202_jutakutakuchi01 s202_kenchiku01 s203_kenntikukannkyou,,NPO 法人持続可能な社会をつくる元気ネット理事長 | ＮＰＯ法人持続可能な社会をつくる元気ネット理事長,0,,
+黒瀬康弘,黒瀬康弘,,full_name,s303_senin01,s303_senin01,,（一社）日本旅客船協会 船員制度委員会委員長,0,,
+黒谷友香俳優,黒谷友香俳優,,full_name,s302_kanko01,s302_kanko01,,菰田  正信    (一社)日本経済団体連合会  副会長、観光委員会委員長,0,,
+s101_kokudo01:中村,中村,中村,surname_only,s101_kokudo01,,委員,,5,2019-06-07,2023-07-04
+s101_kokudo01:二之湯,二之湯,二之湯,surname_only,s101_kokudo01,,委員,,1,2021-07-02,2021-07-02
+s101_kokudo01:伊東,伊東,伊東,surname_only,s101_kokudo01,,委員,,3,2018-06-12,2021-07-02
+s101_kokudo01:佐々木,佐々木,佐々木,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:佐藤,佐藤,佐藤,surname_only,s101_kokudo01,,委員,,3,2018-06-12,2023-07-04
+s101_kokudo01:八木,八木,八木,surname_only,s101_kokudo01,,委員,,1,2019-06-07,2019-06-07
+s101_kokudo01:古賀,古賀,古賀,surname_only,s101_kokudo01,,会長代理,,2,2018-06-12,2019-06-07
+s101_kokudo01:吉川,吉川,吉川,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:垣内,垣内,垣内,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:塩谷,塩谷,塩谷,surname_only,s101_kokudo01,,委員,,2,2021-07-02,2022-07-15
+s101_kokudo01:増田,増田,増田,surname_only,s101_kokudo01,,委員 / 会長代理,,4,2019-06-07,2023-06-07
+s101_kokudo01:大竹,大竹,大竹,surname_only,s101_kokudo01,,委員,,2,2019-06-07,2021-07-02
+s101_kokudo01:奥野,奥野,奥野,surname_only,s101_kokudo01,,会長,,2,2018-06-12,2019-06-07
+s101_kokudo01:小宮山,小宮山,小宮山,surname_only,s101_kokudo01,,委員,,6,2018-06-12,2023-07-04
+s101_kokudo01:小川,小川,小川,surname_only,s101_kokudo01,,委員,,2,2018-06-12,2019-06-07
+s101_kokudo01:小田切,小田切,小田切,surname_only,s101_kokudo01,,委員,,4,2018-06-12,2022-07-15
+s101_kokudo01:山野目,山野目,山野目,surname_only,s101_kokudo01,,委員,,5,2018-06-12,2023-07-04
+s101_kokudo01:岡田,岡田,岡田,surname_only,s101_kokudo01,,委員,,1,2022-07-15,2022-07-15
+s101_kokudo01:川勝,川勝,川勝,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:望月,望月,望月,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:木場,木場,木場,surname_only,s101_kokudo01,,委員,,6,2018-06-12,2023-07-04
+s101_kokudo01:木村,木村,木村,surname_only,s101_kokudo01,,委員,,2,2018-06-12,2019-06-07
+s101_kokudo01:末松,末松,末松,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:村尾,村尾,村尾,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:林,林,林,surname_only,s101_kokudo01,,委員,,2,2018-06-12,2023-06-07
+s101_kokudo01:柘植,柘植,柘植,surname_only,s101_kokudo01,,委員,,5,2019-06-07,2023-07-04
+s101_kokudo01:梶山,梶山,梶山,surname_only,s101_kokudo01,,委員,,2,2023-06-07,2023-07-04
+s101_kokudo01:永野,永野,永野,surname_only,s101_kokudo01,,会長,,4,2021-07-02,2023-07-04
+s101_kokudo01:池辺,池邊,池邊,surname_only,s101_kokudo01,,委員,,3,2022-07-15,2023-07-04
+s101_kokudo01:沖,沖,沖,surname_only,s101_kokudo01,,委員,,2,2018-06-12,2019-06-07
+s101_kokudo01:沖原,沖原,沖原,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:河野,河野,河野,surname_only,s101_kokudo01,,委員,,4,2019-06-07,2023-06-07
+s101_kokudo01:沼尾,沼尾,沼尾,surname_only,s101_kokudo01,,委員,,2,2022-07-15,2023-06-07
+s101_kokudo01:津谷,津谷,津谷,surname_only,s101_kokudo01,,委員,,4,2019-06-07,2023-06-07
+s101_kokudo01:浅野,浅野,浅野,surname_only,s101_kokudo01,,委員,,2,2023-06-07,2023-07-04
+s101_kokudo01:渡辺,渡邉,渡邉,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:田村,田村,田村,surname_only,s101_kokudo01,,委員,,5,2018-06-12,2023-06-07
+s101_kokudo01:田沢,田澤,田澤,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:石原,石原,石原,surname_only,s101_kokudo01,,委員,,3,2018-06-12,2021-07-02
+s101_kokudo01:石田,石田,石田,surname_only,s101_kokudo01,,委員,,4,2018-06-12,2023-07-04
+s101_kokudo01:福井,福井,福井,surname_only,s101_kokudo01,,委員,,1,2021-07-02,2021-07-02
+s101_kokudo01:秋野,秋野,秋野,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:細田,細田,細田,surname_only,s101_kokudo01,,委員,,2,2018-06-12,2019-06-07
+s101_kokudo01:落合,落合,落合,surname_only,s101_kokudo01,,委員,,3,2018-06-12,2021-07-02
+s101_kokudo01:谷合,谷合,谷合,surname_only,s101_kokudo01,,委員,,4,2021-07-02,2023-07-04
+s101_kokudo01:遠藤,遠藤,遠藤,surname_only,s101_kokudo01,,委員,,3,2022-07-15,2023-07-04
+s101_kokudo01:野上,野上,野上,surname_only,s101_kokudo01,,委員,,2,2023-06-07,2023-07-04
+s101_kokudo01:関口,関口,関口,surname_only,s101_kokudo01,,委員,,1,2018-06-12,2018-06-12
+s101_kokudo01:難波,難波,難波,surname_only,s101_kokudo01,,委員,,1,2021-07-02,2021-07-02
+s101_kokudo01:青木,青木,青木,surname_only,s101_kokudo01,,委員,,6,2018-06-12,2023-07-04
+s101_kokudo01:高木,高木,高木,surname_only,s101_kokudo01,,委員,,2,2023-06-07,2023-07-04
+s101_kokudo01:高村,髙村,髙村,surname_only,s101_kokudo01,,委員,,5,2018-06-12,2023-07-04
+s102_ritou01:上村俊之,上村俊之,上村俊之,surname_only,s102_ritou01,,特別委員,,3,2024-06-14,2026-06-30
+s102_ritou01:中野洋昌,中野洋昌,中野洋昌,surname_only,s102_ritou01,,特別委員,,1,2024-06-14,2024-06-14
+s102_ritou01:仁比聡平,仁比聡平,仁比聡平,surname_only,s102_ritou01,,特別委員,,3,2023-02-22,2024-06-14
+s102_ritou01:住吉寛紀,住吉寛紀,住吉寛紀,surname_only,s102_ritou01,,特別委員,,1,2026-06-30,2026-06-30
+s102_ritou01:古賀友一郎,古賀友一郎,古賀友一郎,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:吉田宣弘,吉田宣弘,吉田宣弘,surname_only,s102_ritou01,,特別委員,,1,2026-06-30,2026-06-30
+s102_ritou01:宮路拓馬,宮路拓馬,宮路拓馬,surname_only,s102_ritou01,,特別委員,,1,2024-06-14,2024-06-14
+s102_ritou01:小林嘉文,小林嘉文,小林嘉文,surname_only,s102_ritou01,,特別委員,,2,2023-02-22,2023-05-24
+s102_ritou01:小田切徳美,小田切徳美,小田切徳美,surname_only,s102_ritou01,,委員 / 分科会長代理 / 特別委員,,5,2023-02-22,2026-06-30
+s102_ritou01:山下奉也,山下奉也,山下奉也,surname_only,s102_ritou01,,特別委員,,4,2023-02-22,2025-12-05
+s102_ritou01:山下東子,山下東子,山下東子,surname_only,s102_ritou01,,特別委員,,5,2023-02-22,2026-06-30
+s102_ritou01:山本博司,山本博司,山本博司,surname_only,s102_ritou01,,特別委員,,3,2023-02-22,2024-06-14
+s102_ritou01:山本順三,山本順三,山本順三,surname_only,s102_ritou01,,特別委員,,3,2023-02-22,2024-06-14
+s102_ritou01:山田勝彦,山田勝彦,山田勝彦,surname_only,s102_ritou01,,特別委員,,1,2025-12-05,2025-12-05
+s102_ritou01:山田吉彦,山田吉彦,山田吉彦,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:平口洋,平口洋,平口洋,surname_only,s102_ritou01,,特別委員,,1,2024-06-14,2024-06-14
+s102_ritou01:朝日健太郎,朝日健太郎,朝日健太郎,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:梶山弘志,梶山弘志,梶山弘志,surname_only,s102_ritou01,,委員 / 分科会長,,3,2023-02-22,2024-06-14
+s102_ritou01:橘慶一郎,橘慶一郎,橘慶一郎,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:武部新,武部新,武部新,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:浜地雅一,濵地雅一,濵地雅一,surname_only,s102_ritou01,,特別委員,,1,2023-02-22,2023-02-22
+s102_ritou01:渡辺竜五,渡辺竜五,渡辺竜五,surname_only,s102_ritou01,,特別委員,,4,2023-02-22,2026-06-30
+s102_ritou01:矢ケ崎,矢ケ崎,矢ケ崎,surname_only,s102_ritou01,,特別委員,,1,2026-06-30,2026-06-30
+s102_ritou01:矢ケ崎紀子,矢ケ崎紀子,矢ケ崎紀子,surname_only,s102_ritou01,,特別委員,,2,2023-02-22,2025-12-05
+s102_ritou01:石原宏高,石原宏高,石原宏高,surname_only,s102_ritou01,,特別委員,,2,2023-02-22,2023-05-24
+s102_ritou01:石田真敏,石田真敏,石田真敏,surname_only,s102_ritou01,,委員,,1,2026-06-30,2026-06-30
+s102_ritou01:神谷裕,神谷裕,神谷裕,surname_only,s102_ritou01,,特別委員,,1,2025-12-05,2025-12-05
+s102_ritou01:空本誠喜,空本誠喜,空本誠喜,surname_only,s102_ritou01,,特別委員,,4,2023-02-22,2025-12-05
+s102_ritou01:窪田哲也,窪田哲也,窪田哲也,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:細田健一,細田健一,細田健一,surname_only,s102_ritou01,,特別委員,,2,2023-02-22,2023-05-24
+s102_ritou01:西田昭二,西田昭二,西田昭二,surname_only,s102_ritou01,,特別委員,,2,2025-12-05,2026-06-30
+s102_ritou01:谷川弥一,谷川弥一,谷川弥一,surname_only,s102_ritou01,,特別委員,,2,2023-02-22,2023-05-24
+s102_ritou01:逢坂誠二,逢坂誠二,逢坂誠二,surname_only,s102_ritou01,,特別委員,,2,2023-05-24,2024-06-14
+s102_ritou01:青木一彦,青木一彦,青木一彦,surname_only,s102_ritou01,,特別委員,,2,2023-05-24,2024-06-14
+s103_keikaku03:中出,中出,中出,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:久木元,久木元,久木元,surname_only,s103_keikaku03,,委員,,1,2023-02-03,2023-02-03
+s103_keikaku03:冨山,冨山,冨山,surname_only,s103_keikaku03,,委員,,2,2022-12-22,2023-04-14
+s103_keikaku03:加藤,加藤,加藤,surname_only,s103_keikaku03,,委員,,2,2022-12-22,2023-05-26
+s103_keikaku03:地下,地下,地下,surname_only,s103_keikaku03,,委員,,3,2023-02-03,2023-05-26
+s103_keikaku03:坂田,坂田,坂田,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:増田,増田,増田,surname_only,s103_keikaku03,,部会長,,4,2022-12-22,2023-05-26
+s103_keikaku03:家田,家田,家田,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:小田切,小田切,小田切,surname_only,s103_keikaku03,,委員,,3,2023-02-03,2023-05-26
+s103_keikaku03:広井,広井,広井,surname_only,s103_keikaku03,,委員,,3,2023-02-03,2023-05-26
+s103_keikaku03:木場,木場,木場,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:末松,末松,末松,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:村上,村上,村上,surname_only,s103_keikaku03,,委員,,2,2023-02-03,2023-04-14
+s103_keikaku03:桑原,桑原,桑原,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:海老原,海老原,海老原,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:滝沢,滝澤,滝澤,surname_only,s103_keikaku03,,委員,,2,2022-12-22,2023-02-03
+s103_keikaku03:瀬田,瀬田,瀬田,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:田沢,田澤,田澤,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:畝本,畝本,畝本,surname_only,s103_keikaku03,,委員,,3,2022-12-22,2023-05-26
+s103_keikaku03:福和,福和,福和,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:藤沢,藤沢,藤沢,surname_only,s103_keikaku03,,委員,,2,2023-04-14,2023-05-26
+s103_keikaku03:西山,西山,西山,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:諸富,諸富,諸富,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:風神,風神,風神,surname_only,s103_keikaku03,,委員,,4,2022-12-22,2023-05-26
+s103_keikaku03:首藤,首藤,首藤,surname_only,s103_keikaku03,,委員,,3,2022-12-22,2023-04-14
+s103_keikaku03:高村,高村,高村,surname_only,s103_keikaku03,,委員,,3,2022-12-22,2023-05-26
+s103_kokudo_keikakusuishin01:中出,中出,中出,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:坂村,坂村,坂村,surname_only,s103_kokudo_keikakusuishin01,,委員,,2,2020-12-16,2021-06-21
+s103_kokudo_keikakusuishin01:坂田,坂田,坂田,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:垣内,垣内,垣内,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:増田,増田,増田,surname_only,s103_kokudo_keikakusuishin01,,委員 / 部会長,,2,2019-05-21,2021-06-21
+s103_kokudo_keikakusuishin01:大西,大西,大西,surname_only,s103_kokudo_keikakusuishin01,,委員,,3,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:奥野,奥野,奥野,surname_only,s103_kokudo_keikakusuishin01,,部会長,,3,2018-06-01,2020-12-16
+s103_kokudo_keikakusuishin01:宮本,宮本,宮本,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:家田,家田,家田,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:小田切,小田切,小田切,surname_only,s103_kokudo_keikakusuishin01,,委員,,3,2018-06-01,2020-12-16
+s103_kokudo_keikakusuishin01:岡部,岡部,岡部,surname_only,s103_kokudo_keikakusuishin01,,委員,,4,2018-06-01,2021-06-21
+s103_kokudo_keikakusuishin01:望月,望月,望月,surname_only,s103_kokudo_keikakusuishin01,,委員,,1,2018-06-01,2018-06-01
+s103_kokudo_keikakusuishin01:杉元,杉元,杉元,surname_only,s103_kokudo_keikakusuishin01,,委員,,1,2019-05-21,2019-05-21
+s103_kokudo_keikakusuishin01:柏木,柏木,柏木,surname_only,s103_kokudo_keikakusuishin01,,委員,,1,2019-05-21,2019-05-21
+s103_kokudo_keikakusuishin01:津谷,津谷,津谷,surname_only,s103_kokudo_keikakusuishin01,,委員,,3,2019-05-21,2021-06-21
+s103_kokudo_keikakusuishin01:熊谷,熊谷,熊谷,surname_only,s103_kokudo_keikakusuishin01,,委員,,1,2021-06-21,2021-06-21
+s103_kokudo_keikakusuishin01:田村,田村,田村,surname_only,s103_kokudo_keikakusuishin01,,委員,,2,2020-12-16,2021-06-21
+s103_kokudo_keikakusuishin01:藤沢,藤沢,藤沢,surname_only,s103_kokudo_keikakusuishin01,,委員,,2,2020-12-16,2021-06-21
+s103_kokudo_keikakusuishin01:飯尾,飯尾,飯尾,surname_only,s103_kokudo_keikakusuishin01,,委員,,2,2020-12-16,2021-06-21
 s103_kokudoseisaku:卯月盛夫,卯月盛夫,卯月盛夫,surname_only,s103_kokudoseisaku,,委員,,2,2010-10-19,2010-11-01
 s103_kokudoseisaku:奥野信宏,奥野信宏,奥野信宏,surname_only,s103_kokudoseisaku,,委員長,,2,2010-10-19,2010-11-01
 s103_kokudoseisaku:小田切徳美,小田切徳美,小田切徳美,surname_only,s103_kokudoseisaku,,委員,,3,2010-10-19,2010-11-26
@@ -36,6 +414,176 @@ s103_kokudoseisaku:林泰義,林泰義,林泰義,surname_only,s103_kokudoseisaku
 s103_kokudoseisaku:柴田いづみ,柴田いづみ,柴田いづみ,surname_only,s103_kokudoseisaku,,委員,,3,2010-10-19,2010-11-26
 s103_kokudoseisaku:永沢映,永沢映,永沢映,surname_only,s103_kokudoseisaku,,委員,,2,2010-10-19,2010-11-01
 s103_kokudoseisaku:清原慶子,清原慶子,清原慶子,surname_only,s103_kokudoseisaku,,委員,,3,2010-10-19,2010-11-26
+s104_ijuunichiikikyojuu01:井上,井上,井上,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:加藤,加藤,加藤,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:原田,原田,原田,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:堀口,堀口,堀口,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:小田切,小田切,小田切,surname_only,s104_ijuunichiikikyojuu01,,委員長,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:森田,森田,森田,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:石山,石山,石山,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:谷辺,谷邉,谷邉,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:越,越,越,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_ijuunichiikikyojuu01:高瀬,高瀬,高瀬,surname_only,s104_ijuunichiikikyojuu01,,委員,,3,2023-10-19,2023-12-12
+s104_kokudotyousa01:久保純子,久保純子,久保純子,surname_only,s104_kokudotyousa01,,委員,,2,2023-12-18,2024-01-29
+s104_kokudotyousa01:仲山良二,仲山良二,仲山良二,surname_only,s104_kokudotyousa01,,委員,,3,2023-10-31,2024-03-13
+s104_kokudotyousa01:佐橋正美,佐橋正美,佐橋正美,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:内海麻利,内海麻利,内海麻利,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:前葉泰幸,前葉泰幸,前葉泰幸,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:千葉二,千葉二,千葉二,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:吉原祥子,吉原祥子,吉原祥子,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:小野恵,小野恵,小野恵,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:布施孝志,布施孝志,布施孝志,surname_only,s104_kokudotyousa01,,委員長,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:石野芳治,石野芳治,石野芳治,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:磯打千雅子,磯打千雅子,磯打千雅子,surname_only,s104_kokudotyousa01,,委員,,2,2023-10-31,2024-01-29
+s104_kokudotyousa01:藤巻慎一,藤巻慎一,藤巻慎一,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:藤巻梓,藤巻梓,藤巻梓,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s104_kokudotyousa01:金親均,金親均,金親均,surname_only,s104_kokudotyousa01,,委員,,4,2023-10-31,2024-03-13
+s201_shakai01:三村明夫,三村明夫,三村明夫,surname_only,s201_shakai01,,会長,,1,2019-02-06,2019-02-06
+s201_shakai01:上村多恵子,上村多恵子,上村多恵子,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:中埜良昭,中埜良昭,中埜良昭,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:中村文彦,中村文彦,中村文彦,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:住野敏彦,住野敏彦,住野敏彦,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:加藤博和,加藤博和,加藤博和,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:勝間和代,勝間和代,勝間和代,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:原田昇,原田昇,原田昇,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:古賀信行,古賀信行,古賀信行,surname_only,s201_shakai01,,会長,,1,2019-02-06,2019-02-06
+s201_shakai01:塩路昌宏,塩路昌宏,塩路昌宏,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:大串葉子,大串葉子,大串葉子,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:太田和博,太田和博,太田和博,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:山田洋,山田洋,山田洋,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:斉藤広子,齊藤広子,齊藤広子,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:新野宏,新野宏,新野宏,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:朝日ちさと,朝日ちさと,朝日ちさと,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:木村陽子,木村陽子,木村陽子,surname_only,s201_shakai01,,会長代理,,1,2019-02-06,2019-02-06
+s201_shakai01:楓千里,楓千里,楓千里,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:河野真理子,河野真理子,河野真理子,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:田中里沙,田中里沙,田中里沙,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:石田東生,石田東生,石田東生,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:竹内健蔵,竹内健蔵,竹内健蔵,surname_only,s201_shakai01,,会長代理,,1,2019-02-06,2019-02-06
+s201_shakai01:篠原文也,篠原文也,篠原文也,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:藤沢久美,藤沢久美,藤沢久美,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:藤田聡,藤田聡,藤田聡,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:辻琢也,辻琢也,辻琢也,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:野尻俊明,野尻俊明,野尻俊明,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:野川忍,野川忍,野川忍,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:野田由美子,野田由美子,野田由美子,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:金本良嗣,金本良嗣,金本良嗣,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:鈴木真二,鈴木真二,鈴木真二,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s201_shakai01:飯尾潤,飯尾潤,飯尾潤,surname_only,s201_shakai01,,委員,,1,2019-02-06,2019-02-06
+s202_douro01:中条潮,中条潮,中条潮,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:久保田尚,久保田尚,久保田尚,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:井伊重之,井伊重之,井伊重之,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:児玉平生,児玉平生,児玉平生,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:兵藤哲朗,兵藤哲朗,兵藤哲朗,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:前田寛司,前田寛司,前田寛司,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:勝間和代,勝間和代,勝間和代,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:原田昇,原田昇,原田昇,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:大森文彦,大森文彦,大森文彦,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:天野真志,天野真志,天野真志,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:太田和博,太田和博,太田和博,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:小幡純子,小幡純子,小幡純子,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:崎田裕子,崎田裕子,崎田裕子,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:村木美貴,村木美貴,村木美貴,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:楓千里,楓千里,楓千里,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:田島夏与,田島夏与,田島夏与,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:田村亨,田村亨,田村亨,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:石田東生,石田東生,石田東生,surname_only,s202_douro01,,分科会長,,1,2017-08-22,2017-08-22
+s202_douro01:神田敏子,神田敏子,神田敏子,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:稲垣昇,稲垣昇,稲垣昇,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:竹内健蔵,竹内健蔵,竹内健蔵,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:羽藤英二,羽藤英二,羽藤英二,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:草野満代,草野満代,草野満代,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:鈴木美緒,鈴木美緒,鈴木美緒,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s202_douro01:飯島淳子,飯島淳子,飯島淳子,surname_only,s202_douro01,,委員,,1,2017-08-22,2017-08-22
+s203_jigyouhyouka01:原田昇,原田昇,原田昇,surname_only,s203_jigyouhyouka01,,委員,,3,2024-12-24,2026-03-26
+s203_jigyouhyouka01:太田和博,太田和博,太田和博,surname_only,s203_jigyouhyouka01,,委員,,4,2024-12-24,2026-03-26
+s203_jigyouhyouka01:小池淳司,小池淳司,小池淳司,surname_only,s203_jigyouhyouka01,,委員 / 部会長,,4,2024-12-24,2026-03-26
+s203_jigyouhyouka01:田島夏与,田島夏与,田島夏与,surname_only,s203_jigyouhyouka01,,委員,,4,2024-12-24,2026-03-26
+s203_jigyouhyouka01:田村亨,田村亨,田村亨,surname_only,s203_jigyouhyouka01,,委員,,3,2024-12-24,2025-12-24
+s203_jigyouhyouka01:石田東生,石田東生,石田東生,surname_only,s203_jigyouhyouka01,,部会長,,3,2024-12-24,2025-12-24
+s203_jigyouhyouka01:竹内健蔵,竹内健蔵,竹内健蔵,surname_only,s203_jigyouhyouka01,,委員,,4,2024-12-24,2026-03-26
+s203_jigyouhyouka01:羽藤英二,羽藤英二,羽藤英二,surname_only,s203_jigyouhyouka01,,委員,,2,2025-12-24,2026-03-26
+s203_jigyouhyouka01:鈴木美緒,鈴木美緒,鈴木美緒,surname_only,s203_jigyouhyouka01,,委員,,4,2024-12-24,2026-03-26
+s203_seisaku01:久保田尚,久保田尚,久保田尚,surname_only,s203_seisaku01,,委員,,26,2017-05-16,2026-12-03
+s203_seisaku01:兵藤哲朗,兵藤哲朗,兵藤哲朗,surname_only,s203_seisaku01,,委員,,27,2017-05-16,2026-12-03
+s203_seisaku01:勝間和代,勝間和代,勝間和代,surname_only,s203_seisaku01,,委員,,16,2017-05-16,2025-12-19
+s203_seisaku01:勝間和代委員草野満代,勝間和代委員草野満代,勝間和代委員草野満代,surname_only,s203_seisaku01,,委員,,3,2023-02-28,2023-08-09
+s203_seisaku01:大串葉子,大串葉子,大串葉子,surname_only,s203_seisaku01,,委員,,24,2017-05-16,2026-12-03
+s203_seisaku01:太田和博,太田和博,太田和博,surname_only,s203_seisaku01,,委員,,26,2017-05-16,2026-09-25
+s203_seisaku01:屋井鉄雄,屋井鉄雄,屋井鉄雄,surname_only,s203_seisaku01,,委員,,21,2017-06-20,2026-12-03
+s203_seisaku01:朝倉康夫,朝倉康夫,朝倉康夫,surname_only,s203_seisaku01,,委員 / 部会長,,18,2017-07-13,2026-12-03
+s203_seisaku01:木場弘子,木場弘子,木場弘子,surname_only,s203_seisaku01,,委員,,6,2025-06-20,2026-12-03
+s203_seisaku01:根本敏則,根本敏則,根本敏則,surname_only,s203_seisaku01,,委員,,24,2017-06-20,2026-12-03
+s203_seisaku01:清水哲夫,清水哲夫,清水哲夫,surname_only,s203_seisaku01,,委員,,2,2026-03-11,2026-09-25
+s203_seisaku01:石田東生,石田東生,石田東生,surname_only,s203_seisaku01,,部会長,,26,2017-05-16,2025-12-19
+s203_seisaku01:羽藤英二,羽藤英二,羽藤英二,surname_only,s203_seisaku01,,委員,,18,2017-05-16,2026-12-03
+s203_seisaku01:草野満代,草野満代,草野満代,surname_only,s203_seisaku01,,委員,,15,2017-05-16,2025-02-10
+s204_chukyoken01:佐藤久美,佐藤久美,佐藤久美,surname_only,s204_chukyoken01,,委員,,3,2018-11-07,2019-08-20
+s204_chukyoken01:内田俊宏,内田俊宏,内田俊宏,surname_only,s204_chukyoken01,,委員,,5,2018-11-07,2019-11-11
+s204_chukyoken01:大串葉子,大串葉子,大串葉子,surname_only,s204_chukyoken01,,委員,,4,2018-11-07,2019-11-11
+s204_chukyoken01:太田和博,太田和博,太田和博,surname_only,s204_chukyoken01,,委員,,3,2018-11-07,2019-08-20
+s204_chukyoken01:家田仁,家田仁,家田仁,surname_only,s204_chukyoken01,,委員,,5,2018-11-07,2019-11-11
+s204_chukyoken01:寺島実郎,寺島実郎,寺島実郎,surname_only,s204_chukyoken01,,委員長,,5,2018-11-07,2019-11-11
+s204_chukyoken01:森川高行,森川高行,森川高行,surname_only,s204_chukyoken01,,委員,,3,2019-07-01,2019-11-11
+s204_dourogijyutsu01:三木,三木,三木,surname_only,s204_dourogijyutsu01,,委員長,,3,2017-06-30,2018-12-14
+s204_dourogijyutsu01:久末,久末,久末,surname_only,s204_dourogijyutsu01,,委員,,8,2025-03-21,2026-10-30
+s204_dourogijyutsu01:二羽,二羽,二羽,surname_only,s204_dourogijyutsu01,,委員長 / 委員,,24,2017-06-30,2026-10-30
+s204_dourogijyutsu01:元田,元田,元田,surname_only,s204_dourogijyutsu01,,委員,,24,2017-06-30,2026-10-30
+s204_dourogijyutsu01:勝地,勝地,勝地,surname_only,s204_dourogijyutsu01,,委員,,20,2020-09-04,2026-10-30
+s204_dourogijyutsu01:大森,大森,大森,surname_only,s204_dourogijyutsu01,,委員,,10,2018-12-14,2024-02-21
+s204_dourogijyutsu01:小林,小林,小林,surname_only,s204_dourogijyutsu01,,委員,,18,2020-09-04,2026-03-03
+s204_dourogijyutsu01:常田,常田,常田,surname_only,s204_dourogijyutsu01,,委員,,20,2017-06-30,2025-08-26
+s204_dourogijyutsu01:浜野,濱野,濱野,surname_only,s204_dourogijyutsu01,,委員,,20,2017-06-30,2026-10-30
+s204_dourogijyutsu01:砂金,砂金,砂金,surname_only,s204_dourogijyutsu01,,委員,,2,2026-10-30,2026-10-30
+s204_dourogijyutsu01:福田,福田,福田,surname_only,s204_dourogijyutsu01,,委員,,2,2026-10-30,2026-10-30
+s204_dourogijyutsu01:秋山,秋山,秋山,surname_only,s204_dourogijyutsu01,,委員,,15,2020-09-04,2026-03-03
+s204_dourogijyutsu01:秋葉,秋葉,秋葉,surname_only,s204_dourogijyutsu01,,委員,,21,2017-06-30,2026-10-30
+s204_dourogijyutsu01:笹原,笹原,笹原,surname_only,s204_dourogijyutsu01,,委員,,15,2018-11-02,2025-03-21
+s204_dourogijyutsu01:笹原委員常田,笹原委員常田,笹原委員常田,surname_only,s204_dourogijyutsu01,,委員,,2,2026-03-03,2026-03-03
+s204_dourogijyutsu01:西村,西村,西村,surname_only,s204_dourogijyutsu01,,委員,,21,2017-06-30,2026-03-03
+s204_dourogijyutsu01:那須,那須,那須,surname_only,s204_dourogijyutsu01,,委員,,22,2018-11-02,2026-10-30
+s204_handan01:井上,井上,井上,surname_only,s204_handan01,,委員,,3,2023-05-24,2024-10-29
+s204_handan01:伊香賀,伊香賀,伊香賀,surname_only,s204_handan01,,委員,,5,2022-07-11,2024-10-29
+s204_handan01:沢地,澤地,澤地,surname_only,s204_handan01,,委員,,3,2022-07-11,2024-10-29
+s204_handan01:清家,清家,清家,surname_only,s204_handan01,,委員,,4,2023-01-25,2024-10-29
+s204_handan01:秋元,秋元,秋元,surname_only,s204_handan01,,委員,,5,2022-07-11,2024-10-29
+s204_kokudokannsenn:久末弥生,久末弥生,久末弥生,surname_only,s204_kokudokannsenn,,委員,,5,2025-11-19,2026-11-30
+s204_kokudokannsenn:佐々木達也,佐々木達也,佐々木達也,surname_only,s204_kokudokannsenn,,委員,,3,2025-11-19,2026-11-30
+s204_kokudokannsenn:大串葉子,大串葉子,大串葉子,surname_only,s204_kokudokannsenn,,委員,,5,2025-11-19,2026-11-30
+s204_kokudokannsenn:太田和博,太田和博,太田和博,surname_only,s204_kokudokannsenn,,委員,,5,2025-11-19,2026-11-30
+s204_kokudokannsenn:家田仁,家田仁,家田仁,surname_only,s204_kokudokannsenn,,委員,,4,2025-11-19,2026-11-30
+s204_kokudokannsenn:小幡純子,小幡純子,小幡純子,surname_only,s204_kokudokannsenn,,委員,,4,2025-11-19,2026-11-30
+s204_kokudokannsenn:小林潔司,小林潔司,小林潔司,surname_only,s204_kokudokannsenn,,委員,,4,2025-11-19,2026-06-10
+s204_kokudokannsenn:朝倉康夫,朝倉康夫,朝倉康夫,surname_only,s204_kokudokannsenn,,部会長,,5,2025-11-19,2026-11-30
+s204_kokudokannsenn:根本敏則,根本敏則,根本敏則,surname_only,s204_kokudokannsenn,,委員,,4,2025-11-19,2026-11-30
+s204_kokudokannsenn:石田東生,石田東生,石田東生,surname_only,s204_kokudokannsenn,,委員,,2,2025-11-19,2025-12-25
+s204_kokudokannsenn:福田大輔,福田大輔,福田大輔,surname_only,s204_kokudokannsenn,,委員,,3,2026-01-21,2026-11-30
+s204_kokudokannsenn:竹内健蔵,竹内健蔵,竹内健蔵,surname_only,s204_kokudokannsenn,,委員,,3,2025-12-25,2026-06-10
+s204_kokudokannsenn:羽藤英二,羽藤英二,羽藤英二,surname_only,s204_kokudokannsenn,,委員,,2,2025-12-25,2026-06-10
+s204_kokudokannsenn:谷川貴史,谷川貴史,谷川貴史,surname_only,s204_kokudokannsenn,,委員,,4,2025-11-19,2026-06-10
+s204_kokudokannsenn:高橋俊一,高橋俊一,高橋俊一,surname_only,s204_kokudokannsenn,,委員,,5,2025-11-19,2026-11-30
+s204_renkei:円山琢也,円山琢也,円山琢也,surname_only,s204_renkei,,委員,,4,2026-04-22,2026-10-08
+s204_renkei:大串葉子,大串葉子,大串葉子,surname_only,s204_renkei,,委員,,5,2026-04-22,2026-10-08
+s204_renkei:小林潔司,小林潔司,小林潔司,surname_only,s204_renkei,,委員,,5,2026-04-22,2026-10-08
+s204_renkei:小沢一雅,小澤一雅,小澤一雅,surname_only,s204_renkei,,委員,,2,2026-05-13,2026-07-16
+s204_renkei:戸田順一郎,戸田順一郎,戸田順一郎,surname_only,s204_renkei,,委員,,5,2026-04-22,2026-10-08
+s204_renkei:斎藤英智,齋藤英智,齋藤英智,surname_only,s204_renkei,,委員,,4,2026-04-22,2026-10-08
+s204_renkei:根本敏則,根本敏則,根本敏則,surname_only,s204_renkei,,委員,,3,2026-04-22,2026-09-10
+s204_renkei:渡辺一成,渡邉一成,渡邉一成,surname_only,s204_renkei,,委員,,5,2026-04-22,2026-10-08
+s204_renkei:羽藤英二,羽藤英二,羽藤英二,surname_only,s204_renkei,,委員長,,5,2026-04-22,2026-10-08
+s304_jidoushanenpi04:土屋,土屋,土屋,surname_only,s304_jidoushanenpi04,,委員,,3,2024-09-02,2026-03-30
+s304_jidoushanenpi04:塩路座長兼,塩路座長兼,塩路座長兼,surname_only,s304_jidoushanenpi04,,委員長,,2,2024-09-02,2024-12-11
+s304_jidoushanenpi04:川那辺,川那辺,川那辺,surname_only,s304_jidoushanenpi04,,委員,,1,2026-03-30,2026-03-30
+s304_jidoushanenpi04:松村,松村,松村,surname_only,s304_jidoushanenpi04,,委員,,3,2024-09-02,2026-03-30
+s304_jidoushanenpi04:林,林,林,surname_only,s304_jidoushanenpi04,,委員,,3,2024-09-02,2026-03-30
+s304_jidoushanenpi04:津江,津江,津江,surname_only,s304_jidoushanenpi04,,委員,,2,2024-09-02,2024-12-11
+s304_jidoushanenpi04:津江座長兼,津江座長兼,津江座長兼,surname_only,s304_jidoushanenpi04,,委員長,,1,2026-03-30,2026-03-30
+s304_jidoushanenpi04:竹岡,竹岡,竹岡,surname_only,s304_jidoushanenpi04,,委員,,2,2024-09-02,2024-12-11
+s304_jidoushanenpi04:紙屋,紙屋,紙屋,surname_only,s304_jidoushanenpi04,,委員,,1,2026-03-30,2026-03-30
+s304_jidoushanenpi04:草鹿,草鹿,草鹿,surname_only,s304_jidoushanenpi04,,委員,,2,2024-09-02,2024-12-11
+s304_jidoushanenpi04:近久,近久,近久,surname_only,s304_jidoushanenpi04,,委員,,2,2024-09-02,2024-12-11
+s304_jidoushanenpi04:鈴木,鈴木,鈴木,surname_only,s304_jidoushanenpi04,,委員,,3,2024-09-02,2026-03-30
+s304_jidoushanenpi04:青山,青山,青山,surname_only,s304_jidoushanenpi04,,委員,,3,2024-09-02,2026-03-30
 s504_firstclass01:上野,上野,上野,surname_only,s504_firstclass01,,委員,,1,2026-10-19,2026-10-19
 s504_firstclass01:古谷,古谷,古谷,surname_only,s504_firstclass01,,委員,,1,2026-10-19,2026-10-19
 s504_firstclass01:吉田,吉田,吉田,surname_only,s504_firstclass01,,委員,,1,2026-10-19,2026-10-19
