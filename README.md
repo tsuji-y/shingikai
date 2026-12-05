@@ -4,7 +4,7 @@
 
 ## 現状（16 省庁収録状況）
 
-2026-12-05 時点で、クラウド環境（GitHub Actions 標準ランナー）から安定取得可能な **全 16 省庁**（区分 A 14 省庁・区分 B 2 省庁）の会議体トップページおよび過去分の下位 HTML・全種別 PDF・抽出テキストのバックフィルを完了し、計 **1,643 会議体・22,053 会議・178,318 資料・委員名簿 5,811 行・人物 5,691 人（うち複数省庁兼任 319 人）・下位 HTML 29,183 件・PDF 131,529 件・抽出テキスト 160,707 件**を収録している（最新の省庁別集計は `data/all/agencies.csv`、省庁横断の委員兼任表は `data/all/persons_cross.csv`、防衛省固有の詳細記録は [`docs/agencies/mod.md`](docs/agencies/mod.md) を参照）。
+2026-12-05 時点で、クラウド環境（GitHub Actions 標準ランナー）から安定取得可能な **全 16 省庁**（区分 A 14 省庁・区分 B 2 省庁）の会議体トップページおよび過去分の下位 HTML・全種別 PDF・抽出テキストのバックフィルを完了し、計 **1,643 会議体・22,053 会議・178,318 資料・委員名簿 5,811 行・人物 5,799 人（うち複数省庁兼任 321 人）・下位 HTML 29,183 件・PDF 131,529 件・抽出テキスト 160,707 件**を収録している（最新の省庁別集計は `data/all/agencies.csv`、省庁横断の委員兼任表は `data/all/persons_cross.csv`、防衛省固有の詳細記録は [`docs/agencies/mod.md`](docs/agencies/mod.md) を参照）。
 
 | 省庁 ID | 省庁名 | 区分 | 会議体 (`councils`) | 会議 (`meetings`) | 資料 (`documents`) | 委員 (`members`) | 人物 (`persons`) | 保存 HTML (`pages`) | 下位 HTML (`subpages`) | 抽出 PDF (`pdfs`) | テキスト (`texts`) |
 |---|---|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -24,7 +24,7 @@
 | `npa` | 警察庁 | A | 2 | 108 | 835 | 11 | 22 | 2 | 0 | 786 | 786 |
 | `ppc` | 個人情報保護委員会 | B | 3 | 12 | 117 | 12 | 16 | 4 | 12 | 99 | 111 |
 | `mhlw` | 厚生労働省 | B | 329 | 9,637 | 88,730 | 1,924 | 1,793 | 399 | 19,398 | 65,170 | 84,565 |
-| **合計** | **16 省庁** | — | **1,643** | **22,053** | **178,318** | **5,811** | **5,691** *(重複除)* | **2,782** | **29,183** | **131,529** | **160,707** |
+| **合計** | **16 省庁** | — | **1,643** | **22,053** | **178,318** | **5,811** | **5,799** *(重複除)* | **2,782** | **29,183** | **131,529** | **160,707** |
 
 - **区分 A（14 省庁）**: `Last-Modified` / `If-Modified-Since` による条件付き取得（`304 Not Modified`）と `content_sha256` の併用で追跡。
 - **区分 B（2 省庁: `ppc`, `mhlw`）**: 動的 CMS のため `Last-Modified` を返さないが、`content_sha256`（本文ハッシュ比較）により同一パイプラインで変更検知・追跡。
@@ -72,7 +72,7 @@
 | `mod/extract_text.py` | PDF から本文を抽出する（`--agency <id>` 対応） |
 | `mod/pages.py`、`mod/minutes.py`、`mod/persons.py`、`mod/build_db.py` | HTML・PDF 議事要旨・名簿 PDF の構造化と人物名寄せ（`--agency <id>` 対応） |
 | `mod/llm/` | Gemini による補完（画像 PDF 文字起こし・出席者補完・資料要約・変更検討メモ・30 件評価） |
-| `tests/` | `python3 -m unittest discover -s tests`（96 テスト） |
+| `tests/` | `python3 -m unittest discover -s tests`（97 テスト） |
 
 `mod/` ディレクトリ名は最初に構築した防衛省（Ministry of Defense）に由来し、全 16 省庁共通のパイプラインとして動作する（`--agency` 省略時の既定値は `mod`）。基本のコードは Python 標準ライブラリのみで、PDF の本文抽出（`extract_text.py`）に `requirements.txt`（pdfminer.six）、Gemini 処理（`mod/llm/`）に `requirements-llm.txt`（google-genai）を使う。
 

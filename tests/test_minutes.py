@@ -158,6 +158,89 @@ class NamesTest(unittest.TestCase):
         self.assertEqual(minutes.split_attendees("【防衛省】\n家護谷  昌徳\n防衛装備庁プロジェクト管理部長  他"),
                          [("防衛省", "家護谷 昌徳(防衛装備庁プロジェクト管理部長)")])
 
+    def test_cross_agency_sample_improvements(self):
+        # 1. ＜区分＞（山括弧）と番号付き単一空白見出し「２ 場 所 ...」
+        text_angle = (
+            "第１回テスト会議 議事要旨\n"
+            "１ 日 時 令和8年11月4日（水） 10:00～11:00\n"
+            "２ 場 所 文部科学省15階 15F特別会議室\n"
+            "３ 出席者\n"
+            "＜議長＞\n貴田 仁郎 内閣官房内閣審議官\n"
+            "＜有識者委員＞（敬称略）\n川本 哲郎（座長）\n"
+            "＜オブザーバー＞\n栗原 潔 文部科学省参事官\n"
+            "４ 議事要旨\n"
+        )
+        h1 = minutes.parse_header(text_angle)
+        self.assertEqual(h1["place"], "文部科学省15階 15F特別会議室")
+        self.assertEqual(
+            minutes.split_attendees(h1["attendees"]),
+            [
+                ("議長", "貴田 仁郎 内閣官房内閣審議官"),
+                ("有識者委員", "川本 哲郎(座長)"),
+                ("オブザーバー", "栗原 潔 文部科学省参事官"),
+            ],
+        )
+
+        # 2. 「日時・場所」複合見出し・和文時刻（午前/午後）・省略文言・⚫本文侵入停止
+        text_combo = (
+            "第5回会議 議事要旨\n"
+            "日時・場所\n"
+            "令和6年7月14日（月）午前9時30分から午前11時30分まで\n"
+            "中央合同庁舎4号館共用第1特別会議室\n"
+            "出席者\n"
+            "石破内閣総理大臣、小林内閣広報官\n"
+            "⚫ 橘内閣官房副長官から、\n"
+            "・ 議論の内容について発言があった。\n"
+        )
+        h2 = minutes.parse_header(text_combo)
+        self.assertEqual(h2["time"], "09:30-11:30")
+        self.assertEqual(h2["place"], "中央合同庁舎4号館共用第1特別会議室")
+        self.assertEqual(
+            minutes.split_attendees(h2["attendees"]),
+            [("", "石破内閣総理大臣"), ("", "小林内閣広報官")],
+        )
+        self.assertEqual(minutes.split_attendees("開催要領のとおりにつき省略"), [])
+
+        # 3. 公益代表/労働者代表/使用者代表（字間空白あり含む）と (1)/(2) 見出し
+        raw_tri = (
+            "公 益 代 表 委 員\n奥宮委員、川田委員\n"
+            "労 働 者 代 表 委 員\n井上委員、榎原委員\n"
+            "使 用 者 代 表 委 員\n杉崎委員\n"
+            "厚 生 労 働 省\n坂口局長\n"
+        )
+        self.assertEqual(
+            minutes.split_attendees(raw_tri),
+            [
+                ("公益代表委員", "奥宮委員"), ("公益代表委員", "川田委員"),
+                ("労働者代表委員", "井上委員"), ("労働者代表委員", "榎原委員"),
+                ("使用者代表委員", "杉崎委員"), ("厚生労働省", "坂口局長"),
+            ],
+        )
+        raw_ppc = "（１）会長及び会員\n宍戸会長、石井会長代理\n（２）個人情報保護委員会\n手塚委員長、佐脇事務局長\n"
+        self.assertEqual(
+            minutes.split_attendees(raw_ppc),
+            [
+                ("会長及び会員", "宍戸会長"), ("会長及び会員", "石井会長代理"),
+                ("個人情報保護委員会", "手塚委員長"), ("個人情報保護委員会", "佐脇事務局長"),
+            ],
+        )
+
+        # 4. 縦並び名簿に所属内読点が 1 行だけ混じっても全員が 1 行に連結されないこと
+        raw_roster = (
+            "（構成員）※五十音順、敬称略、○座長\n"
+            "阿部 彩\n東京都立大学教授\n"
+            "小林 庸平 三菱UFJリサーチ主任研究員\n"
+            "○貞広 斎子 千葉大学教授\n"
+            "（ゲスト）\n"
+            "河野 龍太郎\nBNPパリバ証券 経済調査本部長、チーフエコノミスト\n"
+            "安田 洋祐\n大阪大学大学院教授\n"
+        )
+        att_roster = minutes.split_attendees(raw_roster)
+        self.assertEqual([g for g, _ in att_roster], ["構成員", "構成員", "構成員", "ゲスト", "ゲスト"])
+        self.assertTrue(att_roster[0][1].startswith("阿部 彩"))
+        self.assertTrue(att_roster[3][1].startswith("河野 龍太郎"))
+        self.assertTrue(att_roster[4][1].startswith("安田 洋祐"))
+
     def test_weekday_check(self):
         self.assertEqual(minutes._weekday_mismatch("2024-10-22", "令和６年１０月２２日（金）１４：００～"), "火")
         self.assertEqual(minutes._weekday_mismatch("2024-12-11", "令和６年１２月１１日（水）"), "")
