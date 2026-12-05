@@ -1,12 +1,14 @@
 person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meetings,first_date,last_date
 中空麻奈,中空麻奈,,full_name,zei-cho,zei-cho,,㈱かんぽ生命保険エグゼクティブ・フェロー 兼 かんぽ経済研究所主席研究員,0,,
 久保田政一,久保田政一,,full_name,scjarikata/kondankai,scjarikata/kondankai,,日本経済団体連合会副会長・事務総長,0,,
+久元喜造,久元 喜造,久元,full_name,invest-japan/committee,,,,1,2026-06-01,2026-06-01
 久間和生,久間和生,,full_name,scjarikata/kondankai,scjarikata/kondankai,,農業･食品産業技術総合研究機構理事長,0,,
 亀井,亀井,,full_name,index,index,,ま さ ひ ろ デロイトトーマツリスクサービス株式会社シニアマネジャー,0,,
 五十嵐仁一,五十嵐仁一,,full_name,scjarikata/kondankai,scjarikata/kondankai,,日本工学アカデミー理事・副会長,0,,
 井伊雅子,井伊雅子,,full_name,zei-cho,zei-cho,,一橋大学国際・公共政策大学院特任教授,0,,
+仲条一哉,仲條 一哉,仲條,full_name,invest-japan/committee,,,,4,2024-01-31,2025-04-30
 仲田泰祐,仲田泰祐,,full_name,zei-cho,zei-cho,,東京大学大学院経済学研究科、公共政策大学院教授,0,,
-伊藤元重,伊藤元重,,full_name,invest-japan/committee,invest-japan/committee,,東京大学  名誉教授,0,,
+伊藤元重,伊藤 元重,伊藤,full_name,invest-japan/committee,invest-japan/committee,,東京大学  名誉教授 | リヨネル・ヴァンサン ルフェーブル・ペルティエ・エ・アソシエ | 東京大学名誉教授リヨネル・ヴァンサン ルフェーブル・ペルティエ・エ・アソシエ外国法事務弁護士法人,4,2024-04-10,2026-06-01
 伊集守直,伊集守直,,full_name,zei-cho,zei-cho,,横浜国立大学大学院国際社会科学研究院教授,0,,
 佐々木泰子,佐々木泰子,,full_name,scjarikata/kondankai,scjarikata/kondankai,,お茶の水女子大学長（社会言語学）,0,,
 佐橋亮,佐橋亮,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,東京大学教授,0,,
@@ -38,12 +40,14 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山口利恵,山口利恵,,full_name,zei-cho,zei-cho,,東京大学大学院情報理工学系研究科准教授,0,,
 山口彰,山口彰,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,原子力発電環境整備機構理事長,0,,
 山本,山本,,full_name,index,index,座長,り ゅ う じ 東京大学大学院法学政治学研究科教授,0,,
+山田和広,山田 和広,山田,full_name,invest-japan/committee,,,慶應義塾大学産業研究所 教授西村あさひ法律事務所 パートナー福岡市長独立行政法人日本貿易振興機構 理事日本マクドナルドホールディングス株式会社 代表取締役社長兼CEOカーライル・ジャパン・エルエルシー マネージングディレクター日本代表ケネス・レブラン デービス・ポーク・アンド・ウォードウェル外国法事務 | ケネス・レブラン外国法事務 弁護士法人 マネージングパートナー西村あさひ法律事務所 パートナー | ケネス・レブラン外国法事務 弁護士法人 マネージングパートナー慶應義塾大学産業研究所 教授西村あさひ法律事務所・外国法共同事業パートナー福岡市長(※代理参加:富田経済観光文化局理事),3,2024-01-31,2025-04-01
 岡村忠生,岡村忠生,,full_name,zei-cho,zei-cho,,京都大学名誉教授,0,,
 岡素之,岡素之,,full_name,sasshin/kondan,sasshin/kondan,,住友商事株式会社相談役,0,,
 岩並秀一,岩並秀一,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,公益社団法人東京湾海難防止協会理事長,0,,
 岸輝雄,岸輝雄,,full_name,scjarikata/kondankai,scjarikata/kondankai,座長,東京大学名誉教授（材料工学）、元外務大臣科学技術顧問,0,,
 川出,川出,,full_name,index,index,,と し ひ ろ 東京大学大学院法学政治学研究科教授,0,,
 川広和,川廣和,,full_name,sasshin/kondan,sasshin/kondan,,ＤＯＷＡホールディングス株式会社相談役,0,,
+日色保,日色 保,日色,full_name,invest-japan/committee,,,マネージングパートナー西村あさひ法律事務所・外国法共同事業 パートナー北海道知事 (代理 北海道庁大矢次世代社会戦略監) | ウォルト・ディズニー・ジャパン株式会社 代表取締役社長兼マネージング・ディレクター,4,2024-01-31,2026-06-01
 春田,春田,,full_name,index,index,,ゆ う い ち 日本労働組合総連合会総合政策局経済政策局長,0,,
 松井孝典,松井孝典,,full_name,sasshin/kondan,sasshin/kondan,,千葉工業大学惑星探査研究センター所長,0,,
 松尾弘,松尾弘,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,慶應義塾大学大学院教授,0,,
@@ -54,11 +58,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 水町,水町,,full_name,index,index,,ゆ う い ち ろ う 東京大学社会科学研究所教授,0,,
 永井良三,永井良三,,full_name,scjarikata/kondankai,scjarikata/kondankai,,自治医科大学長（循環器学）,0,,
 永田恭介,永田恭介,,full_name,scjarikata/kondankai,scjarikata/kondankai,,筑波大学長（分子生物学）、国立大学協会会長,0,,
+河田美緒,河田 美緒,河田,full_name,invest-japan/committee,,,,2,2026-04-13,2026-06-01
 河野俊嗣,河野俊嗣,,full_name,zei-cho,zei-cho,,宮崎県知事,0,,
 浦田秀次郎,浦田 秀次郎,浦田,full_name,invest-japan/committee,,座長,早稲田大学大学院アジア太平洋研究科教授,5,2016-08-17,2017-04-24
 浦郷,浦郷,,full_name,index,index,,あ つ こ 川崎重工業株式会社社外監査役,0,,
 淳子,淳子,,full_name,index,index,,三井住友海上火災保険株式会社社外監査役,0,,
 清家篤,清家篤,,full_name,zei-cho,zei-cho,,日本赤十字社社長／慶應義塾学事顧問,0,,
+清田耕造,清田 耕造,清田,full_name,invest-japan/committee,,,,2,2024-01-31,2025-04-01
 渡井理佳子,渡井理佳子,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,慶應義塾大学大学院教授,0,,
 滝沢美奈子,瀧澤美奈子,,full_name,scjarikata/kondankai,scjarikata/kondankai,,科学ジャーナリスト,0,,
 熊谷亮丸,熊谷亮丸,,full_name,zei-cho,zei-cho,,㈱大和総研副理事長,0,,
@@ -68,7 +74,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 矢田俊彦,矢田俊彦,,full_name,zei-cho,zei-cho,,㈱読売新聞東京本社  執行役員編集局長,0,,
 石山志保,石山志保,,full_name,zei-cho,zei-cho,,大野市長,0,,
 石黒憲彦,石黒憲彦,,full_name,invest-japan/committee,invest-japan/committee,,独立行政法人日本貿易振興機構  理事長,0,,
-神保寛子,神保寛子,,full_name,invest-japan/committee,invest-japan/committee,,西村あさひ法律事務所・外国法共同事業  パートナー,0,,
+神保寛子,神保 寛子,神保,full_name,invest-japan/committee,invest-japan/committee,,西村あさひ法律事務所・外国法共同事業  パートナー | 西村あさひ法律事務所・外国法共同事業 パートナー,6,2024-01-31,2026-06-01
 秋池玲子,秋池玲子,,full_name,zei-cho invest-japan/committee,zei-cho invest-japan/committee,,ボストン・コンサルティング・グループ日本共同代表 | ボストン・コンサルティング・グループ  日本共同代表,0,,
 稲盛和夫,稲盛和夫,,full_name,sasshin/kondan,sasshin/kondan,,京セラ株式会社名誉会長,0,,
 笠木映里,笠木映里,,full_name,zei-cho,zei-cho,,東京大学大学院法学政治学研究科教授,0,,
@@ -84,19 +90,22 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 足立泰美,足立泰美,,full_name,zei-cho,zei-cho,,甲南大学経済学部教授,0,,
 辻琢也,辻琢也,,full_name,zei-cho,zei-cho,,一橋大学大学院法学研究科特任教授,0,,
 野沢千絵,野澤千絵,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,明治大学教授,0,,
+鈴木直道,鈴木 直道,鈴木,full_name,invest-japan/committee,,,,1,2025-04-30,2025-04-30
 隆司,隆司,,full_name,index,index,,座長代理 柿,0,,
 飯島淳子,飯島淳子,,full_name,zei-cho,zei-cho,,慶應義塾大学大学院法務研究科教授,0,,
-高島宗一郎,髙島宗一郎,,full_name,invest-japan/committee,invest-japan/committee,,福岡市長,0,,
+高島宗一郎,高島 宗一郎,高島,full_name,invest-japan/committee,invest-japan/committee,,福岡市長 | 福岡市長 (代理 福岡市経済観光文化局 伊勢川理事),4,2024-01-31,2026-04-13
 黒江哲郎,黒江哲郎,,full_name,tochi-chosa/shingikai,tochi-chosa/shingikai,,三井住友海上火災保険株式会社顧問,0,,
-invest-japan/committee:<アドバイザー>石黒憲彦独立行政法人日本貿易振興機構理事長マークゥス・シュールマン在日ドイツ商工会議所専務理事/駐日ドイツ商工特別代表神保寛子西村あさひ法律事務所・外国法共同事業パートナー高島宗一郎福岡市長菰田正信三井不動産株式会社代表取締役,<アドバイザー>石黒憲彦独立行政法人日本貿易振興機構理事長マークゥス・シュールマン在日ドイツ商工会議所専務理事/駐日ドイツ商工特別代表神保寛子西村あさひ法律事務所・外国法共同事業パートナー髙島宗一郎福岡市長菰田正信三井不動産株式会社代表取締役,<アドバイザー>石黒憲彦独立行政法人日本貿易振興機構理事長マークゥス・シュールマン在日ドイツ商工会議所専務理事/駐日ドイツ商工特別代表神保寛子西村あさひ法律事務所・外国法共同事業パートナー髙島宗一郎福岡市長菰田正信三井不動産株式会社代表取締役,surname_only,invest-japan/committee,,会長,,1,2025-06-02,2025-06-02
-invest-japan/committee:アフラック生命保険株式会社,アフラック生命保険株式会社,アフラック生命保険株式会社,surname_only,invest-japan/committee,,会長,,1,2024-05-13,2024-05-13
-invest-japan/committee:チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,surname_only,invest-japan/committee,,会長,,1,2016-04-01,2016-04-01
-invest-japan/committee:佐々木則夫株式会社東芝取締役副,佐々木則夫株式会社東芝取締役副,佐々木則夫株式会社東芝取締役副,surname_only,invest-japan/committee,,会長,,1,2015-03-17,2015-03-17
-invest-japan/committee:奥正之株式会社三井住友フィナンシャルグループ取締役,奥正之株式会社三井住友フィナンシャルグループ取締役,奥正之株式会社三井住友フィナンシャルグループ取締役,surname_only,invest-japan/committee,,会長,,2,2015-03-17,2016-04-01
+invest-japan/committee:佐々木則夫株式会社東芝取締役副,佐々木則夫株式会社東芝取締役副,佐々木則夫株式会社東芝取締役副,surname_only,invest-japan/committee,,会長,,2,2014-04-25,2015-03-17
+invest-japan/committee:奥正之株式会社三井住友フィナンシャルグループ取締役,奥正之株式会社三井住友フィナンシャルグループ取締役,奥正之株式会社三井住友フィナンシャルグループ取締役,surname_only,invest-japan/committee,,会長,,3,2014-04-25,2016-04-01
 invest-japan/committee:小林喜光株式会社三菱ケミカルホールディングス取締役,小林喜光株式会社三菱ケミカルホールディングス取締役,小林喜光株式会社三菱ケミカルホールディングス取締役,surname_only,invest-japan/committee,,会長,,1,2016-04-01,2016-04-01
+invest-japan/committee:東京大学,東京大学,東京大学,surname_only,invest-japan/committee,,,,3,2024-04-10,2026-06-01
+invest-japan/committee:林文子横浜市長チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,林文子横浜市長チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,林文子横浜市長チャールズ・レイクアメリカンファミリー生命保険会社日本における代表者・,surname_only,invest-japan/committee,,会長,,1,2016-04-01,2016-04-01
+invest-japan/committee:林文子横浜市長教授取締役会長主席研究員取締役,林文子横浜市長教授取締役会長主席研究員取締役,林文子横浜市長教授取締役会長主席研究員取締役,surname_only,invest-japan/committee,,会長,,1,2018-05-17,2018-05-17
+invest-japan/committee:林文子横浜市長教授取締役会長取締役,林文子横浜市長教授取締役会長取締役,林文子横浜市長教授取締役会長取締役,surname_only,invest-japan/committee,,会長,,1,2019-04-16,2019-04-16
 invest-japan/committee:森民夫全国市長会,森民夫全国市長会,森民夫全国市長会,surname_only,invest-japan/committee,,会長,,1,2015-03-17,2015-03-17
-invest-japan/committee:石毛博行独立行政法人日本貿易振興機構理事長奥正之株式会社三井住友フィナンシャルグループ取締役会長佐々木則夫株式会社東芝取締役副,石毛博行独立行政法人日本貿易振興機構理事長奥正之株式会社三井住友フィナンシャルグループ取締役会長佐々木則夫株式会社東芝取締役副,石毛博行独立行政法人日本貿易振興機構理事長奥正之株式会社三井住友フィナンシャルグループ取締役会長佐々木則夫株式会社東芝取締役副,surname_only,invest-japan/committee,,会長,,1,2014-04-25,2014-04-25
-invest-japan/committee:立谷秀清全国市長会会長林文子横浜市長教授取締役会長取締役,立谷秀清全国市長会会長林文子横浜市長教授取締役会長取締役,立谷秀清全国市長会会長林文子横浜市長教授取締役会長取締役,surname_only,invest-japan/committee,,会長,,1,2019-04-16,2019-04-16
+invest-japan/committee:立谷秀清全国市長会,立谷秀清全国市長会,立谷秀清全国市長会,surname_only,invest-japan/committee,,会長,,1,2019-04-16,2019-04-16
+invest-japan/committee:菰田正信三井不動産株式会社代表取締役,菰田正信三井不動産株式会社代表取締役,菰田正信三井不動産株式会社代表取締役,surname_only,invest-japan/committee,,会長,,1,2025-06-02,2025-06-02
+invest-japan/committee:隅修三東京海上ホールディングス株式会社チャールズ・レイクアフラック生命保険株式会社代表取締役,隅修三東京海上ホールディングス株式会社チャールズ・レイクアフラック生命保険株式会社代表取締役,隅修三東京海上ホールディングス株式会社チャールズ・レイクアフラック生命保険株式会社代表取締役,surname_only,invest-japan/committee,,会長,,1,2018-05-17,2018-05-17
 invest-japan/committee:高島宗一郎福岡市長チャールズ・レイクアフラック生命保険株式会社代表取締役,髙島宗一郎福岡市長チャールズ・レイクアフラック生命保険株式会社代表取締役,髙島宗一郎福岡市長チャールズ・レイクアフラック生命保険株式会社代表取締役,surname_only,invest-japan/committee,,会長,,1,2022-05-13,2022-05-13
 sasshin/kondan:古賀伸明日本労働組合総連合会,古賀伸明日本労働組合総連合会,古賀伸明日本労働組合総連合会,surname_only,sasshin/kondan,,会長,,1,2012-09-06,2012-09-06
 sasshin/kondan:稲盛和夫京セラ株式会社名誉,稲盛和夫京セラ株式会社名誉,稲盛和夫京セラ株式会社名誉,surname_only,sasshin/kondan,,会長,,1,2012-09-06,2012-09-06
