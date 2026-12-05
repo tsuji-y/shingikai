@@ -1,7 +1,7 @@
 meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendees,page,n_documents,found_by,source
 singi_kinyu/base_tousin#9,singi_kinyu/base_tousin,,9,,2000-12-21,平成12年12月21日,,,,,,6,link,/singi/singi_kinyu/base_tousin.html
-singi_kinyu/base_gijiroku#9,singi_kinyu/base_gijiroku,,9,第9回 平成12年12月21日(木曜),2000-12-21,平成12年12月21日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
-singi_kinyu/base_gijiroku#10,singi_kinyu/base_gijiroku,,10,第10回 平成13年1月29日(月曜),2001-01-29,平成13年1月29日,,,,,,2,heading,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#9,singi_kinyu/base_gijiroku,,9,第9回 平成12年12月21日(木曜),2000-12-21,平成12年12月21日,10:02-11:52,,中央合同庁舎第四号館(4階)共用第1特別会議室 ○ 貝塚会長 それでは、時間がまいりましたので、ただいまから、第9回金融審議会総会を開催いたします。,,,2,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
+singi_kinyu/base_gijiroku#10,singi_kinyu/base_gijiroku,,10,第10回 平成13年1月29日(月曜),2001-01-29,平成13年1月29日,10:00-12:05,○中央省庁再編における金融庁の新たな体制及び審議会統合について / ○新たな金融審議会での審議について / ○BIS規制の見直しについて,中央合同庁舎4号館 共用第1特別会議室,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#11,singi_kinyu/base_gijiroku,,11,第11回 平成14年7月31日(水曜),2002-07-31,平成14年7月31日,16:06-17:55,,中央合同庁舎第四号館(11階)共用第一特別会議室 ○ 貝塚会長 それでは、時間が参りましたので、第11回金融審議会総会を開催させていただきます。,,,5,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#12,singi_kinyu/base_gijiroku,,12,第12回 平成14年9月5日(木曜),2002-09-05,平成14年9月5日,10:00-12:05,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 時間が参りましたので、第12回金融審議会総会・第2回金融分科会合同会合を開催いたします。,,,8,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#13,singi_kinyu/base_gijiroku,,13,第13回 平成14年9月9日(月曜),2002-09-09,平成14年9月9日,15:00-17:10,,中央合同庁舎第四号館(9階)金融庁特別会議室 ○ 貝塚会長 ただいまから、第13回金融審議会総会・第3回金融分科会合同会合を開催させていただきます。,,,13,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
@@ -49,9 +49,9 @@ singi_kinyu/base_gijiroku#54,singi_kinyu/base_gijiroku,,54,第54回 令和7年2�
 singi_kinyu/base_gijiroku#55,singi_kinyu/base_gijiroku,,55,第55回 令和7年6月25日(水曜),2025-06-25,令和7年6月25日,10:00-12:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神作会長 おはようございます。それでは、定刻になりましたので、ただいまから第55回金融審議会総会・第43回金融分科会合同会合を開催いたします。,,,9,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#56,singi_kinyu/base_gijiroku,,56,第56回 令和8年2月3日(火曜),2026-02-03,令和8年2月3日,09:30-11:05,(1)開会 / (2)挨拶 / (3)諮問事項にかかる報告 / (4)討議 / (5)閉会,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式,【委員】 / 神作裕之(会長)、岩下直行、翁百合(オンライン)、加藤貴仁、川口恭弘(オンライン)、河村芳彦、北尾早霧(オンライン)、河野康子(オンライン)、小林いずみ、小原成朗(オンライン)、佐古和恵、野澤康隆、星岳雄、松井智予、山本眞弓 / 【日本銀行】 / 服部企画局審議役 / 【金融庁】 / 伊藤長官、三好金融国際審議官、堀本総合政策局長、今野総合政策局総合政策課長、井上企画市場局長、新発田審議官、八幡審議官、山下参事官、繁本企画市場局総務課長、横山企画市場局信用制度参事官、齊藤企画市場局市場課長、小長谷企画市場局企業開示課長、西沖企画市場局総務課企画調査室長兼保険企画室長、石田監督局長、田部参事官、齋藤証券取引等監視委員会事務局長、野崎公認会計士・監査審査会事務局長 / 【財務省】 / 髙橋大臣官房信用機構課長,,14,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
 singi_kinyu/base_gijiroku#57,singi_kinyu/base_gijiroku,,57,第57回 令和8年8月31日(月曜),2026-08-31,令和8年8月31日,13:00-15:00,,中央合同庁舎第7号館13階 金融庁共用第1特別会議室 及び オンライン形式 ○神作会長 それでは、定刻になりましたので、ただいまから、第57回金融審議会総会・第45回金融分科会の合同会合を開催いたします。,,,7,heading+pdf,/singi/singi_kinyu/base_gijiroku.html
-singi_zidousya/zid_base#12,singi_zidousya/zid_base,,12,第12回 平成13年11月8日,2001-11-08,平成13年11月8日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#116,singi_zidousya/zid_base,,116,第116回 平成13年3月16日,2001-03-16,平成13年3月16日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
-singi_zidousya/zid_base#117,singi_zidousya/zid_base,,117,第117回 平成14年1月17日,2002-01-17,平成14年1月17日,,,,,,2,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#12,singi_zidousya/zid_base,,12,第12回 平成13年11月8日,2001-11-08,平成13年11月8日,,,,,,4,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#116,singi_zidousya/zid_base,,116,第116回 平成13年3月16日,2001-03-16,平成13年3月16日,,,,,,8,heading,/singi/singi_zidousya/zid_base.html
+singi_zidousya/zid_base#117,singi_zidousya/zid_base,,117,第117回 平成14年1月17日,2002-01-17,平成14年1月17日,,,,,,9,heading,/singi/singi_zidousya/zid_base.html
 singi_zidousya/zid_base#118,singi_zidousya/zid_base,,118,第118回 平成15年2月25日,2003-02-25,平成15年2月25日,,,,,,5,heading,/singi/singi_zidousya/zid_base.html
 singi_zidousya/zid_base#119,singi_zidousya/zid_base,,119,第119回 平成16年2月27日,2004-02-27,平成16年2月27日,,,,,,8,heading,/singi/singi_zidousya/zid_base.html
 singi_zidousya/zid_base#120,singi_zidousya/zid_base,,120,第120回 平成17年1月20日,2005-01-20,平成17年1月20日,,,,,,12,heading,/singi/singi_zidousya/zid_base.html
@@ -295,15 +295,15 @@ follow-up#30,follow-up,,30,第30回 令和7年6月2日開催,2025-06-02,令和7�
 singi_trouble#1,singi_trouble,,1,第1回 平成12年9月7日開催分,2000-09-07,平成12年9月7日,,,,,,1,heading,/singi/singi_trouble/index.html
 singi_trouble#2,singi_trouble,,2,第2回 平成12年11月8日開催分,2000-11-08,平成12年11月8日,,,,,,1,heading,/singi/singi_trouble/index.html
 singi_trouble#3,singi_trouble,,3,第3回 平成13年1月16日開催分,2001-01-16,平成13年1月16日,,,,,,4,heading,/singi/singi_trouble/index.html
-singi_trouble#4,singi_trouble,,4,第4回 平成13年4月3日開催分,2001-04-03,平成13年4月3日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#5,singi_trouble,,5,第5回 平成13年5月31日開催分,2001-05-31,平成13年5月31日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#6,singi_trouble,,6,第6回 平成13年8月7日開催分,2001-08-07,平成13年8月7日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#7,singi_trouble,,7,第7回 平成13年10月2日開催分,2001-10-02,平成13年10月2日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#8,singi_trouble,,8,第8回 平成13年11月19日開催分,2001-11-19,平成13年11月19日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#9,singi_trouble,,9,第9回 平成14年1月15日開催分,2002-01-15,平成14年1月15日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#10,singi_trouble,,10,第10回 平成14年2月18日開催分,2002-02-18,平成14年2月18日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#11,singi_trouble,,11,第11回 平成14年3月27日開催分,2002-03-27,平成14年3月27日,,,,,,2,heading,/singi/singi_trouble/index.html
-singi_trouble#12,singi_trouble,,12,第12回 平成14年4月25日開催分,2002-04-25,平成14年4月25日,,,,,,2,heading,/singi/singi_trouble/index.html
+singi_trouble#4,singi_trouble,,4,第4回 平成13年4月3日開催分,2001-04-03,平成13年4月3日,,,,,,6,heading,/singi/singi_trouble/index.html
+singi_trouble#5,singi_trouble,,5,第5回 平成13年5月31日開催分,2001-05-31,平成13年5月31日,,,,,,6,heading,/singi/singi_trouble/index.html
+singi_trouble#6,singi_trouble,,6,第6回 平成13年8月7日開催分,2001-08-07,平成13年8月7日,,,,,,6,heading,/singi/singi_trouble/index.html
+singi_trouble#7,singi_trouble,,7,第7回 平成13年10月2日開催分,2001-10-02,平成13年10月2日,,,,,,4,heading,/singi/singi_trouble/index.html
+singi_trouble#8,singi_trouble,,8,第8回 平成13年11月19日開催分,2001-11-19,平成13年11月19日,,,,,,5,heading,/singi/singi_trouble/index.html
+singi_trouble#9,singi_trouble,,9,第9回 平成14年1月15日開催分,2002-01-15,平成14年1月15日,,,,,,4,heading,/singi/singi_trouble/index.html
+singi_trouble#10,singi_trouble,,10,第10回 平成14年2月18日開催分,2002-02-18,平成14年2月18日,,,,,,3,heading,/singi/singi_trouble/index.html
+singi_trouble#11,singi_trouble,,11,第11回 平成14年3月27日開催分,2002-03-27,平成14年3月27日,,,,,,4,heading,/singi/singi_trouble/index.html
+singi_trouble#12,singi_trouble,,12,第12回 平成14年4月25日開催分,2002-04-25,平成14年4月25日,,,,,,5,heading,/singi/singi_trouble/index.html
 singi_trouble#13,singi_trouble,,13,第13回 平成14年5月23日開催分,2002-05-23,平成14年5月23日,,,,,,4,heading,/singi/singi_trouble/index.html
 singi_trouble#14,singi_trouble,,14,第14回 平成14年6月17日開催分,2002-06-17,平成14年6月17日,,,,,,8,heading,/singi/singi_trouble/index.html
 singi_trouble#15,singi_trouble,,15,第15回 平成14年7月22日開催分,2002-07-22,平成14年7月22日,,,,,,3,heading,/singi/singi_trouble/index.html
@@ -759,13 +759,13 @@ singi_hyoutei/singi_hyoutei#15,singi_hyoutei/singi_hyoutei,,15,第15回 平成17
 singi_zeisei/si_zeisei#1,singi_zeisei/si_zeisei,,1,,2003-10-24,平成15年10月24日,,,,,,1,link,/singi/singi_zeisei/si_zeisei.html
 singi_kikan/singi_kikan#1,singi_kikan/singi_kikan,,1,第1回 平成15年10月16日開催分,2003-10-16,平成15年10月16日,,,,,,1,heading,/singi/singi_kikan/singi_kikan.html
 singi_kikan/singi_kikan#2,singi_kikan/singi_kikan,,2,第2回 平成15年11月12日開催分,2003-11-12,平成15年11月12日,,,,,,1,heading,/singi/singi_kikan/singi_kikan.html
-singi_nihon/si_nihon#1,singi_nihon/si_nihon,,1,第1回 平成13年10月1日開催分,2001-10-01,平成13年10月1日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#2,singi_nihon/si_nihon,,2,第2回 平成13年10月24日開催分,2001-10-24,平成13年10月24日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#3,singi_nihon/si_nihon,,3,第3回 平成13年11月19日開催分,2001-11-19,平成13年11月19日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#4,singi_nihon/si_nihon,,4,第4回 平成13年12月14日開催分,2001-12-14,平成13年12月14日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#5,singi_nihon/si_nihon,,5,第5回 平成14年2月4日開催分,2002-02-04,平成14年2月4日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#6,singi_nihon/si_nihon,,6,第6回 平成14年3月4日開催分,2002-03-04,平成14年3月4日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
-singi_nihon/si_nihon#7,singi_nihon/si_nihon,,7,第7回 平成14年4月3日開催分,2002-04-03,平成14年4月3日,,,,,,1,heading,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#1,singi_nihon/si_nihon,,1,第1回 平成13年10月1日開催分,2001-10-01,平成13年10月1日,18:00-20:15,,中央合同庁舎4号館9F 金融庁特別会議室 ○冒頭、懇話会委員の紹介及び議事運営に関しての説明。 ○蝋山座長の挨拶の後、柳澤金融担当大臣から、懇話会の設置の趣旨及び我が国の金融システムと行政の在り方に関する問題意識を披瀝。主な発言は以下のとおり。,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#2,singi_nihon/si_nihon,,2,第2回 平成13年10月24日開催分,2001-10-24,平成13年10月24日,18:00-20:05,,金融庁特別会議室 ○第2回会合においては、中島 厚志(なかじま あつし)委員から不良債権問題について、川本 裕子(かわもと ゆうこ)委員から銀行の収益力強化の方向性についてのレポートの後、それらを基に自由討議を行った。 ○中島委員によるレポート,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#3,singi_nihon/si_nihon,,3,第3回 平成13年11月19日開催分,2001-11-19,平成13年11月19日,18:00-20:05,,金融庁9F特別会議室 ○第3回会合においては、淵田 康之(ふちた やすゆき)委員、吉野 直行(よしの なおゆき)委員からのレポートの後、それらを基に自由討議を行った。 ○淵田委員によるレポート,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#4,singi_nihon/si_nihon,,4,第4回 平成13年12月14日開催分,2001-12-14,平成13年12月14日,15:00-17:00,,金融庁9F特別会議室 ○第4回会合においては、山上 秀文(やまがみ ひでふみ)委員、川北 英隆(かわきた ひでたか)委員からのレポートの後、それらを基に自由討議を行った。 ○山上委員によるレポート,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#5,singi_nihon/si_nihon,,5,第5回 平成14年2月4日開催分,2002-02-04,平成14年2月4日,18:00-20:05,,金融庁9F特別会議室 ○第5回会合においては、刈屋 武昭(かりや たけあき)委員からのレポート、事務局によるこれまでの議論の整理の後、それらを基に自由討議を行った。 ○刈屋委員によるレポート,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#6,singi_nihon/si_nihon,,6,第6回 平成14年3月4日開催分,2002-03-04,平成14年3月4日,17:30-19:35,,金融庁9F特別会議室 ○第6回会合においては、堺屋 太一(さかいや たいち)委員からのレポート等を基に自由討議を行った。 ○堺屋委員によるレポート,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
+singi_nihon/si_nihon#7,singi_nihon/si_nihon,,7,第7回 平成14年4月3日開催分,2002-04-03,平成14年4月3日,18:00-20:10,,金融庁9F特別会議室 ○第7回会合においては、事務局からの説明を基に自由討議を行った。 ○事務局より「米国における金融サービスへのアクセス方策」として、CRA(地域再投資法)の概要及び米国における預金口座普及のための方策の概要について説明,,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
 singi_nihon/si_nihon#8,singi_nihon/si_nihon,,8,第8回 平成14年5月20日開催分,2002-05-20,平成14年5月20日,16:00-18:05,,金融庁9F特別会議室 ○事務局より、証券市場改革の推移について説明した後、柳澤大臣より、証券市場の現状等についての所感・問題意識について発言。 (柳澤大臣発言の概要は以下のとおり。),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
 singi_nihon/si_nihon#9,singi_nihon/si_nihon,,9,第9回 平成14年6月20日開催分,2002-06-20,平成14年6月20日,18:00-20:05,,金融庁9F特別会議室 ○事務局より将来ビジョンのたたき台についての説明があり、その後自由討議。 (各委員から出された主な意見は以下のとおり),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
 singi_nihon/si_nihon#10,singi_nihon/si_nihon,,10,第10回 平成14年7月3日開催分,2002-07-03,平成14年7月3日,17:00-19:15,,金融庁9F特別会議室 ○事務局より将来ビジョンのたたき台についての説明があり、その後自由討議。今回の会合で全体の構成や基本的な考え方などについては合意が得られたため、今後の調整については座長に一任された。 (各委員から出された主な意見は以下のとおり),,,1,heading+pdf,/singi/singi_nihon/si_nihon.html
