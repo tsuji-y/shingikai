@@ -359,6 +359,117 @@ class LLMTasksAndBuildIntegrationTest(unittest.TestCase):
         self.assertIn("Phase 3 Gemini 抽出評価レポート", report)
         self.assertIn("自動検証通過", report)
 
+    def test_multi_agency_release_text_fallback_doc_type_filter_and_shared_budget(self):
+        import json
+        from mod.llm import run as llm_run
+
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            cfg = json.loads((REPO / "agencies.json").read_text(encoding="utf-8"))
+            (tmp / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+
+            # digital: テキスト原本はローカルに無く release_url 経由で取得する構成（mod 以外の実運用と同一）
+            d_data = tmp / "data" / "digital"
+            d_data.mkdir(parents=True)
+            u_min = "https://www.digital.go.jp/assets/gijiroku.pdf"
+            u_mat = "https://www.digital.go.jp/assets/shiryo.pdf"
+            build_db.write_csv(d_data / "councils.csv", build_db.COUNCIL_FIELDS, [{
+                "council_id": "ai", "section": "", "name": "AI会議",
+                "link": "/councils/ai", "note": "", "first_seen": "2026-12-01T00:00:00+00:00",
+            }])
+            build_db.write_csv(d_data / "documents.csv", build_db.DOCUMENT_FIELDS, [
+                {
+                    "council_id": "ai", "meeting_id": "ai#1", "section": "",
+                    "title": "第1回議事録", "doc_type": "議事録", "url": u_min,
+                    "host": "www.digital.go.jp", "format": "pdf",
+                    "text": "data/digital/text/assets/gijiroku.txt", "pages": "2", "chars": "120",
+                    "source": "/councils/ai", "doc_key": build_db.doc_key(u_min),
+                },
+                {
+                    "council_id": "ai", "meeting_id": "ai#1", "section": "",
+                    "title": "資料1", "doc_type": "資料", "url": u_mat,
+                    "host": "www.digital.go.jp", "format": "pdf",
+                    "text": "data/digital/text/assets/shiryo.txt", "pages": "5", "chars": "300",
+                    "source": "/councils/ai", "doc_key": build_db.doc_key(u_mat),
+                },
+            ])
+            build_db.write_csv(d_data / "texts.csv", ["url", "text", "pages", "chars", "sha256", "note", "release_url"], [
+                {
+                    "url": u_min, "text": "data/digital/text/assets/gijiroku.txt",
+                    "pages": "2", "chars": "120", "sha256": "h1", "note": "",
+                    "release_url": "https://github.com/tsuji-y/shingikai/releases/download/digital-texts-2026-12/b.tar.gz#assets/gijiroku.txt",
+                },
+                {
+                    "url": u_mat, "text": "data/digital/text/assets/shiryo.txt",
+                    "pages": "5", "chars": "300", "sha256": "h2", "note": "",
+                    "release_url": "https://github.com/tsuji-y/shingikai/releases/download/digital-texts-2026-12/b.tar.gz#assets/shiryo.txt",
+                },
+            ])
+            build_db.write_csv(d_data / "attendance.csv", build_db.ATTENDANCE_FIELDS, [{
+                "meeting_id": "ai#1", "council_id": "ai", "group": "委員", "seq": "1",
+                "name_raw": "山田太郎", "surname": "山田", "role": "",
+                "person_id": "山田太郎", "person_basis": "full_name", "source": u_min,
+            }])
+            build_db.write_csv(d_data / "events.csv", [
+                "detected_at", "event_type", "council_id", "meeting_id", "target_key", "before", "after", "source",
+            ], [
+                {
+                    "detected_at": "2026-12-05T01:00:00+00:00", "event_type": "document_added",
+                    "council_id": "ai", "meeting_id": "ai#1", "target_key": build_db.doc_key(u_min),
+                    "before": "", "after": "第1回議事録", "source": "/councils/ai",
+                },
+                {
+                    "detected_at": "2026-12-05T01:00:00+00:00", "event_type": "document_added",
+                    "council_id": "ai", "meeting_id": "ai#1", "target_key": build_db.doc_key(u_mat),
+                    "before": "", "after": "資料1", "source": "/councils/ai",
+                },
+            ])
+
+            # cfa: 古いイベントのみ → --events-since で丸ごとスキップされるべき
+            c_data = tmp / "data" / "cfa"
+            c_data.mkdir(parents=True)
+            build_db.write_csv(c_data / "documents.csv", build_db.DOCUMENT_FIELDS, [])
+            build_db.write_csv(c_data / "events.csv", [
+                "detected_at", "event_type", "council_id", "meeting_id", "target_key", "before", "after", "source",
+            ], [{
+                "detected_at": "2026-11-01T00:00:00+00:00", "event_type": "document_added",
+                "council_id": "x", "meeting_id": "x#1", "target_key": "k", "before": "", "after": "", "source": "",
+            }])
+
+            loader_calls = []
+
+            def fake_loader(text_rel, rel_url):
+                loader_calls.append(rel_url)
+                return "令和8年12月5日 AI会議 第1回議事録。生成AIの安全性評価枠組みと最新動向について議論した。"
+
+            class FakeClient:
+                model = "gemini-3.5-flash-lite"
+
+                def generate_json(self, prompt, content):
+                    return {"summary": "AI安全性評価枠組みを議論した。", "key_points": ["安全性評価"]}
+
+                def generate_text(self, prompt, content):
+                    return "デジタル庁 AI会議の議事録が追加されました。"
+
+            resolved = llm_run.resolve_agency_ids("all", repo=tmp)
+            self.assertEqual(resolved, ["digital", "cfa"])
+
+            budget, reviews = llm_run.run_for_agencies(
+                FakeClient(), resolved, repo=tmp, task="all",
+                max_llm_calls=10, doc_types={"議事録", "議事要旨", "報告書"},
+                events_since="2026-12-05T00:00:00+00:00", text_loader=fake_loader,
+            )
+            # 議事録 1 件（Release 経由で読込）＋検討メモ 1 件 = 計 2 呼び出し（資料1 は doc_types で除外、cfa は対象外）
+            self.assertEqual(budget.used, 2)
+            self.assertEqual(len(loader_calls), 1)
+            self.assertIn("digital-texts-2026-12", loader_calls[0])
+            with (d_data / "summaries.csv").open(encoding="utf-8") as f:
+                srows = list(csv.DictReader(f))
+            self.assertEqual(len(srows), 1)
+            self.assertEqual(srows[0]["url"], u_min)
+            self.assertEqual(len(reviews), 1)
+            self.assertIn("[digital] デジタル庁", reviews[0])
+
 
 if __name__ == "__main__":
     unittest.main()

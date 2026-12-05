@@ -21,6 +21,7 @@ import make_check_sheet  # noqa: E402
 
 from .client import GeminiClient, LLMError, QuotaExhaustedError
 from .config import DATA, DEFAULT_MODEL, REPO, load_prompt
+from .tasks import _load_source_text
 from .validate import compact_nfkc, validate_minutes_extraction
 
 
@@ -61,6 +62,10 @@ def evaluate(client: Any, *, n: int = 30, seed: int = 20261119,
     for a in _read_csv(data_dir / "attendance.csv"):
         attendance_by_mid.setdefault(a["meeting_id"], []).append(a)
     texts_by_url = {d["url"]: d["text"] for d in _read_csv(data_dir / "documents.csv") if d.get("text")}
+    texts_meta = (
+        {r["url"]: r for r in _read_csv(data_dir / "texts.csv")}
+        if (data_dir / "texts.csv").exists() else {}
+    )
 
     candidates = [
         m for m in meetings
@@ -75,10 +80,11 @@ def evaluate(client: Any, *, n: int = 30, seed: int = 20261119,
         mid = m["meeting_id"]
         att_rows = attendance_by_mid[mid]
         source = att_rows[0]["source"]
-        text_rel = texts_by_url.get(source, "")
-        if not text_rel or not (repo / text_rel).exists():
+        trow = texts_meta.get(source, {})
+        text_rel = texts_by_url.get(source, "") or trow.get("text", "")
+        source_text = _load_source_text(text_rel, trow.get("release_url", ""), repo=repo)
+        if not source_text:
             continue
-        source_text = (repo / text_rel).read_text(encoding="utf-8")
         t0 = time.monotonic()
         try:
             payload = client.generate_json(prompt_text, source_text[:12_000])

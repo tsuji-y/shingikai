@@ -184,6 +184,65 @@ class MultiAgencyConfigAndParsingTest(unittest.TestCase):
         b = b'<html><body><h1>MOF</h1><script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=abc&cb=999" async></script></body></html>'
         self.assertEqual(ingest_pages.content_hash(a), ingest_pages.content_hash(b))
 
+    def test_plain_text_meeting_headers_and_inline_page_metadata(self):
+        # mlit / fsa / npa 型のリンクなしテキスト回次見出しと、後続の行内会議・過去リンク分離を検証
+        councils = build_db.Councils([{
+            "council_id": "s501", "section": "", "name": "小笠原諸島振興開発審議会",
+            "link": "/policy/shingikai/s501.html", "note": "", "first_seen": "",
+        }])
+        html_index = (
+            "<html><body><h1>小笠原諸島振興開発審議会</h1><h3>開催状況</h3>"
+            "<p>第105回小笠原諸島振興開発審議会（2026年7月17日）</p>"
+            "<p><a href='/policy/shingikai/content/105.pdf'>議事録（PDF形式）</a></p>"
+            "<p>第104回小笠原諸島振興開発審議会（2025年7月10日）</p>"
+            "<p><a href='/policy/shingikai/content/104.pdf'>議事録（PDF形式）</a></p>"
+            "<p>第103回小笠原諸島振興開発審議会（2024年10月10日） <a href='/policy/shingikai/content/103.pdf'>議事録</a></p>"
+            "<p><a href='/policy/shingikai/s501_past.html'>過去の開催状況</a></p>"
+            "</body></html>"
+        )
+        html_detail = (
+            "<html><body><h1>「テスト研究会」（第2回）議事次第</h1>"
+            "<p>日時：令和8年11月2日（月）10時00分～12時00分</p>"
+            "<p>場所：中央合同庁舎第7号館 12階 共用第2特別会議室</p>"
+            "<p><a href='/policy/shingikai/content/d2.pdf'>事務局資料</a></p>"
+            "</body></html>"
+        )
+        b = build_db.Builder(
+            councils,
+            {"/policy/shingikai/s501.html", "/policy/shingikai/s501_past.html", "/policy/shingikai/s501_d2.html"},
+            base_url="https://www.mlit.go.jp",
+            hosts=("www.mlit.go.jp",),
+        )
+        b.page("/policy/shingikai/s501.html", pages.parse(html_index, "/policy/shingikai/s501.html", base_url="https://www.mlit.go.jp"))
+        b.page("/policy/shingikai/s501_d2.html", pages.parse(html_detail, "/policy/shingikai/s501_d2.html", base_url="https://www.mlit.go.jp"))
+        build_db.finish(b)
+
+        by_id = {m["meeting_id"]: m for m in b.meetings}
+        self.assertEqual(by_id["s501#105"]["date"], "2026-07-17")
+        self.assertEqual(by_id["s501#104"]["date"], "2025-07-10")
+        self.assertEqual(by_id["s501#103"]["date"], "2024-10-10")
+        self.assertEqual(by_id["s501#103"]["page"], "")  # 過去の開催状況リンクが page として誤結合されない
+        self.assertEqual(by_id["s501#2"]["date"], "2026-11-02")
+        self.assertEqual(by_id["s501#2"]["time"], "10:00-12:00")
+        self.assertIn("中央合同庁舎第7号館", by_id["s501#2"]["place"])
+        doc_mids = {d["url"].rsplit("/", 1)[-1]: d["meeting_id"] for d in b.documents}
+        self.assertEqual(doc_mids["105.pdf"], "s501#105")
+        self.assertEqual(doc_mids["104.pdf"], "s501#104")
+        self.assertEqual(doc_mids["103.pdf"], "s501#103")
+        self.assertEqual(doc_mids["d2.pdf"], "s501#2")
+
+    def test_make_check_sheet_supports_multi_agency_and_non_mod(self):
+        import make_check_sheet
+
+        md, n_chosen, n_cands, n_councils = make_check_sheet.build_sheet(
+            agency_spec="digital,npa", per_agency=1, seed=20261119, fetch_releases=False,
+        )
+        self.assertEqual(n_chosen, 2)
+        self.assertGreater(n_cands, 50)
+        self.assertEqual(n_councils, 2)
+        self.assertIn("[digital]", md)
+        self.assertIn("[npa]", md)
+
 
 if __name__ == "__main__":
     unittest.main()

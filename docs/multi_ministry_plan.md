@@ -183,3 +183,21 @@ flowchart LR
 2. **パイロット 5 機関（`digital`, `cfa`, `cas`, `cao`, `maff`）の初期 PDF 取得の範囲**:
    - HTML（会議体一覧・名簿・開催回・資料リンク一覧 `documents.csv`）はパイロット全件を取得し、PDF 本文抽出・Release 保管はまず「議事要旨・議事録・名簿（または直近年度分）」を優先して取得するか、最初から配布資料も含めて全件取得するか。
 3. **着手承認**: 上記の **Stage 1（多省庁共通基盤化）→ Stage 2A（デジタル庁・こども家庭庁）** から実装を開始してよいか。
+
+---
+
+## 6. 区分 C（4 機関）のローカル疎通実測と取得方式検討（2026-12-05 追記）
+
+全 16 機関のバックフィル完走後、対象外としていた区分 C の 4 機関（経産省・外務省・公取委・総務省）について、国内ローカル Mac から本リポジトリ既定の自己申告 User-Agent（`rss-poller/1.0`）で `robots.txt` と一覧ページを 1 件ずつ疎通実測した。
+
+| 機関 ID | 機関名 | 実測 URL | `robots.txt` | 一覧ページ応答 | サーバ / CDN |
+|---|---|---|---|---|---|
+| `meti` | 経済産業省 | `https://www.meti.go.jp/committee/index.html` | `403` | `403` (0B) | `AmazonS3` / CloudFront WAF |
+| `mofa` | 外務省 | `https://www.mofa.go.jp/mofaj/annai/shingikai/index.html` | `403` | `403` (0B) | `AkamaiGHost` |
+| `jftc` | 公正取引委員会 | `https://www.jftc.go.jp/info/konwakai/` | `403` | `403` (0B) | `AkamaiGHost` |
+| `soumu` | 総務省 | `https://www.soumu.go.jp/main_sosiki/singi.html` | `200` (`ia_archiver` 禁止) | `502` (0B) | `openresty` |
+
+### 結論と運用方針
+- 4 機関とも**海外クラウド IP だけでなく国内ローカル Mac からの Python クライアント（`rss-poller/1.0`）に対しても 403 / 502 を返す**ことを確認した。
+- 本リポジトリの方針（UA 偽装・ステルス化・ボット検証突破を行わない）に従い、**Python スクリプトによる自動定期巡回（セルフホストランナー・`launchd` バッチを含む）は区分 C には適用しない**。
+- 今後いずれかの会議体を取り込みたい場合は、防衛省で整備済みの **実ブラウザ手動取得経路（`mod/fetch_in_browser.js` ＋ `mod/ingest_pages.py`）** で閲覧中ページを束ねて取り込む方式に限定する。

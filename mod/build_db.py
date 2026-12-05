@@ -539,30 +539,58 @@ class Builder:
                         sections.setdefault(skey, []).append(flat(b.text))
                     elif re.search(r"^(概要|開催情報|開催概要)$", _LEAD_NUMBERING.sub("", section).strip()):
                         overview_lines.append(b.text)
-                elif is_index and self.base_url != pages.BASE and not b.links:
-                    m_kv = re.match(r"^([^：:\s]{2,15})[：:]\s*(.+)$", flat(b.text))
-                    if m_kv and PROFILE_KEY.search(m_kv.group(1)) and not is_date_only(m_kv.group(1)):
-                        self.profiles.append({
-                            "council_id": cid,
-                            "key": m_kv.group(1),
-                            "value": m_kv.group(2),
-                            "source": url,
-                        })
-                    elif (
-                        re.search(r"(?:^|の)(?:概要|趣旨|目的|開催について)$", _LEAD_NUMBERING.sub("", section).strip())
-                        and len(b.text) >= 15
+                    elif self.base_url != pages.BASE and not b.links and re.match(
+                        r"^(?:開催)?(?:日時|日|場所|会場|議題|出席者)[：:]", nfkc(b.text).lstrip("・●◯○■□◇▶▷◆ ")
                     ):
-                        self.profiles.append({
-                            "council_id": cid,
-                            "key": section or "概要",
-                            "value": flat(b.text),
-                            "source": url,
-                        })
+                        overview_lines.append(b.text)
+                elif self.base_url != pages.BASE and not b.links:
+                    clean_t = nfkc(b.text).lstrip("・●◯○■□◇▶▷◆★☆※-－ ")
+                    if "\n" not in clean_t and len(clean_t) <= 80 and "。" not in clean_t and _KAI.match(clean_t):
+                        t_num = parse_number(clean_t)
+                        t_date, t_raw = parse_date(clean_t)
+                        if t_num is not None and t_date:
+                            m = self.meeting(
+                                cid, body, t_num, t_date, url, "heading",
+                                date_raw=t_raw, label=clean_t,
+                            )
+                            heading_meeting = (m, 99)
+                            continue
+                    if is_index:
+                        m_kv = re.match(r"^([^：:\s]{2,15})[：:]\s*(.+)$", flat(b.text))
+                        if m_kv and PROFILE_KEY.search(m_kv.group(1)) and not is_date_only(m_kv.group(1)):
+                            self.profiles.append({
+                                "council_id": cid,
+                                "key": m_kv.group(1),
+                                "value": m_kv.group(2),
+                                "source": url,
+                            })
+                        elif (
+                            re.search(r"(?:^|の)(?:概要|趣旨|目的|開催について)$", _LEAD_NUMBERING.sub("", section).strip())
+                            and len(b.text) >= 15
+                        ):
+                            self.profiles.append({
+                                "council_id": cid,
+                                "key": section or "概要",
+                                "value": flat(b.text),
+                                "source": url,
+                            })
+                if heading_meeting and heading_meeting[1] == 99 and b.links:
+                    clean_l = nfkc(b.text).lstrip("・●◯○■□◇▶▷◆★☆※-－ ")
+                    if (
+                        re.match(r"^(?:過去の|過去分|一覧$)", clean_l)
+                        or _KAI.match(clean_l)
+                        or leading_date(clean_l)[0]
+                    ):
+                        heading_meeting = None
+                        context = page_meeting
                 for ln in b.links:
                     self.link(cid, body, context, section, ln, url, near=b.text)
                 continue
 
             # --- 表の行 ---
+            if heading_meeting and heading_meeting[1] == 99:
+                heading_meeting = None
+                context = page_meeting
             if all(c.header for c in b.cells) and len(b.cells) >= 2:
                 heads = [flat(c.text) for c in b.cells]
                 tables[b.table] = (table_kind(heads), column_roles(heads), heads)
@@ -1014,7 +1042,10 @@ def _apply_pdf_rosters(b: Builder, texts: dict[str, str], repo: Path, *,
         cid = d["council_id"]
         if cid in councils_with_members:
             continue
-        if d["doc_type"] != "名簿" or d["doc_key"] not in texts:
+        if (
+            d["doc_type"] != "名簿"
+            and not (cache is not None and d["doc_key"] in (cache.get("rosters") or {}))
+        ) or d["doc_key"] not in texts:
             continue
         dk = d["doc_key"]
         sha = extracted.get(dk, {}).get("sha256", "")

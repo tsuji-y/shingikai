@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import build_db  # noqa: E402
 import extract_text  # noqa: E402
 import fetch_files  # noqa: E402
+import fetch_text  # noqa: E402
 
 from .client import LLMError, QuotaExhaustedError
 from .config import (
@@ -93,6 +94,25 @@ def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+def _load_source_text(text_rel: str, release_url: str, *,
+                      repo: Path = REPO, text_loader=None) -> str | None:
+    """ローカル抽出テキストを優先し、Release 退避済み（mod 以外）ならアーカイブから取得する。"""
+    if text_rel:
+        local = repo / text_rel
+        if local.is_file():
+            return local.read_text(encoding="utf-8")
+    if release_url:
+        try:
+            if text_loader is not None:
+                return text_loader(text_rel, release_url)
+            return fetch_text.fetch_text(
+                text_path=text_rel, text_release_url=release_url, repo=repo,
+            )
+        except Exception:
+            return None
+    return None
+
+
 def _is_image_pdf_row(row: dict[str, str]) -> bool:
     note = row.get("note", "")
     if "画像の PDF" in note:
@@ -108,9 +128,10 @@ def _is_image_pdf_row(row: dict[str, str]) -> bool:
 def ocr_image_pdfs(client: Any, budget: CallBudget, *,
                    repo: Path = REPO, data_dir: Path = DATA, raw_files_dir: Path = RAW_FILES,
                    text_llm_dir: Path = TEXT_LLM_DIR, extractions_csv: Path = LLM_EXTRACTIONS_CSV,
-                   council: str = "", dry_run: bool = False,
+                   council: str = "", target_urls: set[str] | None = None,
+                   backfill: bool = False, dry_run: bool = False,
                    allow_fetch_pdf: bool = True) -> TaskStats:
-    """画像だけの PDF を Gemini で文字起こしし、data/mod/text_llm/ と台帳に記録する。"""
+    """画像だけの PDF を Gemini で文字起こしし、text_llm/ と台帳に記録する。"""
     import time
 
     stats = TaskStats()
@@ -131,6 +152,8 @@ def ocr_image_pdfs(client: Any, budget: CallBudget, *,
         url = tr["url"]
         doc = docs_by_url.get(url, {})
         if council and doc.get("council_id") != council:
+            continue
+        if not backfill and target_urls is not None and url not in target_urls:
             continue
         pdf_sha = tr.get("sha256", "")
         if not pdf_sha or ("ocr", url, pdf_sha) in done_keys:
@@ -225,10 +248,12 @@ def extract_missing_attendance(client: Any, budget: CallBudget, *,
                                repo: Path = REPO, data_dir: Path = DATA,
                                extractions_csv: Path = LLM_EXTRACTIONS_CSV,
                                council: str = "", target_urls: set[str] | None = None,
-                               backfill: bool = False, dry_run: bool = False) -> TaskStats:
+                               backfill: bool = False, dry_run: bool = False,
+                               text_loader=None) -> TaskStats:
     """既存パーサで出席者を読み取れなかった議事要旨・議事録を Gemini で補完する。"""
     stats = TaskStats()
     docs = _read_csv(data_dir / "documents.csv")
+    texts_by_url = {r["url"]: r for r in _read_csv(data_dir / "texts.csv")}
     att_mids = {r["meeting_id"] for r in _read_csv(data_dir / "attendance.csv")}
     ext_rows = _read_csv(extractions_csv)
     done_keys = {(r["task"], r["url"], r["input_sha256"]) for r in ext_rows if r.get("task") == "extract"}
@@ -246,13 +271,14 @@ def extract_missing_attendance(client: Any, budget: CallBudget, *,
         url = d["url"]
         if not backfill and target_urls is not None and url not in target_urls:
             continue
-        text_rel = d.get("text", "")
-        if not text_rel:
+        trow = texts_by_url.get(url, {})
+        text_rel = d.get("text") or trow.get("text", "")
+        rel_url = trow.get("release_url", "")
+        if not text_rel and not rel_url:
             continue
-        text_file = repo / text_rel
-        if not text_file.exists():
+        source_text = _load_source_text(text_rel, rel_url, repo=repo, text_loader=text_loader)
+        if not source_text:
             continue
-        source_text = text_file.read_text(encoding="utf-8")
         if sum(1 for ch in source_text if not ch.isspace()) < 30:
             continue
         input_sha = _text_sha256(source_text)
@@ -315,11 +341,13 @@ def summarize_documents(client: Any, budget: CallBudget, *,
                         summaries_csv: Path = SUMMARIES_CSV,
                         extractions_csv: Path = LLM_EXTRACTIONS_CSV,
                         council: str = "", target_urls: set[str] | None = None,
-                        backfill: bool = False, dry_run: bool = False) -> TaskStats:
-    """本文を Gemini で要約し、data/mod/summaries.csv に追記する。
+                        doc_types: set[str] | None = None,
+                        backfill: bool = False, dry_run: bool = False,
+                        text_loader=None) -> TaskStats:
+    """本文を Gemini で要約し、summaries.csv に追記する。
 
     backfill=False かつ target_urls=None のときは、未要約の文書が大量にあっても
-    誤って既存 421 件を自動処理しないよう対象外とする（既存分は --backfill で明示指定する）。
+    誤って既存分を自動処理しないよう対象外とする（既存分は --backfill で明示指定する）。
     """
     stats = TaskStats()
     if not backfill and target_urls is None:
@@ -345,22 +373,27 @@ def summarize_documents(client: Any, budget: CallBudget, *,
             continue
         if council and d.get("council_id") != council:
             continue
+        if doc_types and d.get("doc_type") not in doc_types:
+            continue
         if not backfill and target_urls is not None and url not in target_urls:
             continue
-        text_rel = ocr_by_url.get(url) or d.get("text") or texts_by_url.get(url, {}).get("text", "")
-        if not text_rel:
+        trow = texts_by_url.get(url, {})
+        text_rel = ocr_by_url.get(url) or d.get("text") or trow.get("text", "")
+        rel_url = trow.get("release_url", "")
+        if not text_rel and not rel_url:
             continue
         seen_urls.add(url)
-        candidates.append({**d, "_text_rel": text_rel})
+        candidates.append({**d, "_text_rel": text_rel, "_release_url": rel_url})
 
     candidates.sort(key=lambda d: (d.get("doc_type") not in extract_text.FIRST, d["council_id"], d["url"]))
 
     for d in candidates:
         url = d["url"]
-        text_file = repo / d["_text_rel"]
-        if not text_file.exists():
+        source_text = _load_source_text(
+            d["_text_rel"], d["_release_url"], repo=repo, text_loader=text_loader,
+        )
+        if not source_text:
             continue
-        source_text = text_file.read_text(encoding="utf-8")
         if sum(1 for ch in source_text if not ch.isspace()) < 30:
             stats.skipped += 1
             continue
@@ -423,19 +456,21 @@ def summarize_documents(client: Any, budget: CallBudget, *,
 
 
 def review_changes(client: Any, budget: CallBudget, events_rows: list[dict[str, str]], *,
-                   summaries_csv: Path = SUMMARIES_CSV, dry_run: bool = False) -> str:
+                   summaries_csv: Path = SUMMARIES_CSV, dry_run: bool = False,
+                   agency_label: str = "") -> str:
     """変更イベントがある日だけ検討メモ（Markdown）を生成する。表には入れない。"""
     if not events_rows:
         return ""
     if not budget.consume():
         return ""
     if dry_run:
-        return "（dry-run: 検討メモの生成をスキップ）\n"
+        prefix = f"## {agency_label}\n\n" if agency_label else ""
+        return f"{prefix}（dry-run: 検討メモの生成をスキップ）\n"
 
     prompt_ver, prompt_text = load_prompt("review")
     sum_by_dk = {r.get("doc_key", ""): r for r in _read_csv(summaries_csv)}
 
-    lines = ["## 更新イベント"]
+    lines = ([f"# 対象省庁: {agency_label}", ""] if agency_label else []) + ["## 更新イベント"]
     for ev in events_rows[:100]:
         lines.append(
             f"- [{ev['event_type']}] council={ev['council_id']} meeting={ev['meeting_id']} "
@@ -451,5 +486,6 @@ def review_changes(client: Any, budget: CallBudget, events_rows: list[dict[str, 
         lines.extend(related_summaries[:20])
 
     memo = client.generate_text(prompt_text, "\n".join(lines)).strip()
+    heading = f"## {agency_label}\n\n" if agency_label else ""
     footer = f"\n\n---\n*この検討メモは Gemini（`{client.model}` / `{prompt_ver}`）による機械生成です。*"
-    return memo + footer + "\n"
+    return heading + memo + footer + "\n"

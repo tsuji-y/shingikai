@@ -389,24 +389,32 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUN_STARTED: ${{ needs.plan.outputs.started }}
           ISSUE_NUM: ${{ steps.notify.outputs.issue_number }}
+          TARGET_AGENCY: ${{ inputs.agency || 'all' }}
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then
             echo "GEMINI_API_KEY is not set; skipping Gemini step."
             exit 0
           fi
           pip install -r requirements-llm.txt
-          LLM_ARGS=(--task all --events-since "$RUN_STARTED" --max-llm-calls 20 --review-out /tmp/review_memo.md)
+          LLM_ARGS=(
+            --agency "$TARGET_AGENCY"
+            --task all
+            --events-since "$RUN_STARTED"
+            --doc-types "議事録,議事要旨,報告書"
+            --max-llm-calls 30
+            --review-out /tmp/review_memo.md
+          )
           if [ -n "${{ inputs.council }}" ]; then
             LLM_ARGS+=(--council "${{ inputs.council }}")
           fi
           python3 -m mod.llm.run "${LLM_ARGS[@]}"
 
-          if ! git diff --quiet -- data/mod/ ':(exclude)data/mod/rss_items.csv' || \
-             [ -n "$(git ls-files --others --exclude-standard -- data/mod/)" ]; then
+          if ! git diff --quiet -- data/ ':(exclude)data/*/rss_items.csv' || \
+             [ -n "$(git ls-files --others --exclude-standard -- data/ ':(exclude)data/*/rss_items.csv')" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/mod/
-            git reset -- data/mod/rss_items.csv || true
+            git add data/
+            git reset -- 'data/*/rss_items.csv' || true
             if ! git diff --cached --quiet; then
               git commit -m "Update Gemini summaries and extractions ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
               git pull --rebase

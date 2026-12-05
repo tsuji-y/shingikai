@@ -1,10 +1,12 @@
-name: Connectivity Check (Phase 0)
+name: Connectivity Check (Phase 0 / Manual)
 
 on:
   workflow_dispatch:
-  schedule:
-    # 07:17 JST (22:17 UTC) — 毎時 0 分を避ける
-    - cron: "17 22 * * *"
+    inputs:
+      agency:
+        description: "疎通確認する省庁 ID（既定: mod、all で全 16 省庁）"
+        required: false
+        default: "mod"
 
 permissions:
   contents: read
@@ -28,6 +30,6 @@ jobs:
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
 
-      - name: Probe www.mod.go.jp (HTML, PDF, RSS)
+      - name: Probe target agency (HTML, PDF, RSS)
         run: |
-          python3 mod/check_access.py --markdown | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 mod/check_access.py --agency "${{ inputs.agency || 'mod' }}" --markdown | tee -a "$GITHUB_STEP_SUMMARY"

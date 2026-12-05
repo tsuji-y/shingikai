@@ -23,6 +23,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import build_db  # noqa: E402
+import build_index  # noqa: E402
+import cross_agency  # noqa: E402
 import events  # noqa: E402
 import update  # noqa: E402
 
@@ -66,17 +68,125 @@ def _urls_from_events(ev_rows: list[dict[str, str]], documents_csv: Path) -> set
     return urls
 
 
+def resolve_agency_ids(spec: str, *, repo: Path = REPO) -> list[str]:
+    """--agency 指定（単一・カンマ区切り・all）を処理対象の省庁 ID リストに展開する。"""
+    import agencies
+
+    raw = (spec or "mod").strip()
+    if raw == "all":
+        cfg_path = repo / "agencies.json" if (repo / "agencies.json").exists() else agencies.AGENCIES_JSON
+        return [
+            aid for aid in agencies.load_agencies(cfg_path, repo=repo)
+            if (repo / "data" / aid / "documents.csv").exists()
+        ]
+    return [a.strip() for a in raw.split(",") if a.strip()]
+
+
+def run_for_agencies(client: Any, agency_ids: list[str], *,
+                     repo: Path = REPO, task: str = "all",
+                     max_llm_calls: int = DEFAULT_MAX_CALLS,
+                     council: str = "", doc_types: set[str] | None = None,
+                     events_since: str = "", backfill: bool = False,
+                     dry_run: bool = False, text_loader=None) -> tuple[CallBudget, list[str]]:
+    """指定された 1 つ以上の省庁に対して Phase 3（Gemini）処理を実行する。"""
+    import agencies
+
+    budget = CallBudget(limit=max_llm_calls)
+    multi = len(agency_ids) > 1
+    review_sections: list[str] = []
+    any_rebuilt = False
+
+    cfg_path = repo / "agencies.json" if (repo / "agencies.json").exists() else agencies.AGENCIES_JSON
+    for aid in agency_ids:
+        if budget.remaining() <= 0:
+            break
+        ag = agencies.get_agency(aid, path=cfg_path, repo=repo)
+        data_dir = ag.data_dir
+        if not (data_dir / "documents.csv").exists():
+            continue
+        raw_files_dir = ag.raw_files_dir
+        text_llm_dir = data_dir / "text_llm"
+        extractions_csv = data_dir / "llm_extractions.csv"
+        summaries_csv = data_dir / "summaries.csv"
+
+        ev_rows = _recent_events(data_dir / "events.csv", events_since)
+        if multi and not backfill and events_since and not ev_rows:
+            continue
+        target_urls = _urls_from_events(ev_rows, data_dir / "documents.csv") if not backfill else None
+
+        if task in ("all", "ocr"):
+            st = ocr_image_pdfs(
+                client, budget, repo=repo, data_dir=data_dir, raw_files_dir=raw_files_dir,
+                text_llm_dir=text_llm_dir, extractions_csv=extractions_csv,
+                council=council, target_urls=target_urls, backfill=backfill, dry_run=dry_run,
+            )
+            if not multi or st.processed or st.errors:
+                print(f"[{ag.agency_id}][ocr] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
+            for err in st.errors:
+                print(f"  {err}", file=sys.stderr)
+
+        extracted_accepted = 0
+        if task in ("all", "extract"):
+            st = extract_missing_attendance(
+                client, budget, repo=repo, data_dir=data_dir, extractions_csv=extractions_csv,
+                council=council, target_urls=target_urls,
+                backfill=backfill, dry_run=dry_run, text_loader=text_loader,
+            )
+            extracted_accepted = st.accepted
+            if not multi or st.processed or st.errors:
+                print(f"[{ag.agency_id}][extract] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
+            for err in st.errors:
+                print(f"  {err}", file=sys.stderr)
+
+        if extracted_accepted > 0 and not dry_run:
+            built = build_db.build(
+                ag.councils_csv, ag.pages_manifest, ag.raw_pages_dir, data_dir / "texts.csv",
+                repo=repo, base_url=ag.base_url, hosts=ag.hosts, write_cache=True,
+            )
+            update._write_built_tables(built, data_dir)
+            build_index.build_agency_index(ag, write=True)
+            any_rebuilt = True
+            print(f"[{ag.agency_id}][build_db] 検証済み LLM 抽出 {extracted_accepted} 件を本体表へ反映")
+
+        if task in ("all", "summarize"):
+            st = summarize_documents(
+                client, budget, repo=repo, data_dir=data_dir, summaries_csv=summaries_csv,
+                extractions_csv=extractions_csv, council=council, target_urls=target_urls,
+                doc_types=doc_types, backfill=backfill, dry_run=dry_run, text_loader=text_loader,
+            )
+            if not multi or st.processed or st.errors:
+                print(f"[{ag.agency_id}][summarize] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
+            for err in st.errors:
+                print(f"  {err}", file=sys.stderr)
+
+        if task in ("all", "review") and ev_rows:
+            label = f"[{ag.agency_id}] {ag.name}" if multi else ""
+            memo = review_changes(
+                client, budget, ev_rows, summaries_csv=summaries_csv,
+                dry_run=dry_run, agency_label=label,
+            )
+            if memo:
+                review_sections.append(memo.rstrip())
+
+    if any_rebuilt and not dry_run:
+        cross_agency.build_cross_tables(repo=repo, write=True)
+
+    return budget, review_sections
+
+
 def main() -> int:
     import agencies
 
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--agency", default="mod", help="対象の省庁 ID（既定: mod）")
+    ap.add_argument("--agency", default="mod", help="対象の省庁 ID（カンマ区切りまたは all 可。既定: mod）")
     ap.add_argument("--task", choices=("all", "ocr", "extract", "summarize", "review", "evaluate"),
                     default="all", help="実行するタスク")
     ap.add_argument("--model", default=DEFAULT_MODEL, help="使用する Gemini モデル")
     ap.add_argument("--max-llm-calls", type=int, default=DEFAULT_MAX_CALLS,
                     help="1 回の実行での API 呼び出し上限（既定 20）")
     ap.add_argument("--council", default="", help="対象の会議体 ID を絞る")
+    ap.add_argument("--doc-types", default="",
+                    help="要約対象の資料種別（カンマ区切り。例: 議事録,議事要旨,報告書。空なら全種別）")
     ap.add_argument("--backfill", action="store_true",
                     help="既存の未処理本文も対象に含める")
     ap.add_argument("--events-since", default="",
@@ -88,14 +198,11 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="API 呼び出しや書き込みを行わない")
     args = ap.parse_args()
 
-    ag = agencies.get_agency(args.agency)
-    data_dir = ag.data_dir
-    raw_files_dir = ag.raw_files_dir
-    text_llm_dir = data_dir / "text_llm"
-    extractions_csv = data_dir / "llm_extractions.csv"
-    summaries_csv = data_dir / "summaries.csv"
+    agency_ids = resolve_agency_ids(args.agency, repo=REPO)
+    doc_types = {t.strip() for t in args.doc_types.split(",") if t.strip()} or None
 
     if args.task == "evaluate":
+        ag = agencies.get_agency(agency_ids[0])
         if args.dry_run:
             print("evaluate（dry-run）: 実行をスキップしました")
             return 0
@@ -108,7 +215,7 @@ def main() -> int:
             client,
             n=min(30, args.max_llm_calls) if args.max_llm_calls < 30 else 30,
             repo=REPO,
-            data_dir=data_dir,
+            data_dir=ag.data_dir,
         )
         report = format_report(items, model=args.model, seed=20261119)
         args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -127,62 +234,24 @@ def main() -> int:
             print(f"エラー: {e}", file=sys.stderr)
             return 1
 
-    budget = CallBudget(limit=args.max_llm_calls)
-    ev_rows = _recent_events(data_dir / "events.csv", args.events_since)
-    target_urls = _urls_from_events(ev_rows, data_dir / "documents.csv") if not args.backfill else None
+    budget, review_sections = run_for_agencies(
+        client, agency_ids, repo=REPO, task=args.task,
+        max_llm_calls=args.max_llm_calls, council=args.council,
+        doc_types=doc_types, events_since=args.events_since,
+        backfill=args.backfill, dry_run=args.dry_run,
+    )
 
-    if args.task in ("all", "ocr"):
-        st = ocr_image_pdfs(
-            client, budget, repo=REPO, data_dir=data_dir, raw_files_dir=raw_files_dir,
-            text_llm_dir=text_llm_dir, extractions_csv=extractions_csv,
-            council=args.council, dry_run=args.dry_run,
-        )
-        print(f"[{ag.agency_id}][ocr] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
-        for err in st.errors:
-            print(f"  {err}", file=sys.stderr)
+    if review_sections:
+        combined = "\n\n".join(review_sections) + "\n"
+        if args.review_out:
+            args.review_out.parent.mkdir(parents=True, exist_ok=True)
+            args.review_out.write_text(combined, encoding="utf-8", newline="\n")
+            print(f"[review] 検討メモ出力: {args.review_out} ({len(review_sections)} 省庁)")
+        else:
+            print(combined)
 
-    extracted_accepted = 0
-    if args.task in ("all", "extract"):
-        st = extract_missing_attendance(
-            client, budget, repo=REPO, data_dir=data_dir, extractions_csv=extractions_csv,
-            council=args.council, target_urls=target_urls,
-            backfill=args.backfill, dry_run=args.dry_run,
-        )
-        extracted_accepted = st.accepted
-        print(f"[{ag.agency_id}][extract] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
-        for err in st.errors:
-            print(f"  {err}", file=sys.stderr)
-
-    if extracted_accepted > 0 and not args.dry_run:
-        # 検証を通過した抽出結果を既存の規則で本体表へ反映（ID は既存規則で付与）
-        built = build_db.build(
-            ag.councils_csv, ag.pages_manifest, ag.raw_pages_dir, data_dir / "texts.csv",
-            repo=REPO, base_url=ag.base_url, hosts=ag.hosts,
-        )
-        update._write_built_tables(built, data_dir)
-        print(f"[{ag.agency_id}][build_db] 検証済み LLM 抽出 {extracted_accepted} 件を本体表へ反映")
-
-    if args.task in ("all", "summarize"):
-        st = summarize_documents(
-            client, budget, repo=REPO, data_dir=data_dir, summaries_csv=summaries_csv,
-            council=args.council, target_urls=target_urls,
-            backfill=args.backfill, dry_run=args.dry_run,
-        )
-        print(f"[{ag.agency_id}][summarize] 処理 {st.processed} / 採用 {st.accepted} / 却下 {st.rejected} / スキップ {st.skipped}")
-        for err in st.errors:
-            print(f"  {err}", file=sys.stderr)
-
-    if args.task in ("all", "review") and ev_rows:
-        memo = review_changes(client, budget, ev_rows, summaries_csv=summaries_csv, dry_run=args.dry_run)
-        if memo:
-            if args.review_out:
-                args.review_out.parent.mkdir(parents=True, exist_ok=True)
-                args.review_out.write_text(memo, encoding="utf-8", newline="\n")
-                print(f"[{ag.agency_id}][review] 検討メモ出力: {args.review_out}")
-            else:
-                print(memo)
-
-    print(f"[{ag.agency_id}] LLM 呼び出し合計: {budget.used} / {budget.limit}")
+    scope = args.agency if len(agency_ids) > 1 else (agency_ids[0] if agency_ids else "none")
+    print(f"[{scope}] LLM 呼び出し合計: {budget.used} / {budget.limit}")
     return 0
 
 

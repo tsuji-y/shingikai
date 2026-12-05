@@ -4,27 +4,27 @@
 
 ## 現状（16 省庁収録状況）
 
-2026-11-22 時点で、クラウド環境（GitHub Actions 標準ランナー）から安定取得可能な **全 16 省庁**（区分 A 14 省庁・区分 B 2 省庁）の会議体トップページを網羅収録し、計 **1,635 会議体・15,891 会議・41,659 資料・委員名簿 698 行・人物 683 人（うち複数省庁兼任 16 人）**を収録している（最新の省庁別集計は `data/all/agencies.csv`、省庁横断の委員兼任表は `data/all/persons_cross.csv`、防衛省固有の詳細記録は [`docs/agencies/mod.md`](docs/agencies/mod.md) を参照）。
+2026-12-05 時点で、クラウド環境（GitHub Actions 標準ランナー）から安定取得可能な **全 16 省庁**（区分 A 14 省庁・区分 B 2 省庁）の会議体トップページおよび過去分の下位 HTML・全種別 PDF・抽出テキストのバックフィルを完了し、計 **1,643 会議体・22,053 会議・178,318 資料・委員名簿 5,811 行・人物 5,691 人（うち複数省庁兼任 319 人）・下位 HTML 29,183 件・PDF 131,529 件・抽出テキスト 160,707 件**を収録している（最新の省庁別集計は `data/all/agencies.csv`、省庁横断の委員兼任表は `data/all/persons_cross.csv`、防衛省固有の詳細記録は [`docs/agencies/mod.md`](docs/agencies/mod.md) を参照）。
 
-| 省庁 ID | 省庁名 | 区分 | 会議体 (`councils`) | 会議 (`meetings`) | 資料 (`documents`) | 委員 (`members`) | 人物 (`persons`) | 保存 HTML (`pages`) | 抽出 PDF (`pdfs`) |
-|---|---|:---:|---:|---:|---:|---:|---:|---:|---:|
-| `mod` | 防衛省 | A | 67 | 933 | 2,053 | 253 | 257 | 123 | 421 |
-| `digital` | デジタル庁 | A | 69 | 390 | 769 | 67 | 48 | 100 | 17 |
-| `cfa` | こども家庭庁 | A | 92 | 627 | 843 | 132 | 113 | 95 | 14 |
-| `cas` | 内閣官房 | A | 283 | 2,514 | 7,696 | 0 | 22 | 222 | 23 |
-| `cao` | 内閣府 | A | 104 | 376 | 1,031 | 7 | 9 | 95 | 18 |
-| `maff` | 農林水産省 | A | 55 | 1,110 | 3,070 | 0 | 25 | 46 | 8 |
-| `mof` | 財務省 | A | 48 | 302 | 946 | 63 | 47 | 95 | 17 |
-| `moj` | 法務省 | A | 25 | 238 | 1,678 | 11 | 37 | 56 | 18 |
-| `env` | 環境省 | A | 138 | 2,631 | 4,570 | 72 | 51 | 139 | 13 |
-| `fsa` | 金融庁 | A | 88 | 54 | 460 | 54 | 53 | 95 | 18 |
-| `caa` | 消費者庁 | A | 21 | 95 | 521 | 19 | 19 | 52 | 18 |
-| `mext` | 文部科学省 | A | 18 | 62 | 330 | 8 | 8 | 95 | 3 |
-| `mlit` | 国土交通省 | A | 293 | 26 | 1,297 | 0 | 0 | 294 | 18 |
-| `npa` | 警察庁 | A | 2 | 27 | 808 | 0 | 0 | 2 | 8 |
-| `ppc` | 個人情報保護委員会 | B | 3 | 12 | 16 | 12 | 12 | 4 | 1 |
-| `mhlw` | 厚生労働省 | B | 329 | 6,494 | 15,571 | 0 | 0 | 330 | 18 |
-| **合計** | **16 省庁** | — | **1,635** | **15,891** | **41,659** | **698** | **683** | **1,843** | **633** |
+| 省庁 ID | 省庁名 | 区分 | 会議体 (`councils`) | 会議 (`meetings`) | 資料 (`documents`) | 委員 (`members`) | 人物 (`persons`) | 保存 HTML (`pages`) | 下位 HTML (`subpages`) | 抽出 PDF (`pdfs`) | テキスト (`texts`) |
+|---|---|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `mod` | 防衛省 | A | 67 | 934 | 2,054 | 253 | 259 | 123 | 0 | 422 | 422 |
+| `digital` | デジタル庁 | A | 70 | 474 | 3,294 | 337 | 315 | 408 | 295 | 2,631 | 2,926 |
+| `cfa` | こども家庭庁 | A | 92 | 633 | 6,105 | 440 | 478 | 156 | 596 | 5,523 | 6,118 |
+| `cas` | 内閣官房 | A | 286 | 3,025 | 20,812 | 504 | 673 | 422 | 1,845 | 16,229 | 18,073 |
+| `cao` | 内閣府 | A | 104 | 490 | 4,462 | 89 | 101 | 118 | 504 | 3,755 | 4,259 |
+| `maff` | 農林水産省 | A | 55 | 1,177 | 10,169 | 211 | 424 | 138 | 643 | 8,517 | 9,160 |
+| `mof` | 財務省 | A | 48 | 310 | 2,544 | 177 | 217 | 104 | 728 | 1,694 | 2,422 |
+| `moj` | 法務省 | A | 25 | 250 | 3,775 | 82 | 134 | 56 | 258 | 2,380 | 2,638 |
+| `env` | 環境省 | A | 139 | 2,635 | 24,470 | 1,086 | 958 | 143 | 4,421 | 19,623 | 24,044 |
+| `fsa` | 金融庁 | A | 90 | 770 | 3,949 | 393 | 320 | 137 | 99 | 1,084 | 1,183 |
+| `caa` | 消費者庁 | A | 21 | 95 | 869 | 26 | 64 | 52 | 66 | 740 | 806 |
+| `mext` | 文部科学省 | A | 18 | 121 | 1,409 | 238 | 255 | 215 | 287 | 1,079 | 1,366 |
+| `mlit` | 国土交通省 | A | 294 | 1,382 | 4,724 | 28 | 50 | 305 | 31 | 1,797 | 1,828 |
+| `npa` | 警察庁 | A | 2 | 108 | 835 | 11 | 22 | 2 | 0 | 786 | 786 |
+| `ppc` | 個人情報保護委員会 | B | 3 | 12 | 117 | 12 | 16 | 4 | 12 | 99 | 111 |
+| `mhlw` | 厚生労働省 | B | 329 | 9,637 | 88,730 | 1,924 | 1,793 | 399 | 19,398 | 65,170 | 84,565 |
+| **合計** | **16 省庁** | — | **1,643** | **22,053** | **178,318** | **5,811** | **5,691** *(重複除)* | **2,782** | **29,183** | **131,529** | **160,707** |
 
 - **区分 A（14 省庁）**: `Last-Modified` / `If-Modified-Since` による条件付き取得（`304 Not Modified`）と `content_sha256` の併用で追跡。
 - **区分 B（2 省庁: `ppc`, `mhlw`）**: 動的 CMS のため `Last-Modified` を返さないが、`content_sha256`（本文ハッシュ比較）により同一パイプラインで変更検知・追跡。
@@ -72,7 +72,7 @@
 | `mod/extract_text.py` | PDF から本文を抽出する（`--agency <id>` 対応） |
 | `mod/pages.py`、`mod/minutes.py`、`mod/persons.py`、`mod/build_db.py` | HTML・PDF 議事要旨・名簿 PDF の構造化と人物名寄せ（`--agency <id>` 対応） |
 | `mod/llm/` | Gemini による補完（画像 PDF 文字起こし・出席者補完・資料要約・変更検討メモ・30 件評価） |
-| `tests/` | `python3 -m unittest discover -s tests`（93 テスト） |
+| `tests/` | `python3 -m unittest discover -s tests`（96 テスト） |
 
 `mod/` ディレクトリ名は最初に構築した防衛省（Ministry of Defense）に由来し、全 16 省庁共通のパイプラインとして動作する（`--agency` 省略時の既定値は `mod`）。基本のコードは Python 標準ライブラリのみで、PDF の本文抽出（`extract_text.py`）に `requirements.txt`（pdfminer.six）、Gemini 処理（`mod/llm/`）に `requirements-llm.txt`（google-genai）を使う。
 
@@ -80,7 +80,7 @@
 
 すべての省庁サイトに対して以下の共通ルールを守る。
 - 1 ドメインあたり直列・**2 秒以上**の間隔（`--interval 2.0`）をあけ、自己申告の `User-Agent`（`rss-poller/1.0` / `pdf-fetcher/1.0`）を送信する。
-- `403`・`429` または `cf-mitigated` が返ったらリトライせず即座に停止する。ボット検証の突破・ステルス化・UA 偽装・URL 推測は一切行わない。
+- `429` または `cf-mitigated` が返ったらリトライせず即座に停止する。`403`（`cf-mitigated` なし）はトップ一覧巡回では即時停止、下位 HTML・PDF 取得では単発の個別非公開ファイルをリトライせず台帳記録した上で **3 件連続**した場合にドメイン遮断として停止する。ボット検証の突破・ステルス化・UA 偽装・URL 推測は一切行わない。
 - `robots.txt` および国立国会図書館インターネット資料収集保存事業（WARP）の規約を遵守する。
 
 ### www.mod.go.jp の実測結果
@@ -163,18 +163,18 @@ python3 mod/build_db.py --agency mod                      # 議事要旨・議�
 
 ## Gemini による補完と要約（Phase 3）
 
-既存の読み取り処理を置き換えずに、不足箇所（画像 PDF の文字起こし・出席者未抽出の議事要旨・資料の要約・日次の変更検討メモ）だけを Gemini（既定モデル: `gemini-2.5-flash`）で補う。API キーは環境変数（GitHub Actions では Secrets の `GEMINI_API_KEY`）から読み込む。
+既存の読み取り処理を置き換えずに、不足箇所（画像 PDF の文字起こし・出席者未抽出の議事要旨・資料の要約・日次の変更検討メモ）だけを Gemini（既定モデル: `gemini-3.5-flash-lite`）で補う。API キーは環境変数（GitHub Actions では Secrets の `GEMINI_API_KEY`）から読み込む。`mod` 以外の 15 省庁では Release 退避済みテキスト（`.tar.gz#member`）を自動取得して処理する。
 
 ```bash
 pip install -r requirements-llm.txt
-python3 -m mod.llm.run --task evaluate --out checks/llm_eval_30.md             # 30 会議の精度評価
-python3 -m mod.llm.run --task all --council rinri --backfill --max-llm-calls 5 # 1 会議体の少数確認
-python3 -m mod.llm.run --task all --backfill --max-llm-calls 150               # 既存資料の要約・補完（バッチ実行可）
+python3 -m mod.llm.run --task evaluate --out checks/llm_eval_30.md                                        # 30 会議の精度評価
+python3 -m mod.llm.run --agency mod --task all --council rinri --backfill --max-llm-calls 5               # 1 会議体の少数確認
+python3 -m mod.llm.run --agency all --events-since 2026-12-05T00:00:00+00:00 --doc-types 議事録,議事要旨,報告書  # 全 16 省庁の日次新規分のみ処理
 ```
 
-- GitHub Actions からは `.github/workflows/llm_backfill.yml`（手動実行）で 30 件評価や既存 421 件のさかのぼり要約・補完を実行できる。日次の `update.yml` でも、`GEMINI_API_KEY` が設定されていれば本体更新とは別のステップ・別の commit として新規分のみ自動処理する。
+- GitHub Actions からは `.github/workflows/llm_backfill.yml`（手動実行）で 30 件評価や既存資料のさかのぼり要約・補完を実行できる。日次の `update.yml` でも、`GEMINI_API_KEY` が設定されていれば本体更新とは別のステップ・別の commit として、**当日に更新イベントがあった全 16 省庁の新規分（議事録・議事要旨・報告書＋変更検討メモ、上限 30 呼び出し/日）**のみ自動処理する。
 - 出席者・開催日の抽出結果は「氏名が空白を除いた原文にそのまま存在するか」「日付と曜日が整合するか」を自動検証し、検証を通った行（`validation_status=accepted`）だけを本体表へ反映する。通らない出力は `rejected` として `llm_extractions.csv` に記録して捨てる。
-- **注意（機械生成）**: `data/mod/summaries.csv` の要約および通知 Issue に投稿される変更の検討メモは Gemini による機械生成であり、誤りや省略を含みうる。引用や分析には必ず元の資料（`url` / `text`）を確認すること。
+- **注意（機械生成）**: `data/<agency>/summaries.csv` の要約および通知 Issue に投稿される変更の検討メモは Gemini による機械生成であり、誤りや省略を含みうる。引用や分析には必ず元の資料（`url` / `text`）を確認すること。
 
 ## 会議体・会議・資料・委員の表
 
@@ -264,8 +264,9 @@ python3 -m mod.llm.run --task all --backfill --max-llm-calls 150               #
 議事要旨・議事録から読み取った開催日時・場所・出席者について、2026-11-19 に抜き取りで確かめた。
 
 ```bash
-python3 mod/make_check_sheet.py                                               # checks/attendance_sample.md
+python3 mod/make_check_sheet.py                                                             # checks/attendance_sample.md（防衛省 30 件）
 python3 mod/make_check_sheet.py --seed 2 --out checks/attendance_sample_2.md
+python3 mod/make_check_sheet.py --agency non-mod --per-agency 2 --out checks/multi_agency_sample.md  # 他 14 省庁横断 28 件（Release テキスト自動取得）
 ```
 
 出席者を読み取った 159 会議から、会議体ごとに最低 1 件を含む 30 会議を無作為に選び、読み取った値と、読み取り元の本文（PDF から抽出したテキスト）の冒頭を並べた確認表を作る。突き合わせは、読み取り処理を書いたのとは別の AI エージェントに、処理の中身を知らせずに行わせた。
