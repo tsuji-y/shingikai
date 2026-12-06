@@ -155,6 +155,12 @@ def run_update(*, agency_id: str = "mod", repo: Path = REPO, data_dir: Path | No
                subpage_fetcher=fetch_subpages.fetch_html,
                text_extractor=_extract_new_texts) -> UpdateOutcome:
     ag = agencies.get_agency(agency_id, repo=repo)
+    if ag.is_manual and (not skip_fetch or not skip_pdf):
+        return UpdateOutcome(
+            ok=False,
+            exit_code=1,
+            error=f"Tier C (manual) 省庁 '{agency_id}' は自動クロール対象外です。ブラウザ取り込み (ingest_pages.py) を使用してください。",
+        )
     data_dir = data_dir or ag.data_dir
     pages_manifest = pages_manifest or ag.pages_manifest
     raw_pages_dir = raw_pages_dir or ag.raw_pages_dir

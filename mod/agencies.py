@@ -105,6 +105,10 @@ class AgencyConfig:
     def text_release_tag_prefix(self) -> str:
         return f"{self.agency_id}-texts"
 
+    @property
+    def is_manual(self) -> bool:
+        return self.tier == "C" or self.stage == "manual"
+
 
 def load_agencies(path: Path = AGENCIES_JSON, repo: Path = REPO) -> dict[str, AgencyConfig]:
     raw = json.loads(path.read_text(encoding="utf-8"))
@@ -126,6 +130,11 @@ def load_agencies(path: Path = AGENCIES_JSON, repo: Path = REPO) -> dict[str, Ag
             repo=repo,
         )
     return out
+
+
+def load_auto_agencies(path: Path = AGENCIES_JSON, repo: Path = REPO) -> dict[str, AgencyConfig]:
+    """自動取得対象の省庁（Tier C / manual を除外）だけを返す。"""
+    return {k: v for k, v in load_agencies(path, repo=repo).items() if not v.is_manual}
 
 
 def get_agency(agency_id: str = "mod", path: Path = AGENCIES_JSON, repo: Path = REPO) -> AgencyConfig:

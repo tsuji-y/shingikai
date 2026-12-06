@@ -242,6 +242,9 @@ def build_all_index(repo: Path = REPO, *, rebuild_catalogs: bool = False, write:
         texts_rows = _read_csv(ag.data_dir / "texts.csv")
         pages_rows = _read_csv(ag.pages_manifest)
 
+        if ag.is_manual and not (councils or meetings or documents or files_rows or subpages_rows or texts_rows or pages_rows):
+            continue
+
         allowed = set(ag.hosts)
         pdf_target_urls = {
             r["url"] for r in documents
@@ -270,6 +273,7 @@ def build_all_index(repo: Path = REPO, *, rebuild_catalogs: bool = False, write:
             "agency_id": aid,
             "name": ag.name,
             "tier": ag.tier,
+            "collection_mode": "manual" if ag.is_manual else "auto",
             "base_url": ag.base_url,
             "release_tag_prefix": ag.release_tag_prefix,
             "html_release_tag_prefix": ag.html_release_tag_prefix,

@@ -111,6 +111,9 @@ def build_cross_tables(repo: Path = REPO, *, max_events: int = 1000,
         texts_rows = _read_csv(ag.data_dir / "texts.csv")
         events_rows = _read_csv(ag.data_dir / "events.csv")
 
+        if ag.is_manual and not (councils or pages_rows or files_rows or subpages_rows or texts_rows or events_rows):
+            continue
+
         ok_pages = [r for r in pages_rows if r.get("status") == "200"]
         ok_pdfs = [r for r in files_rows if r.get("sha256")]
         ok_subpages = [r for r in subpages_rows if r.get("sha256")]

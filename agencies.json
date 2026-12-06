@@ -202,5 +202,53 @@
     "allow_extensionless_pages": false,
     "max_depth": 2,
     "rss_feeds": {}
+  },
+  "meti": {
+    "name": "経済産業省",
+    "tier": "C",
+    "stage": "manual",
+    "base_url": "https://www.meti.go.jp",
+    "hosts": ["www.meti.go.jp"],
+    "index_urls": ["/shingikai/"],
+    "page_prefixes": ["/shingikai/"],
+    "allow_extensionless_pages": false,
+    "max_depth": 2,
+    "rss_feeds": {}
+  },
+  "mofa": {
+    "name": "外務省",
+    "tier": "C",
+    "stage": "manual",
+    "base_url": "https://www.mofa.go.jp",
+    "hosts": ["www.mofa.go.jp"],
+    "index_urls": ["/mofaj/"],
+    "page_prefixes": ["/mofaj/"],
+    "allow_extensionless_pages": false,
+    "max_depth": 2,
+    "rss_feeds": {}
+  },
+  "jftc": {
+    "name": "公正取引委員会",
+    "tier": "C",
+    "stage": "manual",
+    "base_url": "https://www.jftc.go.jp",
+    "hosts": ["www.jftc.go.jp"],
+    "index_urls": ["/houdou/", "/dk/"],
+    "page_prefixes": ["/houdou/", "/dk/"],
+    "allow_extensionless_pages": false,
+    "max_depth": 2,
+    "rss_feeds": {}
+  },
+  "soumu": {
+    "name": "総務省",
+    "tier": "C",
+    "stage": "manual",
+    "base_url": "https://www.soumu.go.jp",
+    "hosts": ["www.soumu.go.jp"],
+    "index_urls": ["/main_sosiki/kenkyu/"],
+    "page_prefixes": ["/main_sosiki/"],
+    "allow_extensionless_pages": false,
+    "max_depth": 2,
+    "rss_feeds": {}
   }
 }

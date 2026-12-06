@@ -88,11 +88,19 @@ jobs:
           import json, sys
           from pathlib import Path
           target = (sys.argv[1] or "").strip()
-          all_keys = list(json.load(open("agencies.json", encoding="utf-8")).keys())
+          meta = json.load(open("agencies.json", encoding="utf-8"))
+          auto_keys = [
+              k for k, v in meta.items()
+              if v.get("tier") != "C" and v.get("stage") != "manual"
+          ]
           if not target or target == "all":
-              selected = [k for k in all_keys if Path(f"raw/{k}/pages.csv").exists()]
+              selected = [k for k in auto_keys if Path(f"raw/{k}/pages.csv").exists()]
           else:
-              selected = [a.strip() for a in target.split(",") if a.strip()]
+              requested = [a.strip() for a in target.split(",") if a.strip()]
+              manual = [a for a in requested if meta.get(a, {}).get("tier") == "C" or meta.get(a, {}).get("stage") == "manual"]
+              if manual:
+                  raise SystemExit(f"Tier C (manual) 省庁は自動更新対象外です: {manual}")
+              selected = requested
           print(json.dumps(selected))
           PY
           )

@@ -37,7 +37,7 @@ jobs:
         run: |
           TARGET="${{ inputs.agency }}"
           if [ -z "$TARGET" ] || [ "$TARGET" = "all" ]; then
-            AGENCIES=$(python3 -c 'import json; print(" ".join(json.load(open("agencies.json")).keys()))')
+            AGENCIES=$(python3 -c 'import json; d = json.load(open("agencies.json")); print(" ".join(k for k, v in d.items() if v.get("tier") != "C" and v.get("stage") != "manual"))')
           else
             AGENCIES="$TARGET"
           fi

@@ -15,18 +15,28 @@ import update  # noqa: E402
 
 class MultiAgencyConfigAndParsingTest(unittest.TestCase):
     def test_all_16_agencies_load_cleanly(self):
-        cfgs = agencies.load_agencies()
-        expected = {
+        auto_cfgs = agencies.load_auto_agencies()
+        expected_auto = {
             "mod", "digital", "cfa", "cas", "cao", "maff",
             "mof", "moj", "env", "fsa", "caa",
             "mext", "mlit", "npa", "ppc", "mhlw",
         }
-        self.assertEqual(set(cfgs.keys()), expected)
+        self.assertEqual(set(auto_cfgs.keys()), expected_auto)
+        for ag in auto_cfgs.values():
+            self.assertFalse(ag.is_manual)
+
+        cfgs = agencies.load_agencies()
+        expected_all = expected_auto | {"meti", "mofa", "jftc", "soumu"}
+        self.assertEqual(set(cfgs.keys()), expected_all)
         for aid, ag in cfgs.items():
             self.assertEqual(ag.agency_id, aid)
             self.assertTrue(ag.base_url.startswith("https://"))
             self.assertTrue(ag.index_urls)
             self.assertTrue(ag.page_prefixes)
+            if aid in {"meti", "mofa", "jftc", "soumu"}:
+                self.assertTrue(ag.is_manual)
+                self.assertEqual(ag.tier, "C")
+                self.assertEqual(ag.stage, "manual")
 
     def test_extensionless_and_html_local_path_resolution(self):
         with tempfile.TemporaryDirectory() as td:
@@ -242,6 +252,170 @@ class MultiAgencyConfigAndParsingTest(unittest.TestCase):
         self.assertEqual(n_councils, 2)
         self.assertIn("[digital]", md)
         self.assertIn("[npa]", md)
+
+    def test_tier_c_browser_ingest_end_to_end_and_safeguards(self):
+        import base64
+        import json
+        import subprocess
+        import backfill
+        import build_index
+        import cross_agency
+        import extract_text
+        import fetch_files
+
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            (repo / "agencies.json").write_text(
+                (Path(__file__).resolve().parent.parent / "agencies.json").read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
+            ag = agencies.get_agency("meti", repo=repo)
+
+            # 1. 自動更新・自動バックフィルが Tier C を拒否する
+            out_block = update.run_update(agency_id="meti", repo=repo)
+            self.assertFalse(out_block.ok)
+            self.assertEqual(out_block.exit_code, 1)
+
+            aid_bf, ok_bf, _ = backfill.run_agency_backfill("meti", repo=repo, dry_run=True)
+            self.assertEqual(aid_bf, "meti")
+            self.assertFalse(ok_bf)
+
+            # 未取得の Tier C は data/all/index.json に含めない
+            idx_before = build_index.build_all_index(repo=repo, write=False)
+            self.assertEqual(len(idx_before["agencies"]), 16)
+
+            # 2. ブラウザ取得束（schema v2: HTML + PDF）を作成して取り込む
+            idx_html = (
+                "<html><body><h1>審議会・研究会</h1>"
+                "<ul><li><a href='/shingikai/sankou/ai_kaigi/index.html'>AI検討会</a></li></ul>"
+                "</body></html>"
+            ).encode("utf-8")
+            council_html = (
+                "<html><body><h1>AI検討会</h1>"
+                "<p>第1回（令和8年6月10日） <a href='/shingikai/sankou/ai_kaigi/doc01.pdf'>議事録（PDF）</a></p>"
+                "</body></html>"
+            ).encode("utf-8")
+            pdf_bytes = b"%PDF-1.4\n%fake-meti-pdf\n"
+
+            bundle_path = repo / "meti_bundle.json"
+            bundle_path.write_text(
+                json.dumps({
+                    "version": 2,
+                    "agency": "meti",
+                    "origin": "https://www.meti.go.jp",
+                    "part": 1,
+                    "total_parts": 1,
+                    "records": [
+                        {
+                            "url": "https://www.meti.go.jp/shingikai/",
+                            "path": "/shingikai/",
+                            "status": 200,
+                            "content_type": "text/html; charset=utf-8",
+                            "fetched_at": "2026-12-06T00:00:00Z",
+                            "kind": "html",
+                            "body_b64": base64.b64encode(idx_html).decode("ascii"),
+                        },
+                        {
+                            "url": "https://www.meti.go.jp/shingikai/sankou/ai_kaigi/index.html",
+                            "path": "/shingikai/sankou/ai_kaigi/index.html",
+                            "status": 200,
+                            "content_type": "text/html; charset=utf-8",
+                            "fetched_at": "2026-12-06T00:00:03Z",
+                            "kind": "html",
+                            "body_b64": base64.b64encode(council_html).decode("ascii"),
+                        },
+                        {
+                            "url": "https://www.meti.go.jp/shingikai/sankou/ai_kaigi/doc01.pdf",
+                            "path": "/shingikai/sankou/ai_kaigi/doc01.pdf",
+                            "status": 200,
+                            "content_type": "application/pdf",
+                            "fetched_at": "2026-12-06T00:00:06Z",
+                            "kind": "pdf",
+                            "body_b64": base64.b64encode(pdf_bytes).decode("ascii"),
+                        },
+                        {
+                            "url": "https://www.meti.go.jp/shingikai/blocked.html",
+                            "status": 403,
+                        },
+                        {
+                            "url": "https://www.meti.go.jp/shingikai/huge.pdf",
+                            "status": 200,
+                            "skipped_reason": "exceeds_max_bytes",
+                        },
+                    ],
+                }),
+                encoding="utf-8",
+            )
+
+            ing = ingest_pages.ingest_agency_bundles([bundle_path], ag)
+            self.assertEqual(len(ing.saved_html), 2)
+            self.assertEqual(len(ing.saved_pdfs), 1)
+            self.assertEqual(len(ing.skipped), 2)
+
+            councils = ingest_pages.register_councils(ag, from_html=True)
+            self.assertEqual(len(councils), 1)
+            self.assertEqual(councils[0]["council_id"], "sankou/ai_kaigi")
+
+            def fake_extractor(files_manifest, files_dir, text_dir, texts_csv, docs_csv, repo_arg):
+                f_rows = fetch_files.read_manifest(files_manifest)
+                out_rows = []
+                for u, r in f_rows.items():
+                    tp = extract_text.text_path(u, text_dir)
+                    tp.parent.mkdir(parents=True, exist_ok=True)
+                    tp.write_text("第1回 AI検討会 議事録本文\n", encoding="utf-8")
+                    out_rows.append({
+                        "url": u,
+                        "text": tp.relative_to(repo_arg).as_posix(),
+                        "pages": "1",
+                        "chars": "14",
+                        "sha256": r["sha256"],
+                        "note": "",
+                        "release_url": "",
+                    })
+                extract_text.write_csv(texts_csv, out_rows)
+                return len(out_rows)
+
+            gh_calls = []
+
+            def fake_gh(cmd, **kwargs):
+                gh_calls.append(cmd)
+                if cmd[:3] == ["gh", "release", "view"]:
+                    return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="not found")
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+            summary = ingest_pages.build_and_archive_ingested(
+                ag,
+                do_build=True,
+                do_archive=True,
+                cleanup_local=True,
+                repo_slug="owner/shingikai",
+                text_extractor=fake_extractor,
+                runner=fake_gh,
+            )
+            self.assertEqual(summary["built_meetings"], 1)
+            self.assertEqual(summary["built_documents"], 1)
+            self.assertEqual(summary["extracted_texts"], 1)
+            self.assertEqual(summary["archived_pdfs"], 1)
+            self.assertEqual(summary["archived_texts"], 1)
+            self.assertGreaterEqual(summary["events"], 1)
+
+            f_rows = fetch_files.read_manifest(ag.files_manifest)
+            pdf_url = "https://www.meti.go.jp/shingikai/sankou/ai_kaigi/doc01.pdf"
+            self.assertIn("meti-pdfs-manual", f_rows[pdf_url]["release_url"])
+            self.assertFalse(fetch_files.local_path(pdf_url, ag.raw_files_dir).exists())
+            t_rows = extract_text.read_csv(ag.data_dir / "texts.csv")
+            self.assertIn("meti-texts-manual", t_rows[0]["release_url"])
+
+            # 取り込み後は data/all/index.json と data/all/agencies.csv に meti だけ追加される
+            idx_after = build_index.build_all_index(repo=repo, write=True)
+            self.assertEqual(len(idx_after["agencies"]), 17)
+            meti_meta = next(a for a in idx_after["agencies"] if a["agency_id"] == "meti")
+            self.assertEqual(meti_meta["collection_mode"], "manual")
+
+            cmd_txt = ingest_pages.format_capture_command(ag, council="sankou/ai_kaigi")
+            self.assertIn("shingikaiCapture.startFromPage", cmd_txt)
+            self.assertIn(pdf_url, cmd_txt)
+            self.assertIn("/shingikai/", cmd_txt)
 
 
 if __name__ == "__main__":

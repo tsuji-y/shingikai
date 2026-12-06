@@ -72,7 +72,7 @@
 | `mod/extract_text.py` | PDF から本文を抽出する（`--agency <id>` 対応） |
 | `mod/pages.py`、`mod/minutes.py`、`mod/persons.py`、`mod/build_db.py` | HTML・PDF 議事要旨・名簿 PDF の構造化と人物名寄せ（`--agency <id>` 対応） |
 | `mod/llm/` | Gemini による補完（画像 PDF 文字起こし・出席者補完・資料要約・変更検討メモ・30 件評価） |
-| `tests/` | `python3 -m unittest discover -s tests`（97 テスト） |
+| `tests/` | `python3 -m unittest discover -s tests`（98 テスト） |
 
 `mod/` ディレクトリ名は最初に構築した防衛省（Ministry of Defense）に由来し、全 16 省庁共通のパイプラインとして動作する（`--agency` 省略時の既定値は `mod`）。基本のコードは Python 標準ライブラリのみで、PDF の本文抽出（`extract_text.py`）に `requirements.txt`（pdfminer.six）、Gemini 処理（`mod/llm/`）に `requirements-llm.txt`（google-genai）を使う。
 
@@ -134,14 +134,24 @@ python3 mod/fetch_text.py --agency mhlw --meeting "<id>" --minutes-only  # 該�
 - 回帰の検査（変更のないページから行が消えていないかの確認）に失敗した場合は、表を元に戻して終了コード 2 で終了する。
 - 疎通のみ確認したい場合は `python3 mod/check_access.py --agency <id>` を使う。
 
-### ブラウザ経由での代替取得（Python で 403 になる場合）
+### ブラウザ経由での代替取得（Python で 403 になる場合・Tier C 省庁）
 
-1. ブラウザで対象ページを開き、`mod/fetch_in_browser.js` を実行する。サイト内のパスを 1 件ずつ、2 秒強の間隔で取得し、403・429 が返ったら止まる。
-2. 保存されたページ束を展開し、表を再構築する。
+WAF 等により Python から取得できない防衛省 HTML や Tier C 省庁（`meti` / `mofa` / `jftc` / `soumu`）の特定会議体は、通常のブラウザで対象ページを開いて取り込みます（自動巡回・バックフィル・GitHub Actions からは除外されています）。
+
+1. コンソール用スニペットを出力し、ブラウザの開発者ツールで `mod/fetch_in_browser.js` と続けて出力された `shingikaiCapture.startFromPage(...)` を実行する（2.0〜2.5 秒間隔・直列取得、429/`cf-mitigated` 即停止、403 が 3 連続で停止、45MB 超で自動分割ダウンロード）。
+2. 保存された束（JSON）を展開し、会議体登録・表構築・GitHub Releases（`<ag>-pdfs-manual` / `<ag>-texts-manual`）への退避を一括実行する。
 
 ```bash
+# 防衛省の単発 HTML 補完（従来互換）
 python3 mod/ingest_pages.py mod_pages.json
 python3 mod/update.py --skip-fetch --changed-page /j/policy/agenda/meeting/<対象ページ>
+
+# Tier C 省庁の選択的取り込み（既取得分を skipUrls に含めたコンソールコマンドを生成）
+python3 mod/ingest_pages.py --agency meti --print-capture-cmd
+# 一覧 HTML からの自動登録＋取り込み＋構築＋Release 退避
+python3 mod/ingest_pages.py --agency meti meti_bundle.json --register-council --build --archive --cleanup-local
+# 特定会議体だけ直接指定して登録する場合
+python3 mod/ingest_pages.py --agency meti meti_bundle.json --council-name "AI検討会" --council-link "/shingikai/sankou/ai_kaigi/" --build --archive
 ```
 
 ## PDF の取得と本文の抽出

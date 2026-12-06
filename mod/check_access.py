@@ -224,7 +224,7 @@ def main() -> int:
     args = ap.parse_args()
 
     ag_list = (
-        list(agencies.load_agencies().values())
+        list(agencies.load_auto_agencies().values())
         if args.agency == "all"
         else [agencies.get_agency(args.agency)]
     )

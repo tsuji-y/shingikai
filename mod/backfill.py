@@ -80,14 +80,19 @@ def print_status(repo: Path = REPO, *, since_year: int = 0, until_year: int = 0)
     print(f"{'ag':7s} {'name':10s} | {'subHTML(done/rem)':>18s} | {'allPDF(done/rem)':>18s} | {'archPDF':>7s} | {'texts(arch/tot)':>15s}")
     print("-" * 90)
     tot_sh_done = tot_sh_rem = tot_pdf_done = tot_pdf_rem = tot_arch = tot_txt = tot_txt_arch = 0
+    shown_agencies = 0
     for aid, ag in all_ags.items():
         sp_done_rows = fetch_subpages.read_manifest(ag.subpages_manifest)
         sp_done = sum(1 for r in sp_done_rows.values() if r.get("sha256"))
+        files_rows = fetch_files.read_manifest(ag.files_manifest)
+        pdf_done = sum(1 for r in files_rows.values() if r.get("sha256"))
+        texts_rows = [r for r in build_index._read_csv(ag.data_dir / "texts.csv") if r.get("text")]
+        if ag.is_manual and not (sp_done_rows or files_rows or texts_rows or ag.data_dir.exists()):
+            continue
+        shown_agencies += 1
         sp_all = fetch_subpages.collect_targets(ag, since_year=since_year, until_year=until_year, include_discovered=False)
         sp_rem = sum(1 for t in sp_all if t.url not in sp_done_rows)
 
-        files_rows = fetch_files.read_manifest(ag.files_manifest)
-        pdf_done = sum(1 for r in files_rows.values() if r.get("sha256"))
         pdf_arch = sum(1 for r in files_rows.values() if r.get("sha256") and r.get("release_url"))
         docs_csv = ag.data_dir / "documents.csv"
         pdf_urls = (
@@ -100,7 +105,6 @@ def print_status(repo: Path = REPO, *, since_year: int = 0, until_year: int = 0)
         )
         pdf_rem = len(fetch_files.select_targets(pdf_urls, files_rows, files_dir=ag.raw_files_dir))
 
-        texts_rows = [r for r in build_index._read_csv(ag.data_dir / "texts.csv") if r.get("text")]
         n_txt = len(texts_rows)
         n_txt_arch = sum(1 for r in texts_rows if r.get("release_url"))
 
@@ -113,7 +117,7 @@ def print_status(repo: Path = REPO, *, since_year: int = 0, until_year: int = 0)
         tot_txt += n_txt
         tot_txt_arch += n_txt_arch
     print("-" * 90)
-    print(f"{'TOTAL':7s} {'全16省庁':10s} | {tot_sh_done:7d} / {tot_sh_rem:<8d} | {tot_pdf_done:7d} / {tot_pdf_rem:<8d} | {tot_arch:7d} | {tot_txt_arch:6d} / {tot_txt:<6d}")
+    print(f"{'TOTAL':7s} {f'全{shown_agencies}省庁':10s} | {tot_sh_done:7d} / {tot_sh_rem:<8d} | {tot_pdf_done:7d} / {tot_pdf_rem:<8d} | {tot_arch:7d} | {tot_txt_arch:6d} / {tot_txt:<6d}")
 
 
 def run_agency_backfill(
@@ -136,6 +140,8 @@ def run_agency_backfill(
 ) -> tuple[str, bool, str]:
     """1 省庁分のバックフィルをチャンクループで完了（または max_chunks 到達）まで実行する。"""
     ag = agencies.get_agency(agency_id, repo=repo)
+    if ag.is_manual:
+        return agency_id, False, "Tier C (manual) 省庁は自動バックフィル対象外です（ブラウザ取り込みを使用）"
     now = datetime.now(timezone.utc)
     pdf_tag = f"{ag.release_tag_prefix}-{now.year}-backfill"
     html_tag = f"{ag.html_release_tag_prefix}-{now.year}-backfill"

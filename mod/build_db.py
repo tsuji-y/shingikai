@@ -299,6 +299,8 @@ def sync_councils(councils_path: Path = DATA / "councils.csv", root: Path = page
             p = pages.resolve_local_path(u, root)
             if p.exists():
                 idx_pages.append((u, pages.load(u, root, base_url=ag.base_url)))
+        if ag.is_manual and not idx_pages:
+            return existing
         updated = agencies.extract_councils_generic(ag, idx_pages, existing=existing, now_iso=now_iso)
     if write and updated:
         write_csv(councils_path, COUNCIL_FIELDS, updated)
