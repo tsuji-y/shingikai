@@ -118,7 +118,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 小国美也子,小國美也子,2,"cfa, mhlw",5,"cfa:kodomokanren-jujisha, mhlw:shingi-hosho_126709, mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005",座長,鎌倉女子大学児童学部子ども心理学科教授 | 鎌倉女子大学児童学部 教授 | 鎌倉女子大学児童学部教授,0
 小塩隆士,小塩隆士,2,"mlit, mhlw",5,"mlit:s304_taxi01, mhlw:shingi-hosho_126693, mhlw:shingi-hosho_126702, mhlw:shingi-hosho_126721, mhlw:shingi-chuo_128160",,一橋大学経済研究所教授,4
 小沢一雅,小澤 一雅,2,"mod, mlit",5,"mod:dangou, mlit:s203_kensetu01, mlit:s204_kihonmondai, mlit:s304_seikan01, mlit:s504_kihonmondai",,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科 教授 | 東京大学大学院工学系研究科特任教授 | 弁護士・東洋大学法学部教授,0
-尾崎正直,尾﨑正直,2,"cas, mlit",5,"cas:cybersecurity_kakuryokaigi, cas:sozei, cas:chiikimirai, cas:resilience, mlit:s101_kokudo01",,内閣官房副長官 | 高知県知事 | 内閣官房副⾧官（政務・衆）,0
+尾崎正直,尾﨑正直,2,"cas, mlit",5,"cas:cybersecurity_kakuryokaigi, cas:sozei, cas:chiikimirai, cas:resilience, mlit:s101_kokudo01",,内閣官房副長官 | 内閣官房副⾧官（政務・衆） | 高知県知事,0
 岡明,岡明,2,"cfa, mhlw",5,"cfa:sukoyaka21, mhlw:shingi-hosho_126716, mhlw:shingi-hosho_126709_00002, mhlw:shingi-hosho_126716_00005, mhlw:shingi-hosho_126716_00008",座長,埼 玉 県 立 小 児 医 療 セ ン タ ー   病 院 長 | 東京大学大学院医学系研究科生殖・発達・加齢医学専攻 | 埼玉県立小児医療センター　病院長 | おか　あきら 埼玉県立小児医療センター病院長,0
 平井伸治,平井 伸治,2,"cas, mlit",5,"cas:kodomo_mirai, cas:ful/taisakusuisin, cas:ful/yusikisyakaigi, cas:coronavirus_yushiki, mlit:s202_kasen01",会長,鳥取県知事 | 全国市長会 | （鳥取県知事）,7
 広井良典,広井 良典,2,"env, mlit",5,"env:02policy/yoshi02-06, env:12nature/yoshi12-08, env:02policy/yoshi_kihonteki, mlit:s104_ijuunichiikikyojuu01, mlit:s103_keikaku03",委員,京都大学人と社会の未来研究院  教授 | 京都大学 人と社会の未来研究院 教授 | 専門委員 京都大学こころの未来研究センター 教授 | 京都大学人と社会の未来研究院 教授 | 京都大学人と社会の未来研究院教授,6
@@ -226,7 +226,7 @@ person_id,name,agency_count,agencies,council_count,councils,roles,affiliations,n
 田中宏明,田中宏明,2,"env, mlit",3,"env:49wat-doj/yoshi49, env:49wat-doj/yoshi49-17, mlit:s103_yodogawa01",,京都大学大学院工学研究科附属流域圏総合環境質研究センター教授 | 京都大学大学院工学研究科附属 | 京都大学名誉教授,0
 白波瀬佐和子,白波瀬佐和子,2,"mext, mhlw",3,"mext:gijyutu/gijyutu0, mhlw:shingi-hosho_126692, mhlw:shingi-hosho_163664_00006",委員,東京大学大学院農学生命科学研究科・特任教授 | 東京大学大学院人文社会系研究科教授,2
 磯谷文明,磯谷文明,2,"cfa, mhlw",3,"cfa:kodomokanren-jujisha, cfa:shingikai/seiiku_iryou, mhlw:other-kodomo_145015_00006",,弁護士 | くれたけ法律事務所　弁護士,0
-神田雅透,神田雅透,2,"digital, fsa",3,"digital:smartphone-mynumbercard, digital:data-security-wg, fsa:pqc",,独立行政法人情報処理推進機構 セキュリティセンター 技術評価部 部長 | 独立行政法人 情報処理推進機構 セキュリティセンター 技術評価部 | 独立行政法人情報処理推進機構  部長,0
+神田雅透,神田雅透,2,"digital, fsa",3,"digital:smartphone-mynumbercard, digital:data-security-wg, fsa:pqc",,独立行政法人 情報処理推進機構 セキュリティセンター 技術評価部 | 独立行政法人情報処理推進機構 セキュリティセンター 技術評価部 部長 | 独立行政法人情報処理推進機構  部長,0
 福井次矢,福井次矢,2,"cfa, mhlw",3,"cfa:shingikai/kagaku_gijutsu/nipt, mhlw:shingi-kousei_247499, mhlw:shingi-idou_127792",委員 / 座長,◎ 東京医科大学茨城医療センター病院長 | 聖路加国際大学  学長 | 聖路加国際病院院長,5
 福岡捷二,福岡捷二,2,"env, mlit",3,"env:20ari-yatsu/yoshi20, mlit:s202_kasen01, mlit:s304_kihonnhou01",,中央大学研究開発機構教授 | （中央大学研究開発機構教授),0
 秋元圭吾,秋元圭吾,2,"env, fsa",3,"env:06earth/yoshi06-09, env:06earth/yoshi06-16, fsa:transition_finance",,公益財団法人地球環境産業技術研究機構　システム研究グループ | 地球環境産業技術研究機構システム研究Ｇリーダー | 公益財団法人地球環境産業技術研究機構（RITE）,0
