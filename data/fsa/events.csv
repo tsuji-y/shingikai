@@ -870,3 +870,54 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-03T21:36:33+00:00,member_removed,index,,index/配付資料/松尾豊,東京大学大学院工学系研究科教授,,/singi/ai_2026/shiryou/20261124.html
 2026-12-03T21:36:33+00:00,profile_added,ai_2026,,ai_2026:趣旨,,近時、AIやブロックチェーン等の技術の進展により、金融取引の仕組みが変化する中、ブロックチェーン技術を基盤とする「オンチェーン金融」の社会実装や、金融機関等におけるAIの健全な利活用の促進に向けた取組を進めていくことが重要です。,/singi/ai_2026/index.html
 2026-12-03T21:36:33+00:00,profile_added,ai_2026,,ai_2026:趣旨,,こうした取組の一環として、「AI等の健全な利活用の推進に関する研究会」を開催し、有識者、金融機関、関係省庁等の幅広い関係者の参画を得て、多面的な観点から議論を行う予定です。,/singi/ai_2026/index.html
+2026-12-08T07:46:12+00:00,page_added,kabushikishijoukouzou,,/singi/kabushikishijoukouzou/gijiyoushi/261113.html,,200,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,page_added,kabushikishijoukouzou,,/singi/kabushikishijoukouzou/shiryou/20261113.html,,200,/singi/kabushikishijoukouzou/shiryou/20261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html,,議事要旨: 議事要旨,/singi/kabushikishijoukouzou/index.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/index.html,,その他: ホーム,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,twitter.com/share,,その他: Tweet,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/opinion/,,その他: ウェブサイト受付,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/about/index.html,,資料: 金融庁について,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/about/profile/index.html,,その他: 大臣・副大臣・政務官,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/about/fsainfo.html,,資料: 金融庁の概要,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/about/kaikaku/index.html,,その他: 金融庁の改革,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/koueki/index.html,,その他: 所管の法人,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/budget/index.html,,その他: 予算・決算,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/seisaku/index.html,,その他: 政策評価,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/recruit/index.html,,その他: 採用情報,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/kouhou/index.html,,その他: 報道・広報,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/news/index.html,,資料: 報道発表資料,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/conference/index.html,,その他: 記者会見,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/conference/danwa/index.html,,発言: 大臣談話等,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/access/index.html,,その他: アクセスＦＳＡ（広報誌）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/paper/index.html,,報告書: 白書・年次報告,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/conference/danwa/index_kouen.html,,その他: 職員による講演等,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/frtc/kikou/index.html,,その他: 職員による寄稿等新しいウィンドウで開きます,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/user/index.html,,その他: 利用者の方へ,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/ordinary/chuui/chuui.html,,その他: 注意喚起情報,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/ronten/index.html,,その他: 業界団体との意見交換会において金融庁が提起した主な論点,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/popular.html,,その他: よく閲覧されているページ,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/policy/index.html,,その他: 政策・審議会,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/policy/summary.html,,その他: 金融行政方針,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/policy/fsa.html,,その他: 政府方針における金融庁関連の施策,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/news/r8/202609/260915.html,,その他: 政策テーマ等一覧（金融行政方針との関連）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/policy/index_sonota.html,,その他: 政策テーマ等一覧（全体）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/frtc/index.html,,その他: 金融研究センター新しいウィンドウで開きます,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/law/index.html,,規程: 法令・指針等,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/law/houshin.html,,その他: 基本方針・ディスカッションペーパー一覧,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/law/guide.html,,その他: 監督指針一覧,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/law/guide/kaisya/index.html,,その他: 事務ガイドライン（第三分冊：金融会社関係）一覧,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/common/law/kokuji.html,,規程: 告示・ガイドライン・Ｑ＆Ａ・法令解釈事例集一覧,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/status/index.html,,その他: 金融機関情報,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/index.html,,その他: 国際関係情報,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/internationalfinancialcenter/,,その他: 国際金融センター新しいウィンドウで開きます,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/glopac/index.html,,その他: 金融庁グローバル金融連携センター（GLOPAC）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/ifiar/20161207-1.html,,その他: 監査監督機関国際フォーラム（IFIAR）事務局への活動支援,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/fsf/index.html,,その他: 金融安定理事会（FSB）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/bis/bis_menu.html,,その他: バーゼル銀行監督委員会（BCBS）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/iai/index.html,,その他: 保険監督者国際機構（IAIS）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/ios/iosco_04.html,,その他: 証券監督者国際機構（IOSCO）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/fatf/fatf_menu.html,,その他: 金融活動作業部会（FATF）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/inter/etc/etc_menu.html,,その他: その他,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/en/index.html,,その他: Global SiteFinancial Services Agency,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,x.com/fsa_JAPAN,,その他: 金融庁公式X（旧Twitter）（別ウィンドウ）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.youtube.com/channel/UCpIgZIDc-ptkZZTvzqlwGQg,,その他: 金融庁公式YouTubeチャンネル（別ウィンドウ）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html

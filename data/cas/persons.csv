@@ -444,7 +444,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 磯崎功典,磯崎功典,,full_name,nousui/noufuku_suishin_kaigi,,,一般社団法人日本経済団体連合会農業活性化委員長 代理出席:岩村有広(一般社団法人日本経済団体連合会常務理事),1,2024-06-05,2024-06-05
 磯打千雅子,磯打千雅子,,full_name,suisinkaigi,suisinkaigi,,香川大学地域強靱化研究センター特命准教授,0,,
 磯谷桂太郎,磯谷 桂太郎,磯谷,full_name,ai_robo,,,代理 社会・援護局障害保健福祉部障害福祉課課長補佐,2,2026-02-24,2026-03-17
-神作裕之,神作裕之,,full_name,beneficial_ownership,beneficial_ownership,,学習院大学法学部教授,0,,
+神作裕之,神作裕之,,full_name,beneficial_ownership,beneficial_ownership,座長,学習院大学法学部教授,1,2026-09-24,2026-09-24
 神橋一彦,神橋一彦,,full_name,jyouhouhozen,jyouhouhozen,,立教大学法学部教授,0,,
 福井トシ子,福井 トシ子,福井,full_name,coronavirus_yushiki,,会長,日本病院会,1,2022-05-20,2022-05-20
 福永浩貴,福永浩貴,,full_name,kanko_vision,,,株式会社アールプロジェクトインコーポレイテッド代表取締役,1,2016-01-20,2016-01-20
@@ -620,6 +620,7 @@ chyutoujyousei:あかま二郎国家公安委員会,あかま二郎国家公安�
 digitalmarket/kyosokaigi:古谷一之,古谷一之,古谷一之,surname_only,digitalmarket/kyosokaigi,,委員長,,1,2023-06-16,2023-06-16
 digitalmarket/kyosokaigi:古谷一之公正取引委員会,古谷一之公正取引委員会,古谷一之公正取引委員会,surname_only,digitalmarket/kyosokaigi,,委員長,,2,2021-04-27,2022-04-26
 digitalmarket/kyosokaigi:杉本和行公正取引委員会,杉本和行公正取引委員会,杉本和行公正取引委員会,surname_only,digitalmarket/kyosokaigi,,委員長,,1,2019-10-04,2019-10-04
+ful/taisakusuisin:今村啓一日本放送協会解説,今村啓一日本放送協会解説,今村啓一日本放送協会解説,surname_only,ful/taisakusuisin,,委員長,,1,2021-04-01,2021-04-01
 ful/taisakusuisin:内田勝彦全国保健所長会,内田勝彦全国保健所長会,内田勝彦全国保健所長会,surname_only,ful/taisakusuisin,,会長,,3,2022-09-16,2023-10-16
 ful/taisakusuisin:太田圭洋一般社団法人日本医療法人協会副,太田圭洋一般社団法人日本医療法人協会副,太田圭洋一般社団法人日本医療法人協会副,surname_only,ful/taisakusuisin,,会長,,9,2022-04-08,2023-10-16
 ful/taisakusuisin:太田圭洋日本医療法人協会副,太田圭洋日本医療法人協会副,太田圭洋日本医療法人協会副,surname_only,ful/taisakusuisin,,会長,,14,2021-04-08,2022-03-11
@@ -630,6 +631,7 @@ ful/taisakusuisin:平井伸治全国知事会,平井伸治全国知事会,平井
 ful/taisakusuisin:幸本智彦日本商工会議所社会保障専門委員会,幸本智彦日本商工会議所社会保障専門委員会,幸本智彦日本商工会議所社会保障専門委員会,surname_only,ful/taisakusuisin,,委員,,1,2026-02-20,2026-02-20
 ful/taisakusuisin:斎藤智也国立健康危機管理研究機構国立感染症研究所感染症危機管理研究センター長佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,齋藤智也国立健康危機管理研究機構国立感染症研究所感染症危機管理研究センター長佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,齋藤智也国立健康危機管理研究機構国立感染症研究所感染症危機管理研究センター長佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,surname_only,ful/taisakusuisin,,部会長,,2,2025-04-21,2026-02-20
 ful/taisakusuisin:河岡義裕国立健康危機管理研究機構国立国際医療研究所国際ウイルス感染症研究センター長東京大学国際高等研究所新世代感染症センター機構長東京大学医科学研究所ウイルス感染部門特任教授佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,河岡義裕国立健康危機管理研究機構国立国際医療研究所国際ウイルス感染症研究センター長東京大学国際高等研究所新世代感染症センター機構長東京大学医科学研究所ウイルス感染部門特任教授佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,河岡義裕国立健康危機管理研究機構国立国際医療研究所国際ウイルス感染症研究センター長東京大学国際高等研究所新世代感染症センター機構長東京大学医科学研究所ウイルス感染部門特任教授佐久間美奈子一般社団法人日本経済団体連合会危機管理・社会基盤強化委員会企画,surname_only,ful/taisakusuisin,,部会長,,1,2025-12-01,2025-12-01
+ful/taisakusuisin:河野憲治日本放送協会解説,河野憲治日本放送協会解説,河野憲治日本放送協会解説,surname_only,ful/taisakusuisin,,委員長,,1,2023-04-04,2023-04-04
 ful/taisakusuisin:泉沢和之日本商工会議所社会保障専門委員会,泉沢和之日本商工会議所社会保障専門委員会,泉沢和之日本商工会議所社会保障専門委員会,surname_only,ful/taisakusuisin,,委員,,1,2026-07-16,2026-07-16
 ful/taisakusuisin:清古愛弓全国保健所長会副,清古愛弓全国保健所長会副,清古愛弓全国保健所長会副,surname_only,ful/taisakusuisin,,会長,,13,2021-04-15,2023-01-27
 ful/taisakusuisin:笹本洋一公益社団法人日本医師会常任理事強化委員会企画,笹本洋一公益社団法人日本医師会常任理事強化委員会企画,笹本洋一公益社団法人日本医師会常任理事強化委員会企画,surname_only,ful/taisakusuisin,,部会長,,1,2025-06-27,2025-06-27

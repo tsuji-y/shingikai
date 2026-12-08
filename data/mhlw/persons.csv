@@ -567,7 +567,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山本泰人,山本泰人,,full_name,shingi-rousei_127002,shingi-rousei_127002,,| （株）山本海苔店代表取締役副社長,0,,
 山本秀樹,山本秀樹,,full_name,shingi-kousei_127751 other-kodomo_145015_00006,shingi-kousei_127751 other-kodomo_145015_00006,,公益社団法人日本歯科医師会　常務理事 | 公益社団法人 日本歯科医師会 常任理事,0,,
 山本輝之,山本輝之,,full_name,shingi-kousei_127745,shingi-kousei_127745,,成城大学法学部　教授,0,,
-山本隆一,山本隆一,,full_name,index_13914,index_13914,座長,一般財団法人医療情報システム開発センター　理事長,0,,
+山本隆一,山本隆一,,full_name,index_13914 other-kenkou_128641_00009 other-kenkou_128641_00008,index_13914 other-kenkou_128641_00009 other-kenkou_128641_00008,座長,一般財団法人 医療情報システム開発センター理事長 | 一般財団法人医療情報システム開発センター　理事長,0,,
 山本隆司,山本隆司,,full_name,shingi-kousei_127718 shingi-kousei_127747 shingi-kousei_430263,shingi-kousei_127718 shingi-kousei_127747 shingi-kousei_430263,,東京大学大学院法学政治学研究科教授 | 読売新聞東京本社編集局医療部次長,0,,
 山本龍生,山本龍生,,full_name,shingi-idou_127794,shingi-idou_127794,,神奈川歯科大学  副学長,0,,
 山田,山田,,full_name,shingi-chuo_128167_00005,shingi-chuo_128167_00005,,清 文 やまだ　きよふみ,0,,
@@ -587,6 +587,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山野井尚美,山野井尚美,,full_name,shingi-kousei_311909 shingi-idou_359142,shingi-kousei_311909 shingi-idou_359142,,全国保健師長会会長 | 千葉科学大学看護学部,0,,
 山野佳則,山野佳則,,full_name,shingi-kousei_401608,shingi-kousei_401608,,日本製薬工業協会産業政策委員会イノベーション推進部会 部会長特別補佐,0,,
 山野則子,山野則子,,full_name,shingi-hosho_126709,shingi-hosho_126709,,大阪府立大学 学長補佐,0,,
+山野嘉久,山野嘉久,,full_name,other-kenkou_128641_00009 other-kenkou_128641_00008,other-kenkou_128641_00009 other-kenkou_128641_00008,,公益社団法人 日本医師会 常任理事,0,,
 山際淳,山際淳,,full_name,shingi-hosho_126734,shingi-hosho_126734,,民間介護事業推進委員会代表委員,0,,
 岡島さおり,岡島さおり,,full_name,shingi-hosho_126698,shingi-hosho_126698,,公益社団法人日本看護協会常任理事,0,,
 岡崎誠也,岡﨑誠也,,full_name,shingi-hosho_443308,shingi-hosho_443308,,高知市長,0,,
@@ -966,7 +967,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 渡辺善照,渡邊善照,,full_name,shingi-idou_127805,shingi-idou_127805,,昭和薬科大学教授,0,,
 渡辺大記,渡邊大記,,full_name,shingi-chuo_128157 shingi-chuo_128158,shingi-chuo_128157 shingi-chuo_128158,,日本医師会常任理事 | 日本医師会副会長,0,,
 渡辺大輔,渡辺大輔,,full_name,shingi-idou_364600,shingi-idou_364600,,京都大学,0,,
-渡辺弘司,渡辺弘司,,full_name,shingi-hosho_126709_00002 shingi-hosho_126716_00005,shingi-hosho_126709_00002 shingi-hosho_126716_00005,,公益社団法人日本医師会 常任理事,0,,
+渡辺弘司,渡辺弘司,,full_name,shingi-hosho_126709_00002 shingi-hosho_126716_00005 other-kenkou_128641_00009 other-kenkou_128641_00008,shingi-hosho_126709_00002 shingi-hosho_126716_00005 other-kenkou_128641_00009 other-kenkou_128641_00008,,早稲田大学理事・政治経済学術院教授 | 公益社団法人日本医師会 常任理事,0,,
 渡辺明良,渡辺明良,,full_name,shingi-chuo_128164 shingi-chuo_128168,shingi-chuo_128164 shingi-chuo_128168,,聖路加看護大学事務局長 | 聖路加国際病院事業管理部財務経理課マネジャー,0,,
 渡辺治雄,渡邉治雄,,full_name,shingi-kousei_401608,shingi-kousei_401608,座長,国際医療福祉大学大学院医療福祉国際協力学分野 教授,0,,
 渡辺淑子,渡邊淑子,,full_name,shingi-kousei_127745,shingi-kousei_127745,,医療法人社団幸隆会多摩丘陵病院　看護部長,0,,
@@ -1093,7 +1094,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 神川晃,神川晃,,full_name,other-kodomo_145015_00006,other-kodomo_145015_00006,,公益社団法人日本小児科医会　会長,0,,
 神田善伸,神田善伸,,full_name,shingi-kousei_127747,shingi-kousei_127747,,自治医科大学内科学講座血液学部門教授,0,,
 神谷斉,神谷齊,,full_name,shingi-kousei_127721,shingi-kousei_127721,,国立病院機構三重病院名誉院長,0,,
-神里彩子,神里彩子,,full_name,shingi-kousei_127724 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_467561_00004 shingi-kousei_429941_00001,shingi-kousei_127724 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_467561_00004 shingi-kousei_429941_00001,委員,東京大学医科学研究所先端医療研究センター 准教授 | 東京大学医科学研究所先端医療研究センター准教授 文・厚 | 東京大学医科学研究所准教授 | 東京大学医科学研究所先端医療研究センター 生命倫理研究分野 准教授 | 国立成育医療研究センター研究所医事法制研究部  部長,6,2018-08-30,2026-10-07
+神里彩子,神里彩子,,full_name,other-kenkou_128641_00009 shingi-kousei_127724 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_467561_00004 other-kenkou_128641_00008 shingi-kousei_429941_00001,other-kenkou_128641_00009 shingi-kousei_127724 shingi-kousei_556789 other-kodomo_145015_00003 shingi-kousei_467561_00003 shingi-kousei_467561_00004 other-kenkou_128641_00008 shingi-kousei_429941_00001,委員,国立成育医療研究センター研究所医事法制研究部研究部長 | 東京大学医科学研究所先端医療研究センター 准教授 | 東京大学医科学研究所先端医療研究センター准教授 文・厚 | 東京大学医科学研究所准教授 | 東京大学医科学研究所先端医療研究センター 生命倫理研究分野 准教授 | 国立成育医療研究センター研究所医事法制研究部  部長,6,2018-08-30,2026-10-07
 神野正博,神野正博,,full_name,shingi-hosho_126719 shingi-chuo_128166,shingi-hosho_126719 shingi-chuo_128166,,全日本病院協会副会長 | 全日本病院協会  副会長,0,,
 神野直彦,神野直彦,,full_name,shingi-hosho_126692 shingi-hosho_126721 shingi-hosho_439756,shingi-hosho_126692 shingi-hosho_126721 shingi-hosho_439756,座長 / 部会長,| 東京大学名誉教授 | 日本社会事業大学学長・東京大学名誉教授 | 東京大学名誉教授,8,2017-08-01,2020-08-05
 福井,福井,,full_name,shingi-kousei_430263,shingi-kousei_430263,,次矢（部会長）,0,,
