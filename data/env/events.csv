@@ -6376,3 +6376,8 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-08T07:46:11+00:00,meeting_added,o_info,o_info#103,o_info#103,,2026-12-11,/council/o_info.html
 2026-12-08T07:46:11+00:00,document_added,o_info,o_info#103,www.env.go.jp/press/press_05865.html,,開催案内: 中央環境審議会水環境・土壌農薬部会農薬小委員会（第103回）の開催について,/council/o_info.html
 2026-12-08T07:46:11+00:00,document_added,o_info,o_info#11,www.env.go.jp/press/press_05914.html,,開催案内: 中央環境審議会水環境・土壌農薬部会土壌制度小委員会（第11回）の開催について,/council/o_info.html
+2026-12-09T06:49:14+00:00,meeting_added,49wat-doj/yoshi49-05,49wat-doj/yoshi49-05#10,49wat-doj/yoshi49-05#10,,2026-10-08,/council/49wat-doj/yoshi49-05.html
+2026-12-09T06:49:14+00:00,document_added,49wat-doj/yoshi49-05,49wat-doj/yoshi49-05#10,www.env.go.jp/council/49wat-doj/page_00785.html,,議事要旨: 議事次第・議事要旨,/council/49wat-doj/yoshi49-05.html
+2026-12-09T06:49:14+00:00,document_added,49wat-doj/yoshi49-05,49wat-doj/yoshi49-05#10,www.env.go.jp/content/000446410.pdf,,資料: 微生物によるバイオレメディエーション利用指針の解説,https://www.env.go.jp/council/49wat-doj/page_00785.html
+2026-12-09T06:49:14+00:00,document_added,49wat-doj/yoshi49-05,49wat-doj/yoshi49-05#10,www.env.go.jp/content/000446411.pdf,,資料: 事業計画書の指針適合性確認を行うにあたっての３つの観点,https://www.env.go.jp/council/49wat-doj/page_00785.html
+2026-12-09T06:49:14+00:00,document_added,49wat-doj/yoshi49-05,49wat-doj/yoshi49-05#10,www.env.go.jp/content/000446417.pdf,,名簿: 委員名簿,https://www.env.go.jp/council/49wat-doj/page_00785.html

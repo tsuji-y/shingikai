@@ -2796,3 +2796,8 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-08T07:46:07+00:00,document_added,shingikaiList,shingikaiList@2026-12-15,www.mlit.go.jp/policy/shingikai/s302_kaiji01.html,,その他: 本審議会トップページ,/policy/shingikai/shingikaiList.html
 2026-12-08T07:46:07+00:00,document_added,shingikaiList,shingikaiList@2026-12-15,www.mlit.go.jp/report/press/content/002049329.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/kaiji01_hh_000602.html
 2026-12-08T07:46:07+00:00,document_added,s304_network02,s304_network02#3,www.mlit.go.jp/report/press/content/002049032.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/tetsudo01_hh_000269.html
+2026-12-09T06:49:13+00:00,page_added,s102_tokushudojou01,,/policy/shingikai/s102_tokushudojou01_past.html,,200,/policy/shingikai/s102_tokushudojou01_past.html
+2026-12-09T06:49:13+00:00,document_added,s102_tokushudojou01,,www.mlit.go.jp/policy/shingikai/content/002049818.pdf,,議事録: 議事録（PDF形式：291KB）PDF形式,/policy/shingikai/s102_tokushudojou01.html
+2026-12-09T06:49:13+00:00,document_added,s102_tokushudojou01,,www.mlit.go.jp/common/000992695.pdf,,議事録: 議事録（PDF形式：275KB）PDF形式,/policy/shingikai/s102_tokushudojou01_past.html
+2026-12-09T06:49:13+00:00,document_added,s102_tokushudojou01,,www.mlit.go.jp/common/000183308.pdf,,議事録: 議事録（PDF形式：254KB）PDF形式,/policy/shingikai/s102_tokushudojou01_past.html
+2026-12-09T06:49:13+00:00,document_added,s102_tokushudojou01,,www.mlit.go.jp/common/000013482.pdf,,議事録: 議事録（PDF形式：70KB）PDF形式,/policy/shingikai/s102_tokushudojou01_past.html
