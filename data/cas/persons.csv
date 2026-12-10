@@ -1,6 +1,6 @@
 person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meetings,first_date,last_date
 て働くのは,て働くのは,,full_name,zensedai_hosyo,zensedai_hosyo,,15~20 年後以降ですので、今の現役医師世代の医師不足地域への移動をどのよ,0,,
-オブザーバー,オブザーバー,,full_name,chiikimirai counterintelligence,chiikimirai counterintelligence,,人事院事務総局総括審議官 | 全国知事会事務総長 中島 正信,0,,
+オブザーバー,オブザーバー,,full_name,chiikimirai kitanomaru counterintelligence,chiikimirai kitanomaru counterintelligence,,西村 幸夫 東京大学名誉教授・國學院大學名誉教授 | 人事院事務総局総括審議官 | 全国知事会事務総長 中島 正信,0,,
 七条浩二,七條浩二,,full_name,sozei,sozei,,内閣官房  行政改革・効率化推進事務局⾧,0,,
 三村淳,三村淳,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,文部科学省 大臣官房国際課長,0,,
 三毛兼承,三毛兼承,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,4,2026-04-27,2026-10-27
@@ -224,6 +224,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 岡野正敬,岡野正敬,,full_name,business_jinken,business_jinken,,財務省,0,,
 岩坪威,岩坪威,,full_name,ninchisho_kankeisha ninchisho,ninchisho_kankeisha ninchisho,,国立研究開発法人国立精神・神経医療研究センター  所長 | 東京大学大学院医学系研究科 教授,0,,
 岩崎甫,岩﨑甫,,full_name,souyakuryoku,souyakuryoku,,山梨大学副学長・融合研究臨床応用推進センター長,0,,
+岸井隆幸,岸井隆幸,,full_name,kitanomaru,kitanomaru,,一般財団法人計量計画研究所会長,0,,
 峰島侑也,峰島侑也,,full_name,kokuminkaigi,kokuminkaigi,,国会対策委員長代理,0,,
 島田由香,島田由香,,full_name,gskaigi,gskaigi,,株式会社ＹｅｅＹ 共同創業者 代表取締役,0,,
 川井元晴,川井元晴,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,公益社団法人認知症の人と家族の会  代表理事,0,,
@@ -566,7 +567,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 間野博行,間野博行,,full_name,kenkouiryou souyakuryoku,kenkouiryou souyakuryoku,,国立がん研究センター 理事長 | 国立研究開発法人国立がん研究センター研究所長,0,,
 阪田渉,阪田渉,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,環境省自然環境局長      堀上  勝 | 内閣官房副長官補 | 内閣官房副⾧官補,0,,
 阿部克則,阿部 克則,阿部,full_name,keizai_anzen_hosyohousei/4index,,委員,学習院大学法学部 教授,2,2026-07-24,2026-10-16
-附則,附則,,full_name,beneficial_ownership,beneficial_ownership,,１．内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効率的なもの,0,,
+附則,附則,,full_name,kitanomaru beneficial_ownership,kitanomaru beneficial_ownership,,１  内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効 | １．内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効率的なもの,0,,
 隆宗,隆宗,,full_name,kaiyou,kaiyou,,（社）関西経済連合会副会長,0,,
 雅彦,雅彦,,full_name,kaiyou,kaiyou,,東京大学大学院新領域創成科学研究科教授,0,,
 露木康浩,露木康浩,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,内閣官房副長官補 | 内閣官房副長官 | 内閣官房副⾧官（事務）,0,,

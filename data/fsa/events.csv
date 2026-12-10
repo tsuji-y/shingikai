@@ -921,3 +921,12 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.fsa.go.jp/en/index.html,,その他: Global SiteFinancial Services Agency,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
 2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,x.com/fsa_JAPAN,,その他: 金融庁公式X（旧Twitter）（別ウィンドウ）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
 2026-12-08T07:46:12+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#1,www.youtube.com/channel/UCpIgZIDc-ptkZZTvzqlwGQg,,その他: 金融庁公式YouTubeチャンネル（別ウィンドウ）,/singi/kabushikishijoukouzou/gijiyoushi/261113.html
+2026-12-10T10:30:29+00:00,document_added,singi_kigyou/top,,www.fsa.go.jp/singi/singi_kigyou/meibo/20261211_soukai.pdf,,名簿: 企業会計審議会 委員名簿(令和８年12月11日現在),/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,document_added,singi_kigyou/top,,www.fsa.go.jp/singi/singi_kigyou/meibo/20261211_kansa.pdf,,名簿: 監査部会 委員等名簿(令和８年12月11日現在),/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,document_added,singi_kigyou/top,,www.fsa.go.jp/singi/singi_kigyou/meibo/20261211_hoshou.pdf,,名簿: サステナビリティ情報保証部会 委員等名簿(令和８年12月11日現在),/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,roster_as_of_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿,令和8年4月 24 日,令和8年 12 月 11 日,/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,member_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿/長徳賀芳弘,title=京都先端科学大学理事・副学長・経済経営学部長・教,title=京都先端科学大学理事・副学長・経済経営学部長・,/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,member_added,singi_kigyou/top,,singi_kigyou/top/委員名簿/員井口譲二,,ニッセイアセットマネジメント(株)執行役員,/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,member_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿/佐々木啓吾,title=住友化学(株)常務執行役員,title=住友化学(株)代表取締役 専務執行役員,/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,member_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿/田代桂子,title=(株)大和証券グループ本社 取締役兼顧問,title=(株)大和証券グループ本社 顧問,/singi/singi_kigyou/top.html
+2026-12-10T10:30:29+00:00,member_added,singi_kigyou/top,,singi_kigyou/top/委員名簿/事宇野直紀,,法務省民事局参事官,/singi/singi_kigyou/top.html
