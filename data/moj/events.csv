@@ -1074,3 +1074,8 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-01T10:58:24+00:00,document_added,1/housei02_003007_00018,1/housei02_003007_00018#4,www.moj.go.jp/shingi1/shingi06100001_00169.html,,その他: 刑事法（犯罪被害者関係）部会第４回会議（令和８年１１月２７日開催）,/shingi1/housei02_003007_00018.html
 2026-12-06T03:19:03+00:00,document_replaced,1/kanbou_houkyo_kyougikai_index,,www.moj.go.jp/content/001461818.pdf,08a9e313dc7c387237e7eb978c531a0418ffeb1be5ec0b902b6f2b3fdf055aca,c1e79e721d5d52c97d2311a8f3562aa1cf605a49e1064988467f8313fee68861,/shingi1/kanbou_houkyo_kyougikai_index.html
 2026-12-08T07:46:10+00:00,document_added,1/housei02_003007_00021,,www.moj.go.jp/content/001475863.pdf,,名簿: 民事訴訟法（証拠収集等関係）部会名簿,/shingi1/housei02_003007_00021.html
+2026-12-11T11:37:36+00:00,meeting_added,1/housei02_003007_00021,1/housei02_003007_00021#2,1/housei02_003007_00021#2,,2026-12-11,/shingi1/housei02_003007_00021.html
+2026-12-11T11:37:36+00:00,document_added,1/housei02_003007_00021,1/housei02_003007_00021#2,www.moj.go.jp/shingi1/shingi04900001_00347.html,,その他: 法制審議会民事訴訟法（証拠収集等関係）部会第２回会議（令和８年１２月１１日開催）,/shingi1/housei02_003007_00021.html
+2026-12-11T11:37:36+00:00,document_added,1/housei02_003007_00021,1/housei02_003007_00021#2,www.moj.go.jp/content/001477834.pdf,,議事録: 証拠等の収集手続に関する規律の見直しに関する検討（１）,https://www.moj.go.jp/shingi1/shingi04900001_00347.html
+2026-12-11T11:37:36+00:00,document_added,1/housei02_003007_00021,1/housei02_003007_00021#2,www.moj.go.jp/content/001477836.pdf,,議事録: 当事者照会制度と早期開示命令制度の統合提案,https://www.moj.go.jp/shingi1/shingi04900001_00347.html
+2026-12-11T11:37:36+00:00,document_added,1/housei02_003007_00021,1/housei02_003007_00021#2,www.moj.go.jp/content/001477837.pdf,,名簿: 法制審議会民事訴訟法（証拠収集等関係）部会委員等名簿,https://www.moj.go.jp/shingi1/shingi04900001_00347.html
