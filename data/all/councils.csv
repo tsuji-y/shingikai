@@ -47,7 +47,7 @@ cfa,こども家庭庁,internet-kaigi,こども家庭庁,青少年インター�
 digital,デジタル庁,ai_digital,デジタル庁,AI・デジタル改革推進会議,2,2026-10-22,2026-12-07,32,,https://www.digital.go.jp/councils/ai_digital
 mhlw,厚生労働省,index_13914,社会保障審議会,匿名医療情報等の提供に関する専門委員会,1,2026-12-07,2026-12-07,258,,https://www.mhlw.go.jp/stf/shingi/index_13914.html
 mlit,国土交通省,s204_butsuryu01,社会資本整備審議会,物流小委員会,5,2020-11-30,2026-12-07,82,社会資本整備審議会 道路分科会 基本政策部会長決定,https://www.mlit.go.jp/policy/shingikai/s204_butsuryu01.html
-mlit,国土交通省,s204_butsuryu01_past,開催を終了した審議会等（終了から3ヶ月間掲載）,第２５回物流小委員会,25,2015-05-29,2026-12-07,73,,https://www.mlit.go.jp/policy/shingikai/s204_butsuryu01_past.html
+mlit,国土交通省,s204_butsuryu01_past,開催を終了した審議会等（終了から3ヶ月間掲載）,第２５回物流小委員会,25,2015-05-29,2026-12-07,108,,https://www.mlit.go.jp/policy/shingikai/s204_butsuryu01_past.html
 cas,内閣官房,axkaigi,あ,AX社会実装関係府省庁連絡会議,2,2026-10-21,2026-12-04,20,,https://www.cas.go.jp/jp/seisaku/axkaigi/index.html
 cas,内閣官房,gskaigi,か,行政改革推進会議,7,2026-01-28,2026-12-04,67,,https://www.cas.go.jp/jp/seisaku/gskaigi/index.html
 cfa,こども家庭庁,shingikai/gyakutai_boushi/hogojirei,こども家庭審議会 分科会・部会等,児童虐待等要保護事例の検証に関する専門委員会,8,2025-11-13,2026-12-04,8,,https://www.cfa.go.jp/councils/shingikai/gyakutai_boushi/hogojirei
@@ -122,8 +122,8 @@ digital,デジタル庁,digital-talent-development-policy,その他の会議等,
 cfa,こども家庭庁,jinkoninshinchuzetsu-ichijikin,こども家庭庁,人工妊娠中絶一時金認定審査部会,21,2025-03-28,2026-11-16,132,,https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin
 cfa,こども家庭庁,kyuyusei-hoshokin,こども家庭庁,旧優生保護法補償金等認定審査会,2,2025-02-27,2026-11-16,13,,https://www.cfa.go.jp/councils/kyuyusei-hoshokin
 cfa,こども家庭庁,shingikai/kihon_seisaku,こども家庭審議会 分科会・部会等,基本政策部会,22,2023-05-22,2026-11-16,328,,https://www.cfa.go.jp/councils/shingikai/kihon_seisaku
-mhlw,厚生労働省,shingi-shippei_127700,疾病・障害認定審査会,原子爆弾被爆者医療分科会,33,2024-03-18,2026-11-16,71,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127700.html
-mlit,国土交通省,s203_kentikukijyun,社会資本整備審議会,建築基準制度部会,27,2012-10-25,2026-11-16,198,建築基準制度に関する重要事項の調査審議,https://www.mlit.go.jp/policy/shingikai/s203_kentikukijyun.html
+mhlw,厚生労働省,shingi-shippei_127700,疾病・障害認定審査会,原子爆弾被爆者医療分科会,399,2004-04-19,2026-11-16,758,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127700.html
+mlit,国土交通省,s203_kentikukijyun,社会資本整備審議会,建築基準制度部会,27,2012-10-25,2026-11-16,208,建築基準制度に関する重要事項の調査審議,https://www.mlit.go.jp/policy/shingikai/s203_kentikukijyun.html
 mof,財務省,fiscal_system_council/sub-of_kkr,財政制度等審議会,国家公務員共済組合分科会,7,2021-06-03,2026-11-16,80,,https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_kkr/index.html
 fsa,金融庁,chuukinken,研究会・有識者会議等（直近開催日が概ね１年以内のもの）,中国金融研究会,15,2018-10-05,2026-11-13,64,,https://www.fsa.go.jp/singi/chuukinken/index.html
 fsa,金融庁,kabushikishijoukouzou,研究会・有識者会議等（直近開催日が概ね１年以内のもの）,株式市場構造の在り方に関する有識者会議,1,2026-11-13,2026-11-13,53,,https://www.fsa.go.jp/singi/kabushikishijoukouzou/index.html
@@ -320,7 +320,7 @@ maff,農林水産省,250731,経営局,農業界とスポーツ界との連携に
 mhlw,厚生労働省,shingi-hosho_439756,社会保障審議会,資金運用部会,31,2017-04-21,2026-07-27,454,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_439756.html
 mlit,国土交通省,s203_shisetsu01,社会資本整備審議会,官公庁施設部会,5,2022-08-01,2026-07-27,73,官公庁施設に関する重要事項の調査審議,https://www.mlit.go.jp/policy/shingikai/s203_shisetsu01.html
 mlit,国土交通省,s204_jigyouhyouka01,社会資本整備審議会,事業評価小委員会,5,2022-08-01,2026-07-27,36,社会資本整備審議会建築分科会官公庁施設部会決定,https://www.mlit.go.jp/policy/shingikai/s204_jigyouhyouka01.html
-cas,内閣官房,gaikokujinzai,か,外国人の受入れ・秩序ある共生社会実現に関する関係閣僚会議,27,2018-07-24,2026-07-24,171,,https://www.cas.go.jp/jp/seisakukaigi/gaikokujinzai/index.html
+cas,内閣官房,gaikokujinzai,か,外国人の受入れ・秩序ある共生社会実現に関する関係閣僚会議,27,2018-07-24,2026-07-24,179,,https://www.cas.go.jp/jp/seisakukaigi/gaikokujinzai/index.html
 cas,内閣官房,showa100nen,さ,「昭和100年」関連施策関係府省連絡会議,6,2024-12-24,2026-07-24,41,,https://www.cas.go.jp/jp/seisaku/showa100nen/index.html
 cfa,こども家庭庁,meetings/inclusion,こども家庭庁,インクルージョン推進に向けた関係者懇談会,1,2026-07-24,2026-07-24,6,こども家庭庁では、インクルージョンの推進に向けて、今後、さらに、分野横断的な視点での議論や連携を進めていく必要があることから、関係分野の取組を横断的に捉え、「こどもまんなか」の理念の下、こどもの最善の利益を第一に考えるという観点を踏まえつつ、取組の現状や課題について意見交換を行う懇談会を開催いたします。,https://www.cfa.go.jp/councils/meetings/inclusion
 mext,文部科学省,chousa/doppou,有識者会議等,独法評価,9,2021-07-27,2026-07-24,35,,https://www.mext.go.jp/b_menu/shingi/chousa/doppou/index.htm
@@ -337,8 +337,8 @@ mlit,国土交通省,s501_ogasawara01,審議会等一覧,小笠原諸島振興�
 mhlw,厚生労働省,shingi-kousei_127752_00008,厚生科学審議会,受動喫煙対策専門委員会,8,2025-11-25,2026-07-16,71,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127752_00008.html
 cas,内閣官房,linear,ら,リニア開業に伴う新たな圏域形成に関する関係府省等会議,7,2024-01-30,2026-07-15,57,,https://www.cas.go.jp/jp/seisaku/linear/index.html
 mhlw,厚生労働省,shingi-idou_127786,医道審議会,医道分科会,69,2001-05-30,2026-07-15,80,,https://www.mhlw.go.jp/stf/shingi/shingi-idou_127786.html
-mlit,国土交通省,s304_youjouhuuryoku01,交通政策審議会,洋上風力促進小委員会,54,2018-12-25,2026-07-14,491,交通政策審議会港湾分科会環境部会決定,https://www.mlit.go.jp/policy/shingikai/s304_youjouhuuryoku01.html
-cas,内閣官房,mizu_junkan,ま,水循環政策本部,29,2016-05-17,2026-07-10,75,,https://www.cas.go.jp/jp/seisakukaigi/mizu_junkan
+mlit,国土交通省,s304_youjouhuuryoku01,交通政策審議会,洋上風力促進小委員会,54,2018-12-25,2026-07-14,570,交通政策審議会港湾分科会環境部会決定,https://www.mlit.go.jp/policy/shingikai/s304_youjouhuuryoku01.html
+cas,内閣官房,mizu_junkan,ま,水循環政策本部,29,2016-05-17,2026-07-10,113,,https://www.cas.go.jp/jp/seisakukaigi/mizu_junkan
 mhlw,厚生労働省,shingi-chuo_128167_00005,中央社会保険医療協議会,中央社会保険医療協議会薬価算定組織,27,2021-03-23,2026-07-10,170,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128167_00005.html
 mhlw,厚生労働省,shingi-gan_128235,がん対策推進協議会,がん対策推進協議会,25,2020-10-16,2026-07-10,411,,https://www.mhlw.go.jp/stf/shingi/shingi-gan_128235.html
 cfa,こども家庭庁,shingikai/seiiku_iryou,こども家庭審議会 分科会・部会等,成育医療等分科会,9,2023-09-20,2026-07-09,123,,https://www.cfa.go.jp/councils/shingikai/seiiku_iryou
@@ -388,7 +388,7 @@ cas,内閣官房,jyouhouhozen,さ,情報保全諮問会議,15,2014-01-17,2026-06
 mhlw,厚生労働省,shingi-kousei_545793_00003,厚生科学審議会,予防接種・ワクチン分科会 研究開発及び生産・流通部会 季節性インフルエンザワクチン及び新型コロナワクチンの製造株について検討する小委員会,4,2024-04-22,2026-05-26,79,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_545793_00003.html
 mlit,国土交通省,s304_gijutsuanzen04wg,交通政策審議会,技術安全ワーキンググループ（2025年～）,4,2025-12-25,2026-05-26,51,交通政策審議会陸上交通分科会自動車部会運営規則,https://www.mlit.go.jp/policy/shingikai/s304_gijutsuanzen04wg.html
 cas,内閣官房,naikakuhozenkansi,な,内閣保全監視委員会,14,2015-01-23,2026-05-25,85,,https://www.cas.go.jp/jp/seisaku/naikakuhozenkansi/index.html
-cas,内閣官房,titeki2,た,知的財産戦略本部,285,2013-04-17,2026-05-25,1044,,https://www.cas.go.jp/jp/seisakukaigi/titeki2
+cas,内閣官房,titeki2,た,知的財産戦略本部,285,2013-04-17,2026-05-25,1148,,https://www.cas.go.jp/jp/seisakukaigi/titeki2
 digital,デジタル庁,social-concept,デジタル庁,デジタル社会構想会議,12,2024-04-24,2026-05-22,106,,https://www.digital.go.jp/councils/social-concept
 mhlw,厚生労働省,shingi-kousei_127765,厚生科学審議会,健康危機管理部会,14,2019-05-15,2026-05-22,123,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127765.html
 mlit,国土交通省,s304_haneda2026,交通政策審議会,羽田発着枠配分基準検討小委員会（2026年）,3,2026-03-06,2026-05-22,26,羽田発着枠配分基準についての調査審議,https://www.mlit.go.jp/policy/shingikai/s304_haneda2026.html
