@@ -23,7 +23,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 中嶋康博,中嶋 康博,中嶋,full_name,jp/tpp/tppinfo nousui/noufuku_suishin_kaigi suisinkaigi,suisinkaigi,,女子栄養大学栄養学部教授 | 杏林大学総合政策学部教授 | 女子栄養大学教授(ノウフク・アワード審査委員長),2,2025-06-26,2026-05-18
 中川俊男,中川 俊男,中川,full_name,coronavirus_yushiki,,会長,日本歯科医師会,1,2022-05-20,2022-05-20
 中川淳,中川 淳,中川,full_name,chiikimirai_yushikishakaigi,,委員,株式会社 VISION to STRUCTURE 代表取締役社長,1,2026-11-19,2026-11-19
-中村伊知哉,中村伊知哉,,full_name,titeki2,titeki2,座長,ｉＵ（情報経営イノベーション専門職大学）学長,0,,
+中村伊知哉,中村伊知哉,,full_name,titeki2,titeki2,座長 / 委員,ｉＵ（情報経営イノベーション専門職大学）学長,17,2017-11-02,2019-07-26
 中村太士,中村太士,,full_name,suisinkaigi,suisinkaigi,,北海道大学名誉教授,0,,
 中村昌生,中村昌生,,full_name,kanko_vision,,,京都工芸繊維大学名誉教授,1,2017-04-06,2017-04-06
 中村時広,中村時広,,full_name,atarashii_chihousousei,atarashii_chihousousei,,愛媛県知事,0,,
@@ -121,11 +121,13 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 古谷一之,古谷一之,,full_name,kanko_vision digitalmarket/kyosokaigi,kanko_vision digitalmarket/kyosokaigi,,公正取引委員会委員長 | 内閣官房副長官補（内政担当）,0,,
 吉原祥子,吉原祥子,,full_name,gaikokujinzai,gaikokujinzai,,公益財団法人東京財団政策研究部マネージャー,0,,
 吉岡克成,吉岡克成,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,横浜国立大学大学院環境情報研究院/先端科学高等研,0,,
+吉村委員代理,吉村委員代理,,full_name,titeki2,,委員,,4,2017-11-02,2019-03-15
 吉田一生,吉田 一生,吉田,full_name,ai_robo,,,代理 厚生労働省大臣官房審議官 医政、口腔健康管理、精神保健医療、訪問看護、健康、生活衛生、災害対策担当,1,2026-08-28,2026-08-28
 吉田昌哉,吉田昌哉,,full_name,sdgs,sdgs,,日本労働組合総連合会総合国際局長,0,,
 吉田正樹,吉田正樹,,full_name,novel_coronavirus/taisaku_honbu,novel_coronavirus/taisaku_honbu,,東京慈恵会医科大学感染症制御科教授,0,,
 吉田浩一郎,吉田浩一郎,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社クラウドワークス代表取締役社長兼 CEO,0,,
 吉田隆行,吉田隆行,,full_name,kodomo_mirai digital_gyozaikaikaku,kodomo_mirai,,全国町村会会長,3,2023-10-02,2023-12-11
+吉羽委員代理,吉羽委員代理,,full_name,titeki2,,委員,,2,2018-11-26,2019-03-29
 吉高まり三菱,吉高まり三菱,,full_name,gx_jikkou_kaigi,gx_jikkou_kaigi,,UFJ リサーチ＆コンサルティング株式会社,0,,
 和田寛,和田寛,,full_name,kanko_vision,,,白馬観光開発株式会社代表取締役社長,1,2019-05-20,2019-05-20
 和田淳平,和田 淳平,和田,full_name,ai_robo,,,代理 厚生労働省老健局高齢者支援課介護業務効率化・生産性向上推進室長補佐,1,2026-08-20,2026-08-20
@@ -185,6 +187,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 奈良由美子,奈良由美子,,full_name,ful/taisakusuisin,ful/taisakusuisin,,放送大学教養学部教授,0,,
 奥山千鶴子,奥山千鶴子,,full_name,kodomo_mirai,,,,8,2023-04-07,2023-12-11
 奥邨弘司,奥邨弘司,,full_name,titeki2,titeki2,,慶應義塾大学大学院法務研究科教授,0,,
+妹尾,妹 尾,妹,full_name,titeki2,,委員,,1,2017-12-26,2017-12-26
 宇賀克也,宇賀 克也,宇賀,full_name,jyouhouhozen,,,駒澤大学法学部准教授,3,2014-01-17,2016-04-05
 宇野恵信,宇野惠信,,full_name,kanko_vision,,,公益財団法人福武財団事務局長,1,2019-12-10,2019-12-10
 安村誠司,安村誠司,,full_name,ful/taisakusuisin,ful/taisakusuisin,,福島県立医科大学放射線医学県民健康管理センター長、医科大学教授,0,,
@@ -218,6 +221,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山下良則,山下良則,,full_name,digital_gyozaikaikaku,,,,2,2023-10-17,2024-04-16
 山口博臣,山口博臣,,full_name,beneficial_ownership,beneficial_ownership,,日本労働組合総連合会経済政策局長,0,,
 山口寿一,山口寿一,,full_name,intelligent_features_kyoka boueiryoku_kaigi/sogoteki_kokuryoku cyber_anzen_hosyo,cyber_anzen_hosyo,,株式会社読売新聞グループ本社代表取締役社長,6,2026-04-27,2026-10-26
+山地委員代理,山地委員代理,,full_name,titeki2,,委員,,1,2019-01-30,2019-01-30
 山岡裕明,山岡裕明,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,八雲法律事務所弁護士,0,,
 山崎史郎,山崎史郎,,full_name,souyakuryoku,souyakuryoku,,内閣官房全世代型社会保障構築本部総括事務局長,0,,
 山崎幸二,山崎幸二,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,5,2026-04-27,2026-10-27
@@ -262,6 +266,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 幸一,幸一,,full_name,kaiyou,kaiyou,,（株）ＮＴＴデータ特別参与,0,,
 幸本智彦,幸本智彦,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,東京商工会議所議員,0,,
 広瀬陽子,廣瀬陽子,,full_name,intelligent_features_kyoka,,,,2,2026-09-28,2026-10-26
+後藤委員代理,後藤委員代理,,full_name,titeki2,,委員,,1,2018-10-30,2018-10-30
 後藤茂,後藤茂,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,之 厚生労働大臣,0,,
 成本迅,成本迅,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,京都府立医科大学大学院医学研究科精神機能病態学  教授,0,,
 戸上守,戸上守,,full_name,ninchisho_kankeisha,ninchisho_kankeisha,,一般社団法人日本認知症本人ワーキンググループ  副代表理事,0,,
@@ -299,6 +304,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 朝野和典,朝野和典,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,大阪大学大学院医学系研究科感染制御学教授,0,,
 木原,木原,,full_name,gskaigi kokuminkaigi,gskaigi kokuminkaigi,,稔 内閣官房長官,0,,
 木原稔,木原稔,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,（議長） | 内閣官房長官（議長） | 内閣官房⾧官,0,,
+木本委員代理,木本委員代理,,full_name,titeki2,,委員,,1,2019-04-23,2019-04-23
 木村旬,木村旬,,full_name,beneficial_ownership,beneficial_ownership,,（株）毎日新聞社論説委員,0,,
 末松信介,末松信介,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,文部科学大臣,0,,
 杉原佳尭,杉原佳尭,,full_name,kanko_vision,,,グーグル合同会社執行役員公共政策・政府渉外担当,1,2017-05-16,2017-05-16
@@ -364,6 +370,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 横田響子,横田 響子,横田,full_name,chiikimirai_yushikishakaigi,,委員,株式会社コラボラボ代表取締役,1,2026-11-19,2026-11-19
 橋本和仁,橋本和仁,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku,,,,5,2026-04-27,2026-10-27
 橋村和徳,橋村和徳,,full_name,kanko_vision,,,株式会社 VILLAGE INC.代表取締役,1,2019-04-17,2019-04-17
+正木委員代理,正木委員 代理,正木委員,full_name,titeki2,,委員,,8,2017-12-26,2019-02-22
 武田康祐,武田康祐,,full_name,sdgs,sdgs,,渡部  良一,0,,
 武田洋子,武田洋子,,full_name,gskaigi kodomo_mirai,gskaigi kodomo_mirai,,株式会社三菱総合研究所 常務研究理事 | 株式会社三菱総合研究所  執行役員（兼）研究理事  シンクタン,8,2023-04-07,2023-12-11
 武藤香織,武藤香織,,full_name,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,ful/yusikisyakaigi novel_coronavirus/taisaku_honbu,,東京大学医科学研究所公共政策研究分野教授,0,,
@@ -396,6 +403,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 泉沢和之,泉沢和之,,full_name,ful/taisakusuisin,ful/taisakusuisin,,日本商工会議所社会保障専門委員会委員,0,,
 津島淳,津島淳,,full_name,chiikimirai,chiikimirai,,構成員        内閣府副大臣（金融・経済財政政策担当）  岩田 和親,0,,
 浅井俊隆,浅井 俊隆,浅井,full_name,ai_robo,,,代理 経済産業省大臣官房審議官 商務・サービス担当,2,2026-03-26,2026-08-28
+浅井委員代理,浅井委員代理,,full_name,titeki2,,委員,,1,2019-03-15,2019-03-15
 浅井認,浅井認,,full_name,titeki2,titeki2,,(株)小学館ユニバーサルメディア事業局チーフプロデューサー、(株)小学館ミュ,0,,
 浅野幸子,浅野幸子,,full_name,suisinkaigi,suisinkaigi,,減災と男女共同参画研修推進センター共同代表,0,,
 浅野耕太,浅野耕太,,full_name,resilience,resilience,,京都大学大学院人間・環境学研究科教授,0,,
@@ -429,6 +437,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 生駒芳子,生駒芳子,,full_name,kanko_vision,,,ファッションジャーナリスト・一般社団法人フュートゥラディションワオ代表理事,1,2016-07-26,2016-07-26
 田中久美子,田中久美子,,full_name,nihon_asean50_husyoutyou,nihon_asean50_husyoutyou,,警察庁,0,,
 田中利則,田中利則,,full_name,cybersecurity_kakuryokaigi,cybersecurity_kakuryokaigi,,内閣官房副長官補,0,,
+田中委員代理,田中委員代理,,full_name,titeki2,,委員,,2,2019-05-15,2019-07-26
 田中弥生,田中弥生,,full_name,gskaigi,gskaigi,,東京大学客員教授,0,,
 田中明彦,田中明彦,,full_name,sdgs,sdgs,,東京大学東洋文化研究所教授,0,,
 田代克弘,田代克弘,,full_name,atarashii_chihousousei,atarashii_chihousousei,,興能信用金庫理事長,0,,
@@ -470,7 +479,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 神作裕之,神作裕之,,full_name,beneficial_ownership,beneficial_ownership,座長,学習院大学法学部教授,1,2026-09-24,2026-09-24
 神橋一彦,神橋一彦,,full_name,jyouhouhozen,jyouhouhozen,,立教大学法学部教授,0,,
 福井トシ子,福井 トシ子,福井,full_name,coronavirus_yushiki,,会長,日本病院会,1,2022-05-20,2022-05-20
-福井健策,福井健策,,full_name,titeki2,titeki2,,弁護士・骨董通り法律事務所,0,,
+福井健策,福井健策,,full_name,titeki2,titeki2,委員,弁護士・骨董通り法律事務所,13,2017-11-02,2019-05-15
 福永浩貴,福永浩貴,,full_name,kanko_vision,,,株式会社アールプロジェクトインコーポレイテッド代表取締役,1,2016-01-20,2016-01-20
 福田充,福田充,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,日本大学危機管理学部教授・日本大学大学院新聞学研究科教授,0,,
 秋元克広,秋元克広,,full_name,ainusuishin,ainusuishin,委員,札幌市長,5,2018-05-14,2025-12-13
@@ -485,6 +494,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 稲場雅紀,稲場雅紀,,full_name,sdgs,sdgs,,「動く→動かす」事務局長,0,,
 稲継裕昭,稲継裕昭,,full_name,ful/taisakusuisin,ful/taisakusuisin,,早稲田大学政治経済学術院教授,0,,
 立谷秀清,立谷 秀清,立谷,full_name,kodomo_mirai coronavirus_yushiki,kodomo_mirai,会長,全国市長会会長 | 全国町村会,9,2022-05-17,2023-12-11
+竹市委員代理,竹市委員代理,,full_name,titeki2,,委員,,1,2018-12-26,2018-12-26
 竹本和彦,竹本和彦,,full_name,sdgs,sdgs,,国連大学サステイナビリティ高等研究所所長,0,,
 竹森俊平,竹森俊平,,full_name,ful/yusikisyakaigi,ful/yusikisyakaigi,,慶応義塾大学経済学部教授,0,,
 第三十三条,第三十三条,,full_name,ninchisho_suishinhonbu,ninchisho_suishinhonbu,,本部に、第二十七条第二項（同条第三項において準用する場合を含む。）に規,0,,
@@ -502,6 +512,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 米原亮三,米原亮三,,full_name,kanko_vision,,,NPO 日本文化体験交流塾理事長,1,2017-04-24,2017-04-24
 米良はるか,米良はるか,,full_name,kanko_vision atarashii_sihonsyugi,kanko_vision atarashii_sihonsyugi,,READYFOR 株式会社代表取締役ＣＥＯ | READYFOR 株式会社 代表取締役 | READYFOR株式会社代表取締役 | READYFOR 株式会社代表取締役,2,2016-11-14,2017-01-30
 粟田主一,粟田主一,,full_name,ninchisho_kankeisha ninchisho,ninchisho_kankeisha ninchisho,,地方独立行政法人東京都健康長寿医療センター  認知症未来社会創造センター  センター長特任補佐 | 地方独立行政法人 東京都健康長寿医療センター 認知症未来,0,,
+細井委員代理,細井委員代理,,full_name,titeki2,,委員,,2,2018-03-29,2018-12-26
 細川昌彦,細川 昌彦,細川,full_name,keizai_anzen_hosyo_sc,keizai_anzen_hosyo_sc,委員,明星大学経営学部 教授,10,2023-02-22,2024-01-17
 細川珠生,細川珠生,,full_name,atarashii_chihousousei,atarashii_chihousousei,,ジャーナリスト,0,,
 細谷雄一,細谷雄一,,full_name,boueiryoku_kaigi/sogoteki_kokuryoku taii_tokurei,taii_tokurei,,慶應義塾大学法学部教授,5,2026-04-27,2026-10-27
@@ -526,9 +537,11 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 英国が,英国が,,full_name,juten_keikaku,juten_keikaku,,2018 年に孤独担当大臣を任命したというニュースは世界レベルのニュースとなったが、その後の具体的な,0,,
 荒木泰臣,荒木泰臣,,full_name,kodomo_mirai,,,,5,2023-04-07,2023-06-13
 荒木英士,荒木英士,,full_name,titeki2,titeki2,,ＲＥＡＬＩＴＹ(株)代表取締役社長、グリー(株)取締役 上級執行役員,0,,
+菅野委員代理,菅野委員代理,,full_name,titeki2,,委員,,9,2017-11-02,2019-05-15
 菊地修二,菊地修二,,full_name,ainusuishin,ainusuishin,委員,(公社)北海道アイヌ協会理事,11,2016-05-13,2018-05-14
 菊池伸,菊池伸,,full_name,kanko_vision,,,株式会社日本政策投資銀行代表取締役副社長,1,2020-01-15,2020-01-15
 菊田一行,菊田 一行,菊田,full_name,ai_robo,,,代理 国土交通省大臣官房参事官 イノベーション G施工自動化企画官,1,2026-03-17,2026-03-17
+華頂委員代理,華頂委員代理,,full_name,titeki2,,委員,,1,2019-04-23,2019-04-23
 菱沼妙子,菱沼妙子,,full_name,kanko_vision,,,松竹株式会社経営企画部地域振興プロジェクトプロデューサー,1,2017-04-24,2017-04-24
 萩生田光一,萩生田光一,,full_name,keizai_anzen_hosyo,keizai_anzen_hosyo,,経済産業大臣、産業競争力担当大臣,0,,
 落合陽一,落合陽一,,full_name,cyber_anzen_hosyo,cyber_anzen_hosyo,,筑波大学デジタルネイチャー開発研究センター長/准,0,,
@@ -593,6 +606,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 間野博行,間野博行,,full_name,kenkouiryou souyakuryoku,kenkouiryou souyakuryoku,,国立がん研究センター 理事長 | 国立研究開発法人国立がん研究センター研究所長,0,,
 阪田渉,阪田渉,,full_name,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,kumahigai_taisaku cybersecurity_kakuryokaigi sozei,,環境省自然環境局長      堀上  勝 | 内閣官房副長官補 | 内閣官房副⾧官補,0,,
 阿部克則,阿部 克則,阿部,full_name,keizai_anzen_hosyohousei/4index,,委員,学習院大学法学部 教授,2,2026-07-24,2026-10-16
+阿部委員代理,阿部委員代理,,full_name,titeki2,,委員,,4,2019-03-15,2019-05-15
 附則,附則,,full_name,kitanomaru beneficial_ownership,kitanomaru beneficial_ownership,,１  内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効 | １．内閣官房について、既存の事務の不断の見直しを行い、できるだけ組織を効率的なもの,0,,
 隆宗,隆宗,,full_name,kaiyou,kaiyou,,（社）関西経済連合会副会長,0,,
 雅彦,雅彦,,full_name,kaiyou,kaiyou,,東京大学大学院新領域創成科学研究科教授,0,,
@@ -611,6 +625,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 高橋はるみ,高橋はるみ,,full_name,ainusuishin sozei,ainusuishin sozei,委員,財務大臣政務官 | 北海道知事,4,2016-05-13,2018-12-19
 高橋則広,髙橋則広,,full_name,sdgs,sdgs,,年金積立金管理運用独立行政法人理事長,0,,
 高橋博之,高橋博之,,full_name,atarashii_chihousousei,atarashii_chihousousei,,株式会社雨風太陽代表取締役社長,0,,
+高橋委員代理,高橋委員代理,,full_name,titeki2,,委員,,3,2019-04-22,2019-04-23
 高橋政代,髙橋政代,,full_name,souyakuryoku,souyakuryoku,,株式会社ビジョンケア代表取締役社長,0,,
 高橋祥子,高橋祥子,,full_name,kodomo_mirai,kodomo_mirai,,株式会社ジーンクエスト取締役ファウンダー,5,2023-04-27,2023-06-13
 高橋進,高橋進,,full_name,gaikokujinzai,gaikokujinzai,,株式会社日本総合研究所チェアマン・エメリタス,0,,
@@ -755,4 +770,56 @@ shushoku_katsudou:同藤井輝夫就職問題懇談会副,同藤井輝夫就職�
 shushoku_katsudou:大野英男就職問題懇談会,大野英男就職問題懇談会,大野英男就職問題懇談会,surname_only,shushoku_katsudou,,座長,,3,2021-11-29,2023-12-08
 shushoku_katsudou:山口宏樹就職問題懇談会,山口宏樹就職問題懇談会,山口宏樹就職問題懇談会,surname_only,shushoku_katsudou,,座長,,1,2019-10-08,2019-10-08
 souyakuryoku:大正製薬株式会社取締役,大正製薬株式会社取締役,大正製薬株式会社取締役,surname_only,souyakuryoku,,会長,,5,2023-12-27,2024-05-22
+titeki2:インターネット上の海賊版対策に関する検討会議,インターネット上の海賊版対策に関する検討会議,インターネット上の海賊版対策に関する検討会議,surname_only,titeki2,,座長,,1,2018-10-30,2018-10-30
+titeki2:ローレン・ローズ・コーカー,ローレン・ローズ・コーカー,ローレン・ローズ・コーカー,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:久貝,久貝,久貝,surname_only,titeki2,,委員,,8,2018-11-26,2019-07-26
+titeki2:佐田,佐田,佐田,surname_only,titeki2,,委員,,9,2017-11-02,2018-05-02
+titeki2:内山,内山,内山,surname_only,titeki2,,委員,,13,2017-11-02,2019-05-15
+titeki2:原山,原山,原山,surname_only,titeki2,,委員,,12,2017-12-26,2019-05-15
+titeki2:喜連川,喜連川,喜連川,surname_only,titeki2,,委員,,15,2017-11-02,2019-07-26
+titeki2:土生,土生,土生,surname_only,titeki2,,委員,,21,2017-11-02,2019-05-15
+titeki2:堀,堀,堀,surname_only,titeki2,,委員,,12,2017-12-01,2019-07-26
+titeki2:大崎,大﨑,大﨑,surname_only,titeki2,,委員,,13,2017-11-02,2019-05-15
+titeki2:太田,太田,太田,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:奥田,奥田,奥田,surname_only,titeki2,,委員,,5,2017-11-16,2018-04-24
+titeki2:宮島,宮島,宮島,surname_only,titeki2,,委員,,17,2017-11-02,2019-05-15
+titeki2:小川,小川,小川,surname_only,titeki2,,委員,,6,2018-10-30,2019-04-22
+titeki2:小林,小林,小林,surname_only,titeki2,,委員,,7,2017-11-16,2018-04-24
+titeki2:小谷,小谷,小谷,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:山本,山本,山本,surname_only,titeki2,,委員,,15,2017-11-02,2019-05-15
+titeki2:山本正已,山本正已,山本正已,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:山本貴史,山本貴史,山本貴史,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:山田,山田,山田,surname_only,titeki2,,委員,,16,2017-11-02,2019-07-26
+titeki2:岡村,岡村,岡村,surname_only,titeki2,,委員,,1,2018-03-19,2018-03-19
+titeki2:川上,川上,川上,surname_only,titeki2,,委員,,11,2018-04-02,2019-07-26
+titeki2:強瀬,強瀬,強瀬,surname_only,titeki2,,委員,,5,2017-11-16,2018-03-27
+titeki2:日本eスポーツ連合,日本eスポーツ連合,日本eスポーツ連合,surname_only,titeki2,,会長,,1,2018-03-19,2018-03-19
+titeki2:日覺,日覺,日覺,surname_only,titeki2,,委員,,11,2017-12-26,2019-04-22
+titeki2:早川,早川,早川,surname_only,titeki2,,委員,,1,2018-11-26,2018-11-26
+titeki2:木田,木田,木田,surname_only,titeki2,,委員,,5,2017-12-01,2019-04-22
+titeki2:杉光,杉光,杉光,surname_only,titeki2,,委員,,7,2018-11-26,2019-05-15
+titeki2:杉村,杉村,杉村,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:林,林,林,surname_only,titeki2,,委員,,21,2017-11-02,2019-07-26
+titeki2:梅沢,梅澤,梅澤,surname_only,titeki2,,委員,,1,2019-07-26,2019-07-26
+titeki2:梶原,梶原,梶原,surname_only,titeki2,,委員,,6,2018-11-26,2019-05-15
+titeki2:森,森,森,surname_only,titeki2,,委員,,5,2017-11-16,2018-03-27
+titeki2:江村,江村,江村,surname_only,titeki2,,委員,,15,2017-11-02,2019-05-15
+titeki2:渡辺,渡邉,渡邉,surname_only,titeki2,,委員,,12,2017-11-02,2019-05-15
+titeki2:渡部,渡部,渡部,surname_only,titeki2,,座長,,24,2017-11-02,2019-07-26
+titeki2:瀬尾,瀬尾,瀬尾,surname_only,titeki2,,委員,,14,2017-11-02,2019-07-26
+titeki2:相沢,相澤,相澤,surname_only,titeki2,,委員,,11,2017-11-02,2019-02-22
+titeki2:石川,石川,石川,surname_only,titeki2,,委員,,8,2017-11-02,2018-11-26
+titeki2:竹宮,竹宮,竹宮,surname_only,titeki2,,委員,,6,2017-12-01,2019-05-15
+titeki2:芝坂,芝坂,芝坂,surname_only,titeki2,,委員,,6,2017-11-16,2018-04-24
+titeki2:荒井,荒井,荒井,surname_only,titeki2,,委員,,7,2017-11-02,2018-04-02
+titeki2:萩野,萩野,萩野,surname_only,titeki2,,委員,,6,2017-11-16,2018-03-27
+titeki2:近藤,近藤,近藤,surname_only,titeki2,,委員,,13,2017-11-02,2019-05-15
+titeki2:迫本,迫本,迫本,surname_only,titeki2,,委員,,9,2017-11-02,2019-07-26
+titeki2:重村,重村,重村,surname_only,titeki2,,委員,,8,2017-11-02,2018-05-02
+titeki2:野間,野間,野間,surname_only,titeki2,,委員,,4,2017-12-01,2019-01-30
+titeki2:鈴木,鈴木,鈴木,surname_only,titeki2,,委員,,5,2017-11-16,2018-03-27
+titeki2:長沢,長澤,長澤,surname_only,titeki2,,委員,,8,2017-12-26,2019-05-15
+titeki2:関,関,関,surname_only,titeki2,,委員,,6,2017-11-16,2018-04-24
+titeki2:高倉,高倉,高倉,surname_only,titeki2,,委員,,13,2017-12-26,2019-05-15
+titeki2:鮫島,鮫島,鮫島,surname_only,titeki2,,委員,,5,2017-11-16,2018-04-24
 toncholera:武田国家公安委員会,武田国家公安委員会,武田国家公安委員会,surname_only,toncholera,,委員長,,1,2019-10-04,2019-10-04
