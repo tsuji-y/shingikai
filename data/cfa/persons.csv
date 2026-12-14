@@ -147,7 +147,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 山本潤,山本潤,,full_name,shingikai/shakai_katei/jidobaishunhogo,shingikai/shakai_katei/jidobaishunhogo,,茨城県立医療大学保健医療学部看護学科 助教,0,,
 山本秀樹,山本秀樹,,full_name,shingikai/seiiku_iryou,shingikai/seiiku_iryou,,公益社団法人日本歯科医師会　常務理事,0,,
 山本龍彦,山本龍彦,,full_name,internet-kaigi,internet-kaigi,,慶應義塾大学大学院法務研究科  教授,0,,
-山田満稔,山田満稔,,full_name,shingikai/kagaku_gijutsu shingikai/kagaku_gijutsu/art,shingikai/kagaku_gijutsu shingikai/kagaku_gijutsu/art,委員,慶應義塾大学医学部産婦人科学教室 准教授 | 慶応義塾大学医学部専任講師,2,2026-01-21,2026-02-25
+山田満稔,山田満稔,,full_name,shingikai/kagaku_gijutsu shingikai/kagaku_gijutsu/art,shingikai/kagaku_gijutsu shingikai/kagaku_gijutsu/art,委員,慶応義塾大学医学部専任講師 | 慶應義塾大学医学部産婦人科学教室 准教授,2,2026-01-21,2026-02-25
 山縣文治,山縣 文治,山縣,full_name,shingikai shingikai/kodomo_sodachi/hoikushi_shikaku,shingikai/kodomo_sodachi/hoikushi_shikaku,委員,全国認定こども園協会副代表理事（こども園ふじ,5,2023-04-21,2025-01-23
 山縣然太朗,山縣 然太朗,山縣,full_name,shingikai nyuyojinokenkoushinsatou-kentokai shingikai/seiiku_iryou,nyuyojinokenkoushinsatou-kentokai shingikai/seiiku_iryou,委員,国立成育医療研究センター成育こどもシンクタンク副所長 | 山梨大学大学院総合研究部医学域社会医学講座　教授,5,2023-04-21,2025-01-23
 山谷信夫,山谷信夫,,full_name,shingikai/gyakutai_boushi,shingikai/gyakutai_boushi,,NPO 法人 Giving Tree  ピアカウンセラー,0,,
@@ -418,39 +418,39 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 ebpm-society:○貞広,○貞広,○貞広,surname_only,ebpm-society,,,,1,2023-06-21,2023-06-21
 kigyou-shudou:園田委員的場,園田委員的場,園田委員的場,surname_only,kigyou-shudou,,委員,,1,2026-03-16,2026-03-16
 kigyou-shudou:園田委員馬場,園田委員馬場,園田委員馬場,surname_only,kigyou-shudou,,委員,,1,2025-10-16,2025-10-16
-shingikai/kagaku_gijutsu/art:○五十嵐隆,○五十嵐隆,○五十嵐隆,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:○五十嵐隆,○五十嵐隆,○五十嵐隆,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:○石原,○石原,○石原,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-09-30,2024-09-30
 shingikai/kagaku_gijutsu/art:ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会石原,ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会石原,ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会石原,surname_only,shingikai/kagaku_gijutsu/art,,座長,,2,2026-07-15,2026-10-07
-shingikai/kagaku_gijutsu/art:三浦直美,三浦直美,三浦直美,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:三浦直美,三浦直美,三浦直美,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:上野,上野,上野,surname_only,shingikai/kagaku_gijutsu/art,,委員,,2,2026-07-15,2026-10-07
 shingikai/kagaku_gijutsu/art:佐原,佐原,佐原,surname_only,shingikai/kagaku_gijutsu/art,,委員,,2,2026-01-21,2026-02-25
-shingikai/kagaku_gijutsu/art:加藤和人,加藤和人,加藤和人,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:加藤和人,加藤和人,加藤和人,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:北畠,北畠,北畠,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-10-07,2026-10-07
-shingikai/kagaku_gijutsu/art:吉川祐一,吉川祐一,吉川祐一,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:吉川祐一,吉川祐一,吉川祐一,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:大黒,大黒,大黒,surname_only,shingikai/kagaku_gijutsu/art,,委員,,3,2026-01-21,2026-07-15
 shingikai/kagaku_gijutsu/art:小崎,小崎,小崎,surname_only,shingikai/kagaku_gijutsu/art,,委員,,4,2026-01-21,2026-10-07
 shingikai/kagaku_gijutsu/art:山口委員・ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会岡,山口委員・ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会岡,山口委員・ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会岡,surname_only,shingikai/kagaku_gijutsu/art,,座長,,2,2026-07-15,2026-10-07
-shingikai/kagaku_gijutsu/art:山口照英,山口照英,山口照英,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
-shingikai/kagaku_gijutsu/art:山口育子,山口育子,山口育子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:山口照英,山口照英,山口照英,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
+shingikai/kagaku_gijutsu/art:山口育子,山口育子,山口育子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:山田委員・ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会五十嵐,山田委員・ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会五十嵐,山田委員・ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会五十嵐,surname_only,shingikai/kagaku_gijutsu/art,,座長,,2,2026-07-15,2026-10-07
 shingikai/kagaku_gijutsu/art:岡,岡,岡,surname_only,shingikai/kagaku_gijutsu/art,,委員,,2,2026-01-21,2026-02-25
-shingikai/kagaku_gijutsu/art:後藤弘子,後藤弘子,後藤弘子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
-shingikai/kagaku_gijutsu/art:掛江直子,掛江直子,掛江直子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:後藤弘子,後藤弘子,後藤弘子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
+shingikai/kagaku_gijutsu/art:掛江直子,掛江直子,掛江直子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:杉浦,杉浦,杉浦,surname_only,shingikai/kagaku_gijutsu/art,,委員,,2,2026-07-15,2026-10-07
 shingikai/kagaku_gijutsu/art:村山,村山,村山,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-07-15,2026-07-15
 shingikai/kagaku_gijutsu/art:梅沢,梅澤,梅澤,surname_only,shingikai/kagaku_gijutsu/art,,委員,,4,2026-01-21,2026-10-07
 shingikai/kagaku_gijutsu/art:武田,武田,武田,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-10-07,2026-10-07
 shingikai/kagaku_gijutsu/art:武田委員三浦,武田委員三浦,武田委員三浦,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-07-15,2026-07-15
-shingikai/kagaku_gijutsu/art:渡辺弘司,渡辺弘司,渡辺弘司,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:渡辺弘司,渡辺弘司,渡辺弘司,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:片桐委員寺田,片桐委員寺田,片桐委員寺田,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-07-15,2026-07-15
-shingikai/kagaku_gijutsu/art:甲斐克則,甲斐克則,甲斐克則,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:甲斐克則,甲斐克則,甲斐克則,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:石原,石原,石原,surname_only,shingikai/kagaku_gijutsu/art,,座長,,2,2026-01-21,2026-02-25
-shingikai/kagaku_gijutsu/art:石原理,石原理,石原理,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
-shingikai/kagaku_gijutsu/art:神里彩子,神里彩子,神里彩子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:石原理,石原理,石原理,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
+shingikai/kagaku_gijutsu/art:神里彩子,神里彩子,神里彩子,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:秋元,秋元,秋元,surname_only,shingikai/kagaku_gijutsu/art,,委員,,4,2026-01-21,2026-10-07
 shingikai/kagaku_gijutsu/art:藤岡,藤岡,藤岡,surname_only,shingikai/kagaku_gijutsu/art,,委員,,3,2026-01-21,2026-07-15
 shingikai/kagaku_gijutsu/art:金田委員神里,金田委員神里,金田委員神里,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-07-15,2026-07-15
-shingikai/kagaku_gijutsu/art:門脇孝,門脇孝,門脇孝,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2022-03-18,2022-03-18
+shingikai/kagaku_gijutsu/art:門脇孝,門脇孝,門脇孝,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2024-11-18,2024-11-18
 shingikai/kagaku_gijutsu/art:高山委員長嶋,髙山委員長嶋,髙山委員長嶋,surname_only,shingikai/kagaku_gijutsu/art,,委員,,1,2026-07-15,2026-07-15
 shingikai/kagaku_gijutsu/nipt:三上,三上,三上,surname_only,shingikai/kagaku_gijutsu/nipt,,委員,,4,2023-05-31,2024-02-21
 shingikai/kagaku_gijutsu/nipt:中西,中西,中西,surname_only,shingikai/kagaku_gijutsu/nipt,,委員,,4,2023-05-31,2024-02-21
