@@ -7,6 +7,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 ヨウコ,ヨウコ,,full_name,s204_chukyoken01,s204_chukyoken01,,大串 葉子 椙山女学園大学教授,0,,
 一ノ瀬友博,一ノ瀬友博,,full_name,s104_keikakusuishin_kokudokanri01 s203_bousaikokudo01 s104_tyoukitenbou01,s104_keikakusuishin_kokudokanri01 s203_bousaikokudo01 s104_tyoukitenbou01,,慶應義塾大学環境情報学部准教授 | 慶應義塾大学環境情報学部教授,0,,
 丁野朗,丁野朗,,full_name,s304_taxi01,,,,3,2008-09-04,2008-12-05
+万寿夫,万寿夫,,full_name,s501_amami01,s501_amami01,,鹿 児 島 県 議 会 議 長,0,,
 三井康寿,三井康壽,,full_name,s203_reform01,s203_reform01,,（独）住宅金融支援機構副理事長,0,,
 三木孝幸,三木孝幸,,full_name,s303_senin01,s303_senin01,,（社）日本船主協会内航部会副部会長,0,,
 三村裕史,三村裕史,,full_name,s204_doshasaigai01,s204_doshasaigai01,,広島県熊野町  町長,0,,
@@ -59,7 +60,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 丹保憲仁,丹保憲仁,,full_name,s101_kokudo01,s101_kokudo01,,北海道大学名誉教授,0,,
 丹沢俊夫,丹澤 俊夫,丹澤,full_name,s302_kouwan01,s302_kouwan01,委員,(一社)日本経済団体連合会 ロジスティクス委員会企画部会  委員,3,2025-11-05,2026-06-23
 丹羽洋子,丹羽洋子,,full_name,s203_hudousan01,s203_hudousan01,,(株)不動産流通研究所 代表取締役,0,,
-久保哲夫,久保哲夫,,full_name,s203_kentikukijyun s203_asubesuto01,s203_kentikukijyun s203_asubesuto01,座長,東京大学名誉教授,0,,
+久保哲夫,久保哲夫,,full_name,s203_kentikukijyun s203_asubesuto01,s203_kentikukijyun s203_asubesuto01,,東京大学名誉教授,0,,
 久保昌三,久保昌三,,full_name,s302_kouwan01 s303_kouwanbousai01,s302_kouwan01 s303_kouwanbousai01,,（一社）日本港運協会 会長 | (一社)日本港運協会  会長,0,,
 久保田浩二,久保田浩二,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,東京都住宅政策本部技監 ★,0,,
 久保純子,久保純子,,full_name,s104_kokudotyousa01,s104_kokudotyousa01,,早稲田大学教育学部教授,0,,
@@ -109,7 +110,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 伊藤弘,伊藤弘,,full_name,s203_reform01,s203_reform01,,（独）建築研究所理事,0,,
 伊藤恵理,伊藤 恵理,伊藤,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
 伊藤昌毅,伊藤昌毅,,full_name,s304_koutuuseisaku01,s304_koutuuseisaku01,,東京大学生産技術研究所特任講師,0,,
-伊藤祐一郎,伊藤祐一郎,,full_name,s501_amami01,s501_amami01,,鹿児島県知事,0,,
 伊藤聡子,伊藤 聡子,伊藤,full_name,s202_jutakutakuchi01 s302_kouwan01,s202_jutakutakuchi01 s302_kouwan01,委員,キャスター、事業創造大学院大学客員教授 | 事業創造大学院大学  客員教授,3,2025-11-05,2026-06-23
 伊藤裕慶,伊藤裕慶,,full_name,s202_tosikeikakunokihon01,s202_tosikeikakunokihon01,,三菱地所㈱ 取締役・常務執行役員,0,,
 伊藤香織,伊藤香織,,full_name,s204_kokudokotsugijutsugyousei01 s304_arikata01,s204_kokudokotsugijutsugyousei01 s304_arikata01,,東京理科大学理工学部建築学科 教授 | 東京理科大学理工学部教授,0,,
@@ -172,6 +172,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 加藤洋一,加藤洋一,,full_name,s203_keikaku02 s204_asukamura02,s203_keikaku02 s204_asukamura02,,経済産業省地域経済産業審議官,0,,
 加藤浩徳,加藤 浩徳,加藤,full_name,s303_tetsudo01 s304_arikata01 s302_kouwan01 s304_youjouhuuryoku01,s303_tetsudo01 s304_arikata01 s302_kouwan01 s304_youjouhuuryoku01,委員,東京大学大学院工学系研究科  教授 | 東京大学大学院工学系研究科 教授 | 東京大学大学院工学系研究科教授,4,2025-11-05,2026-11-05
 加藤雅徳,加藤 雅徳,加藤,full_name,s302_kouwan01,s302_kouwan01,委員,(一社)日本船主協会 常勤副会長,2,2025-11-05,2026-11-05
+勝三,勝三,,full_name,s501_amami01,s501_amami01,,日 本 地 震 再 保 険 （ 株 ） 取 締 役 会 長,0,,
 勝間和代,勝間和代,,full_name,s204_senmon01 s202_douro01 s304_senmon01,s204_senmon01 s202_douro01 s304_senmon01,,経済評論家・中央大学ビジネススクール客員教授 | 経済評論家,0,,
 北村喜宣,北村喜宣,,full_name,s204_akiyataisaku,s204_akiyataisaku,,上智大学法学部教授,0,,
 北村朝一,北村朝一,,full_name,s303_tetsudo01 s303_kihonseisaku,s303_tetsudo01 s303_kihonseisaku,,航空ネットワーク部　航空ネットワーク企画課長 | 総務課企画官,0,,
@@ -189,7 +190,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 南健吾,南健吾,,full_name,s302_kaiji01,s302_kaiji01,,慶應義塾大学法学部  教授,0,,
 南健悟,南 健悟,南,full_name,s302_kouwan01,s302_kouwan01,委員,慶應義塾大学法学部  教授,3,2025-11-05,2026-06-23
 卯月盛夫,卯月盛夫,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,早稲田大学社会科学総合学術院教授,0,,
-原口泉,原口泉,,full_name,s501_amami01,s501_amami01,,志學館大学人間関係学部教授,0,,
 原山優子,原山優子,,full_name,s104_kouiki01,s104_kouiki01,,東北大学大学院工学研究科教授,0,,
 原田,原田,,full_name,s202_douro01,s202_douro01,,藤 沢 久 美 シンクタンク・ソフィアバンク代表,0,,
 原田文代,原田 文代,原田,full_name,s104_chiikiseikatu01 s104_kikakumonitoring s304_youjouhuuryoku01 s302_kouku01 s303_kihonseisaku,s104_chiikiseikatu01 s104_kikakumonitoring s304_youjouhuuryoku01 s302_kouku01,委員,（株）日本政策投資銀行常務執行役員 | 株式会社日本政策投資銀行常務執行役員 | 株式会社日本政策投資銀行 常務執行役員,4,2023-06-15,2026-03-03
@@ -287,7 +287,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大下克己,大下克己,,full_name,s204_kizonjutakuryutsu,s204_kizonjutakuryutsu,,（一社）不動産流通経営協会住宅流通政策検討委員会委,0,,
 大串葉子,大串 葉子,大串,full_name,s203_keikaku01 s204_koutuuseisaku01 s202_douro01 s303_keikaku01 s304_koutuuseisaku01 s303_butsuryu201 s304_goudou01 s304_kihonnhou01 s304_arikata03 s304_goudou02 s302_kaiji01 s302_kouwan01 s304_youjouhuuryoku01,s203_keikaku01 s204_koutuuseisaku01 s202_douro01 s303_keikaku01 s304_koutuuseisaku01 s303_butsuryu201 s304_goudou01 s304_kihonnhou01 s304_arikata03 s304_goudou02 s302_kaiji01 s302_kouwan01 s304_youjouhuuryoku01,委員,同志社大学大学院 教授 | 同志社大学大学院ビジネス研究科 教授 | 同志社大学大学院ビジネス研究科  教授 | 新潟大学経済学部准教授 | 新潟大学経済学部経営学科准教授 | 椙山女学園大学現代マネジメント学部教授,4,2025-11-05,2026-11-05
 大久保恭子,大久保恭子,,full_name,s202_jutakutakuchi01 s204_akiyataisaku,s202_jutakutakuchi01 s204_akiyataisaku,,(株)風  代表取締役 | （株）風代表取締役,0,,
-大久保明,大久保明,,full_name,s501_amami01 s503_amami,s501_amami01 s503_amami,,大島郡町村会長 | 大島郡町村会会長,0,,
+大久保明,大久保明,,full_name,s503_amami,s503_amami,,大島郡町村会長,0,,
 大久保規子,大久保規子,,full_name,s103_yodogawa01 s203_keikaku01 s303_keikaku01,s103_yodogawa01 s203_keikaku01 s303_keikaku01,,大阪大学大学院法学研究科 教授 | 大阪大学大学院法学研究科教授,0,,
 大井尚司,大井尚司,,full_name,s203_keikaku01 s303_keikaku01 s303_butsuryu201 s303_jidousha01 s302_kaiji01,s203_keikaku01 s303_keikaku01 s303_butsuryu201 s303_jidousha01 s302_kaiji01,,大分大学経済学部門教授 | 大分大学経済学部門 教授 | （一社）日本経済団体連合会 常務理事,0,,
 大内全,大内全,,full_name,s103_hokkaido_keikaku,s103_hokkaido_keikaku,,北海道経済連合会会長,0,,
@@ -298,7 +298,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 大塚陸毅,大塚陸毅,,full_name,s302_kanko01,s302_kanko01,,（社）日本経済団体連合会観光委員会共同委員長,0,,
 大屋雄裕,大屋雄裕,,full_name,s304_koutuuseisaku01,s304_koutuuseisaku01,,慶應義塾大学法学部教授,0,,
 大島弘明,大島弘明,,full_name,s303_butsuryu201 s304_goudou01 s304_goudou02,s303_butsuryu201 s304_goudou01 s304_goudou02,,流通経済大学流通情報学部  教授,0,,
-大川澄人,大川澄人,,full_name,s501_amami01 s503_amami s503_amamiyakuwariwg,s501_amami01 s503_amami s503_amamiyakuwariwg,,全日本空輸株式会社常勤監査役 | ANA ホールディングス株式会社常勤監査役 | ＡＮＡホールディングス株式会社常勤監査役,0,,
+大川澄人,大川澄人,,full_name,s503_amami s503_amamiyakuwariwg,s503_amami s503_amamiyakuwariwg,,全日本空輸株式会社常勤監査役 | ANA ホールディングス株式会社常勤監査役,0,,
 大川陸治,大川陸治,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,東京急行電鉄株式会社都市生活創造本部顧問,0,,
 大月敏雄,大月敏雄,,full_name,s203_keikaku01 s202_jutakutakuchi01 s204_akiyataisaku s202_kenchiku01 s303_keikaku01,s203_keikaku01 s202_jutakutakuchi01 s204_akiyataisaku s202_kenchiku01 s303_keikaku01,,東京大学大学院工学系研究科教授 | 東京大学大学院工学系研究科  教授,0,,
 大木,大木,,full_name,s504_kensetsukouji01,s504_kensetsukouji01,,委 員,0,,
@@ -370,7 +370,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 寺島実郎,寺島実郎,,full_name,s103_kokudo_keikakusuishin01 s103_kokudo_keikaku02 s103_seisaku01 s104_kouiki01 s202_tosikeikakunokihon01 s202_douro01,s103_kokudo_keikakusuishin01 s103_kokudo_keikaku02 s103_seisaku01 s104_kouiki01 s202_tosikeikakunokihon01 s202_douro01,座長 / 委員,（財）日本総合研究所会長、（株）三井物産戦略研究所会長 | (財)日本総合研究所理事長、多摩大学学長 | 三井物産戦略研究所長、(財)日本総合研究所会長 | (一財)日本総合研究所理事長、多摩大学学長 | 一般財団法人日本総合研究所会長,1,2011-02-22,2011-02-22
 寺田一薫,寺田一薫,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,福島学院大学 マネジメント学部地域マネジメント学科 教授,0,,
 寺田吉道,寺田吉道,,full_name,s304_future,s304_future,,旅客課長,0,,
-専門,専門,,full_name,s203_keikaku02 s204_toshikeikakukihonmondai s204_asukamura02 s204_kotohozon s203_kentikukijyun s203_kenntikukannkyou s304_taxi01,s203_keikaku02 s204_toshikeikakukihonmondai s204_asukamura02 s204_kotohozon s203_kentikukijyun s203_kenntikukannkyou s304_taxi01,,委 員 秋山 一美 （社）住宅生産団体連合会 | 委 員 川島 範久 （公社）日本建築家協会環境会議委員 | 委 員 今村天次 | 委 員,0,,
+専門,専門,,full_name,s203_keikaku02 s204_toshikeikakukihonmondai s204_asukamura02 s204_kotohozon s203_kentikukijyun s203_kenntikukannkyou s304_taxi01,s203_keikaku02 s204_toshikeikakukihonmondai s204_asukamura02 s204_kotohozon s203_kentikukijyun s203_kenntikukannkyou s304_taxi01,,委 員 秋山 一美 (社) 住宅生産団体連合会 | 委 員 川島 範久 （公社）日本建築家協会環境会議委員 | 委 員 今村天次 | 委 員,0,,
 小倉範之,小倉範之,,full_name,s204_kihonmondai s202_jutakutakuchi01 s204_kizonjutakuryutsu s504_kihonmondai,s204_kihonmondai s202_jutakutakuchi01 s204_kizonjutakuryutsu s504_kihonmondai,,全国建設労働組合総連合書記長 | 全国建設労働組合総連合書記次長 ★ | 全国建設労働組合総連合書記次長,0,,
 小出治,小出治,,full_name,s202_anzen_anshinmachidukuri01,s202_anzen_anshinmachidukuri01,,東京大学教授,0,,
 小出譲治,小出譲治,,full_name,s202_jutakutakuchi01 s204_akiyataisaku,s202_jutakutakuchi01 s204_akiyataisaku,,千葉県市原市長,0,,
@@ -501,7 +501,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 布施孝志,布施孝志,,full_name,s104_kokudotyousa01,s104_kokudotyousa01,,東京大学大学院工学系研究科教授,0,,
 平井一彦,平井一彦,,full_name,s303_kihonseisaku,s303_kihonseisaku,,安全部　運航安全課長,0,,
 平井伸治,平井伸治,,full_name,s202_kasen01,s202_kasen01,,（鳥取県知事）,0,,
-平井美保子,平井美保子,,full_name,s501_amami01 s503_amami,s501_amami01 s503_amami,,女性農業経営士(鹿児島県） | 女性農業経営士（鹿児島県）,0,,
+平井美保子,平井美保子,,full_name,s503_amami,s503_amami,,女性農業経営士(鹿児島県）,0,,
 平嶋隆司,平嶋隆司,,full_name,s303_kihonseisaku,s303_kihonseisaku,,大臣官房審議官,0,,
 平松和昭,平松和昭,,full_name,s103_tikugogawa01,s103_tikugogawa01,,九州大学大学院農学研究院教授,0,,
 平林博,平林博,,full_name,s302_kanko01,s302_kanko01,座長,早稲田大学大学院客員教授,0,,
@@ -689,6 +689,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 橋本朋子,橋本 朋子,橋本,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
 橋本泰宏,橋本泰宏,,full_name,s202_toshirekishi01,s202_toshirekishi01,,厚生労働省子ども家庭局長,0,,
 橋田紘一,橋田紘一,,full_name,s103_kokudoseisaku,s103_kokudoseisaku,,株式会社九電工代表取締役社長,0,,
+正盛,正盛,,full_name,s501_amami01,s501_amami01,,大 島 郡 町 村 会 会 長,0,,
 武内和彦,武内和彦,,full_name,s103_seisaku01 s202_tosikeikakunokihon01,s103_seisaku01 s202_tosikeikakunokihon01,委員,東京大学大学院農学生命科学研究科教授,3,2010-09-21,2011-09-12
 武内紀子,武内紀子,,full_name,s303_butsuryu201 s303_jidousha01,s303_butsuryu201 s303_jidousha01,,（株）コングレ代表取締役社長 | 株式会社コングレ 代表取締役社長,0,,
 武山絵美,武山絵美,,full_name,s103_yoshinogawa01 s103_chikasui01,s103_yoshinogawa01 s103_chikasui01,,京都大学大学院地球環境学堂教授 | 愛媛大学大学院農学研究科教授,0,,
@@ -719,7 +720,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 池田元久,池田元久,,full_name,s101_kokudo01,s101_kokudo01,,衆議院議員,0,,
 池田望,池田望,,full_name,s501_ogasawara01,s501_ogasawara01,,小笠原村議会議長,0,,
 池田秀男,池田秀男,,full_name,s303_senin01 s304_mizusaki01,s303_senin01 s304_mizusaki01,,全日本海員組合中央執行委員,0,,
-池畑憲一,池畑憲一,,full_name,s501_amami01,s501_amami01,,鹿児島県議会議長,0,,
 池辺このみ,池邊このみ,,full_name,s102_tochiseisaku01 s103_kikaku01 s203_keikaku02 s204_management01 s204_asukamura02 s204_kotohozon,s102_tochiseisaku01 s103_kikaku01 s203_keikaku02 s204_management01 s204_asukamura02 s204_kotohozon,委員長,千葉大学大学院園芸学研究院教授 | 千葉大学大学院グランドフェロー | 千葉大学大学院園芸学研究科教授,0,,
 沖大幹,沖大幹,,full_name,s104_tyoukitenbou01 s103_tonegawa01 s103_chousakikaku01 s103_ryuuikisougou01,s104_tyoukitenbou01 s103_tonegawa01 s103_chousakikaku01 s103_ryuuikisougou01,座長,東京大学生産技術研究所教授 | 東京大学未来ビジョン研究センター教授 | 東京大学大学院工学系研究科教授,0,,
 沢井俊,澤井俊,,full_name,s304_arikata01 s303_kihonseisaku,s304_arikata01 s303_kihonseisaku,,総務課長 | 関東運輸局交通政策部長,0,,
@@ -761,7 +761,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 浜野広美,浜野廣美,,full_name,s204_recycle01,s204_recycle01,,事務局,0,,
 浦川竜哉,浦川竜哉,,full_name,s103_kikaku01,s103_kikaku01,,大和ハウス工業株式会社常務執行役員,0,,
 浦松香津子,浦松 香津子,浦松,full_name,s303_gijyutuanzen01,,委員,,4,2023-10-20,2025-10-02
-海津ゆりえ,海津ゆりえ,,full_name,s501_amami01,s501_amami01,,文教大学国際学部教授,0,,
 海老原城一,海老原城一,,full_name,s103_keikaku03,s103_keikaku03,委員,アクセンチュア株式会社ビジネスコンサルティング本部,4,2022-12-22,2023-05-26
 海谷厚志,海谷厚志,,full_name,s303_kihonseisaku,s303_kihonseisaku,,航空局次長,0,,
 深井正,深井正,,full_name,s104_shuraku01,s104_shuraku01,,ＮＰＯ法人ＮＰＯきらめき広場事務局担当理事,0,,
@@ -808,6 +807,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 瓦林康人,瓦林康人,,full_name,s303_tetsudo01,s303_tetsudo01,,国土交通省自動車局旅客課長,0,,
 生島典明,生島典明,,full_name,s103_keikakusuisin02,s103_keikakusuisin02,,専門委員 札幌市副市長,0,,
 生源寺真一,生源寺眞一,,full_name,s101_kokudo01,s101_kokudo01,,東京大学大学院農学生命科学研究科長,0,,
+甫允,甫允,,full_name,s501_amami01,s501_amami01,,国 立 大 学 法 人 鹿 児 島 大 学 法 文 学 部 教 授,0,,
 田中伸一,田中伸一,,full_name,s303_senin01,s303_senin01,,全日本海員組合中央執行委員,0,,
 田中宏明,田中宏明,,full_name,s103_yodogawa01,s103_yodogawa01,,京都大学名誉教授,0,,
 田中康浩,田中 康浩,田中,full_name,s303_gijyutuanzen01,,委員,,5,2023-10-20,2026-03-18
@@ -842,6 +842,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 白石忠志,白石忠志,,full_name,s304_koutekisien01,s304_koutekisien01,,東京大学大学院法学政治学研究科教授,0,,
 白石真澄,白石真澄,,full_name,s203_seisaku01 s302_kotsutaikei01,s203_seisaku01,委員,（関西大学政策創造学部教授）,1,2003-06-06,2003-06-06
 白鳥孝,白鳥孝,,full_name,s104_chiikiseikatu01,s104_chiikiseikatu01,,長野県伊那市長,0,,
+百合子,百合子,,full_name,s501_amami01,s501_amami01,,（ 有 ）,0,,
 目黒公郎,目黒公郎,,full_name,s202_anzen_anshinmachidukuri01,s202_anzen_anshinmachidukuri01,,東京大学都市基盤安全工学国際研究センター長,0,,
 真田純子,真田純子,,full_name,s104_kikakumonitoring,s104_kikakumonitoring,,東京科学大学環境・社会理工学院教授,0,,
 矢ケ崎紀子,矢ケ崎 紀子,矢ケ崎,full_name,s103_kokudo_keikakusuishin01 s103_hokkaido_keikakusuishin01 s102_ritou01 s201_shakai01 s204_koutuuseisaku01 s304_kihonnhou01 s304_tokyochikatetsunetwork s302_kouku01 s303_kihonseisaku s04_haneda2019 s304_haneda2024 s304_haneda2026,s103_kokudo_keikakusuishin01 s103_hokkaido_keikakusuishin01 s102_ritou01 s201_shakai01 s204_koutuuseisaku01 s304_kihonnhou01 s304_tokyochikatetsunetwork s302_kouku01 s04_haneda2019 s304_haneda2024 s304_haneda2026,委員 / 特別委員,東京女子大学現代教養学部国際社会学科教授 | 日本大学特任教授 | 東京女子大学現代教養学部教授 | 東京女子大学教授 | 東洋大学国際観光学部教授 | 東洋大学国際地域学部国際観光学科准教授 | 東京女子大学現代教養学部経済経営学科教授,5,2020-02-21,2026-06-30
@@ -867,7 +868,6 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 石崎由希子,石﨑由希子,,full_name,s302_kaiji01,s302_kaiji01,,横浜国立大学大学院国際社会科学研究院 教授,0,,
 石川,石川,,full_name,s504_kensetsukouji01,s504_kensetsukouji01,,委 員,0,,
 石川幹子,石川幹子,,full_name,s203_keikaku02 s204_asukamura02,s203_keikaku02 s204_asukamura02,,中央大学理工学部人間理工総合学科教授,0,,
-石川忠幸,石川忠幸,,full_name,s203_kentikukijyun,s203_kentikukijyun,,（社）全国中小建築工事業団体連合会技術専門委員,0,,
 石森秀三,石森秀三,,full_name,s103_keikakusuisin02,s103_keikakusuisin02,,専門委員 北海道大学観光学高等研究センター長,0,,
 石橋博,石橋博,,full_name,s103_fudousan01,s103_fudousan01,,(株)三井住友トラスト基礎研究所取締役社長,0,,
 石橋良啓,石橋良啓,,full_name,s303_tetsudo01,s303_tetsudo01,,国土交通省関東地方整備局企画部長,0,,
@@ -880,6 +880,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 砂川俊雄,砂川俊雄,,full_name,s203_kentikukijyun,s203_kentikukijyun,,東京都都市整備局市街地建築部長,0,,
 磯打千雅子,磯打千雅子,,full_name,s104_kokudotyousa01,s104_kokudotyousa01,,香川大学地域強靭化研究センター特命准教授,0,,
 磯田壮一郎,磯田壮一郎,,full_name,s304_mizusaki01,s304_mizusaki01,,（財）海技振興センター理事長,0,,
+祐一郎,祐一郎,,full_name,s501_amami01,s501_amami01,,鹿 児 島 県 知 事,0,,
 神尾隆,神尾隆,,full_name,s101_kokudo01,s101_kokudo01,,トヨタ自動車(株)相談役,0,,
 神崎哲,神﨑哲,,full_name,s203_reform01,s203_reform01,,弁護士,0,,
 神田佑亮,神田佑亮,,full_name,s104_chiikiseikatu01,s104_chiikiseikatu01,,呉工業高等専門学校環境都市工学分野教授,0,,
@@ -909,7 +910,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 竹口信和,竹口信和,,full_name,s304_mizusaki01,s304_mizusaki01,,日本水先人会連合会水先業務研究委員会委員長,0,,
 竹岡,竹岡,,full_name,s202_douro01,s202_douro01,,田 島 夏 与 立教大学経済学部教授,0,,
 竹岡圭,竹岡圭,,full_name,s201_jidouunntenn01,s201_jidouunntenn01,,日本自動車ジャーナリスト協会 副会長,0,,
-竹林幹雄,竹林幹雄,,full_name,s501_ogasawara01 s303_kouwanbousai01 s501_amami01,s501_ogasawara01 s303_kouwanbousai01 s501_amami01,,国立大学法人神戸大学教授 | 国立大学法人神戸大学大学院教授 | 神戸大学大学院海事科学研究科 教授,0,,
+竹林幹雄,竹林幹雄,,full_name,s501_ogasawara01 s303_kouwanbousai01,s501_ogasawara01 s303_kouwanbousai01,,国立大学法人神戸大学大学院教授 | 神戸大学大学院海事科学研究科 教授,0,,
 竹田聡,竹田聡,,full_name,s303_tetsudo01,s303_tetsudo01,,総務課長,0,,
 竹谷賢一,竹谷賢一,,full_name,s102_sanson01,s102_sanson01,,三重交通(株)代表取締役社長,0,,
 笹倉宏紀,笹倉宏紀,,full_name,s303_butsuryu201 s201_jidouunntenn01,s303_butsuryu201 s201_jidouunntenn01,,慶應義塾大学 大学院法務研究科 教授 | 慶應義塾大学大学院法務研究科  教授,0,,
@@ -925,6 +926,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 綱島均,綱島均,,full_name,s304_network02,s304_network02,委員,日本大学鉄道工学リサーチセンター副センター長,2,2026-10-29,2026-11-12
 縣忠明,縣忠明,,full_name,s303_bousai01,s303_bousai01,,産経新聞社客員論説委員,0,,
 美濃,美濃,,full_name,s504_kensetsukouji01 s504_koukikijun01,s504_kensetsukouji01 s504_koukikijun01,,建 設 業 課 長 | 技 術 調 査 課 建 設,0,,
+美香,美香,,full_name,s501_amami01,s501_amami01,,（ 有 ）,0,,
 羽尾一郎,羽尾一郎,,full_name,s303_tetsudo01,s303_tetsudo01,,官房審議官（鉄道）,0,,
 羽田,羽田,,full_name,s504_kokudokaihatsu01,s504_kokudokaihatsu01,,雄一郎 （,0,,
 羽藤英二,羽藤 英二,羽藤,full_name,s104_chiikiseikatu01 s104_kikakumonitoring s204_kokudokotsugijutsugyousei01 s202_douro01 s303_tetsudo01 s304_arikata01 s304_network02 s304_hokurikushinkansen01 s302_kouku01,s104_chiikiseikatu01 s104_kikakumonitoring s204_kokudokotsugijutsugyousei01 s202_douro01 s303_tetsudo01 s304_arikata01 s304_network02 s304_hokurikushinkansen01 s302_kouku01,委員,東京大学大学院工学系研究科社会基盤学専攻教授 | 東京大学大学院工学系研究科 教授 | 東京大学大学院工学系研究科教授 | 東京大学大学院教授,3,2024-01-24,2026-03-03
@@ -939,6 +941,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 花木啓祐,花木啓祐,,full_name,s103_toyokawa01,s103_toyokawa01,,筑波大学　特命教授　（筑波大学　名誉教授）,0,,
 若林亜理砂,若林亜理砂,,full_name,s303_butsuryu201 s304_goudou01 s304_goudou02,s303_butsuryu201 s304_goudou01 s304_goudou02,,駒澤大学法科大学院 教授,0,,
 若林陽介,若林陽介,,full_name,s304_future,s304_future,,官房審議官（自動車）,0,,
+英昭,英昭,,full_name,s501_amami01,s501_amami01,,地 方 公 務 員 共 済 組 合 連 合 会 会 長,0,,
 草野満代,草野満代,,full_name,s202_toshirekishi01 s202_douro01,s202_toshirekishi01 s202_douro01,,フリーキャスター | フリーアナウンサー,0,,
 草間時彦,草間時彦,,full_name,s103_kikaku01 s203_hudousan01,s103_kikaku01 s203_hudousan01,,公益社団法人全国宅地建物取引業協会連合会専務 | (公社)全国宅地建物取引業協会連合会 専務理事,0,,
 荏開津喜生元,荏開津喜生元,,full_name,s103_kisogawa01,s103_kisogawa01,,岐阜新聞論説委員,0,,
@@ -981,7 +984,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 藤野陽三,藤野陽三,,full_name,s204_kokudokotsugijutsugyousei01,s204_kokudokotsugijutsugyousei01,,城西大学 学長,0,,
 虫明功臣,虫明功臣,,full_name,s101_kokudo01 s102_mizushigen01 s202_kasen01,s101_kokudo01 s102_mizushigen01 s202_kasen01,委員,福島大学理工学群 教授 | 法政大学大学院工学系研究科客員教授 | （福島大学教授),4,2001-08-21,2006-02-03
 蟹沢宏剛,蟹澤宏剛,,full_name,s204_kihonmondai s504_kihonmondai,s204_kihonmondai s504_kihonmondai,,芝浦工業大学工学部教授,0,,
-西みやび,西みやび,,full_name,s501_amami01 s503_amamiyakuwariwg,s501_amami01 s503_amamiyakuwariwg,,西みやび事務所代表 | ＬＥＡＰ出版株式会社代表取締役社長,0,,
+西みやび,西みやび,,full_name,s503_amamiyakuwariwg,s503_amamiyakuwariwg,,西みやび事務所代表,0,,
 西倉鉄也,西倉鉄也,,full_name,s303_tetsudo01,s303_tetsudo01,,東京都都市整備局都市基盤部長,0,,
 西原浩一郎,西原浩一郎,,full_name,s103_shutoken01,s103_shutoken01,,日本労働組合総連合会副会長,0,,
 西尾忠男,西尾忠男,,full_name,s04_haneda2019,s04_haneda2019,,日本航空（株）常務執行役員（経営企画本部長）,0,,
@@ -1102,7 +1105,7 @@ person_id,name,surname,basis,councils,roster_councils,roles,affiliations,n_meeti
 飯島淳子,飯島淳子,,full_name,s104_keikakusuishin_kokudokanri01 s102_tochiseisaku01 s103_kikaku01 s203_keikaku02 s204_management01 s204_asukamura02 s202_douro01 s203_asubesuto01,s104_keikakusuishin_kokudokanri01 s102_tochiseisaku01 s103_kikaku01 s203_keikaku02 s204_management01 s204_asukamura02 s202_douro01 s203_asubesuto01,,東北大学大学院法学研究科教授,0,,
 飯嶋宣雄,飯嶋宣雄,,full_name,s102_mizushigen01,s102_mizushigen01,委員,東京水道サービス（株） 代表取締役社長,2,2005-03-24,2006-02-03
 飯田誠,飯田誠,,full_name,s304_youjouhuuryoku01,s304_youjouhuuryoku01,,東京大学先端科学技術研究センター 特任准教授,0,,
-飯盛義徳,飯盛義徳,,full_name,s501_ogasawara01 s501_amami01,s501_ogasawara01 s501_amami01,,慶應義塾大学総合政策学部教授 | 慶應義塾大学 SFC 研究所所長／総合政策学部教授,0,,
+飯盛義徳,飯盛義徳,,full_name,s501_ogasawara01,s501_ogasawara01,,慶應義塾大学 SFC 研究所所長／総合政策学部教授,0,,
 飴野仁子,飴野 仁子,飴野,full_name,s302_kouwan01,s302_kouwan01,委員,関西大学商学部  教授,4,2025-11-05,2026-11-05
 首藤由紀,首藤由紀,,full_name,s103_keikaku03,s103_keikaku03,委員,株式会社社会安全研究所代表取締役所長,3,2022-12-22,2023-04-14
 首藤若菜,首藤若菜,,full_name,s203_keikaku01 s303_keikaku01 s302_kaiji01,s203_keikaku01 s303_keikaku01 s302_kaiji01,,立教大学経済学部 教授 | 立教大学経済学部  教授 | 東京大学大学院経済学研究科  教授,0,,
