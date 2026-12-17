@@ -930,3 +930,9 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-10T10:30:29+00:00,member_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿/佐々木啓吾,title=住友化学(株)常務執行役員,title=住友化学(株)代表取締役 専務執行役員,/singi/singi_kigyou/top.html
 2026-12-10T10:30:29+00:00,member_changed,singi_kigyou/top,,singi_kigyou/top/委員名簿/田代桂子,title=(株)大和証券グループ本社 取締役兼顧問,title=(株)大和証券グループ本社 顧問,/singi/singi_kigyou/top.html
 2026-12-10T10:30:29+00:00,member_added,singi_kigyou/top,,singi_kigyou/top/委員名簿/事宇野直紀,,法務省民事局参事官,/singi/singi_kigyou/top.html
+2026-12-17T02:31:18+00:00,page_added,ai_2026,,/singi/ai_2026/shiryou/20261216.html,,200,/singi/ai_2026/shiryou/20261216.html
+2026-12-17T02:31:18+00:00,meeting_added,ai_2026,ai_2026#2,ai_2026#2,,第2回 令和8年12月16日開催 2026-12-16,/singi/ai_2026/index.html /singi/ai_2026/shiryou/20261216.html
+2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html,,議事次第: 「AI等の健全な利活用の推進に関する研究会」（第２回） 議事次第,/singi/ai_2026/shiryou/20261216.html
+2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/meibo.pdf,,名簿: メンバー等名簿,/singi/ai_2026/shiryou/20261216.html
+2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/jimukyoku_1.pdf,,資料: 事務局説明資料,/singi/ai_2026/shiryou/20261216.html
+2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/jimukyoku_2.pdf,,資料: 事務局参考資料,/singi/ai_2026/shiryou/20261216.html
