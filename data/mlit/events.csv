@@ -4532,3 +4532,648 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-16T09:53:00+00:00,member_removed,s501_amami01,,s501_amami01/第105回奄美群島振興開発審議会配付資料/原口泉,志學館大学人間関係学部教授,,https://www.mlit.go.jp/policy/shingikai/kokudoseisaku12_sg_000096.html
 2026-12-16T09:53:00+00:00,member_removed,s501_amami01,,s501_amami01/第105回奄美群島振興開発審議会配付資料/平井美保子,女性農業経営士（鹿児島県）,,https://www.mlit.go.jp/policy/shingikai/kokudoseisaku12_sg_000096.html
 2026-12-17T02:31:15+00:00,document_added,s304_hokurikushinkansen01,s304_hokurikushinkansen01#2,www.mlit.go.jp/policy/shingikai/content/002050826.pdf,,議事要旨: 議事概要（PDF形式：67KB）PDF形式,/policy/shingikai/s304_hokurikushinkansen01.html
+2026-12-18T01:32:33+00:00,page_added,s302_kaiji01,,/policy/shingikai/s302_kaiji01_past.html,,200,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,page_added,s302_kouwan01,,/policy/shingikai/s302_kouwan01_past.html,,200,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#1,s302_kaiji01#1,,第1回(2001年3月27日) 2001-03-27,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#2,s302_kaiji01#2,,第2回(2002年3月15日) 2002-03-15,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#3,s302_kaiji01#3,,第3回(2002年12月16日) 2002-12-16,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#4,s302_kaiji01#4,,第4回(2003年4月21日) 2003-04-21,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#5,s302_kaiji01#5,,第5回(2003年5月9日) 2003-05-09,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#6,s302_kaiji01#6,,第6回(2003年6月6日) 2003-06-06,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#7,s302_kaiji01#7,,第7回(2003年8月27日) 2003-08-27,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#8,s302_kaiji01#8,,第8回(2003年12月11日) 2003-12-11,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#9,s302_kaiji01#9,,第9回(2005年3月14日) 2005-03-14,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#10,s302_kaiji01#10,,第10回(2005年7月22日) 2005-07-22,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#11,s302_kaiji01#11,,第11回(2006年7月28日) 2006-07-28,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#12,s302_kaiji01#12,,第12回(2007年2月16日) 2007-02-16,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#13,s302_kaiji01#13,,第13回(2007年9月4日) 2007-09-04,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#14,s302_kaiji01#14,,第14回(2007年11月29日) 2007-11-29,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#15,s302_kaiji01#15,,第15回(2008年3月10日) 2008-03-10,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#16,s302_kaiji01#16,,第16回(2008年6月24日) 2008-06-24,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#17,s302_kaiji01#17,,第17回(2008年7月17日) 2008-07-17,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#18,s302_kaiji01#18,,第18回(2009年1月23日) 2009-01-23,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#19,s302_kaiji01#19,,第19回(2009年11月6日) 2009-11-06,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#20,s302_kaiji01#20,,第20回(2010年3月10日) 2010-03-10,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#21,s302_kaiji01#21,,第21回(2011年3月24日) 2011-03-24,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#22,s302_kaiji01#22,,第22回(2012年3月27日) 2012-03-27,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#23,s302_kaiji01#23,,第23回(2013年2月20日) 2013-02-20,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#24,s302_kaiji01#24,,第24回(2013年3月5日) 2013-03-05,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#25,s302_kaiji01#25,,第25回(2013年5月14日) 2013-05-14,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#26,s302_kaiji01#26,,第26回(2013年7月3日) 2013-07-03,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#27,s302_kaiji01#27,,第27回(2013年7月3日) 2013-07-03,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#28,s302_kaiji01#28,,第28回(2013年10月2日) 2013-10-02,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#29,s302_kaiji01#29,,第29回(2014年3月12日) 2014-03-12,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#30,s302_kaiji01#30,,第30回(2015年3月23日) 2015-03-23,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#31,s302_kaiji01#31,,第31回(2016年1月27日) 2016-01-27,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#32,s302_kaiji01#32,,第32回(2016年9月30日) 2016-09-30,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#33,s302_kaiji01#33,,第33回(2017年2月21日) 2017-02-21,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#34,s302_kaiji01#34,,第34回(2018年1月23日) 2018-01-23,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#35,s302_kaiji01#35,,第35回(2018年2月5日) 2018-02-05,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#36,s302_kaiji01#36,,第36回(2019年3月8日) 2019-03-08,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#37,s302_kaiji01#37,,第37回(書面による議事)(2020年3月6日) 2020-03-06,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#38,s302_kaiji01#38,,第38回(2020年5月22日) 2020-05-22,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#39,s302_kaiji01#39,,第39回(2021年3月11日) 2021-03-11,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#40,s302_kaiji01#40,,第40回(2022年3月10日) 2022-03-10,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#41,s302_kaiji01#41,,第41回海事分科会(書面による議事)(2023年1月6日) 2023-01-06,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#42,s302_kaiji01#42,,第42回海事分科会(2023年1月20日) 2023-01-20,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kaiji01,s302_kaiji01#48,s302_kaiji01#48,,第48回海事分科会(2026年12月15日) 2026-12-15,/policy/shingikai/s302_kaiji01.html /policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#1,s302_kouwan01#1,,第1回(2001年7月9日) 2001-07-09,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#2,s302_kouwan01#2,,第2回(2001年11月21日) 2001-11-21,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#3,s302_kouwan01#3,,第3回(2002年3月29日) 2002-03-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#4,s302_kouwan01#4,,第4回(2002年7月12日) 2002-07-12,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#5,s302_kouwan01#5,,第5回(2002年11月29日) 2002-11-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#6,s302_kouwan01#6,,第6回(2003年3月17日) 2003-03-17,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#7,s302_kouwan01#7,,第7回(2003年7月4日) 2003-07-04,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#8,s302_kouwan01#8,,第8回(2003年11月18日) 2003-11-18,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#9,s302_kouwan01#9,,第9回(2004年3月19日) 2004-03-19,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#10,s302_kouwan01#10,,第10回(2004年5月28日) 2004-05-28,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#11,s302_kouwan01#11,,第11回(2004年7月9日) 2004-07-09,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#12,s302_kouwan01#12,,第12回(2004年11月26日) 2004-11-26,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#13,s302_kouwan01#13,,第13回(2005年3月22日) 2005-03-22,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#14,s302_kouwan01#14,,第14回(2005年5月17日) 2005-05-17,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#15,s302_kouwan01#15,,第15回(2005年6月30日) 2005-06-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#16,s302_kouwan01#16,,第16回(2005年11月18日) 2005-11-18,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#17,s302_kouwan01#17,,第17回(2006年2月13日) 2006-02-13,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#18,s302_kouwan01#18,,第18回(2006年7月6日) 2006-07-06,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#19,s302_kouwan01#19,,第19回(2006年9月28日) 2006-09-28,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#20,s302_kouwan01#20,,第20回(2006年11月30日) 2006-11-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#21,s302_kouwan01#21,,第21回(2007年1月26日) 2007-01-26,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#22,s302_kouwan01#22,,第22回(2007年2月22日) 2007-02-22,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#23,s302_kouwan01#23,,第23回(2007年3月8日) 2007-03-08,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#24,s302_kouwan01#24,,第24回(2007年4月12日) 2007-04-12,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#25,s302_kouwan01#25,,第25回(2007年5月24日) 2007-05-24,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#26,s302_kouwan01#26,,第26回(2007年7月5日) 2007-07-05,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#27,s302_kouwan01#27,,第27回(2007年11月29日) 2007-11-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#28,s302_kouwan01#28,,第28回(2008年1月28日) 2008-01-28,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#29,s302_kouwan01#29,,第29回(2008年3月27日) 2008-03-27,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#30,s302_kouwan01#30,,第30回(2008年5月23日) 2008-05-23,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#31,s302_kouwan01#31,,第31回(2008年7月4日) 2008-07-04,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#32,s302_kouwan01#32,,第32回(2008年10月9日) 2008-10-09,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#33,s302_kouwan01#33,,第33回(2008年11月20日) 2008-11-20,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#34,s302_kouwan01#34,,第34回(2009年3月9日) 2009-03-09,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#35,s302_kouwan01#35,,第35回(2009年7月2日) 2009-07-02,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#36,s302_kouwan01#36,,第36回(2009年11月30日) 2009-11-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#37,s302_kouwan01#37,,第37回(2010年3月9日) 2010-03-09,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#38,s302_kouwan01#38,,第38回(2010年7月1日) 2010-07-01,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#39,s302_kouwan01#39,,第39回(2010年11月15日) 2010-11-15,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#40,s302_kouwan01#40,,第40回(2011年3月3日) 2011-03-03,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#41,s302_kouwan01#41,,第41回(2011年4月14日) 2011-04-14,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#42,s302_kouwan01#42,,第42回(2011年5月2日) 2011-05-02,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#43,s302_kouwan01#43,,第43回(2011年5月23日) 2011-05-23,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#44,s302_kouwan01#44,,第44回(2011年6月30日) 2011-06-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#45,s302_kouwan01#45,,第45回(2011年7月22日) 2011-07-22,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#46,s302_kouwan01#46,,第46回(2011年11月24日) 2011-11-24,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#47,s302_kouwan01#47,,第47回(2011年12月8日) 2011-12-08,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#48,s302_kouwan01#48,,第48回(2012年3月12日) 2012-03-12,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#49,s302_kouwan01#49,,第49回(2012年7月5日) 2012-07-05,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#50,s302_kouwan01#50,,第50回(2012年11月26日) 2012-11-26,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#51,s302_kouwan01#51,,第51回(2013年2月27日) 2013-02-27,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#52,s302_kouwan01#52,,第52回(2013年6月27日) 2013-06-27,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#53,s302_kouwan01#53,,第53回(2013年8月7日) 2013-08-07,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#54,s302_kouwan01#54,,第54回(2013年12月2日) 2013-12-02,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#55,s302_kouwan01#55,,第55回(2014年3月18日) 2014-03-18,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#56,s302_kouwan01#56,,第56回(2014年7月3日) 2014-07-03,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#57,s302_kouwan01#57,,第57回(2014年8月6日) 2014-08-06,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#58,s302_kouwan01#58,,第58回(2014年11月14日) 2014-11-14,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#59,s302_kouwan01#59,,第59回(2015年3月10日) 2015-03-10,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#60,s302_kouwan01#60,,第60回(2015年6月29日) 2015-06-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#61,s302_kouwan01#61,,第61回(2015年12月7日) 2015-12-07,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#62,s302_kouwan01#62,,第62回(2016年2月29日) 2016-02-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#63,s302_kouwan01#63,,第63回(2016年4月25日) 2016-04-25,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#64,s302_kouwan01#64,,第64回(2016年7月4日) 2016-07-04,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#65,s302_kouwan01#65,,第65回(2016年11月18日) 2016-11-18,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#66,s302_kouwan01#66,,第66回(2017年3月10日) 2017-03-10,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#67,s302_kouwan01#67,,第67回(2017年6月14日) 2017-06-14,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#68,s302_kouwan01#68,,第68回(2017年7月3日) 2017-07-03,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#69,s302_kouwan01#69,,第69回(2017年11月10日) 2017-11-10,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#70,s302_kouwan01#70,,第70回(2018年3月13日) 2018-03-13,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#71,s302_kouwan01#71,,第71回(2018年6月27日) 2018-06-27,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#72,s302_kouwan01#72,,第72回(2018年11月14日) 2018-11-14,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#73,s302_kouwan01#73,,第73回(2019年1月24日) 2019-01-24,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#74,s302_kouwan01#74,,第74回(2019年3月7日) 2019-03-07,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#75,s302_kouwan01#75,,第75回(2019年5月15日) 2019-05-15,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#76,s302_kouwan01#76,,第76回(2019年7月2日) 2019-07-02,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#77,s302_kouwan01#77,,第77回(2019年11月19日) 2019-11-19,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#78,s302_kouwan01#78,,第78回(2020年2月19日) 2020-02-19,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#79,s302_kouwan01#79,,第79回(2020年6月29日) 2020-06-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#80,s302_kouwan01#80,,第80回(2020年11月26日) 2020-11-26,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#81,s302_kouwan01#81,,第81回(2021年3月8日) 2021-03-08,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#82,s302_kouwan01#82,,第82回(2021年6月21日) 2021-06-21,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#83,s302_kouwan01#83,,第83回(2021年11月17日) 2021-11-17,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#84,s302_kouwan01#84,,第84回(2022年3月3日) 2022-03-03,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#85,s302_kouwan01#85,,第85回(2022年6月29日) 2022-06-29,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#86,s302_kouwan01#86,,第86回(2022年11月16日) 2022-11-16,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#87,s302_kouwan01#87,,第87回(2023年1月24日) 2023-01-24,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#88,s302_kouwan01#88,,第88回(2023年3月8日) 2023-03-08,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#89,s302_kouwan01#89,,第89回(2023年6月22日) 2023-06-22,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#90,s302_kouwan01#90,,第90回(2023年10月30日) 2023-10-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#91,s302_kouwan01#91,,第91回(2024年1月31日) 2024-01-31,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#92,s302_kouwan01#92,,第92回(2024年3月6日) 2024-03-06,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#93,s302_kouwan01#93,,第93回(2024年6月28日) 2024-06-28,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#94,s302_kouwan01#94,,第94回(2024年11月5日) 2024-11-05,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#95,s302_kouwan01#95,,第95回(2025年3月11日) 2025-03-11,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s302_kouwan01,s302_kouwan01#96,s302_kouwan01#96,,第96回(2025年6月30日) 2025-06-30,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,meeting_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,s304_youjouhuuryoku01#50,,第50回洋上風力促進小委員会(2026年12月18日) 2026-12-18,/policy/shingikai/s304_youjouhuuryoku01.html
+2026-12-18T01:32:33+00:00,meeting_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01/交通政策審議会#50,s304_youjouhuuryoku01/交通政策審議会#50,,第50回洋上風力促進小委員会(2026年12月18日) 2026-12-18,/policy/shingikai/s304_youjouhuuryoku01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#48,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000931.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#42,www.mlit.go.jp/policy/shingikai/content/001588795.pdf,,議事録: 議事録（PDF形式：400KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#42,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000704.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#41,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000702.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#40,www.mlit.go.jp/policy/shingikai/content/001485345.pdf,,議事録: 議事録（PDF形式：379KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#40,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000662.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#39,www.mlit.go.jp/policy/shingikai/content/001398653.pdf,,議事録: 議事録（PDF形式：350KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#39,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000615.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#38,www.mlit.go.jp/policy/shingikai/content/001349723.pdf,,議事録: 議事録（PDF形式：862KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#38,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000543.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#37,www.mlit.go.jp/policy/shingikai/content/001339431.pdf,,議事録: 議事録（PDF形式：104KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#37,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000528.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#36,www.mlit.go.jp/policy/shingikai/content/001322050.pdf,,議事録: 議事録（PDF形式：373KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#36,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000454.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#35,www.mlit.go.jp/common/001229405.pdf,,議事録: 議事録（PDF形式：265KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#35,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000402.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#34,www.mlit.go.jp/common/001222020.pdf,,議事録: 議事録（PDF形式：345KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#34,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000400.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#33,www.mlit.go.jp/common/001176326.pdf,,議事録: 議事録（PDF形式：361KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#33,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000353.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#32,www.mlit.go.jp/common/001152872.pdf,,議事録: 議事録（PDF形式：362KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#32,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000331.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#31,www.mlit.go.jp/common/001126852.pdf,,議事録: 議事録（PDF形式：343KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#31,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000303.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#30,www.mlit.go.jp/common/001116361.pdf,,議事録: 議事録（PDF形式：313KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#30,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000261.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#29,www.mlit.go.jp/common/001034311.pdf,,議事録: 議事録（PDF形式：274KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#29,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#29,www.mlit.go.jp/common/001015481.pdf,,報告書: 答申（PDF形式：4.8MB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#28,www.mlit.go.jp/common/001016215.pdf,,議事録: 議事録（PDF形式：259KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#28,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000196.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005819.pdf,,議事録: 議事録（PDF形式：287KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/report/press/kaiji05_hh_000019.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000177.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000176.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/001000399.pdf,,議事録: 議事録（PDF形式：296KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/report/press/kaiji01_hh_000191.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000167.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000997449.doc,,議事録: 議事録（PDF形式：46KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000164.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/report/press/kaiji01_hh_000182.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000166.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000997437.doc,,議事録: 議事録（PDF形式：96KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/report/press/kaiji01_hh_000146.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000134.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000211220.pdf,,議事録: 議事録（PDF形式：279KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#21,www.mlit.go.jp/report/press/kaiji01_hh_000080.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#21,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000105.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#21,www.mlit.go.jp/common/000143085.pdf,,議事録: 議事録（PDF形式：245KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#21,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000104.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#20,www.mlit.go.jp/report/press/kaiji05_hh_000005.html,,その他: 開催案内,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#20,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000072.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#20,www.mlit.go.jp/common/000112750.pdf,,議事録: 議事録（PDF形式：238KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#20,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000076.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#20,www.mlit.go.jp/common/000054598.pdf,,報告書: 答申（PDF形式：42KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#19,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000065.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#19,www.mlit.go.jp/common/000054547.pdf,,議事録: 議事録（PDF形式：302KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#19,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000067.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#18,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000032.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#18,www.mlit.go.jp/common/000034313.pdf,,議事録: 議事録（PDF形式：264KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#18,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000031.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#18,www.mlit.go.jp/common/000033009.pdf,,報告書: 答申（PDF形式：121KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#17,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000021.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#17,www.mlit.go.jp/common/000022039.pdf,,議事録: 議事録（PDF形式：239KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#17,www.mlit.go.jp/policy/shingikai/kaiji01_sg_000019.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#17,www.mlit.go.jp/common/000018940.pdf,,報告書: 答申（PDF形式：3.2MB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#16,www.mlit.go.jp/policy/shingikai/s302_kaiji000001.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#16,www.mlit.go.jp/common/000021428.pdf,,議事録: 議事録（PDF形式：67KB）PDF形式,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#16,www.mlit.go.jp/policy/shingikai/s302_kaiji000002.html,,資料: 配布資料,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#15,www.mlit.go.jp/singikai/koutusin/kaiji/15/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#14,www.mlit.go.jp/singikai/koutusin/kaiji/14/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#13,www.mlit.go.jp/singikai/koutusin/kaiji/13/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#12,www.mlit.go.jp/singikai/koutusin/kaiji/12/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#11,www.mlit.go.jp/singikai/koutusin/kaiji/11/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#10,www.mlit.go.jp/singikai/koutusin/kaiji/10/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#9,www.mlit.go.jp/singikai/koutusin/kaiji/09/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#8,www.mlit.go.jp/singikai/koutusin/kaiji/08/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#7,www.mlit.go.jp/singikai/koutusin/kaiji/07/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#6,www.mlit.go.jp/singikai/koutusin/kaiji/06/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#5,www.mlit.go.jp/singikai/koutusin/kaiji/05/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#4,www.mlit.go.jp/singikai/koutusin/kaiji/04/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#3,www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#2,www.mlit.go.jp/singikai/koutusin/kaiji/02/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#1,www.mlit.go.jp/singikai/koutusin/kaiji/01/kaiji_.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#1,www.mlit.go.jp/singikai/koutusin/koutusin.html,,その他: それ以前の開催状況,/policy/shingikai/s302_kaiji01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#101,www.mlit.go.jp/policy/shingikai/content/002050890.pdf,,議事録: 議事録（PDF形式：442KB）PDF形式,/policy/shingikai/s302_kouwan01.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/report/press/port01_hh_000302.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/port01_sg_000539.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001906935.pdf,,議事録: 議事録（PDF形式：594KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/port01_sg_000538.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/report/press/port01_hh_000293.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/port01_sg_000510.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001894242.pdf,,議事録: 議事録（PDF形式：417KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/port01_sg_000512.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/report/press/port01_hh_000285.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/port01_sg_000496.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001860911.pdf,,議事録: 議事録（PDF形式：549KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/port01_sg_000497.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/report/press/port01_hh_000280.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/port01_sg_000482.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001762896.pdf,,議事録: 議事録（PDF形式：1.4MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/port01_sg_000481.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/report/press/port01_hh_000276.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/port01_sg_000445.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001748084.pdf,,議事録: 議事録（PDF形式：1.2MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/port01_sg_000447.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/report/press/port01_hh_000274.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/port01_sg_000439.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001732282.pdf,,議事録: 議事録（PDF形式：589KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/port01_sg_000438.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/report/press/port01_hh_000269.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/port01_sg_000421.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001725681.pdf,,議事録: 議事録（PDF形式：651KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/port01_sg_000424.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/report/press/port01_hh_000265.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/port01_sg_000410.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001622758.pdf,,議事録: 議事録（PDF形式：1.5MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/port01_sg_000411.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/report/press/port01_hh_000260.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/port01_sg_000385.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001603581.pdf,,議事録: 議事録（PDF形式：420KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/port01_sg_000387.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#87,www.mlit.go.jp/report/press/port01_hh_000257.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#87,www.mlit.go.jp/policy/shingikai/port01_sg_000368.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#87,www.mlit.go.jp/policy/shingikai/content/001594083.pdf,,議事録: 議事録（PDF形式：681KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#87,www.mlit.go.jp/policy/shingikai/port01_sg_000369.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#86,www.mlit.go.jp/report/press/port01_hh_000251.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#86,www.mlit.go.jp/policy/shingikai/port01_sg_000365.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#86,www.mlit.go.jp/policy/shingikai/content/001583076.pdf,,議事録: 議事録（PDF形式：1.5MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#86,www.mlit.go.jp/policy/shingikai/port01_sg_000364.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#85,www.mlit.go.jp/report/press/port01_hh_000248.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#85,www.mlit.go.jp/policy/shingikai/port01_sg_000338.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#85,www.mlit.go.jp/policy/shingikai/content/001493477.pdf,,議事録: 議事録（PDF形式：1.2MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#85,www.mlit.go.jp/policy/shingikai/port01_sg_000340.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#84,www.mlit.go.jp/report/press/port01_hh_000242.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#84,www.mlit.go.jp/policy/shingikai/port01_sg_000323.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#84,www.mlit.go.jp/policy/shingikai/content/001480970.pdf,,議事録: 議事録（PDF形式：1.5MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#84,www.mlit.go.jp/policy/shingikai/port01_sg_000325.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#83,www.mlit.go.jp/report/press/port01_hh_000240.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#83,www.mlit.go.jp/policy/shingikai/port01_sg_000315.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#83,www.mlit.go.jp/common/001446759.pdf,,議事録: 議事録（PDF形式：724KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#83,www.mlit.go.jp/policy/shingikai/port01_sg_000316.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#82,www.mlit.go.jp/report/press/port01_hh_000237.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#82,www.mlit.go.jp/policy/shingikai/port01_sg_000308.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#82,www.mlit.go.jp/policy/shingikai/content/001416224.pdf,,議事録: 議事録（PDF形式：678KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#82,www.mlit.go.jp/policy/shingikai/port01_sg_000307.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#81,www.mlit.go.jp/report/press/port01_hh_000232.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#81,www.mlit.go.jp/policy/shingikai/port01_sg_000301.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#81,www.mlit.go.jp/policy/shingikai/content/001395297.pdf,,議事録: 議事録（PDF形式：1.1MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#81,www.mlit.go.jp/policy/shingikai/port01_sg_000302.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#80,www.mlit.go.jp/report/press/port01_hh_000228.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#80,www.mlit.go.jp/policy/shingikai/port01_sg_201126.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#80,www.mlit.go.jp/policy/shingikai/content/001382378.pdf,,議事録: 議事録（PDF形式：407KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#80,www.mlit.go.jp/policy/shingikai/port01_sg_001126.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#79,www.mlit.go.jp/policy/shingikai/port01_sg_27753357.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#79,www.mlit.go.jp/policy/shingikai/content/001358315.pdf,,その他: 主な意見と回答（PDF形式：128KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#79,www.mlit.go.jp/policy/shingikai/port01_sg_27753358,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#78,www.mlit.go.jp/report/press/port01_hh_000218.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#78,www.mlit.go.jp/policy/shingikai/port01_sg_002775.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#78,www.mlit.go.jp/policy/shingikai/content/001350235.pdf,,議事録: 議事録（PDF形式：415KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#78,www.mlit.go.jp/policy/shingikai/port01_sg_002776.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#77,www.mlit.go.jp/report/press/port01_hh_000214.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#77,www.mlit.go.jp/policy/shingikai/port01_sg_001119.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#77,www.mlit.go.jp/policy/shingikai/content/001323481.pdf,,議事録: 議事録（PDF形式：410KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#77,www.mlit.go.jp/policy/shingikai/port01_sg_999999.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#76,www.mlit.go.jp/report/press/port01_hh_000211.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#76,www.mlit.go.jp/policy/shingikai/port01_sg_000251.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#76,www.mlit.go.jp/common/001302994.pdf,,議事録: 議事録（PDF形式：392KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#76,www.mlit.go.jp/policy/shingikai/port01_sg_000252.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#75,www.mlit.go.jp/report/press/port01_hh_000208.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#75,www.mlit.go.jp/policy/shingikai/port01_sg_000246.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#75,www.mlit.go.jp/common/001301231.pdf,,議事録: 議事録（PDF形式：385KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#75,www.mlit.go.jp/policy/shingikai/port01_sg_000247.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#74,www.mlit.go.jp/report/press/port01_hh_000206.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#74,www.mlit.go.jp/policy/shingikai/port01_sg_000239.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#74,www.mlit.go.jp/common/001290901.pdf,,議事録: 議事録（PDF形式：363KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#74,www.mlit.go.jp/policy/shingikai/port01_sg_000240.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#73,www.mlit.go.jp/report/press/port01_hh_000204.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#73,www.mlit.go.jp/policy/shingikai/port01_sg_000233.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#73,www.mlit.go.jp/common/001280254.pdf,,議事録: 議事録（PDF形式：340KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#73,www.mlit.go.jp/policy/shingikai/port01_sg_000232.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/report/press/port01_hh_000203.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/policy/shingikai/port01_sg_000224.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/common/001270514.pdf,,議事録: 議事録（PDF形式：387KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/policy/shingikai/port01_sg_000223.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/common/001247413.pdf,,その他: 本文,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/common/001247412.pdf,,その他: ロードマップ （PDF形式：1.1MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#72,www.mlit.go.jp/common/001247414.pdf,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#71,www.mlit.go.jp/report/press/port01_hh_000201.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#71,www.mlit.go.jp/policy/shingikai/port01_sg_000219.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#71,www.mlit.go.jp/common/001245813.pdf,,議事録: 議事録（PDF形式：408KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#71,www.mlit.go.jp/policy/shingikai/port01_sg_000218.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/report/press/port01_hh_000199.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/policy/shingikai/port01_sg_000212.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/common/001231228.pdf,,議事録: 議事録（PDF形式：134KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/policy/shingikai/port01_sg_000211.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/common/001214595.pdf,,その他: 本文,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/common/001214596.pdf,,資料: 概要（PDF形式：2.5MB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#70,www.mlit.go.jp/common/001216417.pdf,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#69,www.mlit.go.jp/report/press/port01_hh_000194.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#69,www.mlit.go.jp/policy/shingikai/port01_sg_000206.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#69,www.mlit.go.jp/common/001214262.pdf,,議事録: 議事録（PDF形式：410KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#69,www.mlit.go.jp/policy/shingikai/port01_sg_000205.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#68,www.mlit.go.jp/report/press/port01_hh_000189.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#68,www.mlit.go.jp/policy/shingikai/port01_sg_000203.html,,議事要旨: 議事要旨,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#68,www.mlit.go.jp/common/001195506.pdf,,議事録: 議事録（PDF形式：408KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#68,www.mlit.go.jp/policy/shingikai/port01_sg_000202.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#67,www.mlit.go.jp/report/press/port01_hh_000186.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#67,www.mlit.go.jp/policy/shingikai/port01_sg_000198.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#67,www.mlit.go.jp/common/001192970.pdf,,議事録: 議事録（PDF形式：332KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#67,www.mlit.go.jp/policy/shingikai/port01_sg_000199.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#66,www.mlit.go.jp/report/press/port01_hh_000181.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#66,www.mlit.go.jp/policy/shingikai/port01_sg_000191.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#66,www.mlit.go.jp/common/001181651.pdf,,議事録: 議事録（PDF形式：422KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#66,www.mlit.go.jp/policy/shingikai/port01_sg_000195.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#65,www.mlit.go.jp/report/press/port01_hh_000179.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#65,www.mlit.go.jp/policy/shingikai/port01_sg_000188.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#65,www.mlit.go.jp/common/001181612.pdf,,議事録: 議事録（PDF形式：394KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#65,www.mlit.go.jp/policy/shingikai/port01_sg_000190.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#64,www.mlit.go.jp/report/press/port01_hh_000177.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#64,www.mlit.go.jp/policy/shingikai/port01_sg_000184.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#64,www.mlit.go.jp/common/001141928.pdf,,議事録: 議事録（PDF形式：404KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#64,www.mlit.go.jp/policy/shingikai/port01_sg_000185.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#63,www.mlit.go.jp/report/press/port01_hh_000173.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#63,www.mlit.go.jp/policy/shingikai/port01_sg_000182.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#63,www.mlit.go.jp/common/001134699.pdf,,議事録: 議事録（PDF形式：612KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#63,www.mlit.go.jp/policy/shingikai/port01_sg_000181.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#62,www.mlit.go.jp/report/press/port01_hh_000170.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#62,www.mlit.go.jp/policy/shingikai/port01_sg_000175.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#62,www.mlit.go.jp/common/001126775.pdf,,議事録: 議事録（PDF形式：357KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#62,www.mlit.go.jp/policy/shingikai/port01_sg_000177.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#61,www.mlit.go.jp/report/press/port01_hh_000168.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#61,www.mlit.go.jp/policy/shingikai/port01_sg_000174.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#61,www.mlit.go.jp/common/001115774.pdf,,議事録: 議事録（PDF形式：374KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#61,www.mlit.go.jp/policy/shingikai/port01_sg_000173.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#60,www.mlit.go.jp/report/press/port01_hh_000165.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#60,www.mlit.go.jp/policy/shingikai/port01_sg_000170.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#60,www.mlit.go.jp/common/001098988.pdf,,議事録: 議事録（PDF形式：433KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#60,www.mlit.go.jp/policy/shingikai/port01_sg_000171.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#59,www.mlit.go.jp/report/press/port01_hh_000162.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#59,www.mlit.go.jp/policy/shingikai/port01_sg_000162.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#59,www.mlit.go.jp/common/001087039.pdf,,議事録: 議事録（PDF形式：579KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#59,www.mlit.go.jp/policy/shingikai/port01_sg_000165.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#58,www.mlit.go.jp/report/press/port01_hh_000158.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#58,www.mlit.go.jp/policy/shingikai/port01_sg_000159.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#58,www.mlit.go.jp/common/001063817.pdf,,議事録: 議事録（PDF形式：404KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#58,www.mlit.go.jp/policy/shingikai/port01_sg_000160.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#57,www.mlit.go.jp/report/press/port01_hh_000153.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#57,www.mlit.go.jp/policy/shingikai/port01_sg_000156.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#57,www.mlit.go.jp/common/001053479.pdf,,議事録: 議事録（PDF形式：327KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#57,www.mlit.go.jp/policy/shingikai/port01_sg_000157.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#56,www.mlit.go.jp/report/press/port01_hh_000151.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#56,www.mlit.go.jp/policy/shingikai/port01_sg_000151.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#56,www.mlit.go.jp/common/001051110.pdf,,議事録: 議事録（PDF形式：379KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#56,www.mlit.go.jp/policy/shingikai/port01_sg_000152.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#55,www.mlit.go.jp/report/press/port01_hh_000149.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#55,www.mlit.go.jp/policy/shingikai/port01_sg_000148.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#55,www.mlit.go.jp/common/001037768.pdf,,議事録: 議事録（PDF形式：407KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#55,www.mlit.go.jp/policy/shingikai/port01_sg_000149.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#54,www.mlit.go.jp/report/press/port01_hh_000138.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#54,www.mlit.go.jp/policy/shingikai/port01_sg_000140.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#54,www.mlit.go.jp/common/001024805.pdf,,議事録: 議事録（PDF形式：344KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#54,www.mlit.go.jp/policy/shingikai/port01_sg_000139.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/report/press/port01_hh_000134.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/policy/shingikai/port01_sg_000138.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001014363.pdf,,議事録: 議事録（PDF形式：274KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/policy/shingikai/port01_sg_000136.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/report/press/port01_hh_000132.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/policy/shingikai/port01_sg_000135.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001006543.pdf,,議事録: 議事録（PDF形式：336KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/policy/shingikai/port01_sg_000133.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/report/press/port01_hh_000126.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/policy/shingikai/port01_sg_000129.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000993909.pdf,,議事録: 議事録（PDF形式：263KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/policy/shingikai/port01_sg_000128.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/report/press/port01_hh_000122.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/policy/shingikai/port01_sg_000125.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000232570.pdf,,議事録: 議事録（PDF形式：221KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/policy/shingikai/port01_sg_000126.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/report/press/port01_hh_000115.html,,その他: 開催案内,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/policy/shingikai/port01_sg_000121.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000223848.pdf,,議事録: 議事録（PDF形式：356KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/policy/shingikai/port01_sg_000123.html,,資料: 配布資料,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#48,www.mlit.go.jp/report/press/port01_hh_000108.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#48,www.mlit.go.jp/common/000223846.pdf,,議事録: 議事録（PDF形式：398KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#47,www.mlit.go.jp/report/press/port01_hh_000101.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#47,www.mlit.go.jp/common/000216143.pdf,,議事録: 議事録（PDF形式：375KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#46,www.mlit.go.jp/report/press/port01_hh_000098.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#46,www.mlit.go.jp/common/000211800.pdf,,議事録: 議事録（PDF形式：380KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#45,www.mlit.go.jp/report/press/port01_hh_000086.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#45,www.mlit.go.jp/common/000190063.pdf,,議事録: 議事録（PDF形式：343KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#44,www.mlit.go.jp/report/press/port01_hh_000080.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#44,www.mlit.go.jp/common/000190064.pdf,,議事録: 議事録（PDF形式：415KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#43,www.mlit.go.jp/report/press/port01_hh_000072.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#43,www.mlit.go.jp/common/000169850.pdf,,議事録: 議事録（PDF形式：360KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#42,www.mlit.go.jp/policy/shingikai/port01_sg_000089.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#41,www.mlit.go.jp/report/press/port01_hh_000068.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#41,www.mlit.go.jp/common/000169849.pdf,,議事録: 議事録（PDF形式：425KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#40,www.mlit.go.jp/report/press/port01_hh_000063.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#40,www.mlit.go.jp/common/000145980.pdf,,議事録: 議事録（PDF形式：415KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#39,www.mlit.go.jp/report/press/port01_hh_000047.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#39,www.mlit.go.jp/common/000132418.pdf,,議事録: 議事録（PDF形式：355KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#38,www.mlit.go.jp/report/press/port01_hh_000040.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#38,www.mlit.go.jp/common/000123041.pdf,,議事録: 議事録（PDF形式：339KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#37,www.mlit.go.jp/report/press/port01_hh_000029.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#37,www.mlit.go.jp/common/000123037.pdf,,議事録: 議事録（PDF形式：414KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#36,www.mlit.go.jp/policy/shingikai/port01_sg_000075.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#36,www.mlit.go.jp/common/000108295.pdf,,議事録: 議事録（PDF形式：333KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#35,www.mlit.go.jp/policy/shingikai/port01_sg_000074.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#35,www.mlit.go.jp/common/000050363.pdf,,議事録: 議事録（PDF形式：376KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#34,www.mlit.go.jp/kowan/kowan_fr1_000023.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#34,www.mlit.go.jp/common/000050362.pdf,,議事録: 議事録（PDF形式：294KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#33,www.mlit.go.jp/kowan/kowan_fr1_000021.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#33,www.mlit.go.jp/common/000050358.pdf,,議事録: 議事録（PDF形式：233KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#32,www.mlit.go.jp/kowan/kowan_fr1_000024.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#32,www.mlit.go.jp/common/000037946.pdf,,議事録: 議事録（PDF形式：62KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#31,www.mlit.go.jp/kowan/kowan_fr1_000020.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#31,www.mlit.go.jp/common/000037945.pdf,,議事録: 議事録（PDF形式：73KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#30,www.mlit.go.jp/kowan/kowan_fr1_000017.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#30,www.mlit.go.jp/common/000037944.pdf,,議事録: 議事録（PDF形式：55KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#29,www.mlit.go.jp/kowan/kowan_fr1_000010.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#29,www.mlit.go.jp/common/000035415.pdf,,議事録: 議事録（PDF形式：87KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#28,www.mlit.go.jp/singikai/koutusin/kouwanbun/28/kowan080128.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#28,www.mlit.go.jp/common/000035414.pdf,,議事録: 議事録（PDF形式：93KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#27,www.mlit.go.jp/singikai/koutusin/kouwanbun/27/kowan071129.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#27,www.mlit.go.jp/common/000028185.pdf,,議事録: 議事録（PDF形式：271KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#26,www.mlit.go.jp/singikai/koutusin/kouwanbun/26/kowan070705.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#26,www.mlit.go.jp/common/000028146.pdf,,議事録: 議事録（PDF形式：215KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#25,www.mlit.go.jp/singikai/koutusin/kouwanbun/25/kowan070524.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#25,www.mlit.go.jp/common/000018928.pdf,,議事録: 議事録（PDF形式：297KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#24,www.mlit.go.jp/singikai/koutusin/kouwanbun/24/kowan070412.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#24,www.mlit.go.jp/common/000018921.pdf,,議事録: 議事録（PDF形式：282KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#23,www.mlit.go.jp/singikai/koutusin/kouwanbun/23/kowan070308.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#23,www.mlit.go.jp/common/000035556.pdf,,議事録: 議事録（PDF形式：48KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#22,www.mlit.go.jp/singikai/koutusin/kouwanbun/22/kowan070222.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#22,www.mlit.go.jp/common/000013993.pdf,,議事録: 議事録（PDF形式：117KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#21,www.mlit.go.jp/singikai/koutusin/kouwanbun/21/kowan070126.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#21,www.mlit.go.jp/common/000013994.pdf,,議事録: 議事録（PDF形式：387KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#20,www.mlit.go.jp/singikai/koutusin/kouwanbun/20/kowan061130.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#20,www.mlit.go.jp/common/000014012.pdf,,議事録: 議事録（PDF形式：428KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#19,www.mlit.go.jp/singikai/koutusin/kouwanbun/19/kowan060928.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#19,www.mlit.go.jp/common/000014014.pdf,,議事録: 議事録（PDF形式：245KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#18,www.mlit.go.jp/singikai/koutusin/kouwanbun/18/kowan060706.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#18,www.mlit.go.jp/common/000014559.pdf,,議事録: 議事録（PDF形式：348KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#17,www.mlit.go.jp/singikai/koutusin/kouwanbun/17/kowan060213.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#17,www.mlit.go.jp/common/000014017.pdf,,議事録: 議事録（PDF形式：367KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#16,www.mlit.go.jp/singikai/koutusin/kouwanbun/16/kowan051118.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#16,www.mlit.go.jp/common/000014022.pdf,,議事録: 議事録（PDF形式：309KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#15,www.mlit.go.jp/singikai/koutusin/kouwanbun/15/kowan050630.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#15,www.mlit.go.jp/common/000014023.pdf,,議事録: 議事録（PDF形式：338KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#14,www.mlit.go.jp/singikai/koutusin/kouwanbun/14/kowan050517.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#14,www.mlit.go.jp/common/000014028.pdf,,議事録: 議事録（PDF形式：302KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#13,www.mlit.go.jp/singikai/koutusin/kouwanbun/13/kowan050322.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#13,www.mlit.go.jp/common/000014030.pdf,,議事録: 議事録（PDF形式：386KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#12,www.mlit.go.jp/singikai/koutusin/kouwanbun/12/kowan041126.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#12,www.mlit.go.jp/common/000014031.pdf,,議事録: 議事録（PDF形式：334KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#11,www.mlit.go.jp/singikai/koutusin/kouwanbun/11/kowan040709.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#11,www.mlit.go.jp/common/000014032.pdf,,議事録: 議事録（PDF形式：67KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#10,www.mlit.go.jp/singikai/koutusin/kouwanbun/10/kowan040528.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#10,www.mlit.go.jp/common/000014033.pdf,,議事録: 議事録（PDF形式：52KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#9,www.mlit.go.jp/singikai/koutusin/kouwanbun/9/kowan040319.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#9,www.mlit.go.jp/common/000014034.pdf,,議事録: 議事録（PDF形式：84KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#8,www.mlit.go.jp/singikai/koutusin/kouwanbun/8/kowan031118.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#8,www.mlit.go.jp/common/000014037.pdf,,議事録: 議事録（PDF形式：64KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#7,www.mlit.go.jp/singikai/koutusin/kouwanbun/7/kowan030704.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#7,www.mlit.go.jp/common/000014039.pdf,,議事録: 議事録（PDF形式：53KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#6,www.mlit.go.jp/singikai/koutusin/kouwanbun/6/kowan030317.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#6,www.mlit.go.jp/common/000014042.pdf,,議事録: 議事録（PDF形式：80KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#5,www.mlit.go.jp/singikai/koutusin/kouwanbun/5/kowan021129.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#5,www.mlit.go.jp/common/000014377.pdf,,議事録: 議事録（PDF形式：77KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#4,www.mlit.go.jp/singikai/koutusin/kouwanbun/4/kowan020712.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#4,www.mlit.go.jp/common/000014386.pdf,,議事録: 議事録（PDF形式：35KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#3,www.mlit.go.jp/singikai/koutusin/kouwanbun/3/kowan020329.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#3,www.mlit.go.jp/common/000014389.pdf,,議事録: 議事録（PDF形式：69KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#2,www.mlit.go.jp/singikai/koutusin/kouwanbun/2/kowan011121.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#2,www.mlit.go.jp/common/000014393.pdf,,議事録: 議事録（PDF形式：31KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#1,www.mlit.go.jp/singikai/koutusin/kouwanbun/1/kouan010709.html,,議事要旨: 議事概要,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#1,www.mlit.go.jp/common/000014394.pdf,,議事録: 議事録（PDF形式：39KB）PDF形式,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#1,www.mlit.go.jp/singikai/koutusin/koutusin.html,,その他: それ以前の開催状況,/policy/shingikai/s302_kouwan01_past.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/port01_sg_000594.html,,資料: 配布資料,/policy/shingikai/s304_youjouhuuryoku01.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#48,www.mlit.go.jp/policy/shingikai/content/002050827.pdf,,議事次第: 議事次第(PDF形式:44KB),https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000931.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#48,www.mlit.go.jp/policy/shingikai/content/002050828.pdf,,名簿: 交通政策審議会第４８回海事分科会委員等名簿(PDF形式:43KB),https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000931.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#48,www.mlit.go.jp/policy/shingikai/content/002050829.pdf,,資料: 【資料１】安定的な国際海上輸送の確保に向けた方策について(PDF形式:7.5MB),https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000931.html
+2026-12-18T01:32:33+00:00,document_added,s302_kaiji01,s302_kaiji01#48,www.mlit.go.jp/policy/shingikai/content/002050830.pdf,,資料: 【資料２】安定的な国際海上輸送を確保するための造船業の基盤整備に向けた方策について(PDF形式:4.5MB),https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000931.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617811.pdf,,議事次第: 議事次第(PDF形式:206KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617813.pdf,,名簿: 委員名簿(PDF形式:87KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617814.pdf,,資料: 資料1-1 「港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本事項」の変更について(PDF形式:2.2MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617815.pdf,,資料: 資料1-2 基本方針の変更案に係るご意見の概要と対応(PDF形式:244KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617816.pdf,,資料: 資料1-3 港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針 新旧対照表(PDF形式:792KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617817.pdf,,報告書: 資料1-4 港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針 答申案(PDF形式:1.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617821.pdf,,資料: 資料2 港湾計画改訂（那覇港）(PDF形式:10.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617822.pdf,,資料: 資料3 新しい国際コンテナ戦略港湾政策の進め方に関する取組について(PDF形式:330KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617823.pdf,,資料: 資料4 物流の2024年問題に向けた次世代高規格ユニットロードターミナルの検討について(PDF形式:1.9MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617824.pdf,,資料: 資料5 洋上風力発電の導入促進に向けた最近の状況 (PDF形式:896KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/policy/shingikai/content/001617876.pdf,,資料: 資料6 命を育むみなとのブルーインフラ拡大プロジェクトについて(PDF形式:925KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000387.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619179.pdf,,議事次第: 議事次第(PDF形式:230KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619180.pdf,,名簿: 委員名簿(PDF形式:95KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619181.pdf,,資料: 資料1 令和５年度 特定港湾施設整備事業基本計画（案）(PDF形式:151KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619182.pdf,,資料: 参考資料1-1 令和５年度 特定港湾施設整備事業基本計画（案）の概要について(PDF形式:4.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619183.pdf,,資料: 参考資料1-2 令和５年度 特定港湾施設整備事業基本計画（案）検討資料【施設別内訳】(PDF形式:1.5MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619184.pdf,,資料: 資料2 クルーズの最近の動向について(PDF形式:3.5MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619185.pdf,,資料: 資料3 カーボンニュートラル（CNP）の形成について(PDF形式:4.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619186.pdf,,資料: 資料4 洋上風力発電の導入促進に向けた最近の状況について(PDF形式:681KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619187.pdf,,資料: 資料5 港湾計画業務改善検討について(PDF形式:1.7MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619188.pdf,,資料: 資料6 全国の外貿コンテナ貨物量推計について(PDF形式:906KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619189.pdf,,資料: 資料7 港湾の中長期政策「PORT2030」の進捗状況について(PDF形式:2.9MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/policy/shingikai/content/001619190.pdf,,資料: 参考資料7-1 港湾の中長期政策「PORT2030」の個別政策の進捗状況(PDF形式:7.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000411.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706884.pdf,,議事次第: 議事次第(PDF形式:230KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706885.pdf,,名簿: 委員名簿(PDF形式:86KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706886.pdf,,報告書: 資料1 「新しい国際コンテナ戦略港湾政策の進め方検討委員会 中間とりまとめ」について(PDF形式:1.8MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706887.pdf,,報告書: 資料2 「次世代高規格ユニットロードターミナル検討会 中間とりまとめ」について(PDF形式:693KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706888.pdf,,資料: 資料3 洋上風力発電の導入促進に向けた最近の状況(PDF形式:1.2MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706889.pdf,,報告書: 資料4-1 「気候変動等を考慮した臨海部の強靭化のあり方」（答申）について(PDF形式:729KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706891.pdf,,報告書: 資料4-2 気候変動等を考慮した臨海部の強靭化のあり方 答申(PDF形式:642KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706892.pdf,,資料: 資料5-1 港湾計画改訂（東京港）(PDF形式:26.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706893.pdf,,資料: 資料5-2 港湾計画改訂（北九州港）(PDF形式:14.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706894.pdf,,資料: 資料5-3 港湾計画一部変更（青森港）(PDF形式:2.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706896.pdf,,資料: 資料5-4 港湾計画一部変更（酒田港）(PDF形式:1.5MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706897.pdf,,資料: 資料5-5 港湾計画一部変更（茨城港）(PDF形式:2.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706899.pdf,,資料: 資料5-6 港湾計画一部変更（呉港）(PDF形式:2.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706900.pdf,,資料: 資料5-7 港湾計画一部変更（坂出港）(PDF形式:1.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706901.pdf,,資料: 資料6 コンテナターミナルにおける情報セキュリティ対策等検討委員会の設置と進捗(PDF形式:1018KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706902.pdf,,報告書: 資料7-1 「国土交通省におけるクルーズの安全・安心の確保に係る検討・最終とりまとめ」について(PDF形式:685KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/policy/shingikai/content/001706903.pdf,,報告書: 資料7-2 国土交通省におけるクルーズの安全・安心の確保に係る検討・最終とりまとめ(PDF形式:3.8MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000424.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721716.pdf,,議事次第: 議事次第(PDF形式:211KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721717.pdf,,名簿: 委員名簿(PDF形式:89KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721718.pdf,,資料: 資料1 令和6年能登半島地震における港湾の対応状況について(PDF形式:3.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721719.pdf,,資料: 資料2 総合的な防衛体制の強化に資する取組について（公共インフラ整備）(PDF形式:4.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721720.pdf,,資料: 資料3-1 「港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針」の変更について(PDF形式:7.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721721.pdf,,資料: 資料3-2 港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針 新旧対照表(PDF形式:837KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721722.pdf,,資料: 資料3-3 交通政策審議会に対する諮問について(PDF形式:540KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/policy/shingikai/content/001721723.pdf,,資料: 資料4 洋上風力発電の導入促進に向けた最近の状況(PDF形式:1.7MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000438.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727803.pdf,,議事次第: 議事次第(PDF形式:208KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727804.pdf,,名簿: 委員名簿(PDF形式:89KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727805.pdf,,資料: 資料1-1 令和６年能登半島地震における港湾の対応について(PDF形式:2.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727806.pdf,,資料: 資料1-2 交通政策審議会に対する諮問について(PDF形式:546KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727807.pdf,,資料: 資料2 コンテナターミナルにおける情報セキュリティ対策等について(PDF形式:2.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727809.pdf,,資料: 資料3-1 「港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針」の変更について(PDF形式:5.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727816.pdf,,資料: 資料3-3 新旧対照表(PDF形式:547KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727818.pdf,,報告書: 資料3-4 答申案(PDF形式:419KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727820.pdf,,資料: 資料4 港湾計画一部変更（大阪港）(PDF形式:1.2MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727823.pdf,,資料: 資料5 サイバーポートについて(PDF形式:2.5MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727826.pdf,,資料: 資料6-1 カーボンニュートラルポートの形成について(PDF形式:2.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001727829.pdf,,資料: 資料6-2 水素社会推進法の概要(PDF形式:528KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/policy/shingikai/content/001728506.pdf,,資料: 資料3-2 基本方針の変更案に係る意見の概要と考え方(PDF形式:279KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000447.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752551.pdf,,名簿: 委員名簿(PDF形式:40KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752552.pdf,,議事次第: 議事次第(PDF形式:59KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752554.pdf,,資料: 資料1-1 石垣港（改訂）(PDF形式:9.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752555.pdf,,資料: 資料1-2 横須賀港（改訂）(PDF形式:9.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752556.pdf,,資料: 資料1ｰ3 船川港（改訂）(PDF形式:7.7MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752557.pdf,,資料: 資料2 令和6年度 特定港湾施設整備事業基本計画(案)(PDF形式:148KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752558.pdf,,資料: 参考資料2-1 令和6年度 特定港湾施設整備事業基本計画(案)の概要について(PDF形式:2.8MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752559.pdf,,資料: 参考資料2-2 令和6年度 特定港湾施設整備事業基本計画(案)検討資料 【施設別内訳】(PDF形式:235KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752560.pdf,,資料: 資料3 交通政策審議会港湾分科会防災部会での検討について(PDF形式:1.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/policy/shingikai/content/001752561.pdf,,資料: 資料4 洋上風力発電の導入促進に向けた最近の状況(PDF形式:2.2MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000481.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001841427.pdf,,名簿: 委員名簿(PDF形式:151KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000497.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001841428.pdf,,議事次第: 議事次第(PDF形式:89KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000497.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001841430.pdf,,資料: 資料1-1 川崎港（改訂）(PDF形式:12.5MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000497.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001841431.pdf,,資料: 資料1-2 尼崎西宮芦屋港（改訂）(PDF形式:6.9MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000497.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/policy/shingikai/content/001841432.pdf,,資料: 資料2 洋上風力発電の導入促進に向けた最近の状況(PDF形式:922KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000497.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873028.pdf,,議事次第: 会議次第(PDF形式:101KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873029.pdf,,名簿: 委員名簿(PDF形式:267KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873030.pdf,,資料: 資料1-1 金沢港(改訂)(PDF形式:12.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873031.pdf,,資料: 資料1-2 和歌山下津港(改訂)(PDF形式:9.0MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873032.pdf,,資料: 資料1-3 高松港(改訂)(PDF形式:6.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873033.pdf,,資料: 資料2 令和6年能登半島地震における港湾の対応について(PDF形式:3.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873034.pdf,,資料: 資料3 「協働防護」による気候変動への適応について(PDF形式:2.7MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873035.pdf,,資料: 資料4 洋上風力発電の導入促進に向けた最近の状況(PDF形式:1.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873036.pdf,,資料: 資料5 国際コンテナ戦略港湾政策の取り組み状況について(PDF形式:512KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/policy/shingikai/content/001873037.pdf,,資料: 資料6 クルーズの最近の動向について(PDF形式:1.4MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000512.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899044.pdf,,議事次第: 議事次第(PDF形式:98KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899045.pdf,,名簿: 委員名簿(PDF形式:68KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899046.pdf,,資料: 資料1_港湾法等の一部を改正する法律（令和７年法律第25号）の概要(PDF形式:2.9MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899047.pdf,,資料: 資料２-１_「港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針」の変更について(PDF形式:2.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899048.pdf,,資料: 資料２-２_港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針 新旧対照表(PDF形式:607KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899050.pdf,,資料: 資料３_令和７年度特定港湾施設整備事業基本計画（案）(PDF形式:126KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899051.pdf,,資料: 参考資料３-１_令和７年度_特定港湾施設整備事業基本計画（案）の概要について(PDF形式:2.2MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899052.pdf,,資料: 参考資料３-２令和７年度特定港湾施設整備事業基本計画(案)検討資料【施設別内訳】(PDF形式:674KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899053.pdf,,資料: 資料４_洋上風力発電の導入促進に向けた最近の状況(PDF形式:891KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/policy/shingikai/content/001899054.pdf,,資料: 資料５_カーボンニュートラルポート(CNP)の形成について(PDF形式:1.7MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000538.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051126.pdf,,資料: 配付資料一覧(PDF形式:213KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051127.pdf,,議事次第: 議事次第(PDF形式:158KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051128.pdf,,名簿: 委員名簿(PDF形式:184KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051129.pdf,,資料: 【資料１】洋上風力の着実な事業実現及び競争力強化のための課題及び方策について(PDF形式:8.6MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051130.pdf,,資料: 【資料２】促進区域指定ガイドラインの改訂について(PDF形式:1.3MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051131.pdf,,資料: 【資料４】第２・第３ラウンド事業に係る保証金の考え方について(PDF形式:2.9MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051133.pdf,,資料: 【参考資料２】海洋再エネ整備法に基づく促進区域の指定に向けた有望区域等の整理及びグリーンイノベーション基金（大水深等の過酷環境下に対応するための実証事業）の候補区域について（2026年12月17日発表資料）(PDF形式:633KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051134.pdf,,資料: 【資料３】海洋再生可能エネルギー発電設備整備促進区域指定ガイドライン（改訂素案）(PDF形式:1.1MB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s304_youjouhuuryoku01,s304_youjouhuuryoku01#50,www.mlit.go.jp/policy/shingikai/content/002051135.pdf,,資料: 【参考資料１】海洋再生可能エネルギー発電設備整備促進区域指定ガイドライン（新旧対照表）(PDF形式:418KB),https://www.mlit.go.jp/policy/shingikai/port01_sg_000594.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#88,www.mlit.go.jp/report/press/content/001589983.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000260.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#89,www.mlit.go.jp/report/press/content/001614820.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000265.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#90,www.mlit.go.jp/report/press/content/001705422.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000269.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#91,www.mlit.go.jp/report/press/content/001719569.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000274.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#92,www.mlit.go.jp/report/press/content/001726172.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000276.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#93,www.mlit.go.jp/report/press/content/001748929.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000280.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#94,www.mlit.go.jp/report/press/content/001839989.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000285.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#95,www.mlit.go.jp/report/press/content/001869138.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000293.html
+2026-12-18T01:32:33+00:00,document_added,s302_kouwan01,s302_kouwan01#96,www.mlit.go.jp/report/press/content/001896603.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/port01_hh_000302.html
