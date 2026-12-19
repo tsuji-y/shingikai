@@ -868,3 +868,32 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-18T01:33:00+00:00,document_added,safetylife/stalker,safetylife/stalker#5,www.npa.go.jp/bureau/safetylife/stalker/5shiryou1.pdf,,資料: 資料１,/bureau/safetylife/stalker/index.html
 2026-12-18T01:33:00+00:00,document_added,safetylife/stalker,safetylife/stalker#5,www.npa.go.jp/bureau/safetylife/stalker/5shiryou2.pdf,,資料: 資料２,/bureau/safetylife/stalker/index.html
 2026-12-18T01:33:00+00:00,document_added,safetylife/stalker,safetylife/stalker#5,www.npa.go.jp/bureau/safetylife/stalker/5gijigaiyou.pdf,,議事要旨: 議事概要,/bureau/safetylife/stalker/index.html
+2026-12-19T01:24:21+00:00,meeting_added,traffic/council,traffic/council/チャイルドシートの使用義務に関する有識者検討会#2,traffic/council/チャイルドシートの使用義務に関する有識者検討会#2,,第２回（2026年12月１日） 2026-12-01,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,meeting_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,traffic/council/第２回（2026年12月１日）#1,,第1回(2026年11月11日) 2026-11-11,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,,www.npa.go.jp/bureau/traffic/council/CRSkouseiinn.pdf,,名簿: 構成員一覧,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/チャイルドシートの使用義務に関する有識者検討会#2,www.npa.go.jp/bureau/traffic/council/2-1gizi.pdf,,議事次第: 議事次第,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/チャイルドシートの使用義務に関する有識者検討会#2,www.npa.go.jp/bureau/traffic/council/2-2anzencenter.pdf,,資料: 【資料２】自動車安全運転センター説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/チャイルドシートの使用義務に関する有識者検討会#2,www.npa.go.jp/bureau/traffic/council/2-3zimukyoku.pdf,,資料: 【資料３】事務局説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-1gizi.pdf,,議事次第: 議事次第,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-2zimukyoku.pdf,,資料: 【資料２】事務局説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-3kokkousyou.pdf,,資料: 【資料３】国土交通省説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-4japia.pdf,,資料: 【資料４】（一社）日本自動車部品工業会説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-5jaf.pdf,,資料: 【資料５】（一社）日本自動車連盟説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-6iatss.pdf,,資料: 【資料６】岩貞委員説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,document_added,traffic/council,traffic/council/第２回（2026年12月１日）#1,www.npa.go.jp/bureau/traffic/council/1-7jama.pdf,,資料: 【資料７】神野委員説明資料,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_added,traffic/council,,traffic/council/チャイルドシートの使用義務に関する有識者検討会/伊藤友理枝,,名古屋市健康福祉局 医師,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_added,traffic/council,,traffic/council/チャイルドシートの使用義務に関する有識者検討会/岩貞るみこ,,モータージャーナリスト,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_added,traffic/council,,traffic/council/チャイルドシートの使用義務に関する有識者検討会/太田敬介,,公益社団法人日本ＰＴＡ全国協議会会長,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_added,traffic/council,,traffic/council/チャイルドシートの使用義務に関する有識者検討会/神野義久,,一般社団法人日本自動車工業会,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_added,traffic/council,,traffic/council/チャイルドシートの使用義務に関する有識者検討会/水野幸治,,名古屋大学大学院工学研究科教授,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/浅香博文,社会福祉法人日本身体障害者団体連合会理事,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/五十嵐立青,つくば市長,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/岩貞るみこ,自動車ジャーナリスト,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/川出敏裕,東京大学大学院法学政治学研究科教授,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/河合英直,自動車技術総合機構交通安全環境研究所自動車安全研究部長,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/久保田尚,埼玉大学大学院理工学研究科教授,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/小林成基,特定非営利活動法人自転車活用推進研究会理事長,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/小松原正浩,マッキンゼー＆カンパニーシニアパートナー,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/清水敬介,公益社団法人日本ＰＴＡ全国協議会専務理事,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/宿谷肇,一般社団法人日本物流団体連合会業務執行理事,,/bureau/traffic/council/index.html
+2026-12-19T01:24:21+00:00,member_removed,traffic/council,,traffic/council/多様な交通主体の交通ルール等の在り方に関する有識者検討会/高橋信行,國學院大學法学部教授,,/bureau/traffic/council/index.html

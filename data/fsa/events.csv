@@ -936,3 +936,9 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/meibo.pdf,,名簿: メンバー等名簿,/singi/ai_2026/shiryou/20261216.html
 2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/jimukyoku_1.pdf,,資料: 事務局説明資料,/singi/ai_2026/shiryou/20261216.html
 2026-12-17T02:31:18+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/jimukyoku_2.pdf,,資料: 事務局参考資料,/singi/ai_2026/shiryou/20261216.html
+2026-12-19T01:24:17+00:00,page_added,digital_2026,,/singi/digital_2026/shiryo/20261218.html,,200,/singi/digital_2026/shiryo/20261218.html
+2026-12-19T01:24:17+00:00,meeting_added,digital_2026,digital_2026#4,digital_2026#4,,第4回 令和8年12月18日開催 2026-12-18,/singi/digital_2026/index.html /singi/digital_2026/shiryo/20261218.html
+2026-12-19T01:24:17+00:00,document_added,digital_2026,digital_2026#4,www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html,,議事次第: 「デジタル・分散型金融への対応のあり方等に関する研究会」（令和８事務年度第４回）議事次第,/singi/digital_2026/shiryo/20261218.html
+2026-12-19T01:24:17+00:00,document_added,digital_2026,digital_2026#4,www.fsa.go.jp/singi/digital_2026/shiryo/261218/meibo.pdf,,名簿: メンバー等名簿,/singi/digital_2026/shiryo/20261218.html
+2026-12-19T01:24:17+00:00,document_added,digital_2026,digital_2026#4,www.fsa.go.jp/singi/digital_2026/shiryo/261218/membersetsumei.pdf,,資料: 加藤メンバー説明資料,/singi/digital_2026/shiryo/20261218.html
+2026-12-19T01:24:17+00:00,document_added,digital_2026,digital_2026#4,www.fsa.go.jp/singi/digital_2026/shiryo/261218/hearing.pdf,,資料: 日本暗号資産ビジネス協会説明資料,/singi/digital_2026/shiryo/20261218.html
