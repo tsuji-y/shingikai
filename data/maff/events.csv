@@ -5920,3 +5920,57 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-18T01:32:32+00:00,document_added,seisaku/nousin,seisaku/nousin/令和8年度#3,www.maff.go.jp/j/council/seisaku/nousin/bukai/R0803/attach/pdf/gijigaiyou-1.pdf,,議事要旨: 議事概要(PDF : 337KB),https://www.maff.go.jp/j/council/seisaku/nousin/bukai/R0803/gijigaiyou.html
 2026-12-19T01:24:14+00:00,document_added,seisaku/tikusan,,www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/index-53.pdf,,報告書: 答申(PDF : 75KB),/j/council/seisaku/tikusan/index.html
 2026-12-19T01:24:14+00:00,document_added,seisaku/tikusan,,www.maff.go.jp/j/council/seisaku/tikusan/attach/pdf/index-54.pdf,,その他: 価格(PDF : 109KB),/j/council/seisaku/tikusan/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/kensahou/index.html,,200,/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/kensahou/report.html,,200,/j/council/sizai/kensahou/report.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/kensahou/summary.html,,200,/j/council/sizai/kensahou/summary.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/nouyaku/261221.html,,200,/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/03/index.html,,200,/j/council/sizai/syubyou/03/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/04/index.html,,200,/j/council/sizai/syubyou/04/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/05/index.html,,200,/j/council/sizai/syubyou/05/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/06/index.html,,200,/j/council/sizai/syubyou/06/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/07/index.html,,200,/j/council/sizai/syubyou/07/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/09/index.html,,200,/j/council/sizai/syubyou/09/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/10/index.html,,200,/j/council/sizai/syubyou/10/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/11/index.html,,200,/j/council/sizai/syubyou/11/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/12/index.html,,200,/j/council/sizai/syubyou/12/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/13/index.html,,200,/j/council/sizai/syubyou/13/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/14/index.html,,200,/j/council/sizai/syubyou/14/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/15/index.html,,200,/j/council/sizai/syubyou/15/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/16/index.html,,200,/j/council/sizai/syubyou/16/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/17/index.html,,200,/j/council/sizai/syubyou/17/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/18/index.html,,200,/j/council/sizai/syubyou/18/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/19/index.html,,200,/j/council/sizai/syubyou/19/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/20/index.html,,200,/j/council/sizai/syubyou/20/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/21/index.html,,200,/j/council/sizai/syubyou/21/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/22/index.html,,200,/j/council/sizai/syubyou/22/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/23/index.html,,200,/j/council/sizai/syubyou/23/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/syubyou/24/index.html,,200,/j/council/sizai/syubyou/24/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/tokutei_noyaku/06/index.html,,200,/j/council/sizai/tokutei_noyaku/06/index.html
+2026-12-21T01:20:58+00:00,page_added,sizai,,/j/council/sizai/tokutei_noyaku/index.html,,200,/j/council/sizai/tokutei_noyaku/index.html
+2026-12-21T01:20:58+00:00,meeting_added,sizai,sizai/農業資材審議会農薬分科会生物農薬評価部会#15,sizai/農業資材審議会農薬分科会生物農薬評価部会#15,,2026-12-21,/j/council/sizai/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai/農業資材審議会農薬分科会生物農薬評価部会#15,www.maff.go.jp/j/council/sizai/nouyaku/261221.html,,資料: 配布資料,/j/council/sizai/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-1.pdf,,議事次第: 議事次第(PDF : 45KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-2.pdf,,その他: 農業資材審議会農薬分科会検査法部会（第1回）座席表(PDF : 272KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-3.pdf,,その他: 農業資材審議会農薬分科会検査法部会設置規定(PDF : 220KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-4.pdf,,名簿: 農業資材審議会農薬分科会検査法部会委員名簿(PDF : 96KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-5.pdf,,その他: 農薬に含まれる有効成分の成分管理に関する検討課題(PDF : 207KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-6.pdf,,その他: 農業資材審議会農薬分科会検査法部会における審議の進め方（案）(PDF : 229KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-7.pdf,,その他: 農薬原体の成分規格の設定に必要な試験成績（案）(PDF : 162KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-8.pdf,,その他: 農薬原体の成分規格の設定に必要なデータ（案）(PDF : 166KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-9.pdf,,その他: FAO/WHO合同農薬規格専門家会合（JMPS）、欧州連合（EU）及び米国（EPA）におけるデータ要求の比較(PDF : 259KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-10.pdf,,資料: 検査法部会の審議資料等の取扱いについて（案）(PDF : 151KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-11.pdf,,資料: 検査法部会における利益相反の防止について（案）(PDF : 192KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-12.pdf,,資料: 食品安全委員会における調査審議方法等について（平成15年10月2日食品安全委員会決定）(PDF : 218KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-13.pdf,,規程: 食品衛生分科会審議参加規程(PDF : 395KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-14.pdf,,その他: 農薬取締法(PDF : 345KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#1,www.maff.go.jp/j/council/sizai/kensahou/attach/pdf/index-15.pdf,,規程: 農業資材審議会令及び農業資材審議会議事規則(PDF : 153KB),/j/council/sizai/kensahou/index.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-1.pdf,,議事次第: 議事次第(PDF : 99KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-2.pdf,,名簿: 委員名簿(PDF : 115KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-12.pdf,,資料: 生物農薬の生物学的情報の収集等に係る取扱いについて（案）(PDF : 555KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-4.pdf,,"資料: 微生物農薬の登録申請において提出すべき資料について（令和6年4月1日付け5消安第 7650 号農林水産省消費・安全局長通知）(PDF : 1,516KB)",/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-5.pdf,,"資料: 天敵農薬の登録申請において提出すべき資料について（令和6年4月1日付け5消安第 7651 号農林水産省消費・安全局長通知）(PDF : 1,150KB)",/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-6.pdf,,その他: 農薬取締法(PDF : 346KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-7.pdf,,その他: 農薬取締法第4条第1項第5号に掲げる場合に該当するかどうかの基準を定める件(PDF : 435KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-8.pdf,,その他: 農業資材審議会令(PDF : 302KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-9.pdf,,規程: 農業資材審議会議事規則(PDF : 290KB),/j/council/sizai/nouyaku/261221.html
+2026-12-21T01:20:58+00:00,document_added,sizai,sizai#15,www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/261221-10.pdf,,規程: 農業資材審議会農薬分科会生物農薬評価部会設置規程(PDF : 278KB),/j/council/sizai/nouyaku/261221.html
