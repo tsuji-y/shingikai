@@ -5906,3 +5906,128 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-22T03:23:31+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第３１回海事分科会 配布資料/大坪新一郎,船舶産業課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000303.html
 2026-12-22T03:23:31+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第３１回海事分科会 配布資料/高杉典弘,海技課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000303.html
 2026-12-22T03:23:31+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第３１回海事分科会 配布資料/日野祥英,総務課企画室長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000303.html
+2026-12-23T02:31:38+00:00,meeting_added,s203_kentikukijyun,s203_kentikukijyun#28,s203_kentikukijyun#28,,第28回(2026年12月21日) 2026-12-21,/policy/shingikai/s203_kentikukijyun.html /policy/shingikai/s203_kentikukijyun_past.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/report/press/house05_hh_001173.html,,その他: 開催案内,/policy/shingikai/s203_kentikukijyun.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/house05_sg_000326.html,,資料: 配布資料,/policy/shingikai/s203_kentikukijyun.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052023.pdf,,議事次第: 議事次第（第28回建築基準制度部会）(PDF形式:243KB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052025.pdf,,資料: 資料1_建築分野の中長期的なビジョン（仮称）の素案【新旧対照表】(PDF形式:3.8MB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052026.pdf,,資料: 資料2_建築分野の中長期的なビジョン（仮称）の素案【別添】(PDF形式:1.5MB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052027.pdf,,資料: 資料3_建築分野の中長期的なビジョン（仮称）の素案【参考資料】(PDF形式:4.6MB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052028.pdf,,資料: 資料4_今後のスケジュール(PDF形式:425KB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052029.pdf,,報告書: 参考資料3_日本建築家協会からの提言案(PDF形式:1.4MB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/policy/shingikai/content/002052036.pdf,,名簿: 参考資料2_社会資本整備審議会 建築分科会 建築基準制度部会 委員名簿(PDF形式:365KB),https://www.mlit.go.jp/policy/shingikai/house05_sg_000326.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210880.pdf,,議事次第: 議事次第（PDF形式：48KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210881.pdf,,資料: 配席図（PDF形式：48KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210882.pdf,,名簿: 委員名簿（PDF形式：59KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210883.pdf,,報告書: 日本船舶及び船員の確保計画の実施状況報告（PDF形式：461KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210884.pdf,,資料: 海事産業の競争力強化３法案の概要（PDF形式：1.2MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210885.pdf,,報告書: 船員（海技者）の確保・育成に関する検討会の取りまとめ（PDF形式：571KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000210886.pdf,,報告書: 国土交通省海洋政策懇談会の取りまとめ（PDF形式：1.10MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000994507.pdf,,資料: 平成23年度日本船舶・船員確保計画の実施状況（PDF形式：278KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000994508.pdf,,資料: 日本船舶及び船員の確保に関する基本方針改正案（PDF形式：188KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000994509.pdf,,名簿: 委員名簿、海事局出席者（PDF形式：81KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000994512.pdf,,議事次第: 議事次第（PDF形式：46KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000994513.pdf,,資料: 諮問第168号（PDF形式：188KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000163.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000994520.pdf,,資料: 日本船舶及び日本船員の確保に関する基本方針（案）（PDF形式：163KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000164.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000994521.pdf,,資料: 参考資料 日本船舶及び船員の確保に関する基本方針改正案（PDF形式：118KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000164.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000994522.pdf,,議事次第: 議事次第（PDF形式：43KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000164.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000994523.pdf,,名簿: 委員名簿（PDF形式：52KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000164.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999067.pdf,,資料: 諮問及び付託文書（PDF形式：136KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999068.pdf,,資料: 【諮問第１７４号】「船舶交通の安全・安心をめざした取組みについて」（論点整理）（PDF形式：1.2MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999069.pdf,,資料: 今後の審議スケジュール（案）（PDF形式：59KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999070.pdf,,名簿: 委員名簿（PDF形式：110KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999071.pdf,,資料: 【諮問第１７４号】「船舶交通の安全・安心をめざした取組みについて」（PDF形式：1.4MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999072.pdf,,資料: 開催案内（PDF形式：98KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#25,www.mlit.go.jp/common/000999073.pdf,,議事次第: 議事次第（PDF形式：45KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000172.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/common/001003802.pdf,,資料: 意見照会文（添付：閣議決定文（平成24年5月25日））（PDF形式：273KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000176.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/common/001003803.pdf,,資料: 稼働資産（長崎造船所）を含む世界遺産登録推薦に係る概要について（PDF形式：408KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000176.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005758.pdf,,資料: 参考資料_統計資料等（PDF形式：1021KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005759.pdf,,資料: 施策（案）（PDF形式：2.4MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005760.pdf,,資料: 計画期間及び計画目標（案）（PDF形式：111KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005761.pdf,,議事次第: 議事次第、配席図、委員名簿（PDF形式：158KB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#26,www.mlit.go.jp/common/001005762.pdf,,資料: 海上の安全状況（現状分析と動向）（案）（PDF形式：2.2MB）,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000181.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220276.pdf,,議事次第: 会議次第（PDF形式：50KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220277.pdf,,名簿: 委員名簿（PDF形式：51KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220278.pdf,,報告書: 【資料1-1】港湾における津波対策のあり方についての答申（PDF形式：317KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220279.pdf,,資料: 【資料1-2】交通政策審議会港湾分科会防災部会での検討（PDF形式：89KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220280.pdf,,資料: 【資料1-3】港湾における地震・津波対策のあり方 概要（PDF形式：163KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220281.pdf,,資料: 【資料1-4】港湾における地震・津波対策のあり方 参考図（PDF形式：3.3MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220282.pdf,,資料: 【資料1-5】港湾における地震・津波対策のあり方（PDF形式：278KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220283.pdf,,資料: 【資料2】社会資本整備重点計画の見直しについて（PDF形式：391KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220284.pdf,,資料: 【資料3】港湾における風力発電の導入円滑化について（PDF形式：1.10MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220285.pdf,,資料: 【資料4-1】鹿島港 港湾計画 一部変更（PDF形式：4.6MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220286.pdf,,資料: 【資料4-2】那覇港 港湾計画 一部変更（PDF形式：2.10MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220287.pdf,,資料: 【資料4-3】新潟港 港湾計画 一部変更（PDF形式：1.4MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220288.pdf,,資料: 【参考資料4-1】港湾運営会社制度について（PDF形式：157KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220289.pdf,,資料: 【参考資料4-2】石炭輸入を取り巻く環境について（PDF形式：475KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220290.pdf,,資料: 【資料4-4】小名浜港 港湾計画 一部変更（PDF形式：3.3MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220291.pdf,,資料: 【参考資料4-3】穀物（とうもろこし）輸入を取り巻く環境について（PDF形式：755KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220292.pdf,,資料: 【資料4-5】水島港 港湾計画 一部変更（PDF形式：1.9MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220293.pdf,,資料: 【資料5】平成24年度特定港湾施設整備事業基本計画（案）（PDF形式：102KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220294.pdf,,資料: 【参考資料5-1】平成24年度特定港湾施設整備事業基本計画（案）の概要について（PDF形式：4.2MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000220295.pdf,,資料: 【参考資料5-2】平成24年度特定港湾施設整備事業基本計画（案）【施設別内訳】（PDF形式：152KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000123.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000231377.pdf,,議事次第: 会議次第（PDF形式：39KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000231378.pdf,,名簿: 委員名簿（PDF形式：51KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000231379.pdf,,資料: 配席図（PDF形式：89KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000231380.pdf,,資料: 【資料1】横浜港 港湾計画 一部変更（PDF形式：1.8MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000231381.pdf,,資料: 【資料2】浜田港 港湾計画 一部変更（PDF形式：4.4MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990068.pdf,,議事次第: 会議次第（PDF形式：40KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990069.pdf,,名簿: 委員名簿（PDF形式：51KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990070.pdf,,資料: 配席図（PDF形式：89KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990071.pdf,,資料: 【資料1】大阪港 港湾計画 一部変更（PDF形式：790KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990072.pdf,,資料: 【資料2】神戸港 港湾計画 一部変更（PDF形式：2.4MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000990073.pdf,,資料: 【資料3】石狩湾新港 港湾計画 一部変更（PDF形式：950KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000128.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005155.pdf,,議事次第: 会議次第、委員名簿、配席図（PDF形式：154KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005164.pdf,,資料: 港湾法の一部を改正する法律（平成25年法律第31号）（PDF形式：2.5MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005167.pdf,,資料: 港湾法の改正に伴う 港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針の変更について（PDF形式：957KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005221.pdf,,資料: 仙台塩釜港(改訂)（PDF形式：4.1MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005227.pdf,,資料: 福山港(一部変更)（PDF形式：1.8MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005228.pdf,,資料: 博多港（一部変更）（PDF形式：1.7MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005239.pdf,,資料: 平成２５年度特定港湾施設整備事業基本計画（案）（PDF形式：4.9MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001005241.pdf,,資料: 世界遺産登録について（明治日本の産業革命遺産 九州・山口と関連地域）（PDF形式：1.10MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000133.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007176.pdf,,議事次第: 会議次第（PDF形式：42KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007177.pdf,,名簿: 委員名簿（PDF形式：49KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007178.pdf,,資料: 配席図（PDF形式：77KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007180.pdf,,資料: 港湾法の一部を改正する法律新旧対照条文（PDF形式：174KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007181.pdf,,資料: 港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針（案）新旧対照表（PDF形式：497KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007182.pdf,,資料: 基本方針変更のスケジュール（PDF形式：76KB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001007183.pdf,,資料: 港湾法の改正に伴う「港湾の開発、利用及び保全並びに開発保全航路の開発に関する基本方針」の変更について（PDF形式：2.4MB）,https://www.mlit.go.jp/policy/shingikai/port01_sg_000136.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/report/press/content/002050494.pdf,,資料: 報道発表資料,https://www.mlit.go.jp/report/press/house05_hh_001173.html
+2026-12-23T02:31:38+00:00,document_added,s203_kentikukijyun,s203_kentikukijyun#28,www.mlit.go.jp/report/press/content/002050495.pdf,,名簿: （別紙）建築基準制度部会委員名簿（,https://www.mlit.go.jp/report/press/house05_hh_001173.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#22,www.mlit.go.jp/common/000205525.pdf,,開催案内: 交通政策審議会第２２回海事分科会の開催について,https://www.mlit.go.jp/report/press/kaiji01_hh_000146.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#23,www.mlit.go.jp/common/000987976.pdf,,開催案内: 第２３回海事分科会の開催について,https://www.mlit.go.jp/report/press/kaiji01_hh_000182.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#24,www.mlit.go.jp/common/000989430.pdf,,開催案内: 第２４回海事分科会の開催について,https://www.mlit.go.jp/report/press/kaiji01_hh_000191.html
+2026-12-23T02:31:38+00:00,document_added,s302_kaiji01,s302_kaiji01#27,www.mlit.go.jp/common/001002593.pdf,,開催案内: 第２７回海事分科会の開催について,https://www.mlit.go.jp/report/press/kaiji05_hh_000019.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#49,www.mlit.go.jp/common/000216152.pdf,,資料: 別紙,https://www.mlit.go.jp/report/press/port01_hh_000115.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#50,www.mlit.go.jp/common/000230225.pdf,,資料: 別紙,https://www.mlit.go.jp/report/press/port01_hh_000122.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#51,www.mlit.go.jp/common/000988364.pdf,,資料: 別紙,https://www.mlit.go.jp/report/press/port01_hh_000126.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#52,www.mlit.go.jp/common/001001460.pdf,,資料: 別紙,https://www.mlit.go.jp/report/press/port01_hh_000132.html
+2026-12-23T02:31:38+00:00,document_added,s302_kouwan01,s302_kouwan01#53,www.mlit.go.jp/common/001005936.pdf,,資料: 別紙,https://www.mlit.go.jp/report/press/port01_hh_000134.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/秋池玲子,,ﾎﾞｽﾄﾝｺﾝｻﾙﾃｨﾝｸﾞｸﾞﾙｰﾌﾟ ﾊﾟｰﾄﾅｰ＆ﾏﾈｰｼﾞﾝｸﾞﾃﾞｨﾚｸﾀｰ,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/浅野正一郎,,情報・システム研究機構国立情報学研究所教授,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/落合誠一,,中央大学法科大学院教授,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/鎌田実,,東京大学高齢社会総合研究機構長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/木場弘子,,キャスター、千葉大学教育学部特命教授,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/竹内健蔵,,東京女子大学現代教養学部国際社会学科教授,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/林田英治,,（社）日本鉄鋼連盟会長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/渡辺幸一,,連合中央執行委員、全日本交通運輸産業労働組合協議,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/森雅人,,海事局長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/森重俊也,,海事局次長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/蝦名邦晴,,総務課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/加藤光一,,安全・環境政策課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/河村俊信,,海事人材政策課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/平田徹郎,,外航課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/瓦林康人,,内航課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/山本博之,,運航労務課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/平原祐,,安全基準課長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/藤原威一郎,,総務課企画室長,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_added,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/吉田稔,,総務課技術企画官,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/秋池玲子,ﾎﾞｽﾄﾝｺﾝｻﾙﾃｨﾝｸﾞｸﾞﾙｰﾌﾟ ﾊﾟｰﾄﾅｰ＆ﾏﾈｰｼﾞﾝｸﾞ･ﾃﾞｨﾚｸﾀｰ,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/淺野正一郎,情報・システム研究機構国立情報学研究所名誉教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/落合誠一,中央大学法科大学院教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/鎌田実,東京大学大学院新領域創成科学研究科教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/河野真理子,早稲田大学法学学術院教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/木場弘子,キャスター、千葉大学客員教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/竹内健蔵,東京女子大学現代教養学部国際社会学科経済学専攻教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/友野宏,（一社）日本鉄鋼連盟会長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
+2026-12-23T02:31:38+00:00,member_removed,s302_kaiji01,,s302_kaiji01/第２９回海事分科会 配付資料/藤井一也,連合中央執行委員、全日本交通運輸産業労働組合協議会議長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000216.html
