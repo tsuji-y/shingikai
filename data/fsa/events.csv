@@ -952,3 +952,20 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-22T03:23:32+00:00,document_added,kabushikishijoukouzou,kabushikishijoukouzou#2,www.fsa.go.jp/singi/kabushikishijoukouzou/shiryou/20261221/presentation_5.pdf,,資料: 株式会社日本取引所グループ説明資料②,/singi/kabushikishijoukouzou/shiryou/20261221.html
 2026-12-24T02:43:31+00:00,document_added,singi_kigyou/top,,www.fsa.go.jp/singi/singi_kigyou/20261211_kansa.pdf,,その他: 監査基準（令和８年12月11日時点）,/singi/singi_kigyou/top.html
 2026-12-24T02:43:31+00:00,document_added,ai_2026,ai_2026#2,www.fsa.go.jp/singi/ai_2026/shiryou/20261216/hearing_1.pdf,,資料: 松尾真一郎メンバー説明資料,/singi/ai_2026/shiryou/20261216.html
+2026-12-26T02:24:16+00:00,page_added,index,,/singi/shikin_junkan/index.html,,200,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,meeting_added,index,index/地域の資金循環検討会#1,index/地域の資金循環検討会#1,,第1回 令和8年8月25日開催 2026-08-25,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,meeting_added,index,index/地域の資金循環検討会#2,index/地域の資金循環検討会#2,,第2回 令和8年12月9日開催 2026-12-09,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#2,www.fsa.go.jp/singi/shikin_junkan/20261209_gijishidai.pdf,,議事次第: 議事次第,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#2,www.fsa.go.jp/singi/shikin_junkan/20261209_1.pdf,,名簿: 資料１：地域の資金循環検討会 委員名簿,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#2,www.fsa.go.jp/singi/shikin_junkan/20261209_2.pdf,,資料: 資料２：第２回地域の資金循環検討会資料,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#2,www.fsa.go.jp/singi/shikin_junkan/20261209_3.pdf,,資料: 資料３：モデル地域（地域事業づくり会社及び金融機関）,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#1,www.fsa.go.jp/singi/shikin_junkan/20260825_gijiyoushi.pdf,,議事要旨: 議事要旨,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#1,www.fsa.go.jp/singi/shikin_junkan/20260825_gijishidai.pdf,,議事次第: 議事次第,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#1,www.fsa.go.jp/singi/shikin_junkan/20260825_1.pdf,,名簿: 資料１：地域の資金循環検討会 委員名簿,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#1,www.fsa.go.jp/singi/shikin_junkan/20260825_2.pdf,,規程: 資料２：地域の資金循環検討会の設置について,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,document_added,index,index/地域の資金循環検討会#1,www.fsa.go.jp/singi/shikin_junkan/20260825_3.pdf,,資料: 資料３：第１回地域の資金循環検討会資料,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,member_added,index,,index/議事録・資料/岡本拓也,,千年建設株式会社  /  株式会社 LivEQuality ⼤家さん  代表取締役,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,member_added,index,,index/議事録・資料/藏重嘉伸,,株式会社 YMFG ZONE プラニング  代表取締役,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,member_added,index,,index/議事録・資料/後藤学,,⻄⽇本旅客鉄道株式会社  地域まちづくり本部  地域共⽣部 次⻑,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,member_added,index,,index/議事録・資料/髙橋,,⼀朗 ⻄武信⽤⾦庫 理事⻑,/singi/shikin_junkan/index.html
+2026-12-26T02:24:16+00:00,member_added,index,,index/議事録・資料/柳川範之,,東京⼤学⼤学院  経済学研究科・経済学部  教授,/singi/shikin_junkan/index.html

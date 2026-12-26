@@ -17603,3 +17603,418 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-25T02:39:10+00:00,member_removed,keizai_anzen_hosyohousei/4index,,keizai_anzen_hosyohousei/4index/構成員/羽藤秀雄,住友電気工業株式会社 代表取締役 副社長,,/jp/seisaku/keizai_anzen_hosyohousei/4index.html
 2026-12-25T02:39:10+00:00,member_removed,keizai_anzen_hosyohousei/4index,,keizai_anzen_hosyohousei/4index/構成員/原一郎,日本経済団体連合会 専務理事,,/jp/seisaku/keizai_anzen_hosyohousei/4index.html
 2026-12-25T02:39:10+00:00,member_removed,keizai_anzen_hosyohousei/4index,,keizai_anzen_hosyohousei/4index/構成員/宮園浩平,総合科学技術・イノベーション会議 常勤議員,,/jp/seisaku/keizai_anzen_hosyohousei/4index.html
+2026-12-26T02:24:15+00:00,page_added,jinko_senryaku,,/jp/seisaku/jinko_senryaku/contents/20261225/index.html,,200,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,page_added,shouhizei_futankeigenshienkin,,/jp/seisaku/shouhizei_futankeigenshienkin/dai1/gijishidai.html,,200,/jp/seisaku/shouhizei_futankeigenshienkin/dai1/gijishidai.html
+2026-12-26T02:24:15+00:00,page_added,shouhizei_futankeigenshienkin,,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html,,200,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,page_added,shushoku_katsudou,,/jp/seisaku/shushoku_katsudou/kanji_dai1/gijisidai.html,,200,/jp/seisaku/shushoku_katsudou/kanji_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,shushoku_katsudou,,/jp/seisaku/shushoku_katsudou/kanji_dai2/gijisidai.html,,200,/jp/seisaku/shushoku_katsudou/kanji_dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_hosyo,,/jp/seisaku/zensedai_hosyo/dai25/gijisidai.html,,200,/jp/seisaku/zensedai_hosyo/dai25/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai1/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai10/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai11/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai11/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai12/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai12/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai13/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai13/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai3/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai4/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai5/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai6/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai7/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai8/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai8/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,zensedai_shakaihosho_kochiku,,/jp/seisaku/zensedai_shakaihosho_kochiku/dai9/gijisidai.html,,200,/jp/seisaku/zensedai_shakaihosho_kochiku/dai9/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/kaisai.html,,200,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/kondankai/index.html,,200,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/kyouka_wg/index.html,,200,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html,,200,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,page_added,nousui,,/jp/seisakukaigi/nousui/yushutsuryoku.html,,200,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#1,nousui#1,,【第１回選定】 2016-02-02,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#2,nousui#2,,【第２回選定】 2016-02-19,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#3,nousui#3,,【第３回選定】 2016-03-03,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#4,nousui#4,,【第４回選定】 2016-03-14,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#5,nousui#5,,【第５回選定】 2016-03-22,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#6,nousui#6,,【第６回選定】 2016-04-05,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#7,nousui#7,,【第７回選定】 2016-04-15,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html /jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#8,nousui#8,,【第８回選定】 2016-04-21,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#9,nousui#9,,【第９回選定】 2016-04-27,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#10,nousui#10,,【第１０回選定】 2016-05-12,/jp/seisakukaigi/nousui/kondankai/index.html /jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#11,nousui#11,,【第１１回選定】,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#12,nousui#12,,【第１２回選定】,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,meeting_added,nousui,nousui#13,nousui#13,,【第１３回選定】,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,meeting_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,jinko_senryaku#3@2026-12-25,,第3回 2026-12-25,/jp/seisaku/jinko_senryaku/index.html /jp/seisaku/jinko_senryaku/contents/20261210/index.html /jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,meeting_added,zensedai_shakaihosho_kochiku,zensedai_shakaihosho_kochiku#14,zensedai_shakaihosho_kochiku#14,,第14回 2026-12-25,/jp/seisaku/zensedai_shakaihosho_kochiku/index.html /jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html
+2026-12-26T02:24:15+00:00,meeting_added,chiikimirai,chiikimirai/開催状況#4,chiikimirai/開催状況#4,,第４回 2026-12-25,/jp/seisaku/chiikimirai/index.html
+2026-12-26T02:24:15+00:00,meeting_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,shouhizei_futankeigenshienkin#2,,第２回 2026-12-25,/jp/seisaku/shouhizei_futankeigenshienkin/index.html /jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,meeting_added,zensedai_hosyo,zensedai_hosyo#25,zensedai_hosyo#25,,第２５回 2026-12-25,/jp/seisaku/zensedai_hosyo/index.html /jp/seisaku/zensedai_hosyo/dai25/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,gx_jikkou_kaigi,,www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf,,"その他: 分野別投資戦略（ver.4）（PDF／9,059KB）",/jp/seisaku/gx_jikkou_kaigi/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/20261225gaiyou.pdf,,"資料: 概要（PDF／1,223KB）",/jp/seisakukaigi/nousui/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/20261225honbun.pdf,,"その他: 本文（PDF／1,009KB）",/jp/seisakukaigi/nousui/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／197KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/gijiyousi221107.pdf,,議事要旨: 議事要旨（PDF／104KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/hatsugen221107.pdf,,名簿: 構成員発言（PDF／210KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/gijiyousi221227.pdf,,議事要旨: 議事要旨（PDF／196KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／99KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai5/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／199KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／182KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／181KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai8/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／151KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai9/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／109KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／116KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／175KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／170KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai4/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／144KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai5/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／205KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai6/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／119KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai7/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／183KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai8/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／172KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai9/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／103KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai10/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／115KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai11/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／111KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai12/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／180KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai13/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／152KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai14/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／127KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai15/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／141KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai16/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／100KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai17/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／95KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai18/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／178KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai19/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／126KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai20/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／172KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai21/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／183KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai22/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／107KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai23/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／169KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai24/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／191KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai25/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／216KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai26/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／192KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai27/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／41KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai28/souri_siji.pdf,,その他: 総理指示（PDF／105KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai28/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／40KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai28/hatugen.pdf,,名簿: 構成員発言（PDF／76KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai29/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／209KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai30/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／103KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai30/hatugen.pdf,,名簿: 構成員発言（PDF／112KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai31/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／202KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai32/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／204KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai33/souri_siji.pdf,,その他: 総理指示（PDF／150KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai33/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／108KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/dai33/hatugen.pdf,,名簿: 構成員発言（PDF／120KB）,/jp/seisakukaigi/nousui/kaisai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/pdf/konkyo.pdf,,その他: 開催根拠（PDF／143KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#13,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai13_1/gijishidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#13,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai13_1/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／99KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#12,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai12_1/gijishidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#12,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai12_1/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／98KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#11,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai11_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#11,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai11_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／161KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／181KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／103KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／115KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／298KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／164KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／171KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／284KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／257KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／164KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／154KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_3/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／274KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／144KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／128KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_3/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／140KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／107KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／230KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_3/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／218KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／94KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／214KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／190KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai1/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai1/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／238KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2/gijisidai.html,,議事次第: 議事次第・配付資料,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2/gijiyousi.pdf,,議事要旨: 議事要旨（PDF／187KB）,/jp/seisakukaigi/nousui/kondankai/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai1/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai1/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai7/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai7/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai8/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai8/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai9/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai9/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html,,議事次第: 議事次第・配布資料,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijiyousi.pdf,,議事要旨: 議事要旨,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/pdf/konkyo_kaisai.pdf,,開催案内: 農林水産業の輸出力強化ワーキンググループの開催について,/jp/seisakukaigi/nousui/kyouka_wg/index.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第１回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/,,その他: トップ,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/,,その他: 会議等一覧,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/siryou1.pdf,,その他: 新しい資本主義の下での農林水産政策の新たな展開,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/siryou2.pdf,,資料: 下水汚泥の肥料利用促進の方向性（国土交通省資料）,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/siryou3.pdf,,規程: 農林水産業・地域の活力創造本部幹事会（局長級会合）設置要領（一部改正（案））,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/sankou1.pdf,,資料: 食料・農業・農村基本法について,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#1,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai1/sankou2.pdf,,その他: 我が国の食料・農業をめぐる状況,/jp/seisakukaigi/nousui/shokunou_dai1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第２回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai2/siryou1.pdf,,その他: 食料品等の物価高騰対応のための緊急パッケージ（案）,/jp/seisakukaigi/nousui/shokunou_dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第３回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/siryou1.pdf,,その他: 来年以降の農林水産政策４本柱の更なる展開,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/siryou2.pdf,,その他: 農林水産政策４本柱の主な施策,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/siryou3.pdf,,その他: 食料安全保障強化政策大綱(案)のポイント,/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/siryou4.pdf,,その他: 食料安全保障強化政策大綱(案),/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai3/siryou5.pdf,,その他: 農林水産物・食品の輸出拡大実行戦略(改訂案),/jp/seisakukaigi/nousui/shokunou_dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第４回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou1.pdf,,その他: 食料・農業・農村基本法の制定時からの変化,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou2.pdf,,その他: 食料・農業・農村基本法の見直しの方向（「食料・農業・農村政策の新たな展開方向」）,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou3.pdf,,その他: 食料・農業・農村政策の４本柱と今後の方向性,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou4.pdf,,資料: 不測時の食料安全保障の強化について,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou5.pdf,,その他: 食料・農業・農村政策の新たな展開方向,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou6.pdf,,その他: 農林水産業・地域の活力創造プランに基づく施策のﾌｫﾛｰｱｯﾌﾟ調査票,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/siryou7.pdf,,規程: 食料安定供給・農林水産業基盤強化本部幹事会（局長級会合）設置要領（一部改正（案））,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/sankou1.pdf,,その他: これまでの検証・検討の状況,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai4/sankou2.pdf,,資料: 食料・農業・農村基本法の見直しの方向 参考資料集,/jp/seisakukaigi/nousui/shokunou_dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第５回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai5/siryou1.pdf,,その他: 食料安定供給・農林水産業基盤強化に向けた緊急対応パッケージ（案）,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai5/siryou2.pdf,,その他: 最近の輸入小麦・肥料・配合飼料の価格等の状況,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai5/sankou1.pdf,,資料: 食料安定供給・農林水産業基盤強化に向けた緊急対応パッケージ参考資料集,/jp/seisakukaigi/nousui/shokunou_dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第６回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou1.pdf,,その他: 食料・農業・農村政策の新たな展開方向に基づく施策の全体像,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou2.pdf,,資料: 食料・農業・農村基本法の改正の方向性について,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou3.pdf,,その他: 不測時の食料安全保障の強化のための新たな法的枠組みの創設,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou4.pdf,,その他: 農地の総量確保と適正・有効利用に向けた農地法制の見直し,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou5.pdf,,その他: 食品原材料の調達安定化を促進するための新たな金融・税制措置の整備,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou6.pdf,,その他: スマート農業を振興する新たな法的枠組みの創設,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou7.pdf,,資料: 食料安全保障強化政策大綱の改訂について,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/siryou8.pdf,,その他: 農林水産物・食品の輸出拡大実行戦略（改訂案）,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/sankou1.pdf,,その他: 「食料・農業・農村政策の新たな展開方向」に基づく施策の工程表（案）,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/sankou2.pdf,,資料: 食料・農業・農村基本法の改正の方向性について（案）,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/sankou3.pdf,,その他: 「食料・農業・農村政策の新たな展開方向」に基づく具体的な施策の内容（案）,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai6/sankou4.pdf,,その他: 食料安全保障強化政策大綱（改訂版（案））,/jp/seisakukaigi/nousui/shokunou_dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html,,議事次第: 食料安定供給・農林水産業基盤強化本部（第７回）議事次第,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/siryou1.pdf,,その他: 新しい資本主義に基づいた農林水産・食品分野の政策の全体像（PDF：453KB）,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/siryou2.pdf,,その他: 食料・農業・農村基本法改正を受けた政策の進め方（PDF：427KB）,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/siryou3.pdf,,その他: 農山漁村活力再生パッケージ（PDF：901KB）,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/shokunou_dai7/sankou.pdf,,その他: 農福連携等推進ビジョン（2024改訂版）（PDF：497KB）,/jp/seisakukaigi/nousui/shokunou_dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui1.pdf,,資料: 農林水産業の輸出力強化戦略について,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui2.pdf,,その他: 農林水産業の輸出力強化戦略―ポイント―,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui3.pdf,,その他: 農林水産業の輸出力強化戦略,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui4.pdf,,その他: 農林水産業の輸出力強化戦略工程表,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui5.pdf,,資料: 施策関係資料集,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/nousui6.pdf,,資料: 参考,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/all_country.pdf,,その他: 全体版,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/gaiyou.pdf,,資料: 概要,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country1.pdf,,その他: 香港,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country2.pdf,,その他: 台湾,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country3.pdf,,その他: 韓国,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country4.pdf,,その他: 中国,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country5.pdf,,その他: シンガポール,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country6.pdf,,その他: マレーシア,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country7.pdf,,その他: ブルネイ,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country8.pdf,,その他: インドネシア,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country9.pdf,,その他: タイ,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country10.pdf,,その他: ベトナム,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country11.pdf,,その他: ミャンマー,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country12.pdf,,その他: フィリピン,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country13.pdf,,その他: インド,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country14.pdf,,その他: 中東 （ＵＡＥなど）,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country15.pdf,,その他: アフリカ （エジプトなど）,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country16.pdf,,その他: アメリカ,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country17.pdf,,その他: カナダ,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country18.pdf,,その他: 中南米 （ブラジルなど）,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country19.pdf,,その他: 大洋州 （オーストラリアなど）,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country20.pdf,,その他: ＥＵ （ドイツ､イギリス､フランス､イタリアなど）,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/country21.pdf,,その他: ロシア,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/data.pdf,,その他: ※ 出所データ集,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/all_himmoku.pdf,,その他: 全体版,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku_gaiyou.pdf,,資料: 概要,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku1.pdf,,その他: 米,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku2.pdf,,その他: 青果物・花き・茶,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku3.pdf,,その他: 畜産物,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku4.pdf,,その他: 水産物,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku5.pdf,,その他: 加工食品,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku6.pdf,,その他: アルコール飲料,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,nousui,,www.cas.go.jp/jp/seisakukaigi/nousui/pdf/himmoku7.pdf,,その他: 林産物,/jp/seisakukaigi/nousui/yushutsuryoku.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/index.html,,議事次第: 議事次第・配布資料,/jp/seisaku/jinko_senryaku/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/00_agenda.pdf,,議事次第: 第3回人口総合戦略に関する有識者会議 議事次第（PDF／100 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/01_doc01.pdf,,その他: 第３回関係副大臣等会議における主な議論（PDF／358 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/02_doc02.pdf,,その他: 関係副大臣等会議・有識者会議等におけるこれまでの主な議論（PDF／515 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/03_doc03.pdf,,名簿: 岩澤構成員提出資料（PDF／452 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/04_doc04.pdf,,名簿: 菊池構成員提出資料（PDF／322 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/05_doc05.pdf,,名簿: 原田構成員提出資料（PDF／872 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/06_doc06.pdf,,名簿: 山口構成員提出資料（PDF／322 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,jinko_senryaku,jinko_senryaku#3@2026-12-25,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261225/11_doc11.pdf,,資料: 人口総合戦略の策定に向けた検討の進め方について（PDF／590 KB）,/jp/seisaku/jinko_senryaku/contents/20261225/index.html
+2026-12-26T02:24:15+00:00,document_added,nipponseichosenryaku/seiroushi,nipponseichosenryaku/seiroushi@2026-12-21,www.kantei.go.jp/jp/105/actions/202612/21seiroushi.html,,その他: 総理の一日,/jp/seisaku/nipponseichosenryaku/seiroushi/index.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_shakaihosho_kochiku,,www.cas.go.jp/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/kaikakukouteihyou.pdf,,資料: 「70歳以上の高齢者の医療費窓口負担割合の見直しに関する改革工程表」についてを決定しました。,/jp/seisaku/zensedai_shakaihosho_kochiku/index.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_shakaihosho_kochiku,zensedai_shakaihosho_kochiku#14,www.cas.go.jp/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html,,議事次第: 議事次第・資料,/jp/seisaku/zensedai_shakaihosho_kochiku/index.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_shakaihosho_kochiku,zensedai_shakaihosho_kochiku#14,www.cas.go.jp/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.pdf,,議事次第: 第14回 全世代型社会保障構築本部 議事次第 （PDF／68KB）,/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_shakaihosho_kochiku,zensedai_shakaihosho_kochiku#14,www.cas.go.jp/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/siryou1.pdf,,資料: 「70歳以上の高齢者の医療費窓口負担割合の見直しに関する改革工程表」について（PDF／92KB）,/jp/seisaku/zensedai_shakaihosho_kochiku/dai14/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,boueiryoku_kaigi/sogoteki_kokuryoku,boueiryoku_kaigi/sogoteki_kokuryoku#6,www.cas.go.jp/jp/seisaku/boueiryoku_kaigi/sogoteki_dai6/gijiyoshi.pdf,,議事要旨: 議事要旨,/jp/seisaku/boueiryoku_kaigi/sogoteki_kokuryoku.html
+2026-12-26T02:24:15+00:00,document_added,chiikimirai,chiikimirai/開催状況#4,www.cas.go.jp/jp/seisaku/chiikimirai/kaisai_jokyo/dai4/gijishidai.html,,議事次第: 議事次第・資料,/jp/seisaku/chiikimirai/index.html
+2026-12-26T02:24:15+00:00,document_added,chiikimirai,,www.cas.go.jp/jp/seisaku/chiikimirai/pdf/20261225_gaiyo.pdf,,資料: 概要（PDF／447KB）,/jp/seisaku/chiikimirai/index.html
+2026-12-26T02:24:15+00:00,document_added,chiikimirai,,www.cas.go.jp/jp/seisaku/chiikimirai/pdf/20261225_honbun.pdf,,その他: 本文（PDF／264KB）,/jp/seisaku/chiikimirai/index.html
+2026-12-26T02:24:15+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/開催状況一覧#12,www.kantei.go.jp/jp/105/actions/202612/24kaigi.html,,その他: 総理の一日,/jp/seisaku/nipponseichosenryaku/index.html
+2026-12-26T02:24:15+00:00,document_added,nipponseichosenryaku,nipponseichosenryaku/開催状況一覧#11,www.cao.go.jp/minister/2609_m_kiuchi/kaiken/20261208kaiken.html,,その他: 要旨,/jp/seisaku/nipponseichosenryaku/index.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#1,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／171KB）,/jp/seisaku/shouhizei_futankeigenshienkin/index.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html,,議事次第: 議事次第・資料,/jp/seisaku/shouhizei_futankeigenshienkin/index.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo1.pdf,,資料: 経済産業省提出資料（PDF／944KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo2.pdf,,資料: 内閣官房提出資料（PDF／516KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo3.pdf,,資料: デジタル庁提出資料（PDF／644KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo4.pdf,,資料: 国税庁提出資料（PDF／610KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo5.pdf,,資料: 農林水産省提出資料（PDF／1.0MB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo6.pdf,,資料: 財務省提出資料（PDF／495KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo7.pdf,,資料: 消費者庁提出資料（PDF／404KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo8.pdf,,資料: 公正取引委員会提出資料（PDF／579KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/shiryo9.pdf,,その他: 飲食料品に係る消費税率の臨時的な引下げと就業者負担軽減支援金の円滑な実施に向けた対応（PDF／391KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,shouhizei_futankeigenshienkin,shouhizei_futankeigenshienkin#2,www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai2/sanko.pdf,,議事要旨: 第１回飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の導入に関する関係府省庁連絡会議 議事要旨（PDF／171KB）,/jp/seisaku/shouhizei_futankeigenshienkin/dai2/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,kokuminkaigi,,www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou6.pdf,,その他: 具体的な支給要件等（PDF／780KB）,/jp/seisaku/kokuminkaigi/index.html
+2026-12-26T02:24:15+00:00,document_added,shushoku_katsudou,shushoku_katsudou/（幹事会）#17,www.cas.go.jp/jp/seisaku/shushoku_katsudou/kanji_dai17/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／154KB）,/jp/seisaku/shushoku_katsudou/index.html
+2026-12-26T02:24:15+00:00,document_added,shushoku_katsudou,shushoku_katsudou/（幹事会）#16,www.cas.go.jp/jp/seisaku/shushoku_katsudou/kanji_dai16/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／180KB）,/jp/seisaku/shushoku_katsudou/index.html
+2026-12-26T02:24:15+00:00,document_added,ful/taisakusuisin,ful/taisakusuisin#24,www.cas.go.jp/jp/seisaku/ful/taisakusuisin/dai24_2026/gijiroku.pdf,,議事録: 議事録（PDF／462KB）,/jp/seisaku/ful/taisakusuisin.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_hosyo,zensedai_hosyo#25,www.cas.go.jp/jp/seisaku/zensedai_hosyo/dai25/gijisidai.html,,議事次第: 議事次第・資料,/jp/seisaku/zensedai_hosyo/index.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_hosyo,zensedai_hosyo#25,www.cas.go.jp/jp/seisaku/zensedai_hosyo/dai25/00_gijisidai.pdf,,議事次第: 第25回 全世代型社会保障構築会議 議事次第（PDF／67KB）,/jp/seisaku/zensedai_hosyo/dai25/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,zensedai_hosyo,zensedai_hosyo#25,www.cas.go.jp/jp/seisaku/zensedai_hosyo/dai25/01_siryou1.pdf,,その他: 70歳以上の高齢者の医療費窓口負担割合の見直しに関する改革工程表（案）（PDF／84KB）,/jp/seisaku/zensedai_hosyo/dai25/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,chiikimirai,chiikimirai/開催状況#4,www.cas.go.jp/jp/seisaku/chiikimirai/kaisai_jokyo/dai4/shiryo1.pdf,,資料: 地域未来戦略実現フレーム（案）（PDF／307KB）,https://www.cas.go.jp/jp/seisaku/chiikimirai/kaisai_jokyo/dai4/gijishidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/sankou1.pdf,,名簿: 「ディスカバー農山漁村（むら）の宝」有識者懇談会委員名簿（PDF／86KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/sankou2.pdf,,資料: 第１０回選定の公募・選定について（PDF／192KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/siryou1.pdf,,"資料: 第１０回選定の選定地区(案)（PDF／5,835KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/siryou2.pdf,,資料: 第１０回選定のグランプリ、優秀賞及び第１０回記念賞（案）（PDF／718KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai10_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/sankou1.pdf,,名簿: 「ディスカバー 農山漁村 の宝」有識者懇談会委員名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/sankou2.pdf,,資料: 「ディスカバー 農山漁村 の宝」選定地区のこれまでの取組について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/sankou3.pdf,,資料: 「ディスカバー 農山漁村 の宝」選定による効果について（アンケート調査）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/siryou1.pdf,,資料: 「ディスカバー 農山漁村 の宝」（第２回選定）の実施について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/sankou1.pdf,,名簿: 「ディスカバー 農山漁村 の宝」有識者懇談会委員名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/siryou1.pdf,,その他: 「ディスカバー 農山漁村 の宝」（第２回選定）応募件数,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/siryou2.pdf,,その他: 「ディスカバー 農山漁村 の宝」（第２回選定）選定地区（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/siryou3.pdf,,資料: 「ディスカバー 農山漁村 の宝」（第２回選定）グランプリ及び特別賞の選定方法等について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/sankou1.pdf,,名簿: 「ディスカバー 農山漁村 の宝」有識者懇談会委員名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/sankou2.pdf,,その他: 「ディスカバー 農山漁村 の宝」（第２回選定）選定地区,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/siryou1.pdf,,資料: 応援メッセージの募集結果について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/siryou2.pdf,,資料: 「ディスカバー 農山漁村 の宝」（第２回選定）グランプリ及び特別賞について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai2_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/sankou1.pdf,,資料: 参考資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/siryou1.pdf,,資料: 資料 「ディスカバー 農山漁村 の宝」（第３回選定）の実施について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_2/siryou.pdf,,資料: 配付資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_3/siryou.pdf,,資料: 配付資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai3_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/sankou.pdf,,資料: 参考資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/siryou.pdf,,資料: 配付資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_2/siryou.pdf,,資料: 配付資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_3/siryou.pdf,,資料: 配付資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai4_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/sankou.pdf,,資料: 参考資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/siryou.pdf,,資料: 「ディスカバー 農山漁村 の宝」（第５回選定）の進め方について（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/sankou.pdf,,資料: 参考資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/siryou.pdf,,資料: 資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_3/siryou.pdf,,資料: 資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai5_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/sankou1.pdf,,名簿: 有識者懇談会委員名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/sankou2.pdf,,その他: 選定後の選定地区の取組状況,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/sankou3.pdf,,その他: 情報発信の取組状況,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/siryou1.pdf,,開催案内: 「ディスカバー農山漁村の宝」サミットの開催について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/siryou2.pdf,,その他: 「ディスカバー農山漁村の宝」大賞（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/siryou3.pdf,,その他: アンバサダー候補者（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/siryou4.pdf,,資料: 第６回選定以降の選定方針について（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/siryou5.pdf,,その他: 今後のスケジュール,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/siryou1.pdf,,報告書: 「ディスカバー農山漁村の宝」サミットについて（報告）（PDF：375KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/siryou2.pdf,,その他: 「ディスカバー農山漁村の宝」第６回選定以降の選定方針（案）（PDF：260KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/siryou3.pdf,,その他: 新ロゴマーク（案）（PDF：274KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/siryou4.pdf,,"その他: これまでの選定地区一覧（PDF：2,235KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/sankou1.pdf,,名簿: 有識者懇談会委員名簿（PDF／124KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/siryou1.pdf,,資料: 第６回選定の応募件数（PDF／62KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/siryou2.pdf,,資料: 第６回選定の選定地区及び選定者一覧（案）（PDF／690KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/siryou3.pdf,,"資料: 第６回選定の選定地区及び選定者の概要（案）（PDF／5,936KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/siryou4.pdf,,資料: 第６回選定のグランプリ及び部門賞の選定方法（案） （PDF／221KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/sankou1.pdf,,名簿: 有識者懇談会委員名簿（PDF／476KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/sankou2.pdf,,"資料: 第６回選定の選定地区及び選定者の概要（PDF／4,163KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/siryou1.pdf,,資料: 第６回選定のグランプリ及び部門賞について（案）（PDF／455KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/siryou2.pdf,,資料: グランプリ及び部門賞選定に係る有識者懇談会委員の主なコメント（PDF／378KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai6_4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/sankou1.pdf,,名簿: 有識者懇談会委員名簿（PDF／381KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/sankou2.pdf,,資料: 第７回選定のグランプリ及び部門賞の選定方法（PDF／362KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/siryou1.pdf,,資料: 第７回選定の応募件数（PDF／73KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/siryou2.pdf,,資料: 第７回選定の選定地区及び選定者一覧（案）（PDF／330KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/siryou3.pdf,,"資料: 第７回選定の選定地区及び選定者の概要（案）（PDF／3,424KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/siryou4.pdf,,資料: 第７回選定のグランプリ及び部門賞の選定（案）（PDF／461KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai7_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/sankou1.pdf,,名簿: 有識者懇談会委員名簿（PDF／148KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/sankou2.pdf,,資料: 第８回選定の公募・選定について（PDF／184KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/siryou1.pdf,,資料: 第８回選定の選定地区及び選定者一覧（案）（PDF／646KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/siryou2.pdf,,"資料: 第８回選定の選定地区及び選定者の概要（案）（PDF／14,122KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/siryou3.pdf,,資料: 第８回選定のグランプリ、優秀賞及び特別賞の選定（案）（PDF／915KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai8_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/sankou1.pdf,,名簿: 有識者懇談会委員名簿（PDF／125KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/sankou2.pdf,,資料: 第９回選定の公募・選定について（PDF／256KB）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/siryou1.pdf,,"資料: 第９回選定の選定地区の概要（案）（PDF／23,268KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/siryou2.pdf,,"資料: 第９回選定のグランプリ、優秀賞及び特別賞の選定（案）（PDF／1,150KB）",https://www.cas.go.jp/jp/seisakukaigi/nousui/kondankai/dai9_1/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou2.pdf,,資料: 農林水産業の輸出力強化戦略（案）について,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou3.pdf,,資料: 農林水産業の輸出力強化戦略―ポイント（案）―,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4-1.pdf,,資料: 全体版,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4-2.pdf,,資料: 全体版,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4.pdf,,資料: 農林水産業の輸出力強化戦略（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-1.pdf,,資料: 香港,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-10.pdf,,資料: ベトナム,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-11.pdf,,資料: ミャンマー,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-12.pdf,,資料: フィリピン,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-13.pdf,,資料: インド,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-14.pdf,,資料: 中東 （ＵＡＥなど）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-15.pdf,,資料: アフリカ （エジプトなど）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-16.pdf,,資料: アメリカ,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-17.pdf,,資料: カナダ,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-18.pdf,,資料: 中南米 （ブラジルなど）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-19.pdf,,資料: 大洋州 （オーストラリアなど）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-2.pdf,,資料: 台湾,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-20.pdf,,資料: ＥＵ （ドイツ､イギリス､フランス､イタリアなど）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-21.pdf,,資料: ロシア,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-3.pdf,,資料: 韓国,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-4.pdf,,資料: 中国,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-5.pdf,,資料: シンガポール,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-6.pdf,,資料: マレーシア,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-7.pdf,,資料: ブルネイ,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-8.pdf,,資料: インドネシア,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1-9.pdf,,資料: タイ,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b1_gaiyou.pdf,,資料: 概要,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-1.pdf,,資料: 米,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-2.pdf,,資料: 青果物・花き・茶,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-3.pdf,,資料: 畜産物,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-4.pdf,,資料: 水産物,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-5.pdf,,資料: 加工食品,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-6.pdf,,資料: アルコール飲料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2-7.pdf,,資料: 林産物,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou4_b2_gaiyou.pdf,,資料: 概要,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou5.pdf,,資料: 農林水産業の輸出力強化戦略工程表（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#10,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/siryou6.pdf,,資料: 施策関係資料集,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai10/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#2,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/siryou2.pdf,,資料: 外部有識者提出資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai2/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#3,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/siryou2.pdf,,資料: 外部有識者提出資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai3/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#4,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/siryou2.pdf,,資料: 外部有識者提出資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai4/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/siryou2.pdf,,資料: 外部有識者提出資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#5,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/siryou3.pdf,,資料: 当面のスケジュール（案）,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai5/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#6,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/siryou2.pdf,,資料: 関係機関提出資料,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai6/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#7,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai7/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai7/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#8,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai8/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai8/gijisidai.html
+2026-12-26T02:24:15+00:00,document_added,nousui,nousui#9,www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai9/siryou1.pdf,,名簿: 出席者名簿,https://www.cas.go.jp/jp/seisakukaigi/nousui/kyouka_wg/dai9/gijisidai.html
