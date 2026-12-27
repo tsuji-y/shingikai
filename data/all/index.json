@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:52:55+00:00",
+  "generated_at": "2026-12-27T02:05:07+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -42,7 +42,7 @@
     "source_page"
   ],
   "totals": {
-    "councils": 1654,
+    "councils": 1655,
     "meetings": 23865,
     "documents": 208016,
     "pdfs_target": 156763,
@@ -142,7 +142,7 @@
         "texts": 2980,
         "texts_archived": 2980
       },
-      "last_fetched_at": "2026-12-26T02:51:14+00:00",
+      "last_fetched_at": "2026-12-27T01:56:00+00:00",
       "files": {
         "catalog_dir": "data/digital/catalog",
         "catalog_years": [
@@ -573,7 +573,7 @@
       "html_release_tag_prefix": "fsa-html",
       "text_release_tag_prefix": "fsa-texts",
       "counts": {
-        "councils": 90,
+        "councils": 91,
         "meetings": 775,
         "documents": 7101,
         "pdfs_target": 3975,
@@ -586,7 +586,7 @@
         "texts": 5613,
         "texts_archived": 5613
       },
-      "last_fetched_at": "2026-12-26T02:28:25+00:00",
+      "last_fetched_at": "2026-12-27T01:39:13+00:00",
       "files": {
         "catalog_dir": "data/fsa/catalog",
         "catalog_years": [

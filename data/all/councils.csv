@@ -140,7 +140,7 @@ mhlw,厚生労働省,0000061675_224293,過労死等防止対策推進協議会,�
 mhlw,厚生労働省,shingi-shippei_127696_00009,疾病・障害認定審査会,感染症・予防接種審査分科会 及び 感染症・予防接種審査分科会新型コロナウイルス感染症予防接種健康被害審査部会（令和8年11月9日以降）,5,2026-11-09,2026-12-10,25,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127696_00009.html
 cas,内閣官房,chiikihatarakikata,た,地域働き方・職場改革等推進会議,30,2025-04-25,2026-12-09,231,,https://www.cas.go.jp/jp/seisaku/chiikihatarakikata/index.html
 cfa,こども家庭庁,kodomokosodateshienhyojunka,こども家庭庁,子ども・子育て支援システム標準化検討会等,15,2024-10-23,2026-12-09,126,,https://www.cfa.go.jp/councils/kodomokosodateshienhyojunka
-fsa,金融庁,index,サイトマップ,審議会・研究会等一覧,2,2026-08-25,2026-12-09,9,,https://www.fsa.go.jp/singi/index.html
+fsa,金融庁,shikin_junkan,研究会・有識者会議等（直近開催日が概ね１年以内のもの）,地域の資金循環検討会,2,2026-08-25,2026-12-09,9,,https://www.fsa.go.jp/singi/shikin_junkan/index.html
 mhlw,厚生労働省,shingi-tingin_127941_00015,中央最低賃金審議会,検討小委員会,1,2026-12-09,2026-12-09,8,,https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html
 mlit,国土交通省,s304_network02,交通政策審議会,持続可能な鉄道ネットワークの在り方に関する検討小委員会,3,2026-10-29,2026-12-09,27,交通政策審議会陸上交通分科会鉄道部会決定,https://www.mlit.go.jp/policy/shingikai/s304_network02.html
 npa,警察庁,safetylife/stalker,警察庁,ストーカー総合対策・有識者検討会・調査研究,8,2014-06-16,2026-12-08,87,,https://www.npa.go.jp/bureau/safetylife/stalker/index.html
@@ -1462,6 +1462,7 @@ env,環境省,50arikata_kentokai/yoshi50,研究会等,脱炭素社会に向け�
 env,環境省,water_supply/kentoukai,研究会等,水道関係検討会,0,,,0,,https://www.env.go.jp/council/water_supply/kentoukai/index.html
 fsa,金融庁,adr-followup,研究会・有識者会議等（上記を含む全体）,金融ADR制度のフォローアップに関する有識者会議,0,,,1,,https://www.fsa.go.jp/singi/adr-followup/index.html
 fsa,金融庁,derivative,研究会・有識者会議等（上記を含む全体）,店頭デリバティブ市場規制にかかる検討会,0,,,1,,https://www.fsa.go.jp/singi/derivative/index.html
+fsa,金融庁,index,サイトマップ,審議会・研究会等一覧,0,,,0,,https://www.fsa.go.jp/singi/index.html
 fsa,金融庁,kasseika,研究会・有識者会議等（上記を含む全体）,金融・資本市場活性化有識者会合,0,,,0,,https://www.fsa.go.jp/singi/kasseika/index.html
 fsa,金融庁,kigyoukachi-tanpo/kigyoukachi-tanpo,特別の機関,事業性融資推進本部,0,,,0,,https://www.fsa.go.jp/singi/kigyoukachi-tanpo/kigyoukachi-tanpo.html
 fsa,金融庁,singi_kigyou/top,審議会等,企業会計審議会,0,,,21,,https://www.fsa.go.jp/singi/singi_kigyou/top.html

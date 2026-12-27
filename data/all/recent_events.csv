@@ -1,4 +1,26 @@
 detected_at,agency_id,event_type,council_id,meeting_id,target_key,before,after,source
+2026-12-27T01:39:11+00:00,fsa,council_added,shikin_junkan,,shikin_junkan,,地域の資金循環検討会,/singi/
+2026-12-27T01:39:11+00:00,fsa,meeting_added,shikin_junkan,shikin_junkan#1,shikin_junkan#1,,第1回 令和8年8月25日開催 2026-08-25,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,meeting_added,shikin_junkan,shikin_junkan#2,shikin_junkan#2,,第2回 令和8年12月9日開催 2026-12-09,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#2,www.fsa.go.jp/singi/shikin_junkan/20261209_gijishidai.pdf,,議事次第: 議事次第,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#2,www.fsa.go.jp/singi/shikin_junkan/20261209_1.pdf,,名簿: 資料１：地域の資金循環検討会 委員名簿,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#2,www.fsa.go.jp/singi/shikin_junkan/20261209_2.pdf,,資料: 資料２：第２回地域の資金循環検討会資料,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#2,www.fsa.go.jp/singi/shikin_junkan/20261209_3.pdf,,資料: 資料３：モデル地域（地域事業づくり会社及び金融機関）,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#1,www.fsa.go.jp/singi/shikin_junkan/20260825_gijiyoushi.pdf,,議事要旨: 議事要旨,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#1,www.fsa.go.jp/singi/shikin_junkan/20260825_gijishidai.pdf,,議事次第: 議事次第,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#1,www.fsa.go.jp/singi/shikin_junkan/20260825_1.pdf,,名簿: 資料１：地域の資金循環検討会 委員名簿,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#1,www.fsa.go.jp/singi/shikin_junkan/20260825_2.pdf,,規程: 資料２：地域の資金循環検討会の設置について,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,document_added,shikin_junkan,shikin_junkan#1,www.fsa.go.jp/singi/shikin_junkan/20260825_3.pdf,,資料: 資料３：第１回地域の資金循環検討会資料,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_added,shikin_junkan,,shikin_junkan/議事録・資料/岡本拓也,,千年建設株式会社  /  株式会社 LivEQuality ⼤家さん  代表取締役,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_added,shikin_junkan,,shikin_junkan/議事録・資料/藏重嘉伸,,株式会社 YMFG ZONE プラニング  代表取締役,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_added,shikin_junkan,,shikin_junkan/議事録・資料/後藤学,,⻄⽇本旅客鉄道株式会社  地域まちづくり本部  地域共⽣部 次⻑,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_added,shikin_junkan,,shikin_junkan/議事録・資料/髙橋,,⼀朗 ⻄武信⽤⾦庫 理事⻑,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_added,shikin_junkan,,shikin_junkan/議事録・資料/柳川範之,,東京⼤学⼤学院  経済学研究科・経済学部  教授,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_removed,index,,index/議事録・資料/岡本拓也,千年建設株式会社  /  株式会社 LivEQuality ⼤家さん  代表取締役,,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_removed,index,,index/議事録・資料/藏重嘉伸,株式会社 YMFG ZONE プラニング  代表取締役,,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_removed,index,,index/議事録・資料/後藤学,⻄⽇本旅客鉄道株式会社  地域まちづくり本部  地域共⽣部 次⻑,,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_removed,index,,index/議事録・資料/髙橋,⼀朗 ⻄武信⽤⾦庫 理事⻑,,/singi/shikin_junkan/index.html
+2026-12-27T01:39:11+00:00,fsa,member_removed,index,,index/議事録・資料/柳川範之,東京⼤学⼤学院  経済学研究科・経済学部  教授,,/singi/shikin_junkan/index.html
 2026-12-26T02:24:19+00:00,caa,document_added,fssc/pesticide/meeting_materials/review_meeting_016,,www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_016/assets/fssc_cms207_261225_01.pdf,,議事録: 議事録 [PDF:246KB],/policies/council/fssc/pesticide/meeting_materials/review_meeting_016
 2026-12-26T02:24:19+00:00,caa,document_added,fssc/pesticide/meeting_materials/review_meeting_016,,www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_016/assets/fssc_cms207_261225_02.pdf,,その他: 利益相反申告書 [PDF:3.2MB],/policies/council/fssc/pesticide/meeting_materials/review_meeting_016
 2026-12-26T02:24:19+00:00,caa,document_added,consumer_policy/information/food_loss/conference,,www.caa.go.jp/policies/policy/consumer_policy/information/food_loss/conference/assets/consumer_education_cms201_261225_01.pdf,,規程: 【開催要領】食品寄附等に関する官民協議会の設立について [PDF:224KB],/policies/policy/consumer_policy/information/food_loss/conference
@@ -977,25 +999,3 @@ detected_at,agency_id,event_type,council_id,meeting_id,target_key,before,after,s
 2026-12-25T02:39:10+00:00,cas,document_added,katsuryoku_kojyo,katsuryoku_kojyo/賃上げに向けた中小企業等の活力向上に関するワーキンググループ#5,www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/shiryo4_6.pdf,,資料: 農林水産省における価格転嫁・取引適正化に向けた取組（PDF／937KB）,https://www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/gijishidai.html
 2026-12-25T02:39:10+00:00,cas,document_added,katsuryoku_kojyo,katsuryoku_kojyo/賃上げに向けた中小企業等の活力向上に関するワーキンググループ#5,www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/shiryo4_7.pdf,,資料: 環境省における価格転嫁・取引適正化に向けた取組（PDF／896KB）,https://www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/gijishidai.html
 2026-12-25T02:39:10+00:00,cas,meeting_added,kankorikkoku/kaisai,kankorikkoku/kaisai#29,kankorikkoku/kaisai#29,,第２９回 / （持ち回り） 2026-12-25,/jp/seisakukaigi/kankorikkoku/kaisai.html
-2026-12-25T02:39:10+00:00,cas,document_added,kankorikkoku/kaisai,kankorikkoku/kaisai#29,www.cas.go.jp/jp/seisakukaigi/kankorikkoku/dai29/gijishidai.pdf,,議事次第: 議事次第（PDF／33KB）,/jp/seisakukaigi/kankorikkoku/kaisai.html
-2026-12-25T02:39:10+00:00,cas,document_added,kankorikkoku/kaisai,kankorikkoku/kaisai#29,www.cas.go.jp/jp/seisakukaigi/kankorikkoku/dai29/shiryo.pdf,,資料: 配布資料（PDF／87KB）,/jp/seisakukaigi/kankorikkoku/kaisai.html
-2026-12-25T02:39:10+00:00,cas,document_added,kaihotaisei,kaihotaisei@2026-12-24,www.cas.go.jp/jp/seisakukaigi/nouryoku/dai5/gijiroku.pdf,,議事録: 議事録（PDF／186KB）,/jp/seisakukaigi/kaihotaisei
-2026-12-25T02:39:10+00:00,cas,document_added,jinko_senryaku,jinko_senryaku#3,www.cas.go.jp/jp/seisaku/jinko_senryaku/contents/20261210/gijiyoushi.pdf,,議事要旨: 議事要旨（PDF／233 KB）,/jp/seisaku/jinko_senryaku/index.html
-2026-12-25T02:39:10+00:00,cas,council_added,hasshin_kyoka,,hasshin_kyoka,,国内外における戦略的な発信・コミュニケーションの強化に向けた有識者懇談会,/jp/seisaku/index.html
-2026-12-25T02:39:10+00:00,cas,page_added,hasshin_kyoka,,/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html,,200,/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,page_added,hasshin_kyoka,,/jp/seisaku/hasshin_kyoka/index.html,,200,/jp/seisaku/hasshin_kyoka/index.html
-2026-12-25T02:39:10+00:00,cas,meeting_added,hasshin_kyoka,hasshin_kyoka#1,hasshin_kyoka#1,,第１回 2026-12-23,/jp/seisaku/hasshin_kyoka/index.html /jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,,www.cas.go.jp/jp/seisaku/hasshin_kyoka/konkyo.pdf,,開催案内: 国内外における戦略的な発信・コミュニケーションの強化に向けた有識者懇談会の開催について（PDF／208KB）,/jp/seisaku/hasshin_kyoka/index.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html,,議事次第: 議事次第・資料,/jp/seisaku/hasshin_kyoka/index.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/shiryo1.pdf,,開催案内: 国内外における戦略的な発信・コミュニケーションの強化に向けた有識者懇談会の開催について（PDF／208KB）,/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/shiryo2.pdf,,規程: 国内外における戦略的な発信・コミュニケーションの強化に向けた有識者懇談会運営要領（PDF／99KB）,/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/shiryo3.pdf,,"資料: 事務局説明資料（内閣官房内閣広報室・内閣府大臣官房政府広報室提出）（PDF／2,668KB）",/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/shiryo4.pdf,,"名簿: 北村構成員_提出資料（PDF／1,230KB）",/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,hasshin_kyoka,hasshin_kyoka#1,www.cas.go.jp/jp/seisaku/hasshin_kyoka/dai1/shiryo6.pdf,,"名簿: 谷口構成員_提出資料（PDF／1,309KB）",/jp/seisaku/hasshin_kyoka/dai1/gijisidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,gx_jikkou_kaigi,,www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/powergx_senryaku_teisei.pdf,,資料: ホームページ掲載内容の一部誤りのお詫びと訂正について（PDF／46KB）,/jp/seisaku/gx_jikkou_kaigi/index.html
-2026-12-25T02:39:10+00:00,cas,page_added,gskaigi,,/jp/seisaku/gskaigi/dai7/gijishidai.html,,200,/jp/seisaku/gskaigi/dai7/gijishidai.html
-2026-12-25T02:39:10+00:00,cas,meeting_added,gskaigi,gskaigi#7,gskaigi#7,,第７回会合 2026-12-25,/jp/seisaku/gskaigi/index.html /jp/seisaku/gskaigi/dai7/gijishidai.html
-2026-12-25T02:39:10+00:00,cas,document_added,gskaigi,,www.cas.go.jp/jp/seisaku/gskaigi/pdf/261223_kouseiin.pdf,,名簿: 構成員（PDF／105KB）,/jp/seisaku/gskaigi/index.html
-2026-12-25T02:39:10+00:00,cas,document_added,gskaigi,gskaigi#7,www.cas.go.jp/jp/seisaku/gskaigi/dai7/gijishidai.html,,議事次第: 議事次第・配布資料,/jp/seisaku/gskaigi/index.html
-2026-12-25T02:39:10+00:00,cas,document_added,gskaigi,gskaigi#7,www.cas.go.jp/jp/seisaku/gskaigi/dai7/gijiyoshi.pdf,,議事要旨: 議事要旨（PDF／126KB）,/jp/seisaku/gskaigi/index.html
-2026-12-25T02:39:10+00:00,cas,document_added,gskaigi,gskaigi#7,www.cas.go.jp/jp/seisaku/gskaigi/dai7/shiryo1-1.pdf,,資料: 基金の執行段階における新たなルールについて(案)（PDF／476KB）,/jp/seisaku/gskaigi/dai7/gijishidai.html
