@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T02:41:48+00:00",
+  "generated_at": "2026-12-28T13:41:59+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -42,17 +42,17 @@
     "source_page"
   ],
   "totals": {
-    "councils": 1655,
-    "meetings": 23865,
-    "documents": 208017,
-    "pdfs_target": 156764,
-    "pdfs_fetched": 150899,
-    "pdfs_archived": 150899,
+    "councils": 1839,
+    "meetings": 23979,
+    "documents": 208267,
+    "pdfs_target": 156917,
+    "pdfs_fetched": 150939,
+    "pdfs_archived": 150939,
     "subpages_fetched": 34967,
     "subpages_archived": 34967,
-    "texts": 185860,
-    "texts_archived": 185434,
-    "pdf_coverage_pct": 96.3
+    "texts": 185900,
+    "texts_archived": 185474,
+    "pdf_coverage_pct": 96.2
   },
   "agencies": [
     {
@@ -937,6 +937,161 @@
         "texts_csv": "data/mhlw/texts.csv",
         "files_manifest": "raw/mhlw/files.csv",
         "subpages_manifest": "raw/mhlw/subpages.csv"
+      }
+    },
+    {
+      "agency_id": "meti",
+      "name": "経済産業省",
+      "tier": "C",
+      "collection_mode": "manual",
+      "base_url": "https://www.meti.go.jp",
+      "release_tag_prefix": "meti-pdfs",
+      "html_release_tag_prefix": "meti-html",
+      "text_release_tag_prefix": "meti-texts",
+      "counts": {
+        "councils": 14,
+        "meetings": 4,
+        "documents": 49,
+        "pdfs_target": 27,
+        "pdfs_fetched": 10,
+        "pdfs_archived": 10,
+        "pdf_coverage_pct": 37.0,
+        "pages": 6,
+        "subpages_fetched": 0,
+        "subpages_archived": 0,
+        "texts": 10,
+        "texts_archived": 10
+      },
+      "last_fetched_at": "2026-12-28T13:41:32.344Z",
+      "files": {
+        "catalog_dir": "data/meti/catalog",
+        "catalog_years": [
+          "2026",
+          "undated"
+        ],
+        "councils_csv": "data/meti/councils.csv",
+        "meetings_csv": "data/meti/meetings.csv",
+        "documents_csv": "data/meti/documents.csv",
+        "texts_csv": "data/meti/texts.csv",
+        "files_manifest": "raw/meti/files.csv",
+        "subpages_manifest": "raw/meti/subpages.csv"
+      }
+    },
+    {
+      "agency_id": "mofa",
+      "name": "外務省",
+      "tier": "C",
+      "collection_mode": "manual",
+      "base_url": "https://www.mofa.go.jp",
+      "release_tag_prefix": "mofa-pdfs",
+      "html_release_tag_prefix": "mofa-html",
+      "text_release_tag_prefix": "mofa-texts",
+      "counts": {
+        "councils": 2,
+        "meetings": 66,
+        "documents": 74,
+        "pdfs_target": 8,
+        "pdfs_fetched": 10,
+        "pdfs_archived": 10,
+        "pdf_coverage_pct": 125.0,
+        "pages": 6,
+        "subpages_fetched": 0,
+        "subpages_archived": 0,
+        "texts": 10,
+        "texts_archived": 10
+      },
+      "last_fetched_at": "2026-12-28T13:34:41.958Z",
+      "files": {
+        "catalog_dir": "data/mofa/catalog",
+        "catalog_years": [
+          "undated"
+        ],
+        "councils_csv": "data/mofa/councils.csv",
+        "meetings_csv": "data/mofa/meetings.csv",
+        "documents_csv": "data/mofa/documents.csv",
+        "texts_csv": "data/mofa/texts.csv",
+        "files_manifest": "raw/mofa/files.csv",
+        "subpages_manifest": "raw/mofa/subpages.csv"
+      }
+    },
+    {
+      "agency_id": "jftc",
+      "name": "公正取引委員会",
+      "tier": "C",
+      "collection_mode": "manual",
+      "base_url": "https://www.jftc.go.jp",
+      "release_tag_prefix": "jftc-pdfs",
+      "html_release_tag_prefix": "jftc-html",
+      "text_release_tag_prefix": "jftc-texts",
+      "counts": {
+        "councils": 15,
+        "meetings": 38,
+        "documents": 118,
+        "pdfs_target": 118,
+        "pdfs_fetched": 10,
+        "pdfs_archived": 10,
+        "pdf_coverage_pct": 8.5,
+        "pages": 7,
+        "subpages_fetched": 0,
+        "subpages_archived": 0,
+        "texts": 10,
+        "texts_archived": 10
+      },
+      "last_fetched_at": "2026-12-28T13:35:44.937Z",
+      "files": {
+        "catalog_dir": "data/jftc/catalog",
+        "catalog_years": [
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016"
+        ],
+        "councils_csv": "data/jftc/councils.csv",
+        "meetings_csv": "data/jftc/meetings.csv",
+        "documents_csv": "data/jftc/documents.csv",
+        "texts_csv": "data/jftc/texts.csv",
+        "files_manifest": "raw/jftc/files.csv",
+        "subpages_manifest": "raw/jftc/subpages.csv"
+      }
+    },
+    {
+      "agency_id": "soumu",
+      "name": "総務省",
+      "tier": "C",
+      "collection_mode": "manual",
+      "base_url": "https://www.soumu.go.jp",
+      "release_tag_prefix": "soumu-pdfs",
+      "html_release_tag_prefix": "soumu-html",
+      "text_release_tag_prefix": "soumu-texts",
+      "counts": {
+        "councils": 153,
+        "meetings": 6,
+        "documents": 9,
+        "pdfs_target": 0,
+        "pdfs_fetched": 10,
+        "pdfs_archived": 10,
+        "pdf_coverage_pct": 100.0,
+        "pages": 7,
+        "subpages_fetched": 0,
+        "subpages_archived": 0,
+        "texts": 10,
+        "texts_archived": 10
+      },
+      "last_fetched_at": "2026-12-28T13:36:40.221Z",
+      "files": {
+        "catalog_dir": "data/soumu/catalog",
+        "catalog_years": [
+          "2026",
+          "undated"
+        ],
+        "councils_csv": "data/soumu/councils.csv",
+        "meetings_csv": "data/soumu/meetings.csv",
+        "documents_csv": "data/soumu/documents.csv",
+        "texts_csv": "data/soumu/texts.csv",
+        "files_manifest": "raw/soumu/files.csv",
+        "subpages_manifest": "raw/soumu/subpages.csv"
       }
     }
   ]

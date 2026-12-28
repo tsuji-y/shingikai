@@ -417,6 +417,64 @@ class MultiAgencyConfigAndParsingTest(unittest.TestCase):
             self.assertIn(pdf_url, cmd_txt)
             self.assertIn("/shingikai/", cmd_txt)
 
+    def test_register_councils_preserves_existing_rows_on_rolling_index(self):
+        import json
+        repo_root = Path(__file__).resolve().parent.parent
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            cfg = json.loads((repo_root / "agencies.json").read_text(encoding="utf-8"))
+            (repo / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+            ag = agencies.get_agency("meti", repo=repo)
+
+            # 1 回目: 会議体 A が載った一覧 HTML を保存・登録
+            idx_path = ag.index_urls[0]
+            dst = ingest_pages.local_path(idx_path, ag.raw_pages_dir)
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(
+                '<html><body><ul><li><a href="/shingikai/sankou/kaigi_a/index.html">会議A</a></li></ul></body></html>',
+                encoding="utf-8",
+            )
+            c1 = ingest_pages.register_councils(ag, from_html=True)
+            self.assertEqual([r["link"] for r in c1], ["/shingikai/sankou/kaigi_a/index.html"])
+
+            # 2 回目: ローリング一覧から会議体 A が押し出され、会議体 B のみになった状態
+            dst.write_text(
+                '<html><body><ul><li><a href="/shingikai/sankou/kaigi_b/index.html">会議B</a></li></ul></body></html>',
+                encoding="utf-8",
+            )
+            c2 = ingest_pages.register_councils(ag, from_html=True)
+            links = {r["link"] for r in c2}
+            self.assertEqual(links, {"/shingikai/sankou/kaigi_a/index.html", "/shingikai/sankou/kaigi_b/index.html"})
+
+    def test_meti_leaf_meeting_pages_group_into_council_and_skip_excluded(self):
+        import json
+        repo_root = Path(__file__).resolve().parent.parent
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            cfg = json.loads((repo_root / "agencies.json").read_text(encoding="utf-8"))
+            (repo / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+            ag = agencies.get_agency("meti", repo=repo)
+
+            dst = ingest_pages.local_path(ag.index_urls[0], ag.raw_pages_dir)
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(
+                "<html><body><ul>"
+                '<li><a href="/shingikai/information/index.html">開催案内</a></li>'
+                '<li><a href="/shingikai/index_report.html">報告書一覧</a></li>'
+                '<li><a href="/shingikai/santeii/121.html">第121回 調達価格等算定委員会</a></li>'
+                '<li><a href="/shingikai/santeii/120.html">第120回 調達価格等算定委員会</a></li>'
+                '<li><a href="/shingikai/mono_info_service/ax_skill/20261225_report.html">AXスキル検討WG 中間整理</a></li>'
+                "</ul></body></html>",
+                encoding="utf-8",
+            )
+            councils = ingest_pages.register_councils(ag, from_html=True)
+            by_id = {r["council_id"]: r for r in councils}
+            self.assertEqual(set(by_id.keys()), {"santeii", "mono_info_service/ax_skill"})
+            self.assertEqual(by_id["santeii"]["name"], "調達価格等算定委員会")
+            self.assertEqual(by_id["santeii"]["link"], "/shingikai/santeii/index.html")
+            self.assertEqual(by_id["mono_info_service/ax_skill"]["name"], "AXスキル検討WG")
+            self.assertEqual(by_id["mono_info_service/ax_skill"]["link"], "/shingikai/mono_info_service/ax_skill/index.html")
+
 
 if __name__ == "__main__":
     unittest.main()

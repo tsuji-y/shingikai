@@ -118,7 +118,7 @@ python3 mod/backfill.py --agency mhlw --since-year 2024 --until-year 2026 --arch
 
 ### 日次更新（全 16 省庁 Matrix・配布資料 PDF 含む）
 
-`.github/workflows/update.yml` は `plan` → `update-agency`（省庁別 Matrix、全 16 省庁並列・`fail-fast: false`）→ `finalize`（単一 commit・横断集計・通知 Issue・失敗時 `exit 1`）の 3 ジョブ構成で動作し、全 16 省庁で議事録・議事要旨・名簿に加え配布資料 PDF と下位 HTML も収集し、月別 Release（`<agency>-pdfs-YYYY-MM` / `<agency>-html-YYYY-MM` / `<agency>-texts-YYYY-MM`）へ原本・テキストを保管する（`mod` のテキストは引き続き Git に保持）。
+`.github/workflows/update.yml` は `plan` → `update-agency`（省庁別 Matrix、全 16 省庁並列・`fail-fast: false`）→ `finalize`（単一 commit・横断集計・通知 Issue・失敗時 `exit 1`）の 3 ジョブ構成で動作し、全 16 省庁で議事録・議事要旨・名簿に加え配布資料 PDF と下位 HTML も収集し、月別 Release（`<agency>-pdfs-YYYY-MM` / `<agency>-html-YYYY-MM` / `<agency>-texts-YYYY-MM`）へ原本・テキストを `.tar.gz` バンドルで保管する（`mod` のテキストは引き続き Git に保持）。1 Release のアセット数が上限付近（950 件）に達すると自動的に次パート（`-p2`, `-p3` ...）へ切り替える。
 
 ```bash
 python3 mod/update.py --agency mod --dry-run                 # 防衛省の変更確認のみ（--agency 省略時は mod）
@@ -153,6 +153,10 @@ python3 mod/ingest_pages.py --agency meti meti_bundle.json --register-council --
 # 特定会議体だけ直接指定して登録する場合
 python3 mod/ingest_pages.py --agency meti meti_bundle.json --council-name "AI検討会" --council-link "/shingikai/sankou/ai_kaigi/" --build --archive
 ```
+
+#### ローカル Mac での Tier C 日次自動同期（実 Google Chrome + `launchd`）
+
+Tier C 4 省庁（`meti` / `mofa` / `jftc` / `soumu`）はクラウド IP および Python クライアントから遮断されるため、ローカル Mac の `launchd`（`com.tsujimurayuutakeshi.shingikai-tierc`、毎日 08:15 JST + `RunAtLoad`）から `scripts/run_tierc_daily.sh` → `mod/tierc_sync.py` → `mod/browser_capture.mjs`（専用プロファイルの実 Google Chrome、2.0〜2.5 秒間隔・直列、遮断検知時は回避せず中断）で直近更新を日次収集・Release 退避・自動 push する。`soumu` は headless で動作し、`meti` / `mofa` / `jftc` は headed（実ウィンドウ）で動作する。
 
 ## PDF の取得と本文の抽出
 

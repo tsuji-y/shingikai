@@ -335,7 +335,17 @@ def register_councils(
             if p.exists():
                 idx_pages.append((u, pages.load(u, ag.raw_pages_dir, base_url=ag.base_url)))
         if idx_pages:
-            updated = agencies.extract_councils_generic(ag, idx_pages, existing=updated, now_iso=now_iso)
+            extracted = agencies.extract_councils_generic(ag, idx_pages, existing=updated, now_iso=now_iso)
+            # 直近更新一覧（ローリング型）から押し出された既存会議体も失わないよう追記マージする
+            seen_links = {r.get("link", "") for r in extracted}
+            seen_ids = {r.get("council_id", "") for r in extracted}
+            merged = list(extracted)
+            for row in updated:
+                if row.get("link", "") not in seen_links and row.get("council_id", "") not in seen_ids:
+                    merged.append(row)
+                    seen_links.add(row.get("link", ""))
+                    seen_ids.add(row.get("council_id", ""))
+            updated = merged
 
     if council_link or council_name or council_id:
         link = council_link.strip()

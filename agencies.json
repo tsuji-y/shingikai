@@ -209,11 +209,18 @@
     "stage": "manual",
     "base_url": "https://www.meti.go.jp",
     "hosts": ["www.meti.go.jp"],
-    "index_urls": ["/shingikai/"],
+    "index_urls": ["/shingikai/index.html"],
     "page_prefixes": ["/shingikai/"],
     "allow_extensionless_pages": false,
     "max_depth": 2,
-    "rss_feeds": {}
+    "rss_feeds": {},
+    "excluded_urls": [
+      "/shingikai/information/index.html",
+      "/shingikai/index_report.html",
+      "/shingikai/index_links.html",
+      "/shingikai/index_2026.html",
+      "/shingikai/index_2025.html"
+    ]
   },
   "mofa": {
     "name": "外務省",
@@ -221,8 +228,8 @@
     "stage": "manual",
     "base_url": "https://www.mofa.go.jp",
     "hosts": ["www.mofa.go.jp"],
-    "index_urls": ["/mofaj/"],
-    "page_prefixes": ["/mofaj/"],
+    "index_urls": ["/mofaj/annai/shingikai/index.html"],
+    "page_prefixes": ["/mofaj/annai/shingikai/"],
     "allow_extensionless_pages": false,
     "max_depth": 2,
     "rss_feeds": {}
@@ -233,8 +240,16 @@
     "stage": "manual",
     "base_url": "https://www.jftc.go.jp",
     "hosts": ["www.jftc.go.jp"],
-    "index_urls": ["/houdou/", "/dk/"],
-    "page_prefixes": ["/houdou/", "/dk/"],
+    "index_urls": [
+      "/houdou/pressrelease/kenkyu/index.html",
+      "/cprc/reports/studygroups/index.html"
+    ],
+    "page_prefixes": [
+      "/houdou/pressrelease/",
+      "/cprc/reports/studygroups/",
+      "/cprc/conference/",
+      "/dk/"
+    ],
     "allow_extensionless_pages": false,
     "max_depth": 2,
     "rss_feeds": {}
@@ -245,7 +260,10 @@
     "stage": "manual",
     "base_url": "https://www.soumu.go.jp",
     "hosts": ["www.soumu.go.jp"],
-    "index_urls": ["/main_sosiki/kenkyu/"],
+    "index_urls": [
+      "/menu_sosiki/singi/index.html",
+      "/menu_sosiki/kenkyu/kenkyu.html"
+    ],
     "page_prefixes": ["/main_sosiki/"],
     "allow_extensionless_pages": false,
     "max_depth": 2,

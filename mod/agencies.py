@@ -218,6 +218,8 @@ def extract_councils_generic(agency: AgencyConfig, index_pages: list[tuple[str, 
     by_link = {r["link"]: r for r in existing}
     by_id = {r["council_id"]: r for r in existing}
     index_set = {normalize_path(u) for u in agency.index_urls}
+    excluded_set = set(agency.excluded_urls) | {normalize_path(u) for u in agency.excluded_urls if u.startswith("/")}
+    meti_leaf_re = re.compile(r"^(/shingikai/.+)/(?:\d+|20\d{6}_[^/]+)\.html$")
 
     rows: list[dict[str, str]] = []
     seen_links: set[str] = set()
@@ -276,7 +278,9 @@ def extract_councils_generic(agency: AgencyConfig, index_pages: list[tuple[str, 
                 if ext in _NON_HTML_EXT or sp.query:
                     continue
                 norm_path = normalize_path(sp.path)
-                if sp.netloc == agency.primary_host and norm_path in index_set:
+                if sp.netloc == agency.primary_host and (norm_path in index_set or norm_path in excluded_set):
+                    continue
+                if ln.url in excluded_set:
                     continue
 
                 if sp.netloc == agency.primary_host:
@@ -298,8 +302,16 @@ def extract_councils_generic(agency: AgencyConfig, index_pages: list[tuple[str, 
                 else:
                     continue
 
+                link_name = ln.text
+                if agency.agency_id == "meti":
+                    m_leaf = meti_leaf_re.match(link)
+                    if m_leaf:
+                        link = f"{m_leaf.group(1)}/index.html"
+                        link_name = re.sub(r"^第[0-9０-９]+回[\s　]+", "", link_name).strip()
+                        link_name = re.sub(r"[\s　]+(?:中間整理|中間報告|報告書|とりまとめ)$", "", link_name).strip()
+
                 before_n = len(rows)
-                register(ln.text, link, section)
+                register(link_name, link, section)
                 if len(rows) > before_n:
                     added_on_page += 1
 

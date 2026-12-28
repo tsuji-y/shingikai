@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>総務省｜独立行政法人制度等｜独立行政法人評価ポータルサイト</title>
+
+<meta property="og:type" content="government" />
+<meta property="og:title" content="総務省｜独立行政法人制度等｜独立行政法人評価ポータルサイト" />
+<meta property="og:image" content="https://www.soumu.go.jp/main_content/000372150.jpg" />
+<meta property="og:url" content="https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/portal/index.html" />
+<meta property="og:site_name" content="総務省" />
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@MIC_JAPAN" />
+<meta name="twitter:image" content="https://www.soumu.go.jp/main_content/000374046.jpg" />
+
+<link href="/main_content/new2_base.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/main_content/print.css" rel="stylesheet" type="text/css" media="print" />
+<script type="text/javascript" src="/main_content/jquery.js"></script>
+
+<link rel="stylesheet" type="text/css" media="screen and (min-width:769px)" href="/main_content/top.css" />
+<link rel="stylesheet" type="text/css" media="screen and (max-width:768px)" href="/main_content/s_top.css" />
+
+<!-- Easy Web Browsing Cloud -->
+<script type="text/javascript" id="pt_loader" src="/main_content/ewbc.min.js" async defer></script>
+
+<script type="text/javascript" src="/main_content/search.js"></script>
+<script type="text/javascript" src="/main_content/search104.js"></script>
+<script type="text/javascript" src="/main_content/mytop.js"></script>
+
+
+<script type="text/javascript">
+// 府省メニュー
+$(function () {
+var h_over_flg;
+$('#nav-husyo span').click(function() {
+h_over_flg = true;
+if ($(this).attr('class') == 'selected') {
+// メニュー非表示
+$(this).removeClass('selected');
+$(this).parent('h3').next('div').slideUp('fast');
+} else {
+// 表示しているメニューを閉じる
+$('#nav-husyo span').removeClass('selected');
+$('#nav-husyo div.f_menu').hide();
+$('#nav-husyo div.f_menu_last').hide();
+// メニュー表示
+$(this).addClass('selected');
+$(this).parent('h3').next('div').slideDown('fast');
+}
+});
+// マウスカーソルがメニュー上/メニュー外
+$('#nav-husyo span,#nav-husyo div').hover(function(){
+h_over_flg = true;
+}, function(){
+h_over_flg = false;
+});
+// メニュー領域外をクリックしたらメニューを閉じる
+$('body').click(function() {
+if (h_over_flg == false) {
+$('#nav-husyo span').removeClass('selected');
+$('#nav-husyo div.f_menu').hide();
+$('#nav-husyo div.f_menu_last').hide();
+}
+});
+// 閉じるボタンの処理
+$('#nav-husyo li.last-child').click(function() {
+// 表示しているメニューを閉じる
+$('#nav-husyo span').removeClass('selected');
+$('#nav-husyo div.f_menu').hide();
+$('#nav-husyo div.f_menu_last').hide();
+});
+});
+</script>
+<script type="text/javascript">
+main.addJS();
+window.onload = function() {
+mytop.init();
+}
+</script>
+<link href="/main_content/d_portal.css" rel="stylesheet" type="text/css" media="all" />
+<script type="text/javascript" src="/main_content/jquery.cookie.js"></script>
+<script type="text/javascript">
+function refresh() {
+window.location.reload();
+}
+$(function(){
+$('#cs').val($.cookie("HushoSounter"));
+$("#cs").change(function(){
+$.cookie("HushoSounter",$('#cs').attr('value')), {expires: 7 , path: "/" , domain: "soumu.go.jp"};
+refresh();
+});
+});
+$(window).load(function(){
+var tValue = 'ここに検索語句を入力';
+$('#gsc-i-id1').val(tValue);
+});
+</script>
+
+<!-- User Insight PCDF Code Start : soumu.go.jp -->
+<script type="text/javascript">
+<!--
+var _uic = _uic ||{}; var _uih = _uih ||{};_uih['id'] = 51333;
+_uih['lg_id'] = '';
+_uih['fb_id'] = '';
+_uih['tw_id'] = '';
+_uih['uigr_1'] = ''; _uih['uigr_2'] = ''; _uih['uigr_3'] = ''; _uih['uigr_4'] = ''; _uih['uigr_5'] = '';
+_uih['uigr_6'] = ''; _uih['uigr_7'] = ''; _uih['uigr_8'] = ''; _uih['uigr_9'] = ''; _uih['uigr_10'] = '';
+
+/* DO NOT ALTER BELOW THIS LINE */
+/* WITH FIRST PARTY COOKIE */
+(function() {
+var bi = document.createElement('scri'+'pt');bi.type = 'text/javascript'; bi.async = true;
+bi.src = ('https:' == document.location.protocol ? 'https://bs' : 'http://c') + '.nakanohito.jp/b3/bi.js';
+var s = document.getElementsByTagName('scri'+'pt')[0];s.parentNode.insertBefore(bi, s);
+})();
+//-->
+</script>
+<!-- User Insight PCDF Code End : soumu.go.jp -->
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+<script type="text/javascript">
+$(function() {
+var topBtn = $('.scrollTop');
+//ボタンを非表示にする
+topBtn.hide();
+//スクロールしてページトップから100に達したらボタンを表示
+$(window).scroll(function () {
+if ($(this).scrollTop() > 100) {
+topBtn.fadeIn();
+} else {
+topBtn.fadeOut();
+}
+});
+//スクロールしてトップへ戻る
+topBtn.click(function () {
+$('body,html').animate({
+scrollTop: 0
+}, 500);
+sourceButton.blur();
+return false;
+});
+});
+</script>
+<style type="text/css">
+#srchBox
+{
+margin-bottom:10px;
+background-color:#FFFFFF;
+color:#000000;
+text-align:right;
+}
+#srchBox *
+{
+margin:0;
+padding:0;
+}
+#srchBox a img
+{
+border:none;
+}
+#srchBox #srch
+{
+padding:10px 10px 0 10px;
+}
+#srchBox #srch #srchForm
+{
+white-space:nowrap;
+}
+#srchBox #srchInput
+{
+width:188px;
+margin-right:6px;
+vertical-align:bottom;
+}
+#srchBox #srchBtn
+{
+width:80px;
+}
+*html #srchBox #srchBtn
+{
+padding-top:2px;
+}
+*:first-child+html #srchBox #srchBtn
+{
+padding-top:2px;
+}
+#srchBox ul
+{
+margin-top:6px;
+text-align:left;
+}
+#srchBox li
+{
+list-style-type:none;
+display:inline;
+zoom:1;
+padding-right:10px;
+}
+#srchBox li input
+{
+zoom:1;
+margin-right:2px;
+_margin:-4px 0 -4px -4px;
+vertical-align:middle;
+border:0;
+}
+*:+html #srchBox li input
+{
+margin:-4px 0 -4px -4px;
+}
+#srchBox #srchLogo
+{
+margin:6px 6px 6px 0;
+text-align:right;
+}
+#srchBox #srchLogo a
+{
+color:#666666;
+text-decoration:none;
+font-size:85%;
+}
+#srchBox #srchLogo a:hover
+{
+text-decoration:underline;
+}
+#srchBox.watermark
+{
+padding-bottom: 6px;
+}
+#srchBox.watermark #srchInput
+{
+padding:1px 1px 2px 1px;
+border:1px solid #a5acb2;
+background: #fff url(https://s.yimg.jp/images/search/customsearch/yjlogo/yjlogo_type4.gif) center center no-repeat;
+}
+#srchBox.watermark #srchInput.nomark
+{
+background: #fff;
+}
+#srchBox.watermark #srchLogo
+{
+display: none;
+}
+</style>
+</head>
+<body class="sct portal bukyoku">
+<a name="pTop" id="pTop"></a>
+<noscript><div id="nsBelt"><div class="nsMsg">すべての機能をご利用いただくにはJavascriptを有効にして下さい。</div></div></noscript>
+<!-- ヘッダーここから -->
+<div id="blockSkip">
+<ul>
+<li><a href="#gnavi">メインナビゲーションへジャンプ</a></li>
+<li><a href="#contentsBody_id">メインコンテンツへジャンプ</a></li>
+<li><a href="#footer">フッターへジャンプ</a></li>
+</ul>
+</div>
+<noscript>
+<div class="jsOn">すべての機能をご利用いただくにはJavascriptを有効にしてください。</div>
+</noscript>
+<div id="header">
+<div id="logo"><a href="/index.html"><img src="/main_content/000269738.jpg" alt="総務省" /></a></div>
+<div id="slicknav_wrp"></div>
+<div id="hMenu">
+<ul class="headerMenu">
+<li><a href="/form/common/opinions.html">ご意見・ご提案</a></li>
+<li><a href="/english/index.html"><span xml:lang="en" lang="en">ENGLISH(TOP)</span></a></li>
+<li style="color: white;"><span xml:lang="en" lang="en">MIC ICT Policy</span> (<ul><li> <a href="/main_sosiki/joho_tsusin/eng/"><span xml:lang="en" lang="en">English</span></a>/</li><li> <a href="/main_sosiki/joho_tsusin/fr/"><span xml:lang="fr" lang="fr">Fran&ccedil;ais</span></a>/</li><li> <a href="/main_sosiki/joho_tsusin/esp/"><span xml:lang="es" lang="es">Espa&ntilde;ol</span></a>/</li><li> <a href="/main_sosiki/joho_tsusin/rus/"><span xml:lang="ru" lang="ru">&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</span></a>/</li><li> <a href="/main_sosiki/joho_tsusin/chs/"><span xml:lang="zh" lang="zh">&#20013;&#25991;</span></a>/</li><li> <a href="/main_sosiki/joho_tsusin/ar/"><span xml:lang="ar" lang="ar">&#1593;&#1585;&#1576;&#1610;</span></a></li></ul>)</li>
+</ul>
+</div>
+
+<div id="hItem">
+<div id="tool">
+<!-- Google Searchここから -->
+<div id="gcs-top">
+<form accept-charset="UTF-8" action="/schresult.html" id="cse-search-box" name="cse-search-box" method="get" role="search">
+<input id="cx" name="cx" type="hidden" value="017998645568075274792:lrqatnruwxq" />
+<input id="cof" name="cof" type="hidden" value="FORID:9" />
+<input id="ie" name="ie" type="hidden" value="Shift_JIS" />
+<input aria-label="総務省サイト内検索　検索用語句入力欄 （未入力で検索実行した場合、検索結果は表示されません。）" title="ここに検索を行いたい語句を入力してください" class="txtFld" id="searchbox" name="q" type="text" />
+<input alt="検索を実行" id="sa" name="sa" src="/main_content/000000050.gif" type="image" />
+</form>
+<script type="text/javascript" src="https://www.gstatic.com/prose/brand.js" targetId="searchbox"></script>
+</div>
+<!-- Google Searchここまで -->
+</div>
+</div>
+</div>
+
+<!-- ヘッダーここまで -->
+<div id="container">
+<a name="jumpToContents" id="jumpToContents" class="hidden"></a>
+<div id="contentsWrapper">
+<!-- コンテンツここから -->
+
+<div class="ph1_bg"><h1>独立行政法人評価ポータルサイト</h1></div>
+<br style="clear:both;" />
+<div id="gnavi">
+<ul class="dropmenu" id="normal">
+<li><a href="/main_sosiki/gyoukan/kanri/portal/index.html"><img alt="トップページ" src="/main_content/000996509.png" /></a></li>
+<li><a href="/main_sosiki/hyouka/dokuritu_n/index.html"><img alt="独法評価制度" src="/main_content/000996510.png" /></a>
+<ul>
+<li><a href="/main_sosiki/hyouka/dokuritu_n/index.html">独立行政法人評価制度</a></li>
+<li><a href="/main_sosiki/hyouka/dokuritu_n/houreitou.html">法令・方針等</a></li>
+<li><a href="/main_sosiki/hyouka/dokuritu_n/hyoukaiinkai.html">過去の資料<br />
+政策評価・独立行政法人評価委員会</a></li>
+</ul>
+</li>
+<li><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html"><img alt="業務実績評価等" src="/main_content/000996511.png" /></a></li>
+<li><a href="/main_sosiki/singi/dokuritugyousei/index.html"><img alt="独立行政法人評価制度委員会" src="/main_content/000996514.png" /></a>
+<ul>
+<li><a href="/main_sosiki/singi/dokuritugyousei/index.html">概要</a></li>
+<li><a href="/main_sosiki/singi/dokuritugyousei/iinmeibo.html">委員名簿</a></li>
+<li><a href="/main_sosiki/singi/dokuritugyousei/kaigi_kaisai.html">開催状況</a></li>
+<li><a href="/main_sosiki/singi/dokuritu/02gyokan01_04000291.html">府省・法人横断的な業務運営の改善に資する取組事例</a></li>
+<li><a href="/main_sosiki/singi/dokuritu/02gyokan01_04000280.html">独立行政法人シンポジウム</a></li>
+<li><a href="/main_sosiki/singi/dokuritugyousei/kinou_yakuwari.html">機能・役割</a></li>
+<li><a href="/main_sosiki/singi/dokuritugyousei/kankeihourei.html">関係法令等</a></li>
+<li><a href="/main_sosiki/gyoukan/kanri/satei2_01.html#kaikeikijun">会計基準等</a></li>
+<li><a href="/main_sosiki/hyouka/dokuritu_n/houreitou.html">委員会決定等</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+<!-- パンくずリスト -->
+<div class="bread">
+<a href="/index.html">総務省トップ</a> &gt;
+<a href="/menu_seisaku/index.html">政策</a> &gt;
+<a href="/menu_seisaku/gyokaku/index.html">国の行政制度・運営</a> &gt;
+<a href="/main_sosiki/gyoukan/kanri/satei2.html">独立行政法人制度等</a> &gt;
+独立行政法人評価ポータルサイト
+</div>
+<div class="contentsBody" id="contentsBody_id">
+
+
+<div class="left-side">
+<div class="sp_news">
+<h2 style="border-bottom-color: #ABABAB">新着情報</h2>
+<div class="sp_news_title">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <dl class="idxLst">
+<dt>2026年12月25日</dt>
+<dd><a href="/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html">第77回独立行政法人評価制度委員会評価部会　議事概要</a></dd>
+<dt>2026年12月25日</dt>
+<dd><a href="/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html">第59回独立行政法人評価制度委員会　議事概要</a></dd>
+<dt>2026年12月1日</dt>
+<dd><a href="/main_sosiki/singi/dokuritugyousei/02gyokan01_04000549.html">第76回独立行政法人評価制度委員会評価部会　議事録</a></dd>
+<dt>2026年11月17日</dt>
+<dd><a href="/main_sosiki/singi/dokuritugyousei/02gyokan01_04000548.html">【開催案内】第59回独立行政法人評価制度委員会・第77回評価部会</a></dd>
+<dt>2026年10月29日</dt>
+<dd><a href="/main_sosiki/singi/dokuritugyousei/02gyokan01_04000547.html">第76回独立行政法人評価制度委員会評価部会　議事概要</a></dd>
+</dl>
+</div>
+</div>
+</div><!-- left-side -->
+<div class="right-side">
+<div class="aly_tx_renew">
+<!-- コンテンツ -->
+<div class="bn_area">
+<div class="bn_hyou"><a href="/main_sosiki/singi/dokuritu/02gyokan01_04000291.html"><img alt="府省・法人横断的な業務運営の改善に資する取組事例" src="/main_content/000996515.png" /></a></div>
+<div class="bn_hyou"><a href="/main_sosiki/singi/dokuritu/02gyokan01_04000280.html"><img alt="独立行政法人シンポジウム" src="/main_content/000996516.png" /></a></div>
+</div>
+
+</div>
+</div><!-- right-side -->
+<div>
+<div class="aly_tx_renew">
+<div id="nav-husyo">
+<h2 style="border-bottom-color: #ABABAB">府省別・法人別リンク</h2>
+
+<p>○ロゴをクリックすると、府省・所管独法ごとの目標や評価等のリンクに移動します。</p>
+<div style="text-align: right;"><p class="mini_h"><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html"">各府省、独法の一覧はこちら　＞</a></p></div>
+
+<div>
+<!-- /////////////////////// BOX1 id1 内閣府 -->
+
+<div class="portalBox" id="pb1">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#01""><img alt="内閣府評価書" src="/main_content/000996517.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX8 id7 消費者庁 -->
+<div class="portalBox" id="pb2">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#02""><img alt="政策評価" src="/main_content/000996518.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX12 id9 総務省 -->
+<div class="portalBox" id="pb3">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#03""><img alt="政策評価" src="/main_content/000996519.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX15 id12 外務省 -->
+<div class="portalBox lastright" id="pb4">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#04""><img alt="政策評価" src="/main_content/000996520.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX16 id13 財務省 -->
+<div class="portalBox" id="pb5">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#05""><img alt="政策評価" src="/main_content/000996521.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX17 id14 文部科学省 -->
+<div class="portalBox" id="pb6">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#06""><img alt="政策評価" src="/main_content/000996522.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX18 id15 厚生労働省 -->
+<div class="portalBox" id="pb7">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#07""><img alt="政策評価" src="/main_content/000996523.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX19 id16 農林水産省 -->
+<div class="portalBox lastright" id="pb8">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#08""><img alt="政策評価" src="/main_content/000996524.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX20　id17 経済産業省 -->
+<div class="portalBox" id="pb9">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#09""><img alt="政策評価" src="/main_content/000996525.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX21 id18 国土交通省 -->
+<div class="portalBox" id="pb10">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#10""><img alt="政策評価" src="/main_content/000996526.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX22 id19 環境省 -->
+<div class="portalBox" id="pb11">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#11""><img alt="政策評価" src="/main_content/000996527.png" /></a></span></h3>
+</div>
+<!-- /////////////////////// BOX24 id21 防衛省 -->
+<div class="portalBox" id="pb12">
+<h3><span><a href="/main_sosiki/gyoukan/kanri/portal/dp_hyouka_ichiran.html#12""><img alt="政策評価" src="/main_content/000996528.png" /></a></span></h3>
+</div>
+
+</div>
+
+</div>
+</div>
+</div>
+<div id="stop" class="scrollTop">
+<a href="#pTop">▲<br />ページの先頭<br />に戻る</a>
+</div>
+</div>
+</div>
+<!-- コンテンツここまで -->
+<!-- フッターここから -->
+<a id="jumpToFooter" name="jumpToFooter"></a>
+
+<div id="footer">
+<div class="footer_link">
+<ul>
+<li><a href="/menu_kyotsuu/sitemap.html">サイトマップ</a></li>
+<li><a href="/menu_kyotsuu/policy/policy.html">プライバシーポリシー</a></li>
+<li><a href="/menu_kyotsuu/policy/tyosaku.html">当省ホームページについて</a></li>
+<li class="last"><a href="/menu_kyotsuu/policy/shuwa-link.html">電話リレーサービス（手話リンク）のご利用について</a></li>
+</ul>
+</div>
+<div class="copyright">
+<p>法人番号2000012020001　〒100-8926　東京都千代田区霞が関2－1－2　中央合同庁舎第2号館　電話03-5253-5111（代表）【<a href="/menu_sosiki/annai/map-1.html">所在地図</a>】</p>
+<div class="copy" xml:lang="en" lang="en">&copy; 2009 Ministry of Internal Affairs and Communications All Rights Reserved.</div>
+</div>
+</div>
+<!-- フッターここまで -->
+</div>
+<script type="text/javascript">
+$(window).load(function(){
+var tValue = 'ここに検索語句を入力';
+$('#gsc-i-id1').val(tValue);
+});
+</script>
+<script type="text/javascript">
+$(function() {
+var nav = $('.dropmenu');
+$('li', nav)
+.on('mouseover focusin', function() {
+$('ul', this).stop().slideDown('fast');
+})
+.on('mouseout focusout', function() {
+$('ul', this).stop().slideUp('fast');
+});
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+const menuItems = document.querySelectorAll('.has-submenu');
+let openMenu = null;
+
+// サブメニューを閉じる関数
+function closeSubmenu(menuItem) {
+const button = menuItem.querySelector('.submenu-trigger');
+const submenu = menuItem.querySelector('.submenu');
+button.setAttribute('aria-expanded', 'false');
+menuItem.classList.remove('is-open');
+submenu.style.display = 'none';
+}
+
+// 開いているメニューを閉じる
+function closeOpenMenu() {
+if (openMenu) {
+closeSubmenu(openMenu);
+openMenu = null;
+}
+}
+
+menuItems.forEach(menuItem => {
+const button = menuItem.querySelector('.submenu-trigger');
+const submenu = menuItem.querySelector('.submenu');
+const submenuLinks = submenu.querySelectorAll('a');
+
+// ボタンクリックのハンドリング
+button.addEventListener('click', (event) => {
+event.stopPropagation();
+const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+// 他の開いているメニューを閉じる
+if (openMenu && openMenu !== menuItem) {
+closeSubmenu(openMenu);
+}
+
+if (!isExpanded) {
+button.setAttribute('aria-expanded', 'true');
+menuItem.classList.add('is-open');
+submenu.style.display = 'block';
+openMenu = menuItem;
+// 最初のリンクにフォーカスを移動
+submenuLinks[0].focus();
+} else {
+closeSubmenu(menuItem);
+openMenu = null;
+}
+});
+
+// キーボードナビゲーション
+button.addEventListener('keydown', (event) => {
+const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+switch (event.key) {
+case 'ArrowDown':
+if (isExpanded) {
+event.preventDefault();
+submenuLinks[0].focus();
+}
+break;
+case 'Escape':
+if (isExpanded) {
+event.preventDefault();
+closeSubmenu(menuItem);
+button.focus();
+}
+break;
+}
+});
+
+// サブメニューリンクのキーボードナビゲーション
+submenuLinks.forEach((link, index) => {
+link.addEventListener('keydown', (event) => {
+switch (event.key) {
+case 'ArrowUp':
+event.preventDefault();
+if (index === 0) {
+button.focus();
+} else {
+submenuLinks[index - 1].focus();
+}
+break;
+case 'ArrowDown':
+event.preventDefault();
+if (index < submenuLinks.length - 1) {
+submenuLinks[index + 1].focus();
+}
+break;
+case 'Escape':
+event.preventDefault();
+closeSubmenu(menuItem);
+button.focus();
+break;
+}
+});
+});
+});
+
+// メニュー外のクリックで閉じる
+document.addEventListener('click', () => {
+closeOpenMenu();
+});
+
+// Escキーでメニューを閉じる
+document.addEventListener('keydown', (event) => {
+if (event.key === 'Escape') {
+closeOpenMenu();
+}
+});
+});
+</script>
+</body>
+</html>
