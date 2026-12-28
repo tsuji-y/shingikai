@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T13:41:59+00:00",
+  "generated_at": "2026-12-28T14:05:29+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -43,15 +43,15 @@
   ],
   "totals": {
     "councils": 1839,
-    "meetings": 23979,
-    "documents": 208267,
-    "pdfs_target": 156917,
-    "pdfs_fetched": 150939,
-    "pdfs_archived": 150939,
-    "subpages_fetched": 34967,
-    "subpages_archived": 34967,
-    "texts": 185900,
-    "texts_archived": 185474,
+    "meetings": 23988,
+    "documents": 208315,
+    "pdfs_target": 156932,
+    "pdfs_fetched": 150944,
+    "pdfs_archived": 150944,
+    "subpages_fetched": 34972,
+    "subpages_archived": 34972,
+    "texts": 185910,
+    "texts_archived": 185484,
     "pdf_coverage_pct": 96.2
   },
   "agencies": [
@@ -886,19 +886,19 @@
       "text_release_tag_prefix": "mhlw-texts",
       "counts": {
         "councils": 330,
-        "meetings": 10522,
-        "documents": 91961,
-        "pdfs_target": 66561,
-        "pdfs_fetched": 66070,
-        "pdfs_archived": 66070,
-        "pdf_coverage_pct": 99.3,
+        "meetings": 10531,
+        "documents": 92009,
+        "pdfs_target": 66576,
+        "pdfs_fetched": 66075,
+        "pdfs_archived": 66075,
+        "pdf_coverage_pct": 99.2,
         "pages": 411,
-        "subpages_fetched": 19932,
-        "subpages_archived": 19932,
-        "texts": 85999,
-        "texts_archived": 85999
+        "subpages_fetched": 19937,
+        "subpages_archived": 19937,
+        "texts": 86009,
+        "texts_archived": 86009
       },
-      "last_fetched_at": "2026-12-23T02:50:17+00:00",
+      "last_fetched_at": "2026-12-28T14:03:37+00:00",
       "files": {
         "catalog_dir": "data/mhlw/catalog",
         "catalog_years": [
