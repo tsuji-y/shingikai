@@ -183,7 +183,7 @@ jobs:
           if [ "$DRY_RUN" != "true" ]; then
             CHUNK_ID="$(date -u +%Y%m%dT%H%M%SZ)-${{ github.run_id }}"
             if [ -f "raw/${AG}/files.csv" ]; then
-              python3 mod/archive_pdfs.py --agency "$AG" --monthly --cleanup-local
+              python3 mod/archive_pdfs.py --agency "$AG" --bundle --monthly --chunk-id "$CHUNK_ID" --cleanup-local
             fi
             if [ -f "raw/${AG}/subpages.csv" ]; then
               python3 mod/archive_pdfs.py --agency "$AG" --subpages --monthly --chunk-id "$CHUNK_ID" --cleanup-local

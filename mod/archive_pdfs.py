@@ -91,6 +91,7 @@ def needs_upload(row: dict[str, str], files_dir: Path = fetch_files.FILES_DIR) -
 
 
 UPLOAD_RETRY_BACKOFF = (10.0, 20.0, 40.0, 80.0)
+MAX_RELEASE_ASSETS = 950
 _CACHED_GH_TOKEN: str | None = None
 
 
@@ -308,6 +309,104 @@ def ensure_release(tag: str, repo_slug: str, title: str, notes: str, *, runner=s
     )
 
 
+def _get_release_asset_count(tag: str, repo_slug: str, *, runner=subprocess.run,
+                             retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+                             sleep_fn=time.sleep) -> int | None:
+    """Release の現在アセット数を返す。Release が存在しなければ None。"""
+    if _use_rest_api(runner):
+        get_url = f"https://api.github.com/repos/{repo_slug}/releases/tags/{quote(tag, safe='')}"
+        status, data = _rest_json("GET", get_url, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+        if status == 404:
+            return None
+        if status != 200:
+            raise RuntimeError(f"Release 確認失敗 ({tag}): HTTP {status} {data}")
+        rel_id = data["id"]
+        total = 0
+        page = 1
+        while True:
+            assets_url = f"https://api.github.com/repos/{repo_slug}/releases/{rel_id}/assets?per_page=100&page={page}"
+            a_status, a_data = _rest_json("GET", assets_url, retry_backoff=retry_backoff, sleep_fn=sleep_fn)
+            if a_status != 200:
+                raise RuntimeError(f"Release アセット一覧取得失敗 ({tag}): HTTP {a_status} {a_data}")
+            if not isinstance(a_data, list):
+                break
+            total += len(a_data)
+            if len(a_data) < 100:
+                break
+            page += 1
+        return total
+
+    check = runner(
+        ["gh", "release", "view", tag, "--repo", repo_slug, "--json", "assets"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        text=True,
+    )
+    if check.returncode != 0:
+        return None
+    raw = (getattr(check, "stdout", None) or "").strip()
+    if not raw:
+        return 0
+    try:
+        parsed = json.loads(raw)
+    except json.JSONDecodeError:
+        return 0
+    return len(parsed.get("assets") or [])
+
+
+def _ensure_release_with_capacity_count(
+    base_tag: str, repo_slug: str, title_fn, notes: str, *,
+    needed_assets: int = 1, max_assets: int = MAX_RELEASE_ASSETS,
+    max_parts: int = 20, runner=subprocess.run,
+    retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+    sleep_fn=time.sleep,
+) -> tuple[str, int]:
+    """アセット上限に収まる Release タグ（必要なら -p2, -p3 ...）を確保し、(tag, 現在件数) を返す。"""
+    for part in range(1, max_parts + 1):
+        cand = base_tag if part == 1 else f"{base_tag}-p{part}"
+        cnt = _get_release_asset_count(
+            cand, repo_slug, runner=runner, retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+        )
+        if cnt is None:
+            title = title_fn(cand)
+            if _use_rest_api(runner):
+                _rest_ensure_release(
+                    cand, repo_slug, title, notes,
+                    retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+                )
+            else:
+                _run_gh_with_retry(
+                    ["gh", "release", "create", cand, "--repo", repo_slug, "--title", title, "--notes", notes],
+                    runner=runner,
+                    retry_backoff=retry_backoff,
+                    sleep_fn=sleep_fn,
+                )
+            return cand, 0
+        if cnt + needed_assets <= max_assets:
+            return cand, cnt
+        print(
+            f"[archive] Release {cand} はアセット上限付近 ({cnt} 件) のため次パートへ切り替えます",
+            file=sys.stderr,
+            flush=True,
+        )
+    raise RuntimeError(f"Release {base_tag} の全 {max_parts} パートがアセット上限 ({max_assets}) に達しています")
+
+
+def ensure_release_with_capacity(
+    base_tag: str, repo_slug: str, title_fn, notes: str, *,
+    needed_assets: int = 1, max_assets: int = MAX_RELEASE_ASSETS,
+    max_parts: int = 20, runner=subprocess.run,
+    retry_backoff: tuple[float, ...] = UPLOAD_RETRY_BACKOFF,
+    sleep_fn=time.sleep,
+) -> str:
+    tag, _ = _ensure_release_with_capacity_count(
+        base_tag, repo_slug, title_fn, notes,
+        needed_assets=needed_assets, max_assets=max_assets, max_parts=max_parts,
+        runner=runner, retry_backoff=retry_backoff, sleep_fn=sleep_fn,
+    )
+    return tag
+
+
 def upload_incremental(*, manifest: Path = fetch_files.MANIFEST, files_dir: Path = fetch_files.FILES_DIR,
                        tag: str = "", agency_name: str = "防衛省", repo_slug: str = "",
                        dry_run: bool = False, cleanup_local: bool = False,
@@ -320,16 +419,21 @@ def upload_incremental(*, manifest: Path = fetch_files.MANIFEST, files_dir: Path
         return []
 
     year = datetime.now(timezone.utc).year
-    tag = tag or f"pdfs-{year}"
+    base_tag = tag or f"pdfs-{year}"
     repo_slug = repo_slug or detect_repo_slug()
     uploaded: list[tuple[str, str]] = []
+    notes = f"{agency_name}審議会等の取得済み PDF 原本アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。"
+    title_fn = lambda t: f"{agency_name} 審議会等 PDF ({t})"
 
+    active_tag = base_tag
+    active_count = 0
     if not dry_run:
-        ensure_release(
-            tag,
+        active_tag, active_count = _ensure_release_with_capacity_count(
+            base_tag,
             repo_slug,
-            title=f"{agency_name} 審議会等 PDF ({tag})",
-            notes=f"{agency_name}審議会等の取得済み PDF 原本アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+            title_fn,
+            notes,
+            needed_assets=1,
             runner=runner,
         )
 
@@ -339,15 +443,25 @@ def upload_incremental(*, manifest: Path = fetch_files.MANIFEST, files_dir: Path
             url = row["url"]
             src = fetch_files.local_path(url, files_dir)
             name = asset_name(url, row["sha256"])
-            dl_url = f"https://github.com/{repo_slug}/releases/download/{tag}/{name}"
+            if not dry_run and active_count + 1 > MAX_RELEASE_ASSETS:
+                active_tag, active_count = _ensure_release_with_capacity_count(
+                    base_tag,
+                    repo_slug,
+                    title_fn,
+                    notes,
+                    needed_assets=1,
+                    runner=runner,
+                )
+            dl_url = f"https://github.com/{repo_slug}/releases/download/{active_tag}/{name}"
             if not dry_run:
                 staged = tmp_dir / name
                 shutil.copy2(src, staged)
                 _run_gh_with_retry(
-                    ["gh", "release", "upload", tag, str(staged), "--repo", repo_slug, "--clobber"],
+                    ["gh", "release", "upload", active_tag, str(staged), "--repo", repo_slug, "--clobber"],
                     runner=runner,
                 )
                 staged.unlink(missing_ok=True)
+                active_count += 1
                 row["release_url"] = dl_url
                 if cleanup_local:
                     src.unlink(missing_ok=True)
@@ -408,11 +522,12 @@ def upload_baseline_bundle(*, manifest: Path = fetch_files.MANIFEST, files_dir: 
                 archived.append((row["url"], f"{dl_base}#{rel}"))
         return archived
 
-    ensure_release(
+    tag = ensure_release_with_capacity(
         tag,
         repo_slug,
-        title=f"{agency_name} 審議会等 PDF Baseline ({tag})",
-        notes=f"{agency_name}審議会等の PDF 原本一括アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        lambda t: f"{agency_name} 審議会等 PDF Baseline ({t})",
+        f"{agency_name}審議会等の PDF 原本一括アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        needed_assets=len(shards),
         runner=runner,
     )
     for idx, shard in enumerate(shards, 1):
@@ -480,11 +595,12 @@ def upload_subpages_bundle(*, manifest: Path, subpages_dir: Path,
                 archived.append((row["url"], f"{dl_base}#{rel}"))
         return archived
 
-    ensure_release(
+    tag = ensure_release_with_capacity(
         tag,
         repo_slug,
-        title=f"{agency_name} 審議会等 下位HTMLアーカイブ ({tag})",
-        notes=f"{agency_name}審議会等の下位 HTML 原本アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        lambda t: f"{agency_name} 審議会等 下位HTMLアーカイブ ({t})",
+        f"{agency_name}審議会等の下位 HTML 原本アーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        needed_assets=len(shards),
         runner=runner,
     )
     for idx, shard in enumerate(shards, 1):
@@ -555,11 +671,12 @@ def upload_texts_bundle(*, texts_csv: Path, text_dir: Path, repo: Path = REPO,
                 archived.append((row["url"], f"{dl_base}#{_arcname(src)}"))
         return archived
 
-    ensure_release(
+    tag = ensure_release_with_capacity(
         tag,
         repo_slug,
-        title=f"{agency_name} 審議会等 抽出テキストアーカイブ ({tag})",
-        notes=f"{agency_name}審議会等の PDF・下位 HTML 抽出テキストアーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        lambda t: f"{agency_name} 審議会等 抽出テキストアーカイブ ({t})",
+        f"{agency_name}審議会等の PDF・下位 HTML 抽出テキストアーカイブ（出典：{agency_name}ウェブサイト、PDL1.0）。",
+        needed_assets=len(shards),
         runner=runner,
     )
     for idx, shard in enumerate(shards, 1):

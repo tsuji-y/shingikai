@@ -114,6 +114,81 @@ class ArchivePdfsTest(unittest.TestCase):
             rows = fetch_files.read_manifest(manifest)
             self.assertIn("#j/policy/agenda/meeting/rinri/pdf/a.pdf", rows[url]["release_url"])
 
+    def test_upload_baseline_bundle_rolls_over_when_release_at_capacity(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            files_dir = tmp / "files"
+            manifest = tmp / "files.csv"
+            url = "https://www.mhlw.go.jp/content/001784914.pdf"
+            p = fetch_files.local_path(url, files_dir)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(b"%PDF-1.4 hello")
+            fetch_files.write_manifest({url: {
+                "url": url, "status": "200", "content_type": "application/pdf",
+                "last_modified": "", "fetched_at": "", "bytes": "14", "sha256": "12345678abcd",
+                "note": "", "release_url": "",
+            }}, manifest)
+
+            cmds = []
+            full_json = json.dumps({"assets": [{"id": i} for i in range(1000)]})
+
+            def fake_runner(cmd, **kwargs):
+                cmds.append(cmd)
+                if cmd[:3] == ["gh", "release", "view"]:
+                    if cmd[3] == "mhlw-pdfs-2026-12":
+                        return subprocess.CompletedProcess(cmd, 0, stdout=full_json, stderr="")
+                    return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="not found")
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+            res = archive_pdfs.upload_baseline_bundle(
+                manifest=manifest, files_dir=files_dir, tag="mhlw-pdfs-2026-12",
+                agency_name="厚生労働省", repo_slug="tsuji-y/shingikai",
+                chunk_id="20261228T000000Z", runner=fake_runner,
+            )
+            self.assertEqual(len(res), 1)
+            self.assertTrue(any(c[:4] == ["gh", "release", "create", "mhlw-pdfs-2026-12-p2"] for c in cmds))
+            self.assertTrue(any(c[:4] == ["gh", "release", "upload", "mhlw-pdfs-2026-12-p2"] for c in cmds))
+            rows = fetch_files.read_manifest(manifest)
+            self.assertIn("/releases/download/mhlw-pdfs-2026-12-p2/", rows[url]["release_url"])
+
+    def test_upload_incremental_rolls_over_when_release_at_capacity(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            files_dir = tmp / "files"
+            manifest = tmp / "files.csv"
+            url = "https://www.mhlw.go.jp/content/001784914.pdf"
+            p = fetch_files.local_path(url, files_dir)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            body = b"%PDF-1.7 sample"
+            sha = hashlib.sha256(body).hexdigest()
+            p.write_bytes(body)
+            fetch_files.write_manifest({url: {
+                "url": url, "status": "200", "content_type": "application/pdf",
+                "last_modified": "", "fetched_at": "", "bytes": str(len(body)), "sha256": sha,
+                "note": "", "release_url": "",
+            }}, manifest)
+
+            cmds = []
+            full_json = json.dumps({"assets": [{"id": i} for i in range(1000)]})
+
+            def fake_runner(cmd, **kwargs):
+                cmds.append(cmd)
+                if cmd[:3] == ["gh", "release", "view"]:
+                    if cmd[3] == "mhlw-pdfs-2026-12":
+                        return subprocess.CompletedProcess(cmd, 0, stdout=full_json, stderr="")
+                    return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="not found")
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+            res = archive_pdfs.upload_incremental(
+                manifest=manifest, files_dir=files_dir, tag="mhlw-pdfs-2026-12",
+                agency_name="厚生労働省", repo_slug="tsuji-y/shingikai", runner=fake_runner,
+            )
+            self.assertEqual(len(res), 1)
+            self.assertTrue(any(c[:4] == ["gh", "release", "create", "mhlw-pdfs-2026-12-p2"] for c in cmds))
+            self.assertTrue(any(c[:4] == ["gh", "release", "upload", "mhlw-pdfs-2026-12-p2"] for c in cmds))
+            rows = fetch_files.read_manifest(manifest)
+            self.assertIn("/releases/download/mhlw-pdfs-2026-12-p2/", rows[url]["release_url"])
+
 
 class LLMValidationTest(unittest.TestCase):
     SOURCE = (
