@@ -41,7 +41,7 @@ cfa,こども家庭庁,shingikai/shakai_katei/tokubetsu-yoshi,こども家庭審
 digital,デジタル庁,mobility-subworking-group,その他の会議等,AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ,16,2023-12-25,2026-12-24,74,,https://www.digital.go.jp/councils/mobility-subworking-group
 env,環境省,03recycle/yoshi03-15,循環型社会部会,静脈産業の脱炭素型資源循環システム構築に係る小委員会,14,2023-07-28,2026-12-24,106,,https://www.env.go.jp/council/03recycle/yoshi03-15.html
 env,環境省,20ari-yatsu/yoshi20,その他の審議会,有明海・八代海等総合調査評価委員会,57,2003-02-07,2026-12-24,985,,https://www.env.go.jp/council/20ari-yatsu/yoshi20.html
-meti,経済産業省,santeii,経済産業省,調達価格等算定委員会,1,2026-12-24,2026-12-24,11,,https://www.meti.go.jp/shingikai/santeii/index.html
+meti,経済産業省,santeii,経済産業省,調達価格等算定委員会,2,2026-12-24,2026-12-24,19,,https://www.meti.go.jp/shingikai/santeii/index.html
 mext,文部科学省,chukyo/chukyo0,審議会,中央教育審議会,21,2019-01-25,2026-12-24,352,,https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/index.htm
 mhlw,厚生労働省,shingi-hosho_126704,社会保障審議会,人口部会,26,2001-08-07,2026-12-24,193,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126704.html
 mhlw,厚生労働省,shingi-hosho_126719,社会保障審議会,医療部会,174,2001-09-17,2026-12-24,2357,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126719.html
@@ -63,6 +63,10 @@ env,環境省,14animal/kangoshi_1-01_00001,動物愛護部会,愛玩動物看護
 env,環境省,o_info,環境省,審議会等開催情報,3,2026-12-21,2026-12-23,6,,https://www.env.go.jp/council/o_info.html
 maff,農林水産省,sizai,農林水産省,農業資材審議会,293,2001-03-21,2026-12-23,4538,,https://www.maff.go.jp/j/council/sizai/index.html
 maff,農林水産省,suitou_syuhou,統計部,水稲収穫量調査の新たな調査手法の導入等に係る検討会,2,2026-04-24,2026-12-23,11,,https://www.maff.go.jp/j/study/suitou_syuhou/index.html
+meti,経済産業省,enecho/shoene_shinene/sho_energy/three_phase_wg,経済産業省,総合資源エネルギー調査会 省エネルギー・新エネルギー分科会 省エネルギー小委員会 三相誘導電動機判断基準ワーキンググループ（第1回）,1,2026-12-23,2026-12-23,13,,https://www.meti.go.jp/shingikai/enecho/shoene_shinene/sho_energy/three_phase_wg/index.html
+meti,経済産業省,mono_info_service/robot_locomotion,経済産業省,ロボットの柔軟で安全なロコモーションに関する有識者検討会,1,2026-12-23,2026-12-23,9,,https://www.meti.go.jp/shingikai/mono_info_service/robot_locomotion/index.html
+meti,経済産業省,sankoshin/chiteki_zaisan/fusei_kyoso,経済産業省,産業構造審議会 知的財産分科会 不正競争防止小委員会,1,2026-12-23,2026-12-23,8,,https://www.meti.go.jp/shingikai/sankoshin/chiteki_zaisan/fusei_kyoso/index.html
+meti,経済産業省,sankoshin/hoan_shohi/ekika_sekiyu,経済産業省,産業構造審議会 保安・消費生活用製品安全分科会 液化石油ガス小委員会,1,2026-12-23,2026-12-23,10,,https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/ekika_sekiyu/index.html
 mhlw,厚生労働省,0000167071_450973_00001,医薬品等行政評価・監視委員会,医薬品等行政評価・監視委員会,28,2020-09-28,2026-12-23,472,,https://www.mhlw.go.jp/stf/shingi/0000167071_450973_00001.html
 mhlw,厚生労働省,shingi-chuo_128157,中央社会保険医療協議会,中央社会保険医療協議会薬価専門部会,97,2019-12-13,2026-12-23,645,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128157.html
 mhlw,厚生労働省,shingi-chuo_128159,中央社会保険医療協議会,中央社会保険医療協議会費用対効果評価専門部会,33,2021-04-21,2026-12-23,241,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128159.html
@@ -116,6 +120,7 @@ mof,財務省,customs_foreign_exchange/sub-of_customs,関税・外国為替等�
 cas,内閣官房,saisei_riyou,は,福島県内除去土壌等の県外最終処分の実現に向けた再生利用等推進会議,9,2024-12-20,2026-12-16,72,,https://www.cas.go.jp/jp/seisaku/saisei_riyou/index.html
 env,環境省,02policy/yoshi02-06,総合政策部会,環境研究・技術開発推進戦略専門委員会,26,2005-12-01,2026-12-16,256,,https://www.env.go.jp/council/02policy/yoshi02-06.html
 fsa,金融庁,ai_2026,研究会・有識者会議等（直近開催日が概ね１年以内のもの）,AI等の健全な利活用の推進に関する研究会,2,2026-11-24,2026-12-16,103,,https://www.fsa.go.jp/singi/ai_2026/index.html
+jftc,公正取引委員会,kenkyu/dokkinkon,公正取引委員会,独占禁止懇話会,35,2015-04-22,2026-12-16,35,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/dokkinkon/index.html
 mhlw,厚生労働省,shingi-idou_127786,医道審議会,医道分科会,70,2001-05-30,2026-12-16,81,,https://www.mhlw.go.jp/stf/shingi/shingi-idou_127786.html
 mhlw,厚生労働省,shingi-kousei_38060,厚生科学審議会,匿名感染症関連情報の第三者提供に関する小委員会,11,2024-05-30,2026-12-16,56,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_38060.html
 mlit,国土交通省,s102_mizushigen01,国土審議会,水資源開発分科会,29,2001-08-21,2026-12-16,450,水資源開発基本計画の決定・変更等について調査審議し、国土交通大臣に意見を述べる,https://www.mlit.go.jp/policy/shingikai/s102_mizushigen01.html
@@ -1476,7 +1481,6 @@ fsa,金融庁,singi_kigyou/top_gijiroku,審議会等,議事録・資料等,0,,,6
 fsa,金融庁,singi_kigyou/top_tousin,審議会等,答申・報告書等,0,,,3,,https://www.fsa.go.jp/singi/singi_kigyou/top_tousin.html
 fsa,金融庁,singi_kinyu/base,審議会等,金融審議会,0,,,1,,https://www.fsa.go.jp/singi/singi_kinyu/base.html
 jftc,公正取引委員会,kenkyu/dkkenkyukai,公正取引委員会,独占禁止法研究会,0,,,0,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/dkkenkyukai/index.html
-jftc,公正取引委員会,kenkyu/dokkinkon,公正取引委員会,独占禁止懇話会,0,,,0,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/dokkinkon/index.html
 jftc,公正取引委員会,kenkyu/fllaw,公正取引委員会,特定受託事業者に係る取引の適正化に関する検討会,0,,,0,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/fllaw/index.html
 jftc,公正取引委員会,kenkyu/green,公正取引委員会,グリーン社会の実現に向けた事業者等の活動に関するガイドライン検討会,0,,,0,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/green/index.html
 jftc,公正取引委員会,kenkyu/innovation,公正取引委員会,イノベーションと競争政策に関する検討会,0,,,0,,https://www.jftc.go.jp/houdou/pressrelease/kenkyu/innovation/index.html
@@ -1513,13 +1517,9 @@ maff,農林水産省,warp-petfood,農業資材審議会,飼料分科会・中央
 maff,農林水産省,warp-shokbutu_hogo,輸出・国際局,植物新品種の保護・活用に関する懇談会［外部リンク］,0,,,0,,https://warp.ndl.go.jp/info:ndljp/pid/10205286/www.maff.go.jp/j/study/shokbutu_hogo/index.html
 maff,農林水産省,warp-syunyu_kento,経営局,収入保険制度の検討等に関する有識者会議（外部リンク）,0,,,0,,https://warp.ndl.go.jp/info:ndljp/pid/10976932/www.maff.go.jp/j/study/syunyu_kento/syunyu_kento.html
 meti,経済産業省,enecho/denryoku_gas/jisedai_kiban/stable_power_supply_wg,経済産業省,総合資源エネルギー調査会 電力・ガス事業分科会 次世代電力・ガス事業基盤構築小委員会 電力安定供給ワーキンググループ（第9回）,0,,,0,,https://www.meti.go.jp/shingikai/enecho/denryoku_gas/jisedai_kiban/stable_power_supply_wg/index.html
-meti,経済産業省,enecho/shoene_shinene/sho_energy/three_phase_wg,経済産業省,総合資源エネルギー調査会 省エネルギー・新エネルギー分科会 省エネルギー小委員会 三相誘導電動機判断基準ワーキンググループ（第1回）,0,,,0,,https://www.meti.go.jp/shingikai/enecho/shoene_shinene/sho_energy/three_phase_wg/index.html
 meti,経済産業省,energy_environment/plastic_bottle,経済産業省,指定PETボトルの資源循環に関する検討会,0,,,0,,https://www.meti.go.jp/shingikai/energy_environment/plastic_bottle/index.html
 meti,経済産業省,mono_info_service/ai_data,経済産業省,AI・データの円滑な事業者間連携に向けたユースケースに関する検討会,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/ai_data/index.html
-meti,経済産業省,mono_info_service/robot_locomotion,経済産業省,ロボットの柔軟で安全なロコモーションに関する有識者検討会,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/robot_locomotion/index.html
 meti,経済産業省,mono_info_service/society_digital/ax_skill,経済産業省,AX時代におけるスキルのあり方検討ワーキンググループ,0,,,2,,https://www.meti.go.jp/shingikai/mono_info_service/society_digital/ax_skill/index.html
-meti,経済産業省,sankoshin/chiteki_zaisan/fusei_kyoso,経済産業省,産業構造審議会 知的財産分科会 不正競争防止小委員会,0,,,0,,https://www.meti.go.jp/shingikai/sankoshin/chiteki_zaisan/fusei_kyoso/index.html
-meti,経済産業省,sankoshin/hoan_shohi/ekika_sekiyu,経済産業省,産業構造審議会 保安・消費生活用製品安全分科会 液化石油ガス小委員会,0,,,0,,https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/ekika_sekiyu/index.html
 meti,経済産業省,sankoshin/sangyo_gijutsu/resource_circulation/solar_power_generation,経済産業省,産業構造審議会 イノベーション・環境分科会 資源循環経済小委員会 太陽光発電設備リサイクルワーキンググループ 中央環境審議会 循環型社会部会 太陽光発電設備リサイクル制度小委員会 合同会議,0,,,0,,https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/resource_circulation/solar_power_generation/index.html
 meti,経済産業省,sankoshin/tsusho_boeki/anzen_hosho,経済産業省,産業構造審議会 通商・貿易分科会 安全保障貿易管理小委員会,0,,,0,,https://www.meti.go.jp/shingikai/sankoshin/tsusho_boeki/anzen_hosho/index.html
 mext,文部科学省,chousa/kaihatu,有識者会議等,研究開発,0,,,0,,https://www.mext.go.jp/b_menu/shingi/chousa/kaihatu/index.htm

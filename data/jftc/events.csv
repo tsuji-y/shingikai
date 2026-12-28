@@ -155,3 +155,73 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-28T13:35:46+00:00,document_added,index,index#3@2016-09-20,www.jftc.go.jp/cprc/conference/index_files/160920bundle02.pdf,,議事要旨: 議事要旨(PDF:94KB),/cprc/reports/studygroups/index.html
 2026-12-28T13:35:46+00:00,document_added,index,index#4@2016-10-28,www.jftc.go.jp/cprc/conference/index_files/161028bundle01.pdf,,資料: 第4回検討会資料(PDF:85KB),/cprc/reports/studygroups/index.html
 2026-12-28T13:35:46+00:00,document_added,index,index#4@2016-10-28,www.jftc.go.jp/cprc/conference/index_files/161028bundle02.pdf,,議事要旨: 議事要旨(PDF:97KB),/cprc/reports/studygroups/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#200,kenkyu/dokkinkon#200,,2015-04-22,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#201,kenkyu/dokkinkon#201,,2015-06-24,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#202,kenkyu/dokkinkon#202,,2015-12-09,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#203,kenkyu/dokkinkon#203,,2016-04-20,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#204,kenkyu/dokkinkon#204,,2016-07-13,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#205,kenkyu/dokkinkon#205,,2017-01-18,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#206,kenkyu/dokkinkon#206,,2017-04-19,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#207,kenkyu/dokkinkon#207,,2017-07-05,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#208,kenkyu/dokkinkon#208,,2017-12-06,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#209,kenkyu/dokkinkon#209,,2018-04-25,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#210,kenkyu/dokkinkon#210,,2018-07-04,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#211,kenkyu/dokkinkon#211,,2018-12-21,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#212,kenkyu/dokkinkon#212,,2019-05-08,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#213,kenkyu/dokkinkon#213,,2019-07-12,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#214,kenkyu/dokkinkon#214,,2020-01-10,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#215,kenkyu/dokkinkon#215,,2020-07-22,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#216,kenkyu/dokkinkon#216,,2020-10-30,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#217,kenkyu/dokkinkon#217,,2021-03-01,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#218,kenkyu/dokkinkon#218,,2021-07-21,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#219,kenkyu/dokkinkon#219,,2021-10-18,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#220,kenkyu/dokkinkon#220,,2022-03-16,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#221,kenkyu/dokkinkon#221,,2022-07-25,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#222,kenkyu/dokkinkon#222,,2022-12-15,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#223,kenkyu/dokkinkon#223,,2023-04-11,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#224,kenkyu/dokkinkon#224,,2023-07-18,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#225,kenkyu/dokkinkon#225,,2023-11-28,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#226,kenkyu/dokkinkon#226,,2024-04-09,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#227,kenkyu/dokkinkon#227,,2024-07-16,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#228,kenkyu/dokkinkon#228,,2024-11-28,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#229,kenkyu/dokkinkon#229,,2025-04-08,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#230,kenkyu/dokkinkon#230,,2025-07-23,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#231,kenkyu/dokkinkon#231,,2025-12-24,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#232,kenkyu/dokkinkon#232,,2026-04-22,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#233,kenkyu/dokkinkon#233,,2026-07-29,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,meeting_added,kenkyu/dokkinkon,kenkyu/dokkinkon#234,kenkyu/dokkinkon#234,,2026-12-16,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#234,www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_234dokkinkon.sample.html,,議事要旨: (令和8年12月16日)第234回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#233,www.jftc.go.jp/houdou/pressrelease/2026/jul/260729_233dokkinkon.sample.html,,議事要旨: (令和8年7月29日)第233回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#232,www.jftc.go.jp/houdou/pressrelease/2026/apr/260422_gijigaiyo.html,,議事要旨: (令和8年4月22日)第232回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#231,www.jftc.go.jp/houdou/pressrelease/2025/dec/251224_dk.html,,議事要旨: (令和7年12月24日)第231回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#230,www.jftc.go.jp/houdou/pressrelease/2025/jul/250722_dk.html,,議事要旨: (令和7年7月23日)第230回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#229,www.jftc.go.jp/houdou/pressrelease/2025/apr/250408_229dokkinkon.html,,議事要旨: (令和7年4月8日)第229回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#228,www.jftc.go.jp/houdou/pressrelease/2024/nov/241128_228dokkinkon.html,,議事要旨: (令和6年11月28日)第228回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#227,www.jftc.go.jp/houdou/pressrelease/2024/jul/240716_227dokkinkon.html,,議事要旨: (令和6年7月16日)第227回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#226,www.jftc.go.jp/houdou/pressrelease/2024/apr/240409_226dokkinkon.html,,議事要旨: (令和6年4月9日)第226回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#225,www.jftc.go.jp/houdou/pressrelease/2023/nov/231128_225dokkinkon.html,,議事要旨: (令和5年11月28日)第225回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#224,www.jftc.go.jp/houdou/pressrelease/2023/jul/230718_kyokusou_224dokkinkon.html,,議事要旨: (令和5年7月18日)第224回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#223,www.jftc.go.jp/houdou/pressrelease/2023/apr/230411_kyokusou_223dokkinkon.html,,議事要旨: (令和5年4月11日)第223回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#222,www.jftc.go.jp/houdou/pressrelease/2022/dec/221215_kyokusou.html,,議事要旨: (令和4年12月15日)第222回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#221,www.jftc.go.jp/houdou/pressrelease/2022/jul/220725_kyokusou.html,,議事要旨: (令和4年7月25日)第221回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#220,www.jftc.go.jp/houdou/pressrelease/2022/mar/220316_kyokusou.html,,議事要旨: (令和4年3月16日)第220回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#219,www.jftc.go.jp/houdou/pressrelease/2021/oct/211018_kyokusou.html,,議事要旨: (令和3年10月18日)第219回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#218,www.jftc.go.jp/houdou/pressrelease/2021/jul/210721_kyokusou.html,,議事要旨: (令和3年7月21日)第218回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#217,www.jftc.go.jp/houdou/pressrelease/2021/mar/210301_kyokusou.html,,議事要旨: (令和3年3月1日)第217回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#216,www.jftc.go.jp/houdou/pressrelease/2020/oct/201030_kyokusou.html,,議事要旨: (令和2年10月30日)第216回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#215,www.jftc.go.jp/houdou/pressrelease/2020/jul/200722_kyokusou.html,,議事要旨: (令和2年7月22日)第215回 独占禁止懇話会の議事概要の公表について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#214,www.jftc.go.jp/houdou/pressrelease/2020/jan/200110.html,,議事要旨: (令和2年1月10日)独占禁止懇話会第214回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#213,www.jftc.go.jp/houdou/pressrelease/2019/jul/190712_1.html,,議事要旨: (令和元年7月12日)独占禁止懇話会第213回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#212,www.jftc.go.jp/houdou/pressrelease/2019/may/190508_3.html,,議事要旨: (令和元年5月8日)独占禁止懇話会第212回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#211,www.jftc.go.jp/houdou/pressrelease/h30/dec/181221_1.html,,議事要旨: (平成30年12月21日)独占禁止懇話会第211回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#210,www.jftc.go.jp/houdou/pressrelease/h30/jul/180704.html,,議事要旨: (平成30年7月4日)独占禁止懇話会第210回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#209,www.jftc.go.jp/houdou/pressrelease/h30/apr/180425.html,,議事要旨: (平成30年4月25日)独占禁止懇話会第209回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#204,www.jftc.go.jp/houdou/pressrelease/h28/jul/1607013_2.html,,議事要旨: (平成28年7月13日)独占禁止懇話会第204回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#203,www.jftc.go.jp/houdou/pressrelease/h28/apr/160420_1.html,,議事要旨: (平成28年4月20日)独占禁止懇話会第203回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#202,www.jftc.go.jp/houdou/pressrelease/h27/dec/151209_1.html,,議事要旨: (平成27年12月9日)独占禁止懇話会第202回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#201,www.jftc.go.jp/houdou/pressrelease/h27/jun/150624.html,,議事要旨: (平成27年6月24日)独占禁止懇話会第201回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#200,www.jftc.go.jp/houdou/pressrelease/h27/apr/150422.html,,議事要旨: (平成27年4月22日)独占禁止懇話会第200回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#208,www.jftc.go.jp/houdou/pressrelease/h29/dec/171206.html,,議事要旨: (平成29年12月6日)独占禁止懇話会第208回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#205,www.jftc.go.jp/houdou/pressrelease/h29/jan/170118_2.html,,議事要旨: (平成29年1月18日)独占禁止懇話会第205回会合議事概要,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#207,www.jftc.go.jp/houdou/pressrelease/h29/jul/170705.html,,議事要旨: (平成29年7月5日)独占禁止懇話会第207回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
+2026-12-28T23:18:50+00:00,document_added,kenkyu/dokkinkon,kenkyu/dokkinkon#206,www.jftc.go.jp/houdou/pressrelease/h29/apr/170419_3.html,,議事要旨: (平成29年4月19日)独占禁止懇話会第206回会合議事概要について,/houdou/pressrelease/kenkyu/dokkinkon/index.html
