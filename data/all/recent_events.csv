@@ -1,4 +1,5 @@
 detected_at,agency_id,event_type,council_id,meeting_id,target_key,before,after,source
+2026-12-28T02:13:56+00:00,cfa,document_added,shingikai/hinkon_hitorioya,shingikai/hinkon_hitorioya#5,www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/db5ea08f-7b18-4994-8167-e278b957d567/7ca5a600/20261225_councils_shingikai_hinkon_hitorioya_db5ea08f_07.pdf,,議事録: 議事録（PDF／432KB）,/councils/shingikai/hinkon_hitorioya/db5ea08f
 2026-12-27T01:39:11+00:00,fsa,council_added,shikin_junkan,,shikin_junkan,,地域の資金循環検討会,/singi/
 2026-12-27T01:39:11+00:00,fsa,meeting_added,shikin_junkan,shikin_junkan#1,shikin_junkan#1,,第1回 令和8年8月25日開催 2026-08-25,/singi/shikin_junkan/index.html
 2026-12-27T01:39:11+00:00,fsa,meeting_added,shikin_junkan,shikin_junkan#2,shikin_junkan#2,,第2回 令和8年12月9日開催 2026-12-09,/singi/shikin_junkan/index.html
@@ -998,4 +999,3 @@ detected_at,agency_id,event_type,council_id,meeting_id,target_key,before,after,s
 2026-12-25T02:39:10+00:00,cas,document_added,katsuryoku_kojyo,katsuryoku_kojyo/賃上げに向けた中小企業等の活力向上に関するワーキンググループ#5,www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/shiryo4_5.pdf,,資料: ビルメンテナンス業における価格転嫁・取引適正化の推進（PDF／728KB）,https://www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/gijishidai.html
 2026-12-25T02:39:10+00:00,cas,document_added,katsuryoku_kojyo,katsuryoku_kojyo/賃上げに向けた中小企業等の活力向上に関するワーキンググループ#5,www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/shiryo4_6.pdf,,資料: 農林水産省における価格転嫁・取引適正化に向けた取組（PDF／937KB）,https://www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/gijishidai.html
 2026-12-25T02:39:10+00:00,cas,document_added,katsuryoku_kojyo,katsuryoku_kojyo/賃上げに向けた中小企業等の活力向上に関するワーキンググループ#5,www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/shiryo4_7.pdf,,資料: 環境省における価格転嫁・取引適正化に向けた取組（PDF／896KB）,https://www.cas.go.jp/jp/seisakukaigi/katsuryoku_kojyo/payrise/dai5/gijishidai.html
-2026-12-25T02:39:10+00:00,cas,meeting_added,kankorikkoku/kaisai,kankorikkoku/kaisai#29,kankorikkoku/kaisai#29,,第２９回 / （持ち回り） 2026-12-25,/jp/seisakukaigi/kankorikkoku/kaisai.html
