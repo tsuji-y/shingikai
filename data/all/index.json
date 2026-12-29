@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T23:21:16+00:00",
+  "generated_at": "2026-12-29T04:41:15+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -43,16 +43,16 @@
   ],
   "totals": {
     "councils": 1839,
-    "meetings": 24028,
-    "documents": 208398,
-    "pdfs_target": 156955,
-    "pdfs_fetched": 150994,
-    "pdfs_archived": 150994,
-    "subpages_fetched": 34972,
-    "subpages_archived": 34972,
-    "texts": 185960,
-    "texts_archived": 185534,
-    "pdf_coverage_pct": 96.2
+    "meetings": 24236,
+    "documents": 209409,
+    "pdfs_target": 157565,
+    "pdfs_fetched": 151203,
+    "pdfs_archived": 151203,
+    "subpages_fetched": 35092,
+    "subpages_archived": 35092,
+    "texts": 186289,
+    "texts_archived": 185861,
+    "pdf_coverage_pct": 96.0
   },
   "agencies": [
     {
@@ -66,19 +66,19 @@
       "text_release_tag_prefix": "mod-texts",
       "counts": {
         "councils": 67,
-        "meetings": 936,
-        "documents": 2058,
-        "pdfs_target": 427,
-        "pdfs_fetched": 426,
-        "pdfs_archived": 426,
+        "meetings": 937,
+        "documents": 2060,
+        "pdfs_target": 429,
+        "pdfs_fetched": 428,
+        "pdfs_archived": 428,
         "pdf_coverage_pct": 99.8,
         "pages": 124,
         "subpages_fetched": 0,
         "subpages_archived": 0,
-        "texts": 426,
+        "texts": 428,
         "texts_archived": 0
       },
-      "last_fetched_at": "2026-12-26T02:28:52+00:00",
+      "last_fetched_at": "2026-12-29T04:19:54+00:00",
       "files": {
         "catalog_dir": "data/mod/catalog",
         "catalog_years": [
@@ -142,7 +142,7 @@
         "texts": 2980,
         "texts_archived": 2980
       },
-      "last_fetched_at": "2026-12-28T02:40:54+00:00",
+      "last_fetched_at": "2026-12-29T04:40:19+00:00",
       "files": {
         "catalog_dir": "data/digital/catalog",
         "catalog_years": [
@@ -222,19 +222,19 @@
       "text_release_tag_prefix": "cas-texts",
       "counts": {
         "councils": 291,
-        "meetings": 3506,
-        "documents": 25566,
-        "pdfs_target": 20677,
-        "pdfs_fetched": 17091,
-        "pdfs_archived": 17091,
-        "pdf_coverage_pct": 82.7,
-        "pages": 725,
-        "subpages_fetched": 2278,
-        "subpages_archived": 2278,
-        "texts": 19368,
-        "texts_archived": 19368
+        "meetings": 3507,
+        "documents": 25652,
+        "pdfs_target": 20762,
+        "pdfs_fetched": 17141,
+        "pdfs_archived": 17141,
+        "pdf_coverage_pct": 82.6,
+        "pages": 731,
+        "subpages_fetched": 2308,
+        "subpages_archived": 2308,
+        "texts": 19448,
+        "texts_archived": 19448
       },
-      "last_fetched_at": "2026-12-26T02:41:28+00:00",
+      "last_fetched_at": "2026-12-29T04:31:42+00:00",
       "files": {
         "catalog_dir": "data/cas/catalog",
         "catalog_years": [
@@ -296,7 +296,7 @@
         "texts": 4291,
         "texts_archived": 4291
       },
-      "last_fetched_at": "2026-12-26T02:25:39+00:00",
+      "last_fetched_at": "2026-12-29T04:15:45+00:00",
       "files": {
         "catalog_dir": "data/cao/catalog",
         "catalog_years": [
@@ -339,19 +339,19 @@
       "text_release_tag_prefix": "maff-texts",
       "counts": {
         "councils": 55,
-        "meetings": 1222,
-        "documents": 12334,
-        "pdfs_target": 9428,
-        "pdfs_fetched": 9417,
-        "pdfs_archived": 9417,
-        "pdf_coverage_pct": 99.9,
+        "meetings": 1223,
+        "documents": 12335,
+        "pdfs_target": 9429,
+        "pdfs_fetched": 9432,
+        "pdfs_archived": 9432,
+        "pdf_coverage_pct": 100.0,
         "pages": 302,
         "subpages_fetched": 657,
         "subpages_archived": 657,
-        "texts": 10074,
-        "texts_archived": 10074
+        "texts": 10089,
+        "texts_archived": 10089
       },
-      "last_fetched_at": "2026-12-26T02:38:22+00:00",
+      "last_fetched_at": "2026-12-29T04:27:43+00:00",
       "files": {
         "catalog_dir": "data/maff/catalog",
         "catalog_years": [
@@ -511,22 +511,23 @@
       "text_release_tag_prefix": "env-texts",
       "counts": {
         "councils": 140,
-        "meetings": 2651,
-        "documents": 24618,
-        "pdfs_target": 19848,
-        "pdfs_fetched": 19749,
-        "pdfs_archived": 19749,
-        "pdf_coverage_pct": 99.5,
-        "pages": 144,
-        "subpages_fetched": 4450,
-        "subpages_archived": 4450,
-        "texts": 24199,
-        "texts_archived": 24199
+        "meetings": 2851,
+        "documents": 25127,
+        "pdfs_target": 19969,
+        "pdfs_fetched": 19792,
+        "pdfs_archived": 19792,
+        "pdf_coverage_pct": 99.1,
+        "pages": 146,
+        "subpages_fetched": 4480,
+        "subpages_archived": 4480,
+        "texts": 24272,
+        "texts_archived": 24272
       },
-      "last_fetched_at": "2026-12-25T02:45:18+00:00",
+      "last_fetched_at": "2026-12-29T04:24:25+00:00",
       "files": {
         "catalog_dir": "data/env/catalog",
         "catalog_years": [
+          "2027",
           "2026",
           "2025",
           "2024",
@@ -734,19 +735,19 @@
       "text_release_tag_prefix": "mlit-texts",
       "counts": {
         "councils": 294,
-        "meetings": 1648,
-        "documents": 19963,
-        "pdfs_target": 16489,
-        "pdfs_fetched": 14856,
-        "pdfs_archived": 14856,
-        "pdf_coverage_pct": 90.1,
-        "pages": 314,
-        "subpages_fetched": 3180,
-        "subpages_archived": 3180,
-        "texts": 18035,
-        "texts_archived": 18035
+        "meetings": 1653,
+        "documents": 20290,
+        "pdfs_target": 16807,
+        "pdfs_fetched": 14906,
+        "pdfs_archived": 14906,
+        "pdf_coverage_pct": 88.7,
+        "pages": 316,
+        "subpages_fetched": 3210,
+        "subpages_archived": 3210,
+        "texts": 18115,
+        "texts_archived": 18115
       },
-      "last_fetched_at": "2026-12-24T02:59:31+00:00",
+      "last_fetched_at": "2026-12-29T04:30:50+00:00",
       "files": {
         "catalog_dir": "data/mlit/catalog",
         "catalog_years": [
@@ -858,7 +859,7 @@
         "texts": 111,
         "texts_archived": 111
       },
-      "last_fetched_at": "2026-12-25T02:39:27+00:00",
+      "last_fetched_at": "2026-12-29T04:15:34+00:00",
       "files": {
         "catalog_dir": "data/ppc/catalog",
         "catalog_years": [
@@ -887,18 +888,18 @@
       "counts": {
         "councils": 330,
         "meetings": 10531,
-        "documents": 92009,
-        "pdfs_target": 66576,
-        "pdfs_fetched": 66075,
-        "pdfs_archived": 66075,
+        "documents": 92095,
+        "pdfs_target": 66659,
+        "pdfs_fetched": 66124,
+        "pdfs_archived": 66124,
         "pdf_coverage_pct": 99.2,
         "pages": 411,
-        "subpages_fetched": 19937,
-        "subpages_archived": 19937,
-        "texts": 86009,
-        "texts_archived": 86009
+        "subpages_fetched": 19967,
+        "subpages_archived": 19967,
+        "texts": 86088,
+        "texts_archived": 86088
       },
-      "last_fetched_at": "2026-12-28T14:03:37+00:00",
+      "last_fetched_at": "2026-12-29T04:36:03+00:00",
       "files": {
         "catalog_dir": "data/mhlw/catalog",
         "catalog_years": [

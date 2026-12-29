@@ -10,3 +10,6 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-14T10:01:32+00:00,document_added,jinji,jinji/処遇・給与部会#15,www.mod.go.jp/j/policy/agenda/meeting/jinji/pdf/giji_shoguu_15_03.pdf,,資料: 会議資料３,/j/policy/agenda/meeting/jinji/giji_shoguu.html
 2026-12-26T02:24:14+00:00,page_added,henkaku,,/j/policy/agenda/meeting/henkaku/20261225.html,,200,/j/policy/agenda/meeting/henkaku/20261225.html
 2026-12-26T02:24:14+00:00,meeting_added,henkaku,henkaku#11,henkaku#11,,第11回 2026-12-25,/j/policy/agenda/meeting/henkaku/index.html /j/policy/agenda/meeting/henkaku/20261225.html
+2026-12-29T04:15:19+00:00,meeting_added,kousei_nyusatu,kousei_nyusatu@2026-12-11,kousei_nyusatu@2026-12-11,,2026-12-11,/j/policy/agenda/meeting/kousei_nyusatu/index.html
+2026-12-29T04:15:19+00:00,document_added,kousei_nyusatu,kousei_nyusatu@2026-12-11,www.mod.go.jp/j/policy/agenda/meeting/kousei_nyusatu/pdf/gijiroku66_20261211.pdf,,議事要旨: 令和８年１２月１１日 公正入札調査会議議事概要,/j/policy/agenda/meeting/kousei_nyusatu/index.html
+2026-12-29T04:15:19+00:00,document_added,henkaku,henkaku#11,www.mod.go.jp/j/policy/agenda/meeting/henkaku/pdf/20261225a.pdf,,発言: 小泉大臣発言,/j/policy/agenda/meeting/henkaku/20261225.html
