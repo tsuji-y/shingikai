@@ -209,17 +209,26 @@
     "stage": "manual",
     "base_url": "https://www.meti.go.jp",
     "hosts": ["www.meti.go.jp"],
-    "index_urls": ["/shingikai/index.html"],
+    "index_urls": [
+      "/shingikai/index.html",
+      "/shingikai/index_2026.html",
+      "/shingikai/index_links.html",
+      "/shingikai/index_2025.html",
+      "/shingikai/index_2024.html",
+      "/shingikai/index_2023.html",
+      "/shingikai/index_2022.html",
+      "/shingikai/index_2021.html",
+      "/shingikai/index_2020.html",
+      "/shingikai/index_2019.html",
+      "/shingikai/index_2018.html"
+    ],
     "page_prefixes": ["/shingikai/"],
     "allow_extensionless_pages": false,
     "max_depth": 2,
     "rss_feeds": {},
     "excluded_urls": [
       "/shingikai/information/index.html",
-      "/shingikai/index_report.html",
-      "/shingikai/index_links.html",
-      "/shingikai/index_2026.html",
-      "/shingikai/index_2025.html"
+      "/shingikai/index_report.html"
     ]
   },
   "mofa": {
@@ -267,6 +276,28 @@
     "page_prefixes": ["/main_sosiki/"],
     "allow_extensionless_pages": false,
     "max_depth": 2,
-    "rss_feeds": {}
+    "rss_feeds": {},
+    "excluded_urls": [
+      "/main_sosiki/joho_tsusin/ar/",
+      "/main_sosiki/joho_tsusin/chs/",
+      "/main_sosiki/joho_tsusin/eng/",
+      "/main_sosiki/joho_tsusin/esp/",
+      "/main_sosiki/joho_tsusin/fr/",
+      "/main_sosiki/joho_tsusin/rus/",
+      "/main_sosiki/hyouka/seisaku_n/portal/index.html",
+      "/main_sosiki/gyoukan/kanri/portal/index.html",
+      "/main_sosiki/hyouka/soudan_n/with-kikumimi/",
+      "/main_sosiki/c-zaisei/index.html",
+      "/main_sosiki/cybersecurity/index.html",
+      "/main_sosiki/daijinkanbou/index.html",
+      "/main_sosiki/gyoukan/index.html",
+      "/main_sosiki/hyouka/index.html",
+      "/main_sosiki/jichi_gyousei/index.html",
+      "/main_sosiki/jichi_zeisei/index.html",
+      "/main_sosiki/joho_kokusai/index.html",
+      "/main_sosiki/joho_ryutsu/index.html",
+      "/main_sosiki/onkyu_toukatsu/index.html",
+      "/main_sosiki/sogo_kiban/index.html"
+    ]
   }
 }

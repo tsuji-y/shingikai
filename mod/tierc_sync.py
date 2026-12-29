@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -21,12 +22,16 @@ import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agencies  # noqa: E402
 import cross_agency  # noqa: E402
 import fetch_files  # noqa: E402
 import ingest_pages  # noqa: E402
+import pages  # noqa: E402
+
+_PAST_YEAR_INDEX_RE = re.compile(r"/index_(20\d{2})\.html$")
 
 REPO = Path(__file__).resolve().parent.parent
 CAPTURE_SCRIPT = REPO / "mod" / "browser_capture.mjs"
@@ -65,13 +70,86 @@ def _is_cdp_reachable(cdp_url: str) -> bool:
         return False
 
 
-def _build_skip_urls(ag: agencies.AgencyConfig) -> list[str]:
+def _is_cached_past_year_index(url_path: str, page_rows: dict[str, dict[str, str]], current_year: int) -> bool:
+    m = _PAST_YEAR_INDEX_RE.search(url_path)
+    if not m:
+        return False
+    if int(m.group(1)) >= current_year:
+        return False
+    norm = agencies.normalize_path(url_path)
+    row = page_rows.get(url_path) or page_rows.get(norm)
+    return bool(row and row.get("status") == "200")
+
+
+def _select_live_index_urls(ag: agencies.AgencyConfig, page_rows: dict[str, dict[str, str]]) -> list[str]:
+    """静的な過去年度一覧（既に 200 保存済）を除いたライブ巡回対象一覧 URL を返す。"""
+    current_year = datetime.now(JST).year
+    live = [u for u in ag.index_urls if not _is_cached_past_year_index(u, page_rows, current_year)]
+    if not live and ag.index_urls:
+        live = [ag.index_urls[0]]
+    return live
+
+
+def _collect_extra_html_urls_from_saved_indexes(
+    ag: agencies.AgencyConfig,
+    skip_urls: list[str],
+) -> list[str]:
+    """保存済み一覧 HTML（新しい順）から、未取得の巡回対象 HTML URL を抽出する。"""
     index_set = set(ag.index_urls) | {agencies.normalize_path(u) for u in ag.index_urls}
+    excluded_set = set(ag.excluded_urls) | {agencies.normalize_path(u) for u in ag.excluded_urls if u.startswith("/")}
+    skip_set = set(skip_urls) | {agencies.normalize_path(u) for u in skip_urls if u.startswith("/")}
+    out: list[str] = []
+    seen: set[str] = set()
+    base_origin = urlsplit(ag.base_url).netloc
+
+    for idx_u in ag.index_urls:
+        try:
+            local = pages.resolve_local_path(idx_u, ag.raw_pages_dir)
+        except ValueError:
+            continue
+        if not local.exists():
+            continue
+        try:
+            blocks = pages.load(idx_u, ag.raw_pages_dir, base_url=ag.base_url)
+        except Exception:
+            continue
+        for b in blocks:
+            for ln in b.links:
+                sp = urlsplit(ln.url)
+                if sp.netloc != base_origin or sp.query:
+                    continue
+                path = sp.path
+                norm = agencies.normalize_path(path)
+                if path in index_set or norm in index_set:
+                    continue
+                if path in excluded_set or norm in excluded_set or ln.url in excluded_set:
+                    continue
+                if not agencies.matches_agency_prefixes(ln.url, ag):
+                    continue
+                if path in skip_set or norm in skip_set or ln.url in skip_set:
+                    continue
+                if ln.url not in seen:
+                    seen.add(ln.url)
+                    out.append(ln.url)
+    return out
+
+
+def _build_skip_urls(ag: agencies.AgencyConfig) -> list[str]:
+    current_year = datetime.now(JST).year
     page_rows = ingest_pages.read_manifest(ag.pages_manifest)
+    live_indexes = set(_select_live_index_urls(ag, page_rows)) | {
+        agencies.normalize_path(u) for u in _select_live_index_urls(ag, page_rows)
+    }
     file_rows = fetch_files.read_manifest(ag.files_manifest)
     skip: list[str] = []
     for u, r in page_rows.items():
-        if r.get("status") == "200" and u not in index_set and agencies.normalize_path(u) not in index_set:
+        if r.get("status") != "200":
+            continue
+        norm = agencies.normalize_path(u)
+        if _is_cached_past_year_index(u, page_rows, current_year):
+            skip.append(u)
+            continue
+        if u not in live_indexes and norm not in live_indexes:
             skip.append(u)
     for u, r in file_rows.items():
         if r.get("sha256"):
@@ -88,7 +166,9 @@ def _run_capture_once(
     mode: str,
     cdp_url: str,
     profile_dir: Path,
+    live_index_urls: list[str],
     skip_file: Path,
+    extra_html_file: Path,
     out_path: Path,
     max_pages: int,
     max_pdfs: int,
@@ -100,7 +180,7 @@ def _run_capture_once(
         "--agency",
         ag.agency_id,
         "--index-urls",
-        ",".join(ag.base_url.rstrip("/") + u for u in ag.index_urls),
+        ",".join(ag.base_url.rstrip("/") + u for u in live_index_urls),
         "--prefixes",
         ",".join(ag.page_prefixes),
         "--max-pages",
@@ -109,6 +189,8 @@ def _run_capture_once(
         str(max_pdfs),
         "--skip-urls-file",
         str(skip_file),
+        "--extra-html-urls-file",
+        str(extra_html_file),
         "--profile-dir",
         str(profile_dir),
         "--out",
@@ -149,8 +231,14 @@ def capture_and_ingest_agency(
     """1 省庁分をキャプチャ・取り込み・構築・（任意）アーカイブする。"""
     with tempfile.TemporaryDirectory(prefix=f"shingikai_{ag.agency_id}_") as td:
         tmp = Path(td)
+        page_rows = ingest_pages.read_manifest(ag.pages_manifest)
+        live_index_urls = _select_live_index_urls(ag, page_rows)
+        skip_urls = _build_skip_urls(ag)
+        extra_html_urls = _collect_extra_html_urls_from_saved_indexes(ag, skip_urls)
         skip_file = tmp / "skip.json"
-        skip_file.write_text(json.dumps(_build_skip_urls(ag), ensure_ascii=False), encoding="utf-8")
+        skip_file.write_text(json.dumps(skip_urls, ensure_ascii=False), encoding="utf-8")
+        extra_html_file = tmp / "extra_html.json"
+        extra_html_file.write_text(json.dumps(extra_html_urls, ensure_ascii=False), encoding="utf-8")
         out_path = tmp / f"{ag.agency_id}_bundle.json"
 
         attempts: list[tuple[str, str]] = []
@@ -183,7 +271,9 @@ def capture_and_ingest_agency(
                 mode=mode,
                 cdp_url=active_cdp,
                 profile_dir=profile_dir,
+                live_index_urls=live_index_urls,
                 skip_file=skip_file,
+                extra_html_file=extra_html_file,
                 out_path=out_path,
                 max_pages=max_pages,
                 max_pdfs=max_pdfs,

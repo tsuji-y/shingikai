@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T04:41:15+00:00",
+  "generated_at": "2026-12-29T08:32:01+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -42,17 +42,17 @@
     "source_page"
   ],
   "totals": {
-    "councils": 1839,
-    "meetings": 24236,
-    "documents": 209409,
-    "pdfs_target": 157565,
-    "pdfs_fetched": 151203,
-    "pdfs_archived": 151203,
+    "councils": 2996,
+    "meetings": 24258,
+    "documents": 209546,
+    "pdfs_target": 157731,
+    "pdfs_fetched": 151222,
+    "pdfs_archived": 151222,
     "subpages_fetched": 35092,
     "subpages_archived": 35092,
-    "texts": 186289,
-    "texts_archived": 185861,
-    "pdf_coverage_pct": 96.0
+    "texts": 186308,
+    "texts_archived": 185880,
+    "pdf_coverage_pct": 95.9
   },
   "agencies": [
     {
@@ -950,24 +950,25 @@
       "html_release_tag_prefix": "meti-html",
       "text_release_tag_prefix": "meti-texts",
       "counts": {
-        "councils": 14,
-        "meetings": 9,
-        "documents": 97,
-        "pdfs_target": 50,
-        "pdfs_fetched": 10,
-        "pdfs_archived": 10,
-        "pdf_coverage_pct": 20.0,
-        "pages": 11,
+        "councils": 1173,
+        "meetings": 30,
+        "documents": 220,
+        "pdfs_target": 204,
+        "pdfs_fetched": 19,
+        "pdfs_archived": 19,
+        "pdf_coverage_pct": 9.3,
+        "pages": 46,
         "subpages_fetched": 0,
         "subpages_archived": 0,
-        "texts": 10,
-        "texts_archived": 10
+        "texts": 19,
+        "texts_archived": 19
       },
-      "last_fetched_at": "2026-12-28T23:15:22.131Z",
+      "last_fetched_at": "2026-12-29T08:28:25.725Z",
       "files": {
         "catalog_dir": "data/meti/catalog",
         "catalog_years": [
           "2026",
+          "2025",
           "undated"
         ],
         "councils_csv": "data/meti/councils.csv",
@@ -1073,24 +1074,23 @@
       "html_release_tag_prefix": "soumu-html",
       "text_release_tag_prefix": "soumu-texts",
       "counts": {
-        "councils": 153,
-        "meetings": 6,
-        "documents": 9,
-        "pdfs_target": 0,
-        "pdfs_fetched": 35,
-        "pdfs_archived": 35,
-        "pdf_coverage_pct": 100.0,
-        "pages": 22,
+        "councils": 151,
+        "meetings": 7,
+        "documents": 23,
+        "pdfs_target": 12,
+        "pdfs_fetched": 45,
+        "pdfs_archived": 45,
+        "pdf_coverage_pct": 375.0,
+        "pages": 7,
         "subpages_fetched": 0,
         "subpages_archived": 0,
-        "texts": 35,
-        "texts_archived": 35
+        "texts": 45,
+        "texts_archived": 45
       },
-      "last_fetched_at": "2026-12-28T23:20:55.870Z",
+      "last_fetched_at": "2026-12-29T07:47:11.421Z",
       "files": {
         "catalog_dir": "data/soumu/catalog",
         "catalog_years": [
-          "2026",
           "undated"
         ],
         "councils_csv": "data/soumu/councils.csv",

@@ -16,8 +16,8 @@ fi
 
 "$REPO/.venv/bin/python" "$REPO/mod/tierc_sync.py" \
   --agency all \
-  --max-pages 15 \
-  --max-pdfs 25 \
+  --max-pages 20 \
+  --max-pdfs 35 \
   --archive \
   --commit-push \
   --marker-log "$MARKER"

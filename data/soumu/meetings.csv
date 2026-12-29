@@ -1,7 +1,8 @@
 meeting_id,council_id,body,number,label,date,date_raw,time,agenda,place,attendees,page,n_documents,found_by,source
-hyouka/seisaku_n/portal#47,hyouka/seisaku_n/portal,,47,,2026-07-16,令和8年7月16日,,,,,,1,link,/main_sosiki/hyouka/seisaku_n/portal/index.html
-hyouka/seisaku_n/portal#48,hyouka/seisaku_n/portal,,48,,2026-11-12,令和8年11月12日,,,,,,1,link,/main_sosiki/hyouka/seisaku_n/portal/index.html
-hyouka/seisaku_n/portal#49,hyouka/seisaku_n/portal,,49,,2026-12-02,令和8年12月2日,,,,,,2,link,/main_sosiki/hyouka/seisaku_n/portal/index.html
-gyoukan/kanri/portal#59,gyoukan/kanri/portal,,59,,,,,,,,,2,link,/main_sosiki/gyoukan/kanri/portal/index.html
-gyoukan/kanri/portal#76,gyoukan/kanri/portal,,76,,,,,,,,,2,link,/main_sosiki/gyoukan/kanri/portal/index.html
-gyoukan/kanri/portal#77,gyoukan/kanri/portal,,77,,,,,,,,,1,link,/main_sosiki/gyoukan/kanri/portal/index.html
+singi/kanmin#341,singi/kanmin,,341,,,,,,,,,1,link,/main_sosiki/singi/kanmin/index.html
+singi/kanmin#342,singi/kanmin,,342,,,,,,,,,1,link,/main_sosiki/singi/kanmin/index.html
+singi/kanmin#343,singi/kanmin,,343,,,,,,,,,1,link,/main_sosiki/singi/kanmin/index.html
+singi/kanmin#775,singi/kanmin,,775,,,,,,,,,2,link,/main_sosiki/singi/kanmin/index.html
+singi/dokuritugyousei#59,singi/dokuritugyousei,,59,,,,,,,,,2,link,/main_sosiki/singi/dokuritugyousei/index.html
+singi/dokuritugyousei#76,singi/dokuritugyousei,,76,,,,,,,,,2,link,/main_sosiki/singi/dokuritugyousei/index.html
+singi/dokuritugyousei#77,singi/dokuritugyousei,,77,,,,,,,,,1,link,/main_sosiki/singi/dokuritugyousei/index.html

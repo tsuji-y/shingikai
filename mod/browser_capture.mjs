@@ -42,6 +42,14 @@ const NON_HTML_EXT = new Set([
   'ico', 'css', 'js', 'json', 'woff', 'woff2', 'ttf', 'eot', 'webm',
 ]);
 
+const NAV_EXCLUDE_SELECTOR = [
+  'header', 'footer', 'nav', 'aside',
+  '[role="navigation"]', '[role="banner"]', '[role="contentinfo"]', '[role="search"]',
+  '#header', '#footer', '#gnav', '#gnavi', '#global_nav', '#global_navi', '#global-nav', '#groval_navi',
+  '#hMenu', '#hTool', '#sidenav', '#side-nav',
+  '.pan', '.pankuzu', '.breadcrumb', '.breadcrumbs', '.topicpath', '.boxAdobe', '.sub-menu',
+].join(', ');
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const politeDelay = () => sleep(MIN_DELAY_MS + Math.floor(Math.random() * JITTER_MS));
 
@@ -55,6 +63,7 @@ function parseArgs(argv) {
     maxPages: 15,
     maxPdfs: 20,
     skipUrlsFile: '',
+    extraHtmlUrlsFile: '',
     out: '',
     chromeBin: DEFAULT_CHROME_BIN,
     profileDir: DEFAULT_PROFILE_DIR,
@@ -72,6 +81,7 @@ function parseArgs(argv) {
     else if (a === '--max-pages') args.maxPages = Number(argv[++i] || '15');
     else if (a === '--max-pdfs') args.maxPdfs = Number(argv[++i] || '20');
     else if (a === '--skip-urls-file') args.skipUrlsFile = argv[++i] || '';
+    else if (a === '--extra-html-urls-file') args.extraHtmlUrlsFile = argv[++i] || '';
     else if (a === '--out') args.out = argv[++i] || '';
     else if (a === '--chrome-bin') args.chromeBin = argv[++i] || DEFAULT_CHROME_BIN;
     else if (a === '--profile-dir') args.profileDir = argv[++i] || DEFAULT_PROFILE_DIR;
@@ -360,14 +370,24 @@ async function navigateAndInspect(cdp, targetUrl, timeoutMs = 30000) {
     }
     const loaded = await loadPromise;
     await sleep(1000);
-    const meta = await cdp.eval(`(() => ({
-      href: location.href,
-      origin: location.origin,
-      title: document.title || '',
-      bodyLen: (document.documentElement?.outerHTML || '').length,
-      bodySnippet: (document.documentElement?.outerHTML || '').slice(0, 4000),
-      links: Array.from(document.querySelectorAll('a[href]')).map(a => a.getAttribute('href')).filter(Boolean)
-    }))()`).catch((e) => ({ href: mainUrl, origin: '', title: '', bodyLen: 0, bodySnippet: '', links: [], evalError: String(e) }));
+    const meta = await cdp.eval(`(() => {
+      const excludeSel = ${JSON.stringify(NAV_EXCLUDE_SELECTOR)};
+      const links = Array.from(document.querySelectorAll('a[href]'))
+        .filter((a) => {
+          const hit = a.closest(excludeSel);
+          return !hit || /^(HTML|BODY|MAIN)$/.test(hit.tagName);
+        })
+        .map((a) => a.getAttribute('href'))
+        .filter(Boolean);
+      return {
+        href: location.href,
+        origin: location.origin,
+        title: document.title || '',
+        bodyLen: (document.documentElement?.outerHTML || '').length,
+        bodySnippet: (document.documentElement?.outerHTML || '').slice(0, 4000),
+        links,
+      };
+    })()`).catch((e) => ({ href: mainUrl, origin: '', title: '', bodyLen: 0, bodySnippet: '', links: [], evalError: String(e) }));
 
     return {
       url: targetUrl,
@@ -475,8 +495,11 @@ async function extractLinksFromHtmlInPage(cdp, b64, contentType, baseUrl) {
     let html;
     try { html = new TextDecoder(enc).decode(bytes); } catch (_) { html = new TextDecoder('utf-8').decode(bytes); }
     const doc = new DOMParser().parseFromString(html, 'text/html');
+    const excludeSel = ${JSON.stringify(NAV_EXCLUDE_SELECTOR)};
     const out = [];
     for (const a of doc.querySelectorAll('a[href]')) {
+      const hit = a.closest(excludeSel);
+      if (hit && !/^(HTML|BODY|MAIN)$/.test(hit.tagName)) continue;
       const h = a.getAttribute('href');
       if (!h || h.startsWith('#') || h.startsWith('javascript:') || h.startsWith('mailto:')) continue;
       try {
@@ -719,11 +742,21 @@ async function runCapture(cdp, args) {
     }
   }
 
+  // 1.5) Enqueue extra unfetched URLs collected from locally saved (e.g. past-year) index pages
+  if (args.extraHtmlUrlsFile && fs.existsSync(args.extraHtmlUrlsFile)) {
+    const extraUrls = JSON.parse(fs.readFileSync(args.extraHtmlUrlsFile, 'utf8'));
+    if (Array.isArray(extraUrls) && extraUrls.length) {
+      enqueueLinks(extraUrls.map((u) => String(u)), primaryOrigin);
+    }
+  }
+
   // 2) Fetch up to maxPages HTML pages discovered from index pages (DOM order = newest first)
   let pagesFetched = 0;
-  while (!stoppedReason && pagesFetched < args.maxPages && htmlQueue.length > 0) {
+  let pagesAttempts = 0;
+  while (!stoppedReason && pagesFetched < args.maxPages && pagesAttempts < args.maxPages && htmlQueue.length > 0) {
     const target = htmlQueue.shift();
     if (fetchedSet.has(target)) continue;
+    pagesAttempts += 1;
     await politeDelay();
     const rec = await fetchInPage(cdp, target);
     const recSnippet = (rec.body_b64 && rec.kind === 'html') ? decodeHtmlSnippet(rec.body_b64, rec.content_type) : '';
@@ -756,9 +789,11 @@ async function runCapture(cdp, args) {
 
   // 3) Fetch up to maxPdfs PDFs discovered from index + newly fetched HTML pages
   let pdfsFetched = 0;
-  while (!stoppedReason && pdfsFetched < args.maxPdfs && pdfQueue.length > 0) {
+  let pdfsAttempts = 0;
+  while (!stoppedReason && pdfsFetched < args.maxPdfs && pdfsAttempts < args.maxPdfs && pdfQueue.length > 0) {
     const target = pdfQueue.shift();
     if (fetchedSet.has(target)) continue;
+    pdfsAttempts += 1;
     await politeDelay();
     const rec = await fetchInPage(cdp, target);
     if (rec.status === 429 || rec.cf_mitigated) {

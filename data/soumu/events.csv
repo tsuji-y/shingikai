@@ -14,3 +14,34 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-28T13:36:46+00:00,document_added,gyoukan/kanri/portal,gyoukan/kanri/portal#76,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000549.html,,議事録: 第76回独立行政法人評価制度委員会評価部会 議事録,/main_sosiki/gyoukan/kanri/portal/index.html
 2026-12-28T13:36:46+00:00,document_added,gyoukan/kanri/portal,gyoukan/kanri/portal#59,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000548.html,,その他: 【開催案内】第59回独立行政法人評価制度委員会・第77回評価部会,/main_sosiki/gyoukan/kanri/portal/index.html
 2026-12-28T13:36:46+00:00,document_added,gyoukan/kanri/portal,gyoukan/kanri/portal#76,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000547.html,,議事要旨: 第76回独立行政法人評価制度委員会評価部会 議事概要,/main_sosiki/gyoukan/kanri/portal/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/kanmin,singi/kanmin#341,singi/kanmin#341,,,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/kanmin,singi/kanmin#342,singi/kanmin#342,,,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/kanmin,singi/kanmin#343,singi/kanmin#343,,,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/kanmin,singi/kanmin#775,singi/kanmin#775,,,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/dokuritugyousei,singi/dokuritugyousei#59,singi/dokuritugyousei#59,,,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/dokuritugyousei,singi/dokuritugyousei#76,singi/dokuritugyousei#76,,,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,meeting_added,singi/dokuritugyousei,singi/dokuritugyousei#77,singi/dokuritugyousei#77,,,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/fufukushinsa,,www.soumu.go.jp/main_content/001103969.pdf,,その他: こちら,/main_sosiki/singi/fufukushinsa/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/fufukushinsa,,www.soumu.go.jp/main_content/000460227.jpg,,その他: こちら,/main_sosiki/singi/fufukushinsa/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/000401131.pdf,,その他: 情報公開・個人情報保護審査会の役割（PDF形式：314KB）,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/000401133.pdf,,その他: 調査審議の流れ（PDF形式：162KB）,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/000809269.pdf,,規程: 運営規則（令和7年4月1日施行）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/000809270.pdf,,規程: 運営規則（令和2年10月7日施行）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/000809272.pdf,,規程: 運営規則（平成25年3月1日施行）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001061935.pdf,,その他: よくあるお問合せPDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001038325.pdf,,その他: 行政機関（情報公開）（PDF形式：95KB）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001050647.pdf,,その他: 独立行政法人等（情報公開）（PDF形式：73KB）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001038327.pdf,,その他: 行政機関（個人情報保護）（PDF形式：237KB）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001038328.pdf,,その他: 独立行政法人等（個人情報保護）（PDF形式：238KB）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/jyouhou,,www.soumu.go.jp/main_content/001050648.pdf,,その他: 令和6年度活動概況（PDF形式：605KB）PDF,/main_sosiki/singi/jyouhou/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/kanmin,singi/kanmin#343,www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001112.html,,資料: 第343回官民競争入札等監理委員会（会議資料）,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/kanmin,singi/kanmin#342,www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001111.html,,資料: 第342回官民競争入札等監理委員会（会議資料）,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/kanmin,singi/kanmin#775,www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001110.html,,資料: 第775回 入札監理小委員会（会議資料）,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/kanmin,singi/kanmin#341,www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001109.html,,資料: 第341回官民競争入札等監理委員会（会議資料）,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/kanmin,singi/kanmin#775,www.soumu.go.jp/main_sosiki/singi/kanmin/02shingi06_02001108.html,,その他: 第775回 入札監理小委員会（開催案内）,/main_sosiki/singi/kanmin/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/dokuritugyousei,singi/dokuritugyousei#77,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000551.html,,議事要旨: 第77回独立行政法人評価制度委員会評価部会 議事概要,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/dokuritugyousei,singi/dokuritugyousei#59,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000550.html,,議事要旨: 第59回独立行政法人評価制度委員会 議事概要,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/dokuritugyousei,singi/dokuritugyousei#76,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000549.html,,議事録: 第76回独立行政法人評価制度委員会評価部会 議事録,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/dokuritugyousei,singi/dokuritugyousei#59,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000548.html,,その他: 【開催案内】第59回独立行政法人評価制度委員会・第77回評価部会,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,document_added,singi/dokuritugyousei,singi/dokuritugyousei#76,www.soumu.go.jp/main_sosiki/singi/dokuritugyousei/02gyokan01_04000547.html,,議事要旨: 第76回独立行政法人評価制度委員会評価部会 議事概要,/main_sosiki/singi/dokuritugyousei/index.html
+2026-12-29T07:47:19+00:00,profile_added,singi/dokuritugyousei,,singi/dokuritugyousei:委員会の概要,,独立行政法人評価制度委員会は、政府唯一の第三者機関として、主務大臣が行う目標策定や業績評価をチェックする重要な役割を担っています。,/main_sosiki/singi/dokuritugyousei/index.html

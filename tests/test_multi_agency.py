@@ -475,6 +475,66 @@ class MultiAgencyConfigAndParsingTest(unittest.TestCase):
             self.assertEqual(by_id["mono_info_service/ax_skill"]["name"], "AXスキル検討WG")
             self.assertEqual(by_id["mono_info_service/ax_skill"]["link"], "/shingikai/mono_info_service/ax_skill/index.html")
 
+    def test_pages_parse_skips_meti_pan_adobe_and_soumu_groval_navi(self):
+        meti_html = (
+            "<html><body>"
+            '<div class="pan"><ol><li><a href="/">ホーム</a></li>'
+            '<li><a href="/shingikai/enecho/index.html">総合資源エネルギー調査会</a></li></ol></div>'
+            "<main><h1>第15回 会議</h1>"
+            '<p><a href="/shingikai/enecho/pdf/015.pdf">議事次第</a></p>'
+            '<div class="boxAdobe"><ul><li><a href="http://get.adobe.com/jp/reader/">Adobe Readerダウンロード</a></li></ul></div>'
+            "</main></body></html>"
+        )
+        blocks = pages.parse(meti_html, "/shingikai/enecho/015.html", base_url="https://www.meti.go.jp")
+        urls = [ln.url for b in blocks for ln in b.links]
+        self.assertEqual(urls, ["https://www.meti.go.jp/shingikai/enecho/pdf/015.pdf"])
+
+        soumu_html = (
+            "<html><body>"
+            '<div id="groval_navi"><ul><li><a href="/main_sosiki/daijinkanbou/index.html">大臣官房</a></li>'
+            '<li><a href="/main_sosiki/hyouka/seisaku_n/portal/index.html">政策評価ポータルサイト</a></li></ul></div>'
+            '<div id="contentsWrapper"><div class="contentsBody">'
+            '<ul><li><a href="/main_sosiki/singi/chizai/singi.html">地方財政審議会</a></li></ul>'
+            "</div></div></body></html>"
+        )
+        s_blocks = pages.parse(soumu_html, "/menu_sosiki/singi/index.html", base_url="https://www.soumu.go.jp")
+        s_urls = [ln.url for b in s_blocks for ln in b.links]
+        self.assertEqual(s_urls, ["https://www.soumu.go.jp/main_sosiki/singi/chizai/singi.html"])
+
+    def test_extract_councils_skips_meti_year_index_and_soumu_excluded(self):
+        import json
+        repo_root = Path(__file__).resolve().parent.parent
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            cfg = json.loads((repo_root / "agencies.json").read_text(encoding="utf-8"))
+            (repo / "agencies.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+
+            meti_ag = agencies.get_agency("meti", repo=repo)
+            m_blocks = pages.parse(
+                "<html><body><ul>"
+                '<li><a href="/shingikai/index_2017.html">2017年度一覧</a></li>'
+                '<li><a href="/shingikai/index_links.html">名称一覧</a></li>'
+                '<li><a href="/shingikai/santeii/119.html">第119回 調達価格等算定委員会</a></li>'
+                "</ul></body></html>",
+                "/shingikai/index_2018.html",
+                base_url=meti_ag.base_url,
+            )
+            mc = agencies.extract_councils_generic(meti_ag, [("/shingikai/index_2018.html", m_blocks)])
+            self.assertEqual([r["council_id"] for r in mc], ["santeii"])
+
+            soumu_ag = agencies.get_agency("soumu", repo=repo)
+            s_blocks = pages.parse(
+                "<html><body><ul>"
+                '<li><a href="/main_sosiki/joho_tsusin/ar/">Arabic</a></li>'
+                '<li><a href="/main_sosiki/daijinkanbou/index.html">大臣官房</a></li>'
+                '<li><a href="/main_sosiki/singi/chizai/singi.html">地方財政審議会</a></li>'
+                "</ul></body></html>",
+                "/menu_sosiki/singi/index.html",
+                base_url=soumu_ag.base_url,
+            )
+            sc = agencies.extract_councils_generic(soumu_ag, [("/menu_sosiki/singi/index.html", s_blocks)])
+            self.assertEqual([r["council_id"] for r in sc], ["singi/chizai/singi"])
+
 
 if __name__ == "__main__":
     unittest.main()

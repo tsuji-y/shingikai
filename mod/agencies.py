@@ -220,6 +220,8 @@ def extract_councils_generic(agency: AgencyConfig, index_pages: list[tuple[str, 
     index_set = {normalize_path(u) for u in agency.index_urls}
     excluded_set = set(agency.excluded_urls) | {normalize_path(u) for u in agency.excluded_urls if u.startswith("/")}
     meti_leaf_re = re.compile(r"^(/shingikai/.+)/(?:\d+|20\d{6}_[^/]+)\.html$")
+    meti_index_re = re.compile(r"^/shingikai/index_\d{4}\.html$")
+    meti_skip_paths = {"/shingikai/index_links.html", "/shingikai/index_report.html", "/shingikai/information/index.html"}
 
     rows: list[dict[str, str]] = []
     seen_links: set[str] = set()
@@ -279,6 +281,8 @@ def extract_councils_generic(agency: AgencyConfig, index_pages: list[tuple[str, 
                     continue
                 norm_path = normalize_path(sp.path)
                 if sp.netloc == agency.primary_host and (norm_path in index_set or norm_path in excluded_set):
+                    continue
+                if agency.agency_id == "meti" and (meti_index_re.match(norm_path) or norm_path in meti_skip_paths):
                     continue
                 if ln.url in excluded_set:
                     continue

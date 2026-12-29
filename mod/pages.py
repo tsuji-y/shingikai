@@ -26,9 +26,9 @@ SKIP_TAGS = {"script", "style", "noscript", "header", "footer", "nav", "rt", "rp
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 SKIP_ROLES = {"navigation", "banner", "contentinfo", "search"}
 SKIP_ATTR_RE = re.compile(
-    r"(?:^|[\s_-])(?:header|footer|gnav|global-nav|top_navi|sidenav|side-nav|local-nav|"
-    r"breadcrumb|breadcrumbs|topicpath|topicPathBlock|pankuzu|navigation-skip|skip-link|"
-    r"page-top|page_top|pageTop|adobe_reader|header_up_bg|tab_body|linkbar)(?:$|[\s_-])",
+    r"(?:^|[\s_-])(?:header|footer|gnav|gnavi|global-nav|global_nav|global_navi|groval_navi|top_navi|"
+    r"sidenav|side-nav|local-nav|breadcrumb|breadcrumbs|topicpath|topicPathBlock|pankuzu|pan|"
+    r"navigation-skip|skip-link|page-top|page_top|pageTop|adobe_reader|boxAdobe|header_up_bg|tab_body|linkbar)(?:$|[\s_-])",
     re.I,
 )
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
