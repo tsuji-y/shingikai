@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T08:32:01+00:00",
+  "generated_at": "2026-12-29T23:22:42+00:00",
   "storage_policy": {
     "ai_entry_points": "data/all/councils.csv (全会議体一覧) & data/all/recent_meetings.csv (直近2年・全16省庁横断の会議サマリ)",
     "indexes_and_structured_tables": "Git repository (data/<agency>/catalog/YYYY.csv + undated.csv, data/<agency>/*.csv, parsed_texts.json, data/all/index.json)",
@@ -43,15 +43,15 @@
   ],
   "totals": {
     "councils": 2996,
-    "meetings": 24258,
-    "documents": 209546,
-    "pdfs_target": 157731,
-    "pdfs_fetched": 151222,
-    "pdfs_archived": 151222,
+    "meetings": 24338,
+    "documents": 209693,
+    "pdfs_target": 157791,
+    "pdfs_fetched": 151292,
+    "pdfs_archived": 151292,
     "subpages_fetched": 35092,
     "subpages_archived": 35092,
-    "texts": 186308,
-    "texts_archived": 185880,
+    "texts": 186378,
+    "texts_archived": 185950,
     "pdf_coverage_pct": 95.9
   },
   "agencies": [
@@ -951,19 +951,19 @@
       "text_release_tag_prefix": "meti-texts",
       "counts": {
         "councils": 1173,
-        "meetings": 30,
-        "documents": 220,
-        "pdfs_target": 204,
+        "meetings": 33,
+        "documents": 244,
+        "pdfs_target": 226,
         "pdfs_fetched": 19,
         "pdfs_archived": 19,
-        "pdf_coverage_pct": 9.3,
-        "pages": 46,
+        "pdf_coverage_pct": 8.4,
+        "pages": 50,
         "subpages_fetched": 0,
         "subpages_archived": 0,
         "texts": 19,
         "texts_archived": 19
       },
-      "last_fetched_at": "2026-12-29T08:28:25.725Z",
+      "last_fetched_at": "2026-12-29T23:15:23.573Z",
       "files": {
         "catalog_dir": "data/meti/catalog",
         "catalog_years": [
@@ -1002,7 +1002,7 @@
         "texts": 10,
         "texts_archived": 10
       },
-      "last_fetched_at": "2026-12-28T23:16:59.283Z",
+      "last_fetched_at": "2026-12-29T23:16:55.844Z",
       "files": {
         "catalog_dir": "data/mofa/catalog",
         "catalog_years": [
@@ -1027,19 +1027,19 @@
       "text_release_tag_prefix": "jftc-texts",
       "counts": {
         "councils": 15,
-        "meetings": 73,
-        "documents": 153,
+        "meetings": 74,
+        "documents": 154,
         "pdfs_target": 118,
-        "pdfs_fetched": 35,
-        "pdfs_archived": 35,
-        "pdf_coverage_pct": 29.7,
-        "pages": 22,
+        "pdfs_fetched": 70,
+        "pdfs_archived": 70,
+        "pdf_coverage_pct": 59.3,
+        "pages": 42,
         "subpages_fetched": 0,
         "subpages_archived": 0,
-        "texts": 35,
-        "texts_archived": 35
+        "texts": 70,
+        "texts_archived": 70
       },
-      "last_fetched_at": "2026-12-28T23:18:49.345Z",
+      "last_fetched_at": "2026-12-29T23:19:24.697Z",
       "files": {
         "catalog_dir": "data/jftc/catalog",
         "catalog_years": [
@@ -1054,7 +1054,8 @@
           "2018",
           "2017",
           "2016",
-          "2015"
+          "2015",
+          "2008"
         ],
         "councils_csv": "data/jftc/councils.csv",
         "meetings_csv": "data/jftc/meetings.csv",
@@ -1075,22 +1076,26 @@
       "text_release_tag_prefix": "soumu-texts",
       "counts": {
         "councils": 151,
-        "meetings": 7,
-        "documents": 23,
-        "pdfs_target": 12,
-        "pdfs_fetched": 45,
-        "pdfs_archived": 45,
-        "pdf_coverage_pct": 375.0,
-        "pages": 7,
+        "meetings": 83,
+        "documents": 145,
+        "pdfs_target": 50,
+        "pdfs_fetched": 80,
+        "pdfs_archived": 80,
+        "pdf_coverage_pct": 160.0,
+        "pages": 27,
         "subpages_fetched": 0,
         "subpages_archived": 0,
-        "texts": 45,
-        "texts_archived": 45
+        "texts": 80,
+        "texts_archived": 80
       },
-      "last_fetched_at": "2026-12-29T07:47:11.421Z",
+      "last_fetched_at": "2026-12-29T23:22:13.692Z",
       "files": {
         "catalog_dir": "data/soumu/catalog",
         "catalog_years": [
+          "2026",
+          "2022",
+          "2021",
+          "2010",
           "undated"
         ],
         "councils_csv": "data/soumu/councils.csv",
