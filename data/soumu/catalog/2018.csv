@@ -1,0 +1,2 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+soumu,総務省,singi/chiiki_honbu,地域力強化戦略本部,singi/chiiki_honbu#1,2018-12-20,第1回会合(平成30年12月20日),資料,配布資料,html,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/singi/chiiki_honbu/kaigi_01.html,false,,,,,,,,,,/main_sosiki/singi/chiiki_honbu/index.html

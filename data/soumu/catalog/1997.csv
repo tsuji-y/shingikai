@@ -1,0 +1,4 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+soumu,総務省,singi/koteishisan/koteishisan,固定資産評価審議会,singi/koteishisan/koteishisan/◆第14次中央固定資産評価審議会#7,1997-10-31,,その他,第7回,html,www.soumu.go.jp,https://www.soumu.go.jp/singi/No14.html,false,,,,,,,,,,/main_sosiki/singi/koteishisan/koteishisan.html
+soumu,総務省,singi/koteishisan/koteishisan,固定資産評価審議会,singi/koteishisan/koteishisan/◆第14次中央固定資産評価審議会#6,1997-07-17,,その他,第6回,html,www.soumu.go.jp,https://www.soumu.go.jp/singi/No14.html,false,,,,,,,,,,/main_sosiki/singi/koteishisan/koteishisan.html
+soumu,総務省,singi/koteishisan/koteishisan,固定資産評価審議会,singi/koteishisan/koteishisan/◆第14次中央固定資産評価審議会#5,1997-01-17,,その他,第5回,html,www.soumu.go.jp,https://www.soumu.go.jp/singi/No14.html,false,,,,,,,,,,/main_sosiki/singi/koteishisan/koteishisan.html

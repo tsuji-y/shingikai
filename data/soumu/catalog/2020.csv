@@ -1,0 +1,3 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+soumu,総務省,singi/kuni_chihou,地域医療確保に関する国と地方の協議の場,singi/kuni_chihou#5,2020-10-29,,その他,第5回地域医療確保に関する国と地方の協議の場（2020年10月29日開催）,html,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/singi/kuni_chihou/145099.html,false,,,,,,,,,,/main_sosiki/singi/kuni_chihou/index.html
+soumu,総務省,singi/kuni_chihou,地域医療確保に関する国と地方の協議の場,singi/kuni_chihou#4,2020-02-26,,その他,第4回地域医療確保に関する国と地方の協議の場（2020年2月26日開催）,html,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/singi/kuni_chihou/02zaisei06_04000119.html,false,,,,,,,,,,/main_sosiki/singi/kuni_chihou/index.html
