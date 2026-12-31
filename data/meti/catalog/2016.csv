@@ -1,0 +1,4 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,keiryogyoseishin,計量行政審議会,keiryogyoseishin#2,2016-08-08,,その他,2016年8月8日 第2回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/keiryogyoseishin/2016_002.html,false,,,,,,,,,,/shingikai/keiryogyoseishin/index.html
+meti,経済産業省,keiryogyoseishin,計量行政審議会,keiryogyoseishin#1,2016-05-20,,その他,2016年5月20日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/keiryogyoseishin/2016_001.html,false,,,,,,,,,,/shingikai/keiryogyoseishin/index.html
+meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2015年度#1,2016-02-02,,その他,2016年2月2日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/kagakubusshitsu/2015_001.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html

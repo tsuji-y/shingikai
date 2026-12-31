@@ -1,0 +1,5 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+soumu,総務省,kenkyu/teizyu,定住自立圏構想の推進に関する懇談会,kenkyu/teizyu/定住自立圏構想の推進に関する懇談会#4,2009-06-05,,議事要旨,議事要旨PDF,pdf,www.soumu.go.jp,https://www.soumu.go.jp/main_content/000031933.pdf,false,,,,,,,,,,/main_sosiki/kenkyu/teizyu/index.html
+soumu,総務省,kenkyu/teizyu,定住自立圏構想の推進に関する懇談会,kenkyu/teizyu/定住自立圏構想の推進に関する懇談会#4,2009-06-05,,資料,配付資料,html,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/kenkyu/teizyu/16734.html,false,,,,,,,,,,/main_sosiki/kenkyu/teizyu/index.html
+soumu,総務省,kenkyu/teizyu,定住自立圏構想の推進に関する懇談会,kenkyu/teizyu/定住自立圏構想の推進に関する懇談会#3,2009-02-25,,議事要旨,議事要旨PDF,pdf,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/kenkyu/teizyu/pdf/090225_2.pdf,false,,,,,,,,,,/main_sosiki/kenkyu/teizyu/index.html
+soumu,総務省,kenkyu/teizyu,定住自立圏構想の推進に関する懇談会,kenkyu/teizyu/定住自立圏構想の推進に関する懇談会#3,2009-02-25,,資料,配付資料,html,www.soumu.go.jp,https://www.soumu.go.jp/main_sosiki/kenkyu/teizyu/090225_1.html,false,,,,,,,,,,/main_sosiki/kenkyu/teizyu/index.html

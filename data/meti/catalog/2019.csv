@@ -1,0 +1,3 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2018年度#2,2019-03-15,,その他,2019年3月15日 第2回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/kagakubusshitsu/2019_002.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html
+meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2018年度#1,2019-01-10,,その他,2019年1月10日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kagaku_busshitsu/006.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html
