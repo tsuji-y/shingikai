@@ -6909,3 +6909,30 @@ detected_at,event_type,council_id,meeting_id,target_key,before,after,source
 2026-12-31T02:50:14+00:00,document_added,s302_kouwan01,s302_kouwan01#2,www.mlit.go.jp/singikai/koutusin/kouwanbun/2/images/shiryou5-5.pdf,,その他: 5-5,http://www.mlit.go.jp/singikai/koutusin/kouwanbun/2/kowan011121.html
 2026-12-31T02:50:14+00:00,document_added,s302_kouwan01,s302_kouwan01#2,www.mlit.go.jp/singikai/koutusin/kouwanbun/2/images/shiryou5-6.pdf,,その他: 5-6,http://www.mlit.go.jp/singikai/koutusin/kouwanbun/2/kowan011121.html
 2026-12-31T02:50:14+00:00,document_added,s302_kouwan01,s302_kouwan01#2,www.mlit.go.jp/singikai/koutusin/kouwanbun/2/images/shiryou5-7.pdf,,その他: 5-7,http://www.mlit.go.jp/singikai/koutusin/kouwanbun/2/kowan011121.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/青山佳世,,フリーアナウンサー,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/圓川隆夫,,東京工業大学教授,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/加藤俊平,,東京理科大学教授,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/杉山武彦,,一橋大学副学長,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/杉山雅洋,,早稲田大学教授,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/千速晃,,(社)日本鉄鋼連盟会長 〈 分科会長 〉,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/小谷道彦,,日本内航海運組合総連合会会長,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_added,s302_kaiji01,,s302_kaiji01/構成員/立石信義,,全国内航タンカー海運組合会長,http://www.mlit.go.jp/singikai/koutusin/kaiji/03/kaiji_.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/秋池玲子,ﾎﾞｽﾄﾝｺﾝｻﾙﾃｨﾝｸﾞｸﾞﾙｰﾌﾟ ﾊﾟｰﾄﾅｰ＆ﾏﾈｰｼﾞﾝｸﾞﾃﾞｨﾚｸﾀｰ,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/浅野正一郎,情報・システム研究機構国立情報学研究所教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/落合誠一,中央大学法科大学院教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/鎌田実,東京大学高齢社会総合研究機構長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/木場弘子,キャスター、千葉大学教育学部特命教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/竹内健蔵,東京女子大学現代教養学部国際社会学科教授,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/林田英治,（社）日本鉄鋼連盟会長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/渡辺幸一,連合中央執行委員、全日本交通運輸産業労働組合協議,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/森雅人,海事局長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/森重俊也,海事局次長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/蝦名邦晴,総務課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/加藤光一,安全・環境政策課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/河村俊信,海事人材政策課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/平田徹郎,外航課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/瓦林康人,内航課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/山本博之,運航労務課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/平原祐,安全基準課長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/藤原威一郎,総務課企画室長,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
+2027-01-01T02:49:23+00:00,member_removed,s302_kaiji01,,s302_kaiji01/交通政策審議会 第２２回海事分科会 配布資料/吉田稔,総務課技術企画官,,https://www.mlit.go.jp/policy/shingikai/kaiji01_sg_000136.html
