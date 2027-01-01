@@ -43,7 +43,7 @@ cfa,こども家庭庁,shingikai/shakai_katei/tokubetsu-yoshi,こども家庭審
 digital,デジタル庁,mobility-subworking-group,その他の会議等,AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ,16,2023-12-25,2026-12-24,74,,https://www.digital.go.jp/councils/mobility-subworking-group
 env,環境省,03recycle/yoshi03-15,循環型社会部会,静脈産業の脱炭素型資源循環システム構築に係る小委員会,14,2023-07-28,2026-12-24,106,,https://www.env.go.jp/council/03recycle/yoshi03-15.html
 env,環境省,20ari-yatsu/yoshi20,その他の審議会,有明海・八代海等総合調査評価委員会,57,2003-02-07,2026-12-24,985,,https://www.env.go.jp/council/20ari-yatsu/yoshi20.html
-meti,経済産業省,santeii,経済産業省,調達価格等算定委員会,3,2025-10-31,2026-12-24,24,,https://www.meti.go.jp/shingikai/santeii/index.html
+meti,経済産業省,santeii,経済産業省,調達価格等算定委員会,121,2012-03-06,2026-12-24,142,,https://www.meti.go.jp/shingikai/santeii/index.html
 mext,文部科学省,chukyo/chukyo0,審議会,中央教育審議会,21,2019-01-25,2026-12-24,352,,https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/index.htm
 mhlw,厚生労働省,shingi-hosho_126704,社会保障審議会,人口部会,26,2001-08-07,2026-12-24,196,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126704.html
 mhlw,厚生労働省,shingi-hosho_126719,社会保障審議会,医療部会,174,2001-09-17,2026-12-24,2364,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126719.html
@@ -90,6 +90,7 @@ meti,経済産業省,energy_environment/plastic_bottle,経済産業省,指定PET
 mhlw,厚生労働省,shingi-rousei_126976,労働政策審議会,勤労者生活分科会,40,2001-01-18,2026-12-22,411,,https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126976.html
 mhlw,厚生労働省,shingi-rousei_126985,労働政策審議会,障害者雇用分科会,143,2004-09-21,2026-12-22,1709,,https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126985.html
 mhlw,厚生労働省,shingi-shippei_127696_00009,疾病・障害認定審査会,感染症・予防接種審査分科会 及び 感染症・予防接種審査分科会新型コロナウイルス感染症予防接種健康被害審査部会（令和8年11月9日以降）,6,2026-11-09,2026-12-22,30,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127696_00009.html
+soumu,総務省,kenkyu/data_protection,総務省,フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会,8,2026-10-22,2026-12-22,21,,https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/index.html
 cas,内閣官房,gx_jikkou_kaigi,さ,ＧＸ実行会議,60,2022-07-27,2026-12-21,535,,https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/index.html
 cas,内閣官房,intelligent_features_kyoka,あ,インテリジェンス機能の強化に関する有識者会議,4,2026-09-28,2026-12-21,24,,https://www.cas.go.jp/jp/seisaku/intelligent_features_kyoka/index.html
 cas,内閣官房,kanmin_fund,か,官民ファンドの活用推進に関する関係閣僚会議幹事会,38,2013-12-16,2026-12-21,61,,https://www.cas.go.jp/jp/seisaku/kanmin_fund
@@ -146,6 +147,7 @@ env,環境省,06earth/yoshi06-16,地球環境部会,気候変動影響評価等�
 meti,経済産業省,enecho/shigen_nenryo/carbon_management/ccs_business_system,12月,総合資源エネルギー調査会 資源・燃料分科会 カーボンマネジメント小委員会 CCS事業制度検討ワーキンググループ／中央環境審議会 水環境・土壌農薬部会 海底下CCS制度専門委員会 合同会合（書面審議）,1,2026-12-15,2026-12-15,6,,https://www.meti.go.jp/shingikai/enecho/shigen_nenryo/carbon_management/ccs_business_system/index.html
 mhlw,厚生労働省,shingi-chuo_128167_00018,中央社会保険医療協議会,中央社会保険医療協議会保険医療材料等専門組織,22,2024-11-14,2026-12-15,181,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128167_00018.html
 mlit,国土交通省,s302_kaiji01,交通政策審議会,海事分科会,48,2001-03-27,2026-12-15,457,海運、造船に関する事業、船舶、船員及び船舶交通安全に関する重要事項についての調査審議等,https://www.mlit.go.jp/policy/shingikai/s302_kaiji01.html
+soumu,総務省,kenkyu/data_center_cloud_services,総務省,データセンター・クラウドサービスの安全性に係る認証制度に関する検討会,1,2026-12-15,2026-12-15,3,,https://www.soumu.go.jp/main_sosiki/kenkyu/data_center_cloud_services/index.html
 cas,内閣官房,gaikokujinzai,か,外国人の受入れ・秩序ある共生社会実現に関する関係閣僚会議,28,2018-07-24,2026-12-14,271,,https://www.cas.go.jp/jp/seisakukaigi/gaikokujinzai/index.html
 cas,内閣官房,shushoku_katsudou,さ,就職・採用活動日程に関する関係省庁連絡会議,44,2018-10-15,2026-12-14,420,,https://www.cas.go.jp/jp/seisaku/shushoku_katsudou/index.html
 cfa,こども家庭庁,shingikai/kagaku_gijutsu/art,こども家庭審議会 分科会・部会等,ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会,17,2023-05-30,2026-12-14,213,,https://www.cfa.go.jp/councils/shingikai/kagaku_gijutsu/art
@@ -173,6 +175,7 @@ cfa,こども家庭庁,kodomokosodateshienhyojunka,こども家庭庁,子ども�
 fsa,金融庁,shikin_junkan,研究会・有識者会議等（直近開催日が概ね１年以内のもの）,地域の資金循環検討会,2,2026-08-25,2026-12-09,9,,https://www.fsa.go.jp/singi/shikin_junkan/index.html
 mhlw,厚生労働省,shingi-tingin_127941_00015,中央最低賃金審議会,検討小委員会,1,2026-12-09,2026-12-09,8,,https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html
 mlit,国土交通省,s304_network02,交通政策審議会,持続可能な鉄道ネットワークの在り方に関する検討小委員会,3,2026-10-29,2026-12-09,27,交通政策審議会陸上交通分科会鉄道部会決定,https://www.mlit.go.jp/policy/shingikai/s304_network02.html
+soumu,総務省,kenkyu/jizoku_iryo_r08,総務省,令和8年度 持続可能な地域医療の確保に向けた公立病院の経営強化に関する検討会,5,2026-09-29,2026-12-09,32,,https://www.soumu.go.jp/main_sosiki/kenkyu/jizoku_iryo_r08/index.html
 npa,警察庁,safetylife/stalker,警察庁,ストーカー総合対策・有識者検討会・調査研究,8,2014-06-16,2026-12-08,87,,https://www.npa.go.jp/bureau/safetylife/stalker/index.html
 cas,内閣官房,ful/taisakusuisin,さ,新型インフルエンザ等対策推進会議,82,2021-04-01,2026-12-07,751,,https://www.cas.go.jp/jp/seisaku/ful/taisakusuisin.html
 cas,内閣官房,kitanomaru,か,北の丸公園の利用の在り方に関するプロジェクト推進協議会,2,2026-11-10,2026-12-07,29,,https://www.cas.go.jp/jp/seisaku/kitanomaru/index.html
@@ -197,6 +200,7 @@ maff,農林水産省,2028gyocen_,統計部,2028年漁業センサス研究会,2,
 mhlw,厚生労働省,shingi-chuo_128162,中央社会保険医療協議会,中央社会保険医療協議会調査実施小委員会,16,2021-01-13,2026-12-02,149,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128162.html
 mhlw,厚生労働省,shingi-idou_127790,医道審議会,医師分科会医師臨床研修部会,97,2005-02-10,2026-12-02,1110,,https://www.mhlw.go.jp/stf/shingi/shingi-idou_127790.html
 soumu,総務省,hyouka/hyokashingikai_n/hyoukashingikai,審議会・委員会等,政策評価審議会,3,2026-07-16,2026-12-02,5,,https://www.soumu.go.jp/main_sosiki/hyouka/hyokashingikai_n/hyoukashingikai.html
+soumu,総務省,kenkyu/jougesuido,総務省,上下水道の経営基盤強化に関する研究会,13,2024-09-19,2026-12-02,84,,https://www.soumu.go.jp/main_sosiki/kenkyu/jougesuido/index.html
 cfa,こども家庭庁,youthpolicy-expertmeeting,こども家庭庁,「若者政策の基本設計」に係る有識者検討会,3,2026-10-06,2026-12-01,21,,https://www.cfa.go.jp/councils/youthpolicy-expertmeeting
 digital,デジタル庁,mynumbercard_pqc,その他の会議等,個人番号カードにおけるPQC対応研究会,2,2026-10-29,2026-12-01,2,,https://www.digital.go.jp/councils/mynumbercard_pqc
 env,環境省,55mehg-epidemiol/yoshi55,研究会等,メチル水銀による健康影響にかかる疫学調査の在り方に関する検討会,4,2024-12-27,2026-12-01,38,,https://www.env.go.jp/council/55mehg-epidemiol/yoshi55.html
@@ -271,6 +275,7 @@ mhlw,厚生労働省,shingi-hosho_418077,社会保障審議会,情報セキュ�
 mlit,国土交通省,s202_kasen01,社会資本整備審議会,河川分科会,47,2008-02-19,2026-10-30,1025,・河川法等の規定により審議会の権限に属させられた事項,https://www.mlit.go.jp/policy/shingikai/s202_kasen01.html
 mlit,国土交通省,s204_dourogijyutsu01,社会資本整備審議会,道路技術小委員会,33,2014-12-17,2026-10-30,431,社会資本整備審議会道路分科会長決定,https://www.mlit.go.jp/policy/shingikai/s204_dourogijyutsu01.html
 mlit,国土交通省,s501_amami01,審議会・委員会等,奄美群島振興開発審議会,29,2006-05-18,2026-10-30,340,奄美群島振興開発特別措置法第39条,https://www.mlit.go.jp/policy/shingikai/s501_amami01.html
+soumu,総務省,kenkyu/chihou_qr,総務省,地方税におけるQRコード規格に係る検討会／地方税統一QRコードの活用に係る検討会,18,2021-04-26,2026-10-30,133,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihou_qr/index.html
 env,環境省,07air-noise/yoshi07,部会 → 所掌事務一覧,大気・騒音振動部会,26,2013-07-12,2026-10-29,384,,https://www.env.go.jp/council/07air-noise/yoshi07.html
 maff,農林水産省,seisaku/eisei,食料・農業・農村政策審議会,家畜衛生部会,75,2021-11-11,2026-10-29,682,,https://www.maff.go.jp/j/council/seisaku/eisei/index.html
 mhlw,厚生労働省,shingi-shippei_127696_00006,疾病・障害認定審査会,感染症・予防接種審査分科会 及び 感染症・予防接種審査分科会新型コロナウイルス感染症予防接種健康被害審査部会（令和6年6月17日～令和8年10月29日まで）,100,2024-06-17,2026-10-29,500,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127696_00006.html
@@ -292,6 +297,7 @@ mod,防衛省,space_domain,審議会・有識者会議等,宇宙領域アドバ�
 mhlw,厚生労働省,shingi-kousei_401608,厚生科学審議会,薬剤耐性（AMR）に関する小委員会,24,2016-12-05,2026-10-14,312,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_401608.html
 moj,法務省,shihouseido/housei10_00116,その他会議のメニュー,法曹養成制度改革連絡協議会,27,2015-12-14,2026-10-13,859,,https://www.moj.go.jp/housei/shihouseido/housei10_00116.html
 soumu,総務省,kenkyu/heiwakinenjigyou,総務省,平和祈念展示資料館の運営に関するアドバイザリーボード,41,2010-04-07,2026-10-13,45,,https://www.soumu.go.jp/main_sosiki/kenkyu/heiwakinenjigyou/index.html
+soumu,総務省,kenkyu/kaikeikijun,総務省,地方独立行政法人会計基準等研究会,25,2007-12-17,2026-10-13,41,,https://www.soumu.go.jp/main_sosiki/kenkyu/kaikeikijun/index.html
 cas,内閣官房,kyuyo,か,給与関係閣僚会議,10,2022-08-08,2026-10-09,13,,https://www.cas.go.jp/jp/seisaku/kyuyo/index.html
 mlit,国土交通省,s203_taisaku01,社会資本整備審議会,建築物等事故・災害対策部会,5,2021-06-25,2026-10-09,70,建築物の事故及び災害に関する事項の調査、審議,https://www.mlit.go.jp/policy/shingikai/s203_taisaku01.html
 cas,内閣官房,bosaikyokukentokai,は,防災局の業務の在り方に関する検討会,1,2026-10-08,2026-10-08,8,,https://www.cas.go.jp/jp/seisaku/bosaikyokukentokai/index.html
@@ -343,6 +349,7 @@ mhlw,厚生労働省,other-kenkou_128641_00009,社会保障審議会,匿名小�
 caa,消費者庁,consumer_system/meeting_materials/review_meeting_006,9月,現代社会における消費者取引の在り方を踏まえた消費者契約法検討会中間取りまとめの公表について,17,2025-11-25,2026-09-09,96,,https://www.caa.go.jp/policies/policy/consumer_system/meeting_materials/review_meeting_006
 cas,内閣官房,kanshikyoka,か,柏崎刈羽原子力発電所の運営に関する監視強化チーム,2,2026-01-22,2026-09-09,8,,https://www.cas.go.jp/jp/seisaku/kanshikyoka/index.html
 cfa,こども家庭庁,shingikai/jidou_fukushi,こども家庭審議会 分科会・部会等,児童福祉文化分科会,9,2023-05-30,2026-09-09,30,,https://www.cfa.go.jp/councils/shingikai/jidou_fukushi
+soumu,総務省,kenkyu/chiho_security_r03,総務省,地方公共団体における情報セキュリティポリシーに関するガイドラインの改定等に係る検討会,23,2021-09-27,2026-09-09,46,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_security_r03/index.html
 maff,農林水産省,seisaku/kanmi,食料・農業・農村政策審議会,甘味資源部会,3,2024-09-12,2026-09-08,42,,https://www.maff.go.jp/j/council/seisaku/kanmi/index.html
 env,環境省,03recycle/yoshi03-18,循環型社会部会,小型家電リサイクル小委員会,7,2025-02-27,2026-09-07,46,,https://www.env.go.jp/council/03recycle/yoshi03-18.html
 caa,消費者庁,consumer_transaction/meeting_materials/review_meeting_005,9月,デジタル取引・特定商取引法等検討会の中間取りまとめを公表しました。,9,2026-01-22,2026-09-02,132,,https://www.caa.go.jp/policies/policy/consumer_transaction/meeting_materials/review_meeting_005
@@ -351,6 +358,7 @@ mhlw,厚生労働省,shingi-kousei_127713,厚生科学審議会,予防接種・�
 maff,農林水産省,zyuizi,農林水産省,獣医事審議会,1,2026-09-01,2026-09-01,18,,https://www.maff.go.jp/j/council/zyuizi/index.html
 ppc,個人情報保護委員会,kondankai,個人情報保護委員会,個人情報保護政策に関する懇談会,4,2025-09-19,2026-09-01,37,,https://www.ppc.go.jp/personalinfo/kentohkai/kondankai
 fsa,金融庁,singi_kinyu/base_gijiroku,審議会等,議事録・資料等,49,2000-12-21,2026-08-31,474,,https://www.fsa.go.jp/singi/singi_kinyu/base_gijiroku.html
+soumu,総務省,kenkyu/chiho_dx,総務省,地方自治体のデジタルトランスフォーメーション推進に係る検討会,40,2020-11-02,2026-08-31,42,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_dx/index.html
 cas,内閣官房,ai_robo,あ,AIロボティクスに関する関係府省庁連絡会議,10,2026-01-16,2026-08-28,45,,https://www.cas.go.jp/jp/seisaku/ai_robo/index.html
 env,環境省,05hoken/yoshi05,部会 → 所掌事務一覧,環境保健部会,57,2001-02-09,2026-08-27,487,,https://www.env.go.jp/council/05hoken/yoshi05.html
 maff,農林水産省,nov_oysters_survey_committee,消費・安全局,カキのノロウイルスに係る平常時の水準調査委員会,16,2019-06-28,2026-08-27,113,,https://www.maff.go.jp/j/study/nov_oysters_survey_committee/index.html
@@ -562,6 +570,7 @@ cas,内閣官房,atarashii_chihousousei,あ,新しい地方経済・生活環境
 cas,内閣官房,iryo_kaigo,あ,医療・介護保険制度における金融所得の公平な取扱いに関する関係府省庁会議,1,2025-11-26,2025-11-26,3,,https://www.cas.go.jp/jp/seisaku/iryo_kaigo/index.html
 digital,デジタル庁,identification-guideline-revise-experts-meeting,その他の会議等,本人確認ガイドラインの改定：本人確認実務の課題・事例・手法とそのガイドラインに関する有識者会議,18,2023-10-31,2025-11-26,142,,https://www.digital.go.jp/councils/identification-guideline-revise-experts-meeting
 mhlw,厚生労働省,shingi-idou_127807,医道審議会,死体解剖資格審査分科会,25,2002-01-31,2025-11-26,32,,https://www.mhlw.go.jp/stf/shingi/shingi-idou_127807.html
+soumu,総務省,kenkyu/chiho_zeisei,総務省,地方税制のあり方に関する検討会,13,2025-02-28,2025-11-18,77,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_zeisei/index.html
 meti,経済産業省,sankoshin/shin_kijiku/value_creation,7月,産業構造審議会 経済産業政策新機軸部会 価値創造経営小委員会 成長投資ガイダンス,1,2025-11-17,2025-11-17,6,,https://www.meti.go.jp/shingikai/sankoshin/shin_kijiku/value_creation/index.html
 mhlw,厚生労働省,shingi-chuo_484659,中央社会保険医療協議会,中央社会保険医療協議会費用対効果評価専門部会・薬価専門部会・保険医療材料専門部会合同部会,22,2017-10-04,2025-11-12,139,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_484659.html
 mhlw,厚生労働省,shingi-hosho_224742,社会保障審議会,福祉部会福祉人材確保専門委員会,25,2014-10-27,2025-11-11,230,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_224742.html
@@ -569,6 +578,7 @@ meti,経済産業省,economy/watt_bit/watt_bit_wg,11月,ワット・ビット連
 mhlw,厚生労働省,shingi-hosho_126695,社会保障審議会,統計分科会生活機能分類専門委員会,8,2018-03-29,2025-11-10,102,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126695.html
 env,環境省,49wat-doj/yoshi49-04_00001,水環境・土壌農薬部会,農薬小委員会天敵農薬分科会,4,2023-06-20,2025-11-06,45,,https://www.env.go.jp/council/49wat-doj/yoshi49-04_00001.html
 mhlw,厚生労働省,shingi-chuo_128162_00001,中央社会保険医療協議会,中央社会保険医療協議会薬価専門部会・費用対効果評価専門部会合同部会,8,2023-10-18,2025-11-05,58,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128162_00001.html
+soumu,総務省,kenkyu/jidousya_zeisei_r7,総務省,自動車関係税制のあり方に関する検討会（令和7年）,13,2025-04-23,2025-10-30,66,,https://www.soumu.go.jp/main_sosiki/kenkyu/jidousya_zeisei_r7/index.html
 cfa,こども家庭庁,hoikujinzai,こども家庭庁,保育人材確保懇談会,3,2024-03-12,2025-10-29,25,保育・幼児教育関係者が連携して保育及び保育士・幼稚園教諭等という職業の魅力向上、さらに社会全体に向けて行う情報発信の促進等に関する議論を行う。,https://www.cfa.go.jp/councils/hoikujinzai
 meti,経済産業省,mono_info_service/cashless_promotion,12月,キャッシュレス推進検討会,1,2025-10-21,2025-10-21,5,,https://www.meti.go.jp/shingikai/mono_info_service/cashless_promotion/index.html
 cfa,こども家庭庁,shingikai/shougaiji_shien/tokumei-senmon,こども家庭審議会 分科会・部会等,匿名障害福祉及び障害児福祉情報等の提供に関する専門委員会,8,2024-09-18,2025-10-10,44,,https://www.cfa.go.jp/councils/shingikai/shougaiji_shien/tokumei-senmon
@@ -662,6 +672,7 @@ env,環境省,03recycle/yoshi03-06,循環型社会部会,廃棄物処理基準�
 mhlw,厚生労働省,shingi-hosho_126716_00008,社会保障審議会,小児慢性特定疾病検討委員会,5,2023-12-27,2024-12-23,51,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126716_00008.html
 mhlw,厚生労働省,shingi-shippei_127699,疾病・障害認定審査会,感染症・予防接種審査分科会新型インフルエンザ（A/H1N1)予防接種健康被害調査部会,14,2011-05-30,2024-12-20,43,,https://www.mhlw.go.jp/stf/shingi/shingi-shippei_127699.html
 mlit,国土交通省,s304_zizokukoutsuu01,交通政策審議会,持続可能な社会の実現に向けた交通政策検討小委員会,4,2024-10-24,2024-12-20,68,交通政策審議会交通体系分科会計画部会決定,https://www.mlit.go.jp/policy/shingikai/s304_zizokukoutsuu01.html
+soumu,総務省,kenkyu/koukaikei_arikata,総務省,今後の地方公会計のあり方に関する研究会,11,2022-08-01,2024-12-20,87,,https://www.soumu.go.jp/main_sosiki/kenkyu/koukaikei_arikata/index.html
 cao,内閣府,scjarikata/kondankai,な行,日本学術会議の在り方に関する有識者懇談会（最終開催日：令和６年12月18日）,15,2023-08-29,2024-12-18,183,,https://www.cao.go.jp/scjarikata/kondankai.html
 ppc,個人情報保護委員会,3nengotominaoshi_kentohkai,個人情報保護委員会,個人情報保護法のいわゆる３年ごと見直しに関する検討会,7,2024-07-31,2024-12-18,73,,https://www.ppc.go.jp/personalinfo/kentohkai/3nengotominaoshi_kentohkai
 soumu,総務省,kenkyu/chihou_digital,総務省,地方公共団体への公金納付のデジタル化に係る実務検討会,7,2023-06-08,2024-12-18,44,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihou_digital/index.html
@@ -728,14 +739,17 @@ soumu,総務省,singi/covid-19_digital,会議等,新型コロナウイルス感�
 mlit,国土交通省,s104_ijuunichiikikyojuu01,国土審議会,移住・二地域居住等促進専門委員会（廃止）,3,2023-10-19,2023-12-12,50,委員会は、国土形成計画の推進に関し、移住・二地域居住等を促進するために講ずべき施策のあり方について調査し、その結果を部会に報告する。,https://www.mlit.go.jp/policy/shingikai/s104_ijuunichiikikyojuu01.html
 cfa,こども家庭庁,shienkin-daijinkonwakai,こども家庭庁,支援金制度等の具体的設計に関する大臣懇話会,2,2023-11-09,2023-12-11,18,「こども未来戦略方針」（令和5年6月13日閣議決定）において、「こども・子育て支援加速化プラン」を支える安定的な財源として、歳出改革等による財源確保、経済社会の基盤強化を行う中で、企業を含め社会・経済の参加者全員が連帯し、公平な立場で、広く負担していく新たな枠組み（「支援金制度（仮称）」）を構築すること、こども・子育て支援のための新たな特別会計（いわゆる「こども金庫」）を創設することとしてい...,https://www.cfa.go.jp/councils/shienkin-daijinkonwakai
 digital,デジタル庁,digitalpoa-law,その他の会議等,電子委任状法施行状況検討会,5,2023-08-16,2023-12-06,37,,https://www.digital.go.jp/councils/digitalpoa-law
+soumu,総務省,kenkyu/chihouzaimukaikei,総務省,新たな社会経済情勢に即応するための地方財務会計制度に関する研究会,15,2021-04-26,2023-11-30,21,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihouzaimukaikei/index.html
 cfa,こども家庭庁,shingikai/kodomo_sodachi/hoikushi_shikaku,こども家庭審議会 分科会・部会等,保育士資格等に関する専門委員会,2,2023-10-19,2023-11-27,19,,https://www.cfa.go.jp/councils/shingikai/kodomo_sodachi/hoikushi_shikaku
 mhlw,厚生労働省,shingi-rousei_126971,労働政策審議会,労働条件分科会最低賃金部会,26,2005-06-16,2023-11-17,230,,https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126971.html
 cfa,こども家庭庁,shingikai/kodomo_kosodate/kikaku,こども家庭審議会 分科会・部会等,子ども・子育て支援等に関する企画委員会,2,2023-10-31,2023-11-07,12,,https://www.cfa.go.jp/councils/shingikai/kodomo_kosodate/kikaku
 cas,内閣官房,Invoice_system,あ,インボイス制度円滑実施推進に関する関係閣僚会議,2,2023-09-29,2023-11-06,11,,https://www.cas.go.jp/jp/seisaku/Invoice_system/index.html
+soumu,総務省,kenkyu/chihou_hojinzei_r04,総務省,地方法人課税に関する検討会（令和4年〜）,8,2022-08-02,2023-11-06,43,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihou_hojinzei_r04/index.html
 cas,内閣官房,kafun,か,花粉症に関する関係閣僚会議,3,2023-04-14,2023-10-11,29,,https://www.cas.go.jp/jp/seisaku/kafun/index.html
 cas,内閣官房,nihon_asean50_husyoutyou,な,日本ASEAN友好協力50周年に係る関係府省会議,2,2023-02-07,2023-09-29,10,,https://www.cas.go.jp/jp/seisaku/nihon_asean50_husyoutyou/index.html
 digital,デジタル庁,administrative-research-wg,デジタル臨時行政調査会（2023年10月6日廃止）,デジタル臨時行政調査会作業部会,24,2022-02-10,2023-09-20,193,,https://www.digital.go.jp/councils/administrative-research-wg
 mlit,国土交通省,s103_chousakikaku01,国土審議会,調査企画部会,3,2023-05-23,2023-09-14,51,各水系の基本計画に共通する事項等について調査審議し、その結果を水資源開発分科会に報告する,https://www.mlit.go.jp/policy/shingikai/s103_chousakikaku01.html
+soumu,総務省,kenkyu/kensyo_wg,総務省,統一的な基準の検証に関するワーキンググループ,5,2022-11-29,2023-09-12,26,,https://www.soumu.go.jp/main_sosiki/kenkyu/kensyo_wg/index.html
 digital,デジタル庁,administrative-research-wg-technology_based_regulatory_reform,デジタル臨時行政調査会（2023年10月6日廃止）,デジタル臨時行政調査会作業部会 テクノロジーベースの規制改革推進委員会,6,2022-10-03,2023-09-11,41,,https://www.digital.go.jp/councils/administrative-research-wg-technology_based_regulatory_reform
 mlit,国土交通省,s204_kihonmondai,社会資本整備審議会,基本問題小委員会,4,2023-06-29,2023-09-08,38,社会資本整備審議会産業分科会建設部会決定,https://www.mlit.go.jp/policy/shingikai/s204_kihonmondai.html
 mlit,国土交通省,s504_kihonmondai,中央建設業審議会,基本問題小委員会,29,2011-09-30,2023-09-08,308,不動産・建設経済局建設業課(24717),https://www.mlit.go.jp/policy/shingikai/s504_kihonmondai.html
@@ -853,6 +867,7 @@ fsa,金融庁,kaikeikansanoarikata,研究会・有識者会議等（上記を含
 mhlw,厚生労働省,shingi-chuo_128166,中央社会保険医療協議会,中央社会保険医療協議会診療報酬調査専門組織（入院医療等の調査・評価分科会）,68,2012-08-01,2021-10-27,519,,https://www.mhlw.go.jp/stf/shingi/shingi-chuo_128166.html
 fsa,金融庁,arikataken,研究会・有識者会議等（上記を含む全体）,事業者を支える融資・再生実務のあり方に関する研究会,4,2020-11-04,2021-10-25,33,,https://www.fsa.go.jp/singi/arikataken/index.html
 cas,内閣官房,tokyo2020_suishin_honbu,た,東京オリンピック競技大会・東京パラリンピック競技大会推進本部,8,2017-01-23,2021-09-14,121,,https://www.cas.go.jp/jp/seisakukaigi/tokyo2020_suishin_honbu/index.html
+soumu,総務省,kenkyu/nankaitorafu_chokkagata_saigai,総務省,南海トラフ地震・首都直下地震等大規模災害時の応援のあり方に関する検討会,4,2021-03-15,2021-08-16,6,,https://www.soumu.go.jp/main_sosiki/kenkyu/nankaitorafu_chokkagata_saigai/index.html
 cas,内閣官房,novel_coronavirus/taisaku_shinchoku,さ,新型コロナウイルス感染症対策の進捗に関する関係閣僚会議,5,2021-06-23,2021-08-04,10,,https://www.cas.go.jp/jp/seisakukaigi/novel_coronavirus/taisaku_shinchoku/index.html
 mlit,国土交通省,s103_hokkaido_keikakusuishin01,国土審議会,計画推進部会（平成28～令和3年度）（廃止）,4,2020-07-21,2021-07-20,70,2016年11月17日（廃止年月日：2021年10月14日）,https://www.mlit.go.jp/policy/shingikai/s103_hokkaido_keikakusuishin01.html
 maff,農林水産省,zinnzai_kakuho/210601,経営局,農業人材の確保に向けた検討会,4,2021-05-21,2021-07-08,20,,https://www.maff.go.jp/j/study/zinnzai_kakuho/210601.html
@@ -928,6 +943,7 @@ mhlw,厚生労働省,shingi-kousei_556789,厚生科学審議会,ヒト受精胚�
 mhlw,厚生労働省,shingi-kousei_533473,厚生科学審議会,疾病対策部会リウマチ等対策委員会,5,2018-03-26,2018-11-07,49,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_533473.html
 fsa,金融庁,yuusiken,研究会・有識者会議等（上記を含む全体）,融資に関する検査・監督実務についての研究会,4,2018-07-04,2018-10-29,31,,https://www.fsa.go.jp/singi/yuusiken/index.html
 cas,内閣官房,jyuyouinfura,さ,重要インフラの緊急点検に関する関係閣僚会議,2,2018-09-21,2018-09-21,24,,https://www.cas.go.jp/jp/seisakukaigi/jyuyouinfura/index.html
+soumu,総務省,kenkyu/touhyoukankyou_koujyou,総務省,投票環境の向上方策等に関する研究会,24,2014-05-12,2018-07-31,27,,https://www.soumu.go.jp/main_sosiki/kenkyu/touhyoukankyou_koujyou/index.html
 env,環境省,44esg-kinyu/yoshi44,研究会等,ESG金融懇談会,7,2018-01-10,2018-06-29,72,,https://www.env.go.jp/council/44esg-kinyu/yoshi44.html
 fsa,金融庁,roundtable,研究会・有識者会議等（上記を含む全体）,外為決済リスクに係るラウンドテーブル,4,2016-12-16,2018-06-21,4,,https://www.fsa.go.jp/singi/roundtable/index.html
 fsa,金融庁,otcfx2018/otcfx2018,研究会・有識者会議等（上記を含む全体）,店頭ＦＸ業者の決済リスクへの対応に関する有識者検討会,6,2018-02-13,2018-06-12,41,,https://www.fsa.go.jp/singi/otcfx2018/otcfx2018.html
@@ -952,6 +968,7 @@ mhlw,厚生労働省,shingi-chuo_422054,中央社会保険医療協議会,医療
 mhlw,厚生労働省,shingi-hosho_436018,社会保障審議会,医療と介護の連携に関する意見交換,2,2017-03-22,2017-04-19,24,,https://www.mhlw.go.jp/stf/shingi/shingi-hosho_436018.html
 fsa,金融庁,kabushiki,研究会・有識者会議等（上記を含む全体）,株式新規上場引受に関する検討会,3,2016-12-15,2017-03-30,13,,https://www.fsa.go.jp/singi/kabushiki/index.html
 fsa,金融庁,kakei,研究会・有識者会議等（上記を含む全体）,家計の安定的な資産形成に関する有識者会議,5,2017-02-03,2017-03-30,24,,https://www.fsa.go.jp/singi/kakei/index.html
+soumu,総務省,kenkyu/syukensha_kyoiku,総務省,主権者教育の推進に関する有識者会議,3,2017-01-27,2017-03-01,8,,https://www.soumu.go.jp/main_sosiki/kenkyu/syukensha_kyoiku/index.html
 fsa,金融庁,monitoring,研究会・有識者会議等（上記を含む全体）,金融モニタリング有識者会議,6,2016-08-24,2017-02-24,32,,https://www.fsa.go.jp/singi/monitoring/index.html
 mlit,国土交通省,s204_jutakusafetynet01,社会資本整備審議会,新たな住宅セーフティネット検討小委員会,3,2016-06-21,2017-02-10,47,社会資本整備審議会住宅宅地分科会長決定,https://www.mlit.go.jp/policy/shingikai/s204_jutakusafetynet01.html
 mhlw,厚生労働省,shingi-kousei_347890,厚生科学審議会,遺伝子治療等臨床研究における個人情報の取扱いの在り方に関する専門委員会,11,2016-04-08,2017-02-06,125,,https://www.mhlw.go.jp/stf/shingi/shingi-kousei_347890.html
@@ -1572,7 +1589,7 @@ maff,農林水産省,tochikujou,畜産局,と畜場の制度に関する研究�
 maff,農林水産省,warp-petfood,農業資材審議会,飼料分科会・中央環境審議会合同会合（ペットフード関連）,0,,,0,,https://warp.ndl.go.jp/web/20240601121740/https://www.maff.go.jp/j/council/sizai/petfood/index.html
 maff,農林水産省,warp-shokbutu_hogo,輸出・国際局,植物新品種の保護・活用に関する懇談会［外部リンク］,0,,,0,,https://warp.ndl.go.jp/info:ndljp/pid/10205286/www.maff.go.jp/j/study/shokbutu_hogo/index.html
 maff,農林水産省,warp-syunyu_kento,経営局,収入保険制度の検討等に関する有識者会議（外部リンク）,0,,,0,,https://warp.ndl.go.jp/info:ndljp/pid/10976932/www.maff.go.jp/j/study/syunyu_kento/syunyu_kento.html
-meti,経済産業省,economy,研究会等,経済産業,0,,,0,,https://www.meti.go.jp/shingikai/economy/index.html
+meti,経済産業省,economy,研究会等,経済産業,0,,,1,,https://www.meti.go.jp/shingikai/economy/index.html
 meti,経済産業省,economy/asset_management,4月,大学の資産運用の在り方に関する研究会,0,,,0,,https://www.meti.go.jp/shingikai/economy/asset_management/index.html
 meti,経済産業省,economy/ax_growth_strategy,5月,地方発のAX成長戦略に係る知事有志との意見交換会,0,,,0,,https://www.meti.go.jp/shingikai/economy/ax_growth_strategy/index.html
 meti,経済産業省,economy/carve_out,4月,研究開発成果を活用した事業創造の手法としてのカーブアウトの戦略的活用に係る研究会,0,,,0,,https://www.meti.go.jp/shingikai/economy/carve_out/index.html
@@ -1610,7 +1627,7 @@ meti,経済産業省,economy/startup_finance,6月,スタートアップ・ファ
 meti,経済産業省,economy/strategic_sector,11月,17の戦略分野の投資を支える建設分野の人材確保等に向けた官民協議会,0,,,0,,https://www.meti.go.jp/shingikai/economy/strategic_sector/index.html
 meti,経済産業省,economy/university_management,4月,世界で競い成長する大学経営のあり方に関する研究会 中間とりまとめ,0,,,0,,https://www.meti.go.jp/shingikai/economy/university_management/index.html
 meti,経済産業省,economy/watt_bit,8月,ワット・ビット連携官民懇談会,0,,,0,,https://www.meti.go.jp/shingikai/economy/watt_bit/index.html
-meti,経済産業省,enecho,審議会,総合資源エネルギー調査会,0,,,0,,https://www.meti.go.jp/shingikai/enecho/index.html
+meti,経済産業省,enecho,審議会,総合資源エネルギー調査会,0,,,1,,https://www.meti.go.jp/shingikai/enecho/index.html
 meti,経済産業省,enecho/denryoku_gas/datsu_tansoka,8月,総合資源エネルギー調査会 電力・ガス事業分科会 脱炭素化社会に向けた電力レジリエンス小委員会,0,,,0,,https://www.meti.go.jp/shingikai/enecho/denryoku_gas/datsu_tansoka/index.html
 meti,経済産業省,enecho/denryoku_gas/denryoku_gas,3月,電力システム改革の検証結果と今後の方向性（令和7年3月31日審議会後掲載）,0,,,0,,https://www.meti.go.jp/shingikai/enecho/denryoku_gas/denryoku_gas/index.html
 meti,経済産業省,enecho/denryoku_gas/denryoku_gas/gas_jigyo_wg,4月,総合資源エネルギー調査会 電力・ガス事業分科会 電力・ガス基本政策小委員会 ガス事業制度検討ワーキンググループ,0,,,0,,https://www.meti.go.jp/shingikai/enecho/denryoku_gas/denryoku_gas/gas_jigyo_wg/index.html
@@ -1844,7 +1861,7 @@ meti,経済産業省,energy_environment/yojo_furyoku/sangyo_kento/2025_001,4月,
 meti,経済産業省,energy_environment/yojo_furyoku/sangyo_kento/2025_002,6月,2025年度第2回 洋上風力の産業競争力強化に向けた浮体式産業戦略検討会,0,,,0,,https://www.meti.go.jp/shingikai/energy_environment/yojo_furyoku/sangyo_kento/2025_002.html
 meti,経済産業省,energy_environment/yojo_furyoku/sangyo_kento/2025_003,7月,2025年度第3回 洋上風力の産業競争力強化に向けた浮体式産業戦略検討会,0,,,0,,https://www.meti.go.jp/shingikai/energy_environment/yojo_furyoku/sangyo_kento/2025_003.html
 meti,経済産業省,energy_environment/yojo_furyoku/sangyo_kento/2025_004,7月,2025年度第4回 洋上風力の産業競争力強化に向けた浮体式産業戦略検討会,0,,,0,,https://www.meti.go.jp/shingikai/energy_environment/yojo_furyoku/sangyo_kento/2025_004.html
-meti,経済産業省,external_economy,研究会等,対外経済,0,,,0,,https://www.meti.go.jp/shingikai/external_economy/index.html
+meti,経済産業省,external_economy,研究会等,対外経済,0,,,1,,https://www.meti.go.jp/shingikai/external_economy/index.html
 meti,経済産業省,external_economy/collaboration_cooperation,4月,外国企業と日本企業の協業連携事例に関する研究会 最終報告書,0,,,0,,https://www.meti.go.jp/shingikai/external_economy/collaboration_cooperation/index.html
 meti,経済産業省,external_economy/digital_trade_platform,2月,貿易プラットフォームの利活用推進に向けた検討会,0,,,0,,https://www.meti.go.jp/shingikai/external_economy/digital_trade_platform/index.html
 meti,経済産業省,external_economy/digital_trade_platform/g_001,6月,第1回 貿易プラットフォームの利活用推進に向けた官民合同検討会,0,,,0,,https://www.meti.go.jp/shingikai/external_economy/digital_trade_platform/g_001.html
@@ -1944,7 +1961,7 @@ meti,経済産業省,kempatsushin,審議会,国立研究開発法人審議会,0,
 meti,経済産業省,kempatsushin/sangyo_gijutsu,7月,経済産業省国立研究開発法人審議会 産業技術総合研究所部会,0,,,0,,https://www.meti.go.jp/shingikai/kempatsushin/sangyo_gijutsu/index.html
 meti,経済産業省,kempatsushin/shinene_sangyo,7月,国立研究開発法人審議会 新エネルギー・産業技術総合開発機構部会,0,,,0,,https://www.meti.go.jp/shingikai/kempatsushin/shinene_sangyo/index.html
 meti,経済産業省,kempatsushin/uchu_koku,7月,経済産業省国立研究開発法人審議会 宇宙航空研究開発機構部会,0,,,0,,https://www.meti.go.jp/shingikai/kempatsushin/uchu_koku/index.html
-meti,経済産業省,mono_info_service,研究会等,ものづくり/情報/流通・サービス,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/index.html
+meti,経済産業省,mono_info_service,研究会等,ものづくり/情報/流通・サービス,0,,,1,,https://www.meti.go.jp/shingikai/mono_info_service/index.html
 meti,経済産業省,mono_info_service/2027_belgrade,10月,2027年ベオグラード国際博覧会 日本政府出展検討委員会,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/2027_belgrade/index.html
 meti,経済産業省,mono_info_service/advance_payment,3月,前受金役務利用検討会,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/advance_payment/index.html
 meti,経済産業省,mono_info_service/ai_robotics,10月,AIロボティクス検討会,0,,,0,,https://www.meti.go.jp/shingikai/mono_info_service/ai_robotics/index.html
@@ -2895,15 +2912,7 @@ soumu,総務省,kenkyu/beam-wpt_coord,総務省,空間伝送型ワイヤレス�
 soumu,総務省,kenkyu/big_data,総務省,ビッグデータ等の利活用推進に関する産官学協議のための連携会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/big_data/index.html
 soumu,総務省,kenkyu/broadband_universal,総務省,ブロードバンドサービスに関するユニバーサルサービス制度におけるコスト算定等に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/broadband_universal/index.html
 soumu,総務省,kenkyu/broadcast_contents,総務省,放送コンテンツの製作取引及び製作環境の適正化に関する検証・検討会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/broadcast_contents/index.html
-soumu,総務省,kenkyu/chiho_dx,総務省,地方自治体のデジタルトランスフォーメーション推進に係る検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_dx/index.html
-soumu,総務省,kenkyu/chiho_security_r03,総務省,地方公共団体における情報セキュリティポリシーに関するガイドラインの改定等に係る検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_security_r03/index.html
-soumu,総務省,kenkyu/chiho_zeisei,総務省,地方税制のあり方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_zeisei/index.html
-soumu,総務省,kenkyu/chihou_hojinzei_r04,総務省,地方法人課税に関する検討会（令和4年〜）,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihou_hojinzei_r04/index.html
-soumu,総務省,kenkyu/chihou_qr,総務省,地方税におけるQRコード規格に係る検討会／地方税統一QRコードの活用に係る検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihou_qr/index.html
-soumu,総務省,kenkyu/chihouzaimukaikei,総務省,新たな社会経済情勢に即応するための地方財務会計制度に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/chihouzaimukaikei/index.html
 soumu,総務省,kenkyu/cybersecurity_taskforce,総務省,サイバーセキュリティタスクフォース,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/cybersecurity_taskforce/index.html
-soumu,総務省,kenkyu/data_center_cloud_services,総務省,データセンター・クラウドサービスの安全性に係る認証制度に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/data_center_cloud_services/index.html
-soumu,総務省,kenkyu/data_protection,総務省,フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/index.html
 soumu,総務省,kenkyu/denki_cyber,総務省,電気通信事業におけるサイバー攻撃への適正な対処の在り方に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/denki_cyber/index.html
 soumu,総務省,kenkyu/denkitsushin_shijo,総務省,電気通信市場検証会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/denkitsushin_shijo/index.html
 soumu,総務省,kenkyu/digital_infrastructure,総務省,デジタルインフラ（DC等）整備に関する有識者会合,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/digital_infrastructure/index.html
@@ -2919,27 +2928,20 @@ soumu,総務省,kenkyu/info-accessibility-portal,総務省,みんなの公共サ
 soumu,総務省,kenkyu/information_trust_function,総務省,情報信託機能の認定スキームの在り方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/information_trust_function/index.html
 soumu,総務省,kenkyu/internet_traffic,総務省,インターネットトラヒック研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/internet_traffic/index.html
 soumu,総務省,kenkyu/iryokikan_dempa,総務省,医療機関における電波利用に関する全国代表者会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/iryokikan_dempa/index.html
-soumu,総務省,kenkyu/jichitai_senkyonin,総務省,自治体システム等標準化検討会（選挙人名簿管理システム等標準化検討会）,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jichitai_senkyonin/index.html
-soumu,総務省,kenkyu/jichitaishisutemu_hyojunka,総務省,自治体システム等標準化検討会（住民記録システム等標準化検討会）,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jichitaishisutemu_hyojunka/index.html
-soumu,総務省,kenkyu/jidousya_zeisei_r7,総務省,自動車関係税制のあり方に関する検討会（令和7年）,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jidousya_zeisei_r7/index.html
+soumu,総務省,kenkyu/jichitai_senkyonin,総務省,自治体システム等標準化検討会（選挙人名簿管理システム等標準化検討会）,0,,,2,,https://www.soumu.go.jp/main_sosiki/kenkyu/jichitai_senkyonin/index.html
+soumu,総務省,kenkyu/jichitaishisutemu_hyojunka,総務省,自治体システム等標準化検討会（住民記録システム等標準化検討会）,29,,,50,,https://www.soumu.go.jp/main_sosiki/kenkyu/jichitaishisutemu_hyojunka/index.html
 soumu,総務省,kenkyu/jisshakontentsutenkai,総務省,実写コンテンツ展開力強化官民協議会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jisshakontentsutenkai/index.html
-soumu,総務省,kenkyu/jizoku_iryo_r08,総務省,令和8年度 持続可能な地域医療の確保に向けた公立病院の経営強化に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jizoku_iryo_r08/index.html
-soumu,総務省,kenkyu/jougesuido,総務省,上下水道の経営基盤強化に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/jougesuido/index.html
 soumu,総務省,kenkyu/kabushikigaishakaigaitsushin,総務省,株式会社海外通信・放送・郵便事業支援機構（JICT）の在り方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kabushikigaishakaigaitsushin/index.html
-soumu,総務省,kenkyu/kaikeikijun,総務省,地方独立行政法人会計基準等研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kaikeikijun/index.html
 soumu,総務省,kenkyu/kaizokuban_access_yokushi/02kiban18_02000051,総務省,インターネット上の海賊版サイトへのアクセス抑止方策に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kaizokuban_access_yokushi/02kiban18_02000051.html
 soumu,総務省,kenkyu/kanbu_kondankai,会議等,総務省と地方公共団体の幹部懇談会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kanbu_kondankai/index.html
 soumu,総務省,kenkyu/keizaiken,総務省,情報通信経済研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/keizaiken/index.html
-soumu,総務省,kenkyu/kensyo_wg,総務省,統一的な基準の検証に関するワーキンググループ,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kensyo_wg/index.html
 soumu,総務省,kenkyu/kokusaikaiteicable,総務省,国際海底ケーブルの防護等に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kokusaikaiteicable/index.html
 soumu,総務省,kenkyu/komyoka_fukuzatsukasuru,総務省,巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/index.html
 soumu,総務省,kenkyu/kotekiyoseinikotaeruyubindatatakatsuyo,総務省,公的要請に応える郵便局データ活用に関するアドバイザリーボード,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/kotekiyoseinikotaeruyubindatatakatsuyo/index.html
-soumu,総務省,kenkyu/koukaikei_arikata,総務省,今後の地方公会計のあり方に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/koukaikei_arikata/index.html
 soumu,総務省,kenkyu/lan,総務省,無線LANビジネス研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/lan/index.html
 soumu,総務省,kenkyu/language_barrier_free,総務省,言語バリアフリー関係府省連絡会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/language_barrier_free/index.html
 soumu,総務省,kenkyu/metaverse2,総務省,安心・安全なメタバースの実現に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/metaverse2/index.html
 soumu,総務省,kenkyu/miraishakaiomisueta,総務省,未来社会を見据えた人とデジタルの関係の在り方に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/index.html
-soumu,総務省,kenkyu/nankaitorafu_chokkagata_saigai,総務省,南海トラフ地震・首都直下地震等大規模災害時の応援のあり方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/nankaitorafu_chokkagata_saigai/index.html
 soumu,総務省,kenkyu/network_churitsu,総務省,ネットワーク中立性に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/network_churitsu/index.html
 soumu,総務省,kenkyu/nhk_internet,総務省,日本放送協会の番組関連情報配信業務の競争評価に関する検証会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/nhk_internet/index.html
 soumu,総務省,kenkyu/number_portability,総務省,固定電話番号の双方向ポータビリティの実現に向けた検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/number_portability/index.html
@@ -2957,17 +2959,15 @@ soumu,総務省,kenkyu/seitai_kenkyu_senryaku,総務省,生体電磁環境に関
 soumu,総務省,kenkyu/shouhisha_hogo,総務省,消費者保護ルールの在り方に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/shouhisha_hogo/index.html
 soumu,総務省,kenkyu/shouhisha_hogorule,総務省,消費者保護ルール実施状況のモニタリング定期会合,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/shouhisha_hogorule/index.html
 soumu,総務省,kenkyu/speed_measurement,総務省,インターネットのサービス品質計測等の在り方に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/speed_measurement/index.html
-soumu,総務省,kenkyu/syukensha_kyoiku,総務省,主権者教育の推進に関する有識者会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/syukensha_kyoiku/index.html
 soumu,総務省,kenkyu/telework_renraku,総務省,テレワーク関係府省連絡会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/telework_renraku/index.html
 soumu,総務省,kenkyu/tokeihoto,総務省,統計法等に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/tokeihoto/index.html
 soumu,総務省,kenkyu/tokutei_kichi-kyoku,総務省,特定基地局開設料の標準的な金額に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/tokutei_kichi-kyoku/index.html
-soumu,総務省,kenkyu/touhyoukankyou_koujyou,総務省,投票環境の向上方策等に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/touhyoukankyou_koujyou/index.html
 soumu,総務省,kenkyu/toukei_2jiriyou,総務省,統計データの二次的利用促進に関する研究会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/toukei_2jiriyou/index.html
 soumu,総務省,kenkyu/tsuushin_jiko_kenshou,総務省,電気通信事故検証会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/tsuushin_jiko_kenshou/index.html
 soumu,総務省,kenkyu/watch_sports,総務省,スポーツを観る機会の確保及びスポーツ放映に関する検討会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/watch_sports/index.html
 soumu,総務省,kenkyu/wattbit,総務省,ワット・ビット連携官民懇談会,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/wattbit/index.html
 soumu,総務省,kenkyu/yuchokampo,総務省,独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構の評価に係る有識者会議,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/yuchokampo/index.html
-soumu,総務省,kenkyu/zeimu_hyojunka,総務省,自治体システム等標準化検討会（税務システム等標準化検討会）,0,,,0,,https://www.soumu.go.jp/main_sosiki/kenkyu/zeimu_hyojunka/index.html
+soumu,総務省,kenkyu/zeimu_hyojunka,総務省,自治体システム等標準化検討会（税務システム等標準化検討会）,0,,,2,,https://www.soumu.go.jp/main_sosiki/kenkyu/zeimu_hyojunka/index.html
 soumu,総務省,singi/chihou_seido/singi,関連審議会等,地方制度調査会,5,,,16,,https://www.soumu.go.jp/main_sosiki/singi/chihou_seido/singi.html
 soumu,総務省,singi/chiji_kaigi,会議等,全国都道府県知事会議（政府主催）,0,,,0,,https://www.soumu.go.jp/main_sosiki/singi/chiji_kaigi/index.html
 soumu,総務省,singi/chizai/singi,審議会・委員会等,地方財政審議会,0,,,0,,https://www.soumu.go.jp/main_sosiki/singi/chizai/singi.html

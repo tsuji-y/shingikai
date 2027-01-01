@@ -1,2 +1,11 @@
 agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#43,2018-12-20,,その他,2018年12月20日 第43回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/043.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#41,2018-11-16,,その他,2018年11月16日 第41回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/041.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#42,2018-11-16,,その他,2018年11月16日 第42回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/042.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#40,2018-11-08,,その他,2018年11月8日 第40回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/040.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#39,2018-10-24,,その他,2018年10月24日 第39回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/039.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#38,2018-10-01,,その他,2018年10月1日 第38回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/038.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#37,2018-08-02,,その他,2018年8月2日 第37回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/037.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#36,2018-02-07,,その他,2018年2月7日 第36回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/036.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#35,2018-01-19,,その他,2018年1月19日 第35回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/035.html,false,,,,,,,,,,/shingikai/santeii/index.html
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2017年度#1,2018-01-11,,その他,2018年1月11日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kagaku_busshitsu/005.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html

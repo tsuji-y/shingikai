@@ -1,2 +1,6 @@
 agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2014年度#1,2015-03-19,,その他,2015年3月19日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/kagakubusshitsu/2014_001.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#19,2015-02-24,,その他,2015年2月24日 第19回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/019.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#18,2015-02-13,,その他,2015年2月13日 第18回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/018.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#17,2015-01-28,,その他,2015年1月28日 第17回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/017.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#16,2015-01-15,,その他,2015年1月15日 第16回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/016.html,false,,,,,,,,,,/shingikai/santeii/index.html

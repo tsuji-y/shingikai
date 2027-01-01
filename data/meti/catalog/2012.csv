@@ -1,3 +1,10 @@
 agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2012年度#1,2012-09-11,,その他,2012年9月11日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/kagakubusshitsu/2012_001.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#7,2012-04-27,,その他,2012年4月27日 第7回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/007.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#6,2012-04-25,,その他,2012年4月25日 第6回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/006.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#5,2012-04-11,,その他,2012年4月11日 第5回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/005.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#4,2012-04-03,,その他,2012年4月3日 第4回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/004.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#3,2012-03-19,,その他,2012年3月19日 第3回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/003.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#2,2012-03-15,,その他,2012年3月15日 第2回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/002.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#1,2012-03-06,,その他,2012年3月6日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/001.html,false,,,,,,,,,,/shingikai/santeii/index.html
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2011年度#3,2012-01-30,,その他,2012年1月30日 第3回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/kagakubusshitsu/2011_003.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html

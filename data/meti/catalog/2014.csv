@@ -1,0 +1,5 @@
+agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#15,2014-03-07,,その他,2014年3月7日 第15回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/015.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#14,2014-03-03,,その他,2014年3月3日 第14回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/014.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#13,2014-02-17,,その他,2014年2月17日 第13回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/013.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#12,2014-01-10,,その他,2014年1月10日 第12回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/012.html,false,,,,,,,,,,/shingikai/santeii/index.html

@@ -1,3 +1,9 @@
 agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#34,2017-12-27,,その他,2017年12月27日 第34回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/034.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#33,2017-12-14,,その他,2017年12月14日 第33回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/033.html,false,,,,,,,,,,/shingikai/santeii/index.html
 meti,経済産業省,shokeishin,消費経済審議会,shokeishin#4,2017-12-14,,その他,2017年12月14日 第4回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/shokeishin/004.html,false,,,,,,,,,,/shingikai/shokeishin/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#32,2017-11-21,,その他,2017年11月21日 第32回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/032.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#31,2017-10-18,,その他,2017年10月18日 第31回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/031.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#30,2017-09-28,,その他,2017年9月28日 第30回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/030.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#29,2017-09-06,,その他,2017年9月6日 第29回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/029.html,false,,,,,,,,,,/shingikai/santeii/index.html
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2016年度#1,2017-01-24,,その他,2017年1月24日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kagaku_busshitsu/004.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html

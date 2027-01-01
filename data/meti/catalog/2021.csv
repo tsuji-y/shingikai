@@ -1,3 +1,11 @@
 agency_id,agency_name,council_id,council_name,meeting_id,meeting_date,meeting_label,doc_type,title,format,host,url,fetched,status,sha256,bytes,release_url,text_path,text_release_url,text_chars,text_pages,note,source_page
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#73,2021-12-22,,その他,2021年12月22日 第73回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/073.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#72,2021-12-08,,その他,2021年12月8日 第72回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/072.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#71,2021-10-29,,その他,2021年10月29日 第71回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/071.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#69,2021-10-04,,その他,2021年10月4日 第69回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/069.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#70,2021-10-04,,その他,2021年10月4日 第70回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/070.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#68,2021-09-21,,その他,2021年9月21日 第68回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/068.html,false,,,,,,,,,,/shingikai/santeii/index.html
 meti,経済産業省,shokeishin,消費経済審議会,shokeishin#5,2021-06-07,,その他,2021年6月7日 第5回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/shokeishin/005.html,false,,,,,,,,,,/shingikai/shokeishin/index.html
 meti,経済産業省,kagakubusshitsu,化学物質審議会,kagakubusshitsu/2020年度#1,2021-02-01,,その他,2021年2月1日 第1回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kagaku_busshitsu/008.html,false,,,,,,,,,,/shingikai/kagakubusshitsu/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#67,2021-01-22,,その他,2021年1月22日 第67回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/067.html,false,,,,,,,,,,/shingikai/santeii/index.html
+meti,経済産業省,santeii,調達価格等算定委員会,santeii#66,2021-01-12,,その他,2021年1月12日 第66回,html,www.meti.go.jp,https://www.meti.go.jp/shingikai/santeii/066.html,false,,,,,,,,,,/shingikai/santeii/index.html
